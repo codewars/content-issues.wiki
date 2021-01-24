@@ -660,7 +660,7 @@ List of Python kata without `@test.it` in submission tests:
 1. [Count Repeats](https://www.codewars.com/kata/598ee7b6ec6cb90dd6000061/python)
 1. [Count the Characters](https://www.codewars.com/kata/577ad961ae2807182f000c29/python)
 1. [Count the days!](https://www.codewars.com/kata/5837fd7d44ff282acd000157/python)
-1. [Count the Digit](https://www.codewars.com/kata/566fc12495810954b1000030/python)
+1. ~~[Count the Digit](https://www.codewars.com/kata/566fc12495810954b1000030/python)~~
 1. [Count the divisible numbers](https://www.codewars.com/kata/55a5c82cd8e9baa49000004c/python)
 1. [Count the divisors of a number](https://www.codewars.com/kata/542c0f198e077084c0000c2e/python)
 1. [Count the Domain Names](https://www.codewars.com/kata/595120ac5afb2e5c1d000001/python)
@@ -891,7 +891,7 @@ List of Python kata without `@test.it` in submission tests:
 1. [Easy Line](https://www.codewars.com/kata/56e7d40129035aed6c000632/python)
 1. [Easy mathematical callback](https://www.codewars.com/kata/54b7c8d2cd7f51a839000ebf/python)
 1. [Easy Time Convert](https://www.codewars.com/kata/5a084a098ba9146690000969/python)
-1. [Easy wallpaper](https://www.codewars.com/kata/567501aec64b81e252000003/python)
+1. ~~[Easy wallpaper](https://www.codewars.com/kata/567501aec64b81e252000003/python)~~
 1. [Echo](https://www.codewars.com/kata/5c6dc504abcd1628cd174bea/python)
 1. [Efficient Power Modulo n](https://www.codewars.com/kata/52fe629e48970ad2bd0007e6/python)
 1. [Efficient recursive fibonacci](https://www.codewars.com/kata/5a380e2f1634d1cbf700292e/python)
@@ -2126,7 +2126,7 @@ List of Python kata without `@test.it` in submission tests:
 1. [Parse the Reporting Week](https://www.codewars.com/kata/5d871b4cdc2362000de23a6f/python)
 1. [Partial Word Searching](https://www.codewars.com/kata/54b81566cd7f51408300022d/python)
 1. [Partition](https://www.codewars.com/kata/5925b28adba3a2e78c000003/python)
-1. [Parts of a list](https://www.codewars.com/kata/56f3a1e899b386da78000732/python)
+1. ~~[Parts of a list](https://www.codewars.com/kata/56f3a1e899b386da78000732/python)~~
 1. [Pascal's Diagonals](https://www.codewars.com/kata/576b072359b1161a7b000a17/python)
 1. [Pascal's Triangle](https://www.codewars.com/kata/5226eb40316b56c8d500030f/python)
 1. [Pascal's Triangle #2](https://www.codewars.com/kata/52945ce49bb38560fe0001d9/python)
@@ -3361,7 +3361,7 @@ List of Python kata without `@test.it` in submission tests:
 1. [Turkish National Identity Number](https://www.codewars.com/kata/556021360863a1708900007b/python)
 1. [Turkish Numbers, 0-99](https://www.codewars.com/kata/5ebd53ea50d0680031190b96/python)
 1. [Turn any word into a beef taco](https://www.codewars.com/kata/59414b46d040b7b8f7000021/python)
-1. [Twice linear](https://www.codewars.com/kata/5672682212c8ecf83e000050/python)
+1. ~~[Twice linear](https://www.codewars.com/kata/5672682212c8ecf83e000050/python)~~
 1. [Twice Their Age](https://www.codewars.com/kata/57ec4c00f670e9a47a0004f3/python)
 1. [Twin Prime](https://www.codewars.com/kata/59b7ae14bf10a402d40000f3/python)
 1. [Twisted Sum](https://www.codewars.com/kata/527e4141bb2ea5ea4f00072f/python)
