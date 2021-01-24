@@ -77,7 +77,7 @@ List of Python kata without `@test.it` in submission tests:
 1. [A Challenging Sequence.](https://www.codewars.com/kata/55e84ce709a1e37e420000df/python)
 1. [A Combinatorial Way to Get Products  and Sums of an Array](https://www.codewars.com/kata/561f18d45df118e7c400000b/python)
 1. [A Crazy Robot? Who's is behind the scenes to make that?](https://www.codewars.com/kata/56a313a0538696bcab000004/python)
-1. [A disguised sequence (I)](https://www.codewars.com/kata/563f0c54a22b9345bf000053/python)
+1. ~~[A disguised sequence (I)](https://www.codewars.com/kata/563f0c54a22b9345bf000053/python)~~
 1. [A for Apple](https://www.codewars.com/kata/55de3f83e92c3e521a00002a/python)
 1. [A function within a function](https://www.codewars.com/kata/53844152aa6fc137d8000589/python)
 1. [A functional deck of cards....](https://www.codewars.com/kata/535742c7e727388cdc000297/python)
