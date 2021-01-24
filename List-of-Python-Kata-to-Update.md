@@ -41,7 +41,7 @@ List of Python kata without `@test.it` in submission tests:
 1. [02. Sum of array's elements](https://www.codewars.com/kata/58f475735e78fde4a2000011/python)
 1. [1 Dimensional cellular automata](https://www.codewars.com/kata/5e52946a698ef0003252b526/python)
 1. [1's, 0's and wildcards](https://www.codewars.com/kata/588f3e0dfa74475a2600002a/python)
-1. [1/n- Cycle](https://www.codewars.com/kata/5a057ec846d843c81a0000ad/python)
+1. ~~[1/n- Cycle](https://www.codewars.com/kata/5a057ec846d843c81a0000ad/python)~~
 1. [15x15 Nonogram Solver](https://www.codewars.com/kata/5a5072a6145c46568800004d/python)
 1. [1RM Calculator](https://www.codewars.com/kata/595bbea8a930ac0b91000130/python)
 1. [2 Arrays 1 Sort](https://www.codewars.com/kata/546b22225874d24fbd00005b/python)
