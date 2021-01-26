@@ -1683,7 +1683,6 @@ List of Python kata without `@test.it` in submission tests:
 1. [Lottery Ticket](https://www.codewars.com/kata/57f625992f4d53c24200070e/python)
 1. [LOTTO 6 aus 49 - 6 of 49](https://www.codewars.com/kata/57a98e8172292d977b000079/python)
 1. [Love Percentages](https://www.codewars.com/kata/58b0119997cabe92780000bb/python)
-1. [Love vs friendship](https://www.codewars.com/kata/59706036f6e5d1e22d000016/python)
 1. [Lowest product of 4 consecutive numbers](https://www.codewars.com/kata/554e52e7232cdd05650000a0/python)
 1. [Lucas numbers](https://www.codewars.com/kata/55a7de09273f6652b200002e/python)
 1. [Lucas-Lehmer Test for Mersenne Primes](https://www.codewars.com/kata/5416fac7932c1dcc4f0006b4/python)
