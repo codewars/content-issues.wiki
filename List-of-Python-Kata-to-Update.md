@@ -3456,7 +3456,7 @@ List of Python kata without `@test.it` in submission tests:
 1. [Words to sentence](https://www.codewars.com/kata/57a06005cf1fa5fbd5000216/python)
 1. [WordSquare](https://www.codewars.com/kata/578e07d590f2bb8d3300001d/python)
 1. [Working with arithmetic progressions](https://www.codewars.com/kata/5649b84bf237f5efa5000077/python)
-1. [Working with arrays I (and why your code fails in some katas)](https://www.codewars.com/kata/5a4ff3c5fd56cbaf9800003e/python)
+1. ~~[Working with arrays I (and why your code fails in some katas)](https://www.codewars.com/kata/5a4ff3c5fd56cbaf9800003e/python)~~
 1. ~~[Working with arrays II (and why your code fails in some katas)](https://www.codewars.com/kata/5a7b3d08fd5777bf6a000121/python)~~
 1. [Working With Coloured Numbers](https://www.codewars.com/kata/57f891255cae44b2e10000c5/python)
 1. [Working With Coloured Numbers II](https://www.codewars.com/kata/57fb33039610ce3b490000f9/python)
