@@ -880,7 +880,7 @@ List of Python kata without `@test.it` in submission tests:
 1. [easy  logs](https://www.codewars.com/kata/5b68c7029756802aa2000176/python)
 1. [Easy Balance Checking](https://www.codewars.com/kata/59d727d40e8c9dd2dd00009f/python)
 1. [Easy Cyclist's Training](https://www.codewars.com/kata/5879f95892074d769f000272/python)
-1. [Easy Diagonal](https://www.codewars.com/kata/559b8e46fa060b2c6a0000bf/python)
+1. ~~[Easy Diagonal](https://www.codewars.com/kata/559b8e46fa060b2c6a0000bf/python)~~
 1. [Easy Line](https://www.codewars.com/kata/56e7d40129035aed6c000632/python)
 1. [Easy mathematical callback](https://www.codewars.com/kata/54b7c8d2cd7f51a839000ebf/python)
 1. [Easy Time Convert](https://www.codewars.com/kata/5a084a098ba9146690000969/python)
