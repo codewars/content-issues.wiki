@@ -83,7 +83,7 @@ List of Python kata without `@test.it` in submission tests:
 1. [A functional deck of cards....](https://www.codewars.com/kata/535742c7e727388cdc000297/python)
 1. [A Knight's Tour](https://www.codewars.com/kata/5664740e6072d2eebe00001b/python)
 1. [A Python iterator for people scared of Exceptions.](https://www.codewars.com/kata/5fda527cfb41260010be13f8/python)
-1. [A Rule of Divisibility by 13](https://www.codewars.com/kata/564057bc348c7200bd0000ff/python)
+1. ~~[A Rule of Divisibility by 13](https://www.codewars.com/kata/564057bc348c7200bd0000ff/python)~~
 1. ~~[A Rule of Divisibility by 7](https://www.codewars.com/kata/55e6f5e58f7817808e00002e/python)~~
 1. [A Simple Music Encoder](https://www.codewars.com/kata/58db9545facc51e3db00000a/python)
 1. [A Simplistic TCP Finite State Machine (FSM)](https://www.codewars.com/kata/54acc128329e634e9a000362/python)
