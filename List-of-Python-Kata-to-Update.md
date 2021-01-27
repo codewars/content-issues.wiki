@@ -253,7 +253,7 @@ List of Python kata without `@test.it` in submission tests:
 1. [Bad Exception Handling](https://www.codewars.com/kata/5950eec3a100d72be100003f/python)
 1. [Balance the arrays](https://www.codewars.com/kata/58429d526312ce1d940000ee/python)
 1. [Balance the parentheses ](https://www.codewars.com/kata/5d8365b570a6f6001519ecc8/python)
-1. [Ball Upwards](https://www.codewars.com/kata/566be96bb3174e155300001b/python)
+1. ~~[Ball Upwards](https://www.codewars.com/kata/566be96bb3174e155300001b/python)~~
 1. [Bananas](https://www.codewars.com/kata/5917fbed9f4056205a00001e/python)
 1. [Band name generator](https://www.codewars.com/kata/59727ff285281a44e3000011/python)
 1. [Base -2](https://www.codewars.com/kata/54c14c1b86b33df1ff000026/python)
