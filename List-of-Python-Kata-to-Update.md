@@ -184,7 +184,7 @@ List of Python kata without `@test.it` in submission tests:
 1. [Are the numbers in order?](https://www.codewars.com/kata/56b7f2f3f18876033f000307/python)
 1. [Are there any arrows left?](https://www.codewars.com/kata/559f860f8c0d6c7784000119/python)
 1. [Are there doubles?](https://www.codewars.com/kata/56a24b4d9f3671584d000039/python)
-1. [Are they the "same"?](https://www.codewars.com/kata/550498447451fbbd7600041c/python)
+1. ~~[Are they the "same"?](https://www.codewars.com/kata/550498447451fbbd7600041c/python)~~
 1. [Are we alternate?](https://www.codewars.com/kata/59325dc15dbb44b2440000af/python)
 1. [Are you an adult](https://www.codewars.com/kata/5c8063d5562a200fb8eac99f/python)
 1. [Are you available?](https://www.codewars.com/kata/5603002927a683441f0000cb/python)
