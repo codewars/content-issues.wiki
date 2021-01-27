@@ -348,7 +348,6 @@ List of Python kata without `@test.it` in submission tests:
 1. [Break camelCase](https://www.codewars.com/kata/5208f99aee097e6552000148/python)
 1. [Break the Caesar!](https://www.codewars.com/kata/598e045b8c13926d8c0000e8/python)
 1. [Break the pieces](https://www.codewars.com/kata/527fde8d24b9309d9b000c4e/python)
-1. [Break the pieces (Evilized Edition)](https://www.codewars.com/kata/591f3a2a6368b6658800020e/python)
 1. [Bribe the Guards of the Crown Jewels](https://www.codewars.com/kata/56d5078e945d0d5d35001b74/python)
 1. [Bridge Puzzle](https://www.codewars.com/kata/56f6380a690784f96e00045d/python)
 1. [Bridge: SAYC Openings](https://www.codewars.com/kata/5932d028f47e1bb48a0000f1/python)
