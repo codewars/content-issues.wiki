@@ -1292,7 +1292,7 @@ List of Python kata without `@test.it` in submission tests:
 1. [Group prime numbers](https://www.codewars.com/kata/593e8d839335005b42000097/python)
 1. [Group Repeating Fractions](https://www.codewars.com/kata/5613475e4778aab4d600004f/python)
 1. [Grouped by commas](https://www.codewars.com/kata/5274e122fc75c0943d000148/python)
-1. [Growth of a Population](https://www.codewars.com/kata/563b662a59afc2b5120000c6/python)
+1. ~~[Growth of a Population](https://www.codewars.com/kata/563b662a59afc2b5120000c6/python)~~
 1. [Gryffindor vs Slytherin Quidditch Game](https://www.codewars.com/kata/5840946ea3d4c78e90000068/python)
 1. [Guess and convert](https://www.codewars.com/kata/59affdeb7d3c9de7ca0000ec/python)
 1. [Guess My Number](https://www.codewars.com/kata/5654d2428be803670a000030/python)
