@@ -12,9 +12,9 @@ This is most likely because `rand` changed `gen_range(a, b)` to `gen_range(a..b)
 -        let mut l_dist = Uniform::from(l_range).sample_iter(rng);
 -        let mut t_dist = Uniform::from(1 << t_range.start()..1 << (t_range.end() - 1)).sample_iter(rng);
 +        let mut rng = rand::thread_rng();
-+        let mn_dist = (&mut rng).sample_iter(Uniform::from(1 << mn_range.start()..1 << (mn_range.end() - 1))).take(2*nb_tests).collect::<Vec<_>>();
-+        let l_dist = (&mut rng).sample_iter(Uniform::from(l_range)).take(nb_tests).collect::<Vec<_>>();
-+        let t_dist = (&mut rng).sample_iter(Uniform::from(1 << t_range.start()..1 << (t_range.end() - 1))).take(nb_tests).collect::<Vec<_>>();
++        let mn_dist = Uniform::from(1 << mn_range.start()..1 << (mn_range.end() - 1)).sample_iter(&mut rng).take(2*nb_tests).collect::<Vec<_>>();
++        let l_dist = Uniform::from(l_range).sample_iter(&mut rng).take(nb_tests).collect::<Vec<_>>();
++        let t_dist = Uniform::from(1 << t_range.start()..1 << (t_range.end() - 1)).sample_iter(&mut rng).take(nb_tests).collect::<Vec<_>>();
          let mut passed = 0;
          it! { { "{}", admonition } =>
 -            for _ in 0..nb_tests {
