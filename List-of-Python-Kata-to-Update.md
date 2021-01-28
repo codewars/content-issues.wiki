@@ -3283,7 +3283,7 @@ List of Python kata without `@test.it` in submission tests:
 1. [Two Joggers](https://www.codewars.com/kata/5274d9d3ebc3030802000165/python)
 1. [Two Stacks Make A Queue](https://www.codewars.com/kata/570e8bc993214b30e4001ae0/python)
 1. [Two Sum](https://www.codewars.com/kata/52c31f8e6605bcc646000082/python)
-1. [Two to One](https://www.codewars.com/kata/5656b6906de340bd1b0000ac/python)
+1. ~~[Two to One](https://www.codewars.com/kata/5656b6906de340bd1b0000ac/python)~~
 1. [Two's complement](https://www.codewars.com/kata/5874d1c9d5abe8e534000235/python)
 1. [Two's Complement](https://www.codewars.com/kata/58d4785a2285e7795c00013b/python)
 1. [Type Transpiler](https://www.codewars.com/kata/59a6949d398b5d6aec000007/python)
