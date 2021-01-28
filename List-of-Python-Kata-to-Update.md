@@ -200,7 +200,7 @@ List of Python kata without `@test.it` in submission tests:
 1. [Arithmetic sequence -  sum of n elements](https://www.codewars.com/kata/55cb0597e12e896ab6000099/python)
 1. [Arithmetic Sequence - find hidden](https://www.codewars.com/kata/5de83380b2079b0028568f25/python)
 1. [Arithmetic Sequence!](https://www.codewars.com/kata/540f8a19a7d43d24ac001018/python)
-1. [Around Fibonacci: chunks and counts](https://www.codewars.com/kata/59bf943cafcda28e31000130/python)
+1. ~~[Around Fibonacci: chunks and counts](https://www.codewars.com/kata/59bf943cafcda28e31000130/python)~~
 1. [Array  combinations](https://www.codewars.com/kata/59e66e48fc3c499ec5000103/python)
 1. [Array - squareUp b!](https://www.codewars.com/kata/5a8bcd980025e99381000099/python)
 1. [Array Array Array](https://www.codewars.com/kata/57eb936de1051801d500008a/python)
