@@ -1612,11 +1612,6 @@ https://files.gitter.im/myjinxin2015/qeT2/thumb/blob.png">
 <img alt="King of Spades to Ace of Spades, then King of Hearts to Ace of Hearts, then King of Diamonds to Ace of Diamond
 ```
 
-**[Hide from the Sun](https://www.codewars.com/kata/55cc4912df1006e49c0000f4)**
-```text
-<img src="https://media4.giphy.com/media/5b9rC07RlXvNwDE4jH/giphy.gif">
-<img width=500 src='https://i.imgur.com/dze3ZMe.png'>
-```
 
 **[Histogram - H1](https://www.codewars.com/kata/57d532d2164a67cded0001c7)**
 ```text
@@ -3696,11 +3691,6 @@ alt="7 8 9  \n
 **[SQL Bug Fixing: Fix the QUERY - Totaling](https://www.codewars.com/kata/582cba7d3be8ce3a8300007c)**
 ```text
 <img src="//i.imgur.com/kBkwsbi.png" />
-```
-
-**[Square Root of 2](https://www.codewars.com/kata/589120e0be9501aac8000072)**
-```text
-<img src="https://latex.codecogs.com/gif.latex?\bg_green&space;\sqrt&space;2&space;\approx&space;1&space;&plus;&space;\f
 ```
 
 
