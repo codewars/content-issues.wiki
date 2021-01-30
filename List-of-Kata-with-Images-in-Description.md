@@ -83,26 +83,10 @@ The code block under the name is strings matching pattern `/(:?!\[[^\]]*\]\([^)]
 ![Gantt example](https://www.dropbox.com/s/5rfzw5esscxrmqy/gantt-kata.png?raw=1)
 ```
 
-**[🧬Cooking life on Proto Earth🌎](https://www.codewars.com/kata/5fe2ea999fd2140016feec63)**
-```text
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Stem-loop.svg/1024px-Stem-loop.svg.png"/>
-```
 
 **[1-800-CODE-WAR](https://www.codewars.com/kata/5a3267b2ee1aaead3d000037)**
 ```text
 <img src="https://i.imgur.com/VJU55cg.png" title="source: imgur.com" />
-```
-
-**[15x15 Nonogram Solver](https://www.codewars.com/kata/5a5072a6145c46568800004d)**
-```text
-![](https://i.imgur.com/UOEciP1.png)
-```
-
-**[1RM Calculator](https://www.codewars.com/kata/595bbea8a930ac0b91000130)**
-```text
-<img src='https://wikimedia.org/api/rest_v1/media/math/render/svg/d6b2b0a5969fc4d1cc15870a866de150f4459198' style="backg
-<img src='https://wikimedia.org/api/rest_v1/media/math/render/svg/27eee0f0bd7f72e0283605049337449b9113e712' style="backg
-<img src='https://wikimedia.org/api/rest_v1/media/math/render/svg/b5ed18f6c4a92ad895f9f822cba42fcd942f3b27' style="backg
 ```
 
 **[2D Vector Mapping](https://www.codewars.com/kata/5da995d583326300293ce4cb)**
@@ -246,11 +230,6 @@ The code block under the name is strings matching pattern `/(:?!\[[^\]]*\]\([^)]
 <img src='https://i.imgur.com/GwEydDN.png'/>
 ```
 
-**[Areas of Voronoi cells](https://www.codewars.com/kata/58bf8041aa4014a09e000013)**
-```text
-![Voronoi pattern](http://stat.auckland.ac.nz/~geoff/codewars/voronoi.png)
-```
-
 **[Artificial Rain](https://www.codewars.com/kata/5c1bb3d8e514df60b1000242)**
 ```text
 <img src="https://i.ibb.co/KjvKDrD/Screenshot-1.png" alt="Screenshot-1" border="0">
@@ -261,11 +240,7 @@ The code block under the name is strings matching pattern `/(:?!\[[^\]]*\]\([^)]
 <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAIAAAAlC+aJAAAWfElEQVRogYVa228b1/E+e79xL7yLNElTlC1LsV0j
 ```
 
-**[ASCII Games: Warning: Ice!](https://www.codewars.com/kata/58f4cc4e43251b1be6000082)**
-```text
-<img style="position: absolute; width:640px; height:576px; transform: translate(-16px,-16px);" src="http://cdn.bulbagard
-![](http://pkmn.net/games/goldsilver/icepath.jpg)
-```
+
 
 **[Aspect Ratio Cropping - Part 1](https://www.codewars.com/kata/596e4ef7b61e25981200009f)**
 ```text
@@ -278,10 +253,7 @@ The code block under the name is strings matching pattern `/(:?!\[[^\]]*\]\([^)]
 <img src="http://somecamerunning.typepad.com/.a/6a00e5523026f588340176168ba2b2970c-pi" style="width:456px;height:342px;"
 ```
 
-**[Assorted Rectangular Pieces Puzzle](https://www.codewars.com/kata/5a8f42da5084d7dca2000255)**
-```text
-<img src="https://i.imgur.com/NCHwdqW.png" alt="example image">
-```
+
 
 **[Aurecchia Mathematical question chapter 1](https://www.codewars.com/kata/5a84335ffd57772b44000078)**
 ```text
@@ -351,22 +323,10 @@ style="backg
 <img src="https://i.imgur.com/ta6gv1i.png?1" />
 ```
 
-**[Blobservation](https://www.codewars.com/kata/5abab55b20746bc32e000008)**
-```text
-<img src='https://i.imgur.com/4Moyo7t.png'>
-```
 
 **[Blood Moon](https://www.codewars.com/kata/5cba04533e6dce000eaf6126)**
 ```text
 <img src="https://i.ibb.co/jRd3Z1K/Screenshot-3.png" alt="Screenshot-3" border="0">
-```
-
-**[Bloxorz Solver](https://www.codewars.com/kata/5a2a597a8882f392020005e5)**
-```text
-![](https://i.imgur.com/6k4Oufb.png)
-![grid layout of level1](https://i.imgur.com/41dECqx.png)
-![sequence of moves for level1](https://i.imgur.com/U48beYb.png)
-![alternative sequence of moves for level1](https://i.imgur.com/BBZtM4w.png)
 ```
 
 **[Boolean function truth table](https://www.codewars.com/kata/5e67ce1b32b02d0028148094)**
@@ -439,18 +399,7 @@ style="backg
 <img src="http://i.imgur.com/iWEb8vF.jpg?1" title="source: imgur.com" />
 ```
 
-**[Calculator: The game--Play game Series #11](https://www.codewars.com/kata/5aefb889d2ee276a73000063)**
-```text
-![](https://files.gitter.im/myjinxin2015/HUxy/thumb/blob.png)
-![](https://files.gitter.im/myjinxin2015/RXBm/blob)
-![](https://files.gitter.im/myjinxin2015/JXdy/blob)
-![](https://files.gitter.im/myjinxin2015/eg7P/blob)
-![](https://files.gitter.im/myjinxin2015/5aua/blob)
-![](https://files.gitter.im/myjinxin2015/TAtd/blob)
-![](https://files.gitter.im/myjinxin2015/XHIK/blob)
-![](https://files.gitter.im/myjinxin2015/E4rg/blob)
-![](https://files.gitter.im/myjinxin2015/k2OT/blob)
-```
+
 
 **[Can you create an Ouroboros?](https://www.codewars.com/kata/567191e67ec095fd2e00001e)**
 ```text
@@ -572,10 +521,6 @@ style="backg
 ![](https://codefightsuserpics.s3.amazonaws.com/tasks/gravitation/img/example.png?_tm=1477607562391)
 ```
 
-**[Challenge Fun #20: Edge Detection](https://www.codewars.com/kata/58bfa40c43fadb4edb0000b5)**
-```text
-![](http://media.openjudge.cn/images/1009_1.jpg)
-```
 
 **[Change case](https://www.codewars.com/kata/591cac98a6007e87d900013a)**
 ```text
@@ -2517,24 +2462,7 @@ alt="7 8 9  \n
  width="8" height="8">
 ```
 
-**[Maze Runner](https://www.codewars.com/kata/58663693b359c4a6560001d6)**
-```text
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/7KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-```
+
 
 **[Mean without outliers](https://www.codewars.com/kata/5962d557be3f8bb0ca000010)**
 ```text
@@ -2554,24 +2482,6 @@ alt="7 8 9  \n
 ![Card House Example](data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxASEBUPEBIVFRUQFRAQEBUVEBUVFRYVFhUWFhU
 ```
 
-**[Mexican Wave](https://www.codewars.com/kata/58f5c63f1e26ecda7e000029)**
-```text
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/7KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-```
 
 **[Mine Sweeper](https://www.codewars.com/kata/57ff9d3b8f7dda23130015fa)**
 ```text
@@ -2628,10 +2538,6 @@ alt="7 8 9  \n
 <img src="http://i.imgur.com/kCiwfWT.jpg?1" title="source: imgur.com" />
 ```
 
-**[Multisize Nonogram Solver](https://www.codewars.com/kata/5a5519858803853691000069)**
-```text
-![Img](http://static.nonograms.org/files/nonograms/large/voprositelniy_znak_12_1_1p.png)
-```
 
 **[Musical Scales and Modes](https://www.codewars.com/kata/59a07c8810963911ca000090)**
 ```text
@@ -2686,18 +2592,8 @@ alt="7 8 9  \n
 ![alt text](http://i1.wp.com/ericbrandel.com/wp-content/uploads/2016/09/key.jpg?resize=960%2C541)
 ```
 
-**[Num & Block -- Play game Series #13](https://www.codewars.com/kata/5ba1bb14fe9a891b780000d2)**
-```text
-![](https://files.gitter.im/myjinxin2015/cW8G/blob)
-![](https://files.gitter.im/myjinxin2015/REUb/blob)
-```
 
-**[Number Maze -- Play game Series #12](https://www.codewars.com/kata/5b9232629cc49d5a680003d9)**
-```text
-![](https://files.gitter.im/myjinxin2015/Q8P7/blob)
-![](https://files.gitter.im/myjinxin2015/Bmsz/blob)
-![](https://files.gitter.im/myjinxin2015/F6k4/blob)
-```
+
 
 **[Number of 2-element intersecting families of set](https://www.codewars.com/kata/5b851c1c74e7304c95000110)**
 ```text
@@ -2797,10 +2693,6 @@ alt="7 8 9  \n
 ![](https://files.gitter.im/myjinxin2015/QUq3/blob)
 ```
 
-**[One Line Task: Snail Coordinate](https://www.codewars.com/kata/59074d68cc21024b4300006d)**
-```text
-![Snail](https://files.gitter.im/myjinxin2015/XefT/blob)
-```
 
 **[One Variable Second Degree Equation Solver ](https://www.codewars.com/kata/560ae2027dc9033b5e0000c2)**
 ```text
@@ -2817,15 +2709,7 @@ alt="7 8 9  \n
 ![Symmetric Difference](http://s31.postimg.org/3q8cvmqbv/Symmetric_Difference.png)
 ```
 
-**[Optical character recognition ](https://www.codewars.com/kata/5ec9e176721b990029ebce83)**
-```text
-![all ten digits in OCR-A](https://www.stat.auckland.ac.nz/~gpri004/codewars/0123456789.png)
-![ocr-demo1](https://www.stat.auckland.ac.nz/~gpri004/codewars/ocr-demo1.png)
-![ocr-demo3](https://www.stat.auckland.ac.nz/~gpri004/codewars/ocr-demo3.png)
-![ocr-demo2](https://www.stat.auckland.ac.nz/~gpri004/codewars/ocr-demo2.png)
-![ocr-demo5](https://www.stat.auckland.ac.nz/~gpri004/codewars/ocr-demo5.png)
-![ocr-demo4](https://www.stat.auckland.ac.nz/~gpri004/codewars/ocr-demo4.png)
-```
+
 
 **[Pagination control - Showing page numbers](https://www.codewars.com/kata/57a7cb5f53ba3350c60000e7)**
 ```text
@@ -2946,29 +2830,6 @@ alt="7 8 9  \n
 <img src="https://upload.wikimedia.org/wikipedia/commons/2/29/Pieter_Bruegel_the_Elder_-_The_Tower_of_Babel_(Rotterdam)_
 ```
 
-**[Pigs in a Pen](https://www.codewars.com/kata/58fdcc51b4f81a0b1e00003e)**
-```text
-<img src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/squares_banner.jpg" alt="Squares">
-<img src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/Square1.png">
-<img src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/Square2.png">
-<img src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/Square3.png">
-<img src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/SquareExample.png">
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/7KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-```
 
 **[Planting carrots](https://www.codewars.com/kata/5a64da5880eba8921a000076)**
 ```text
@@ -3037,25 +2898,6 @@ alt="7 8 9  \n
 <img src="https://en.wikipedia.org/w/extensions/wikihiero/img/hiero_E20.png" align="right" title="There's more than ONE 
 ```
 
-**[Plenty of Fish in the Pond](https://www.codewars.com/kata/5904be220881cb68be00007d)**
-```text
-<img src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/fish.jpg" alt="Driving">
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/7KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-```
 
 **[Point in a polygon with curves](https://www.codewars.com/kata/53318aa2848fa963370003ca)**
 ```text
@@ -3119,17 +2961,7 @@ alt="7 8 9  \n
 ![Projectile Motion Example](https://gdurl.com/F_Li)
 ```
 
-**[Puzzle Fighter](https://www.codewars.com/kata/5a3cbf29ee1aae06160000c9)**
-```text
-<img src="https://i.imgur.com/XbW4CRw.jpg" alt="Super Puzzle Fighter II Turbo screenshot">
-<img src="https://i.imgur.com/iKwTYr3.png" alt="gems1">
-<img src="https://i.imgur.com/AlihfOm.png" alt="gems4">
-<img src="https://i.imgur.com/A4rQKjU.png" alt="gems4a">
-<img src="https://i.imgur.com/eAAoGlg.png" alt="gems4b">
-<img src="https://i.imgur.com/selVttM.png" alt="gems3">
-<img src="https://i.imgur.com/fx1v67s.png" alt="gems2">
-<img src="https://i.imgur.com/OLKTmLc.png" alt="gems5">
-```
+
 
 **[Pyramid Negative Space](https://www.codewars.com/kata/5dc09e9d2f4eb90001d0c7bc)**
 ```text
@@ -3185,23 +3017,13 @@ alt="7 8 9  \n
 ![d](https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Arithmetic-billiard-40-10.jpg/450px-Arithmetic-billiard-4
 ```
 
-**[Reflecting Light V2](https://www.codewars.com/kata/5f30a416542ae3002a9c4e18)**
-```text
-![Reflecting light](data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxIQDw8PDxAQEA8PDg8PDw8QEBAVFRAPFRUXFhUWF
-![reflecting light](data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxIREBISEhIQEBUVDQ8QFRAVEBAPDw8PFRUWFhUSF
-![d](https://i.imgur.com/rX9AT7Q.png)
-```
+
 
 **[RegExp Fun #1 - When I miss few days of gym](https://www.codewars.com/kata/5720a81309e1f9b232001c5b)**
 ```text
 ![When I miss few days of gym](https://pics.onsizzle.com/Instagram-faf8c9.png)
 ```
 
-**[Removing Internal Vertices](https://www.codewars.com/kata/5da06d425ec4c4001df69c49)**
-```text
-<img src="https://docs.google.com/uc?id=1Pm2XmPzVIaJ_3RNalIbttr2mn2khswE4">
-<img src="https://docs.google.com/uc?id=1jMAw0tAmfCM1y81FDhxHdWgXmowH-0IK">
-```
 
 **[Resultant Moment I](https://www.codewars.com/kata/57a125e772292dadcb0005f5)**
 ```text
@@ -3285,24 +3107,6 @@ alt="7 8 9  \n
 <img src="https://wikimedia.org/api/rest_v1/media/math/render/svg/687516d6bb74ec0b695242afdf22b88d8d3d89cc" style="backg
 ```
 
-**[Scooby Doo Puzzle](https://www.codewars.com/kata/58693bbfd7da144164000d05)**
-```text
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/7KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-```
 
 **[Scrabble word calculator](https://www.codewars.com/kata/5bcd76ef361e50e88600014f)**
 ```text
@@ -3557,15 +3361,8 @@ alt="7 8 9  \n
 ![examples](https://i.imgur.com/qjjZ55g.png)
 ```
 
-**[Sixteen circles](https://www.codewars.com/kata/589896b99c70093f3e00005b)**
-```text
-<img alt="circles" src="https://i.imgur.com/1JuavE1.png">
-```
 
-**[Sliding Puzzle Solver](https://www.codewars.com/kata/5a20eeccee1aae3cbc000090)**
-```text
-![Image of sliding puzzle](https://i.imgur.com/AUVWFOn.png)
-```
+
 
 **[Snail](https://www.codewars.com/kata/521c2db8ddc89b9b7a0000c1)**
 ```text
@@ -3576,27 +3373,6 @@ alt="7 8 9  \n
 ```text
 ![Snake cube](http://web.cecs.pdx.edu/~mpj/snakecube/snake.png)
 ![Flat snake](http://www.mathematische-basteleien.de/snake01.gif)
-```
-
-**[Snakes and Ladders](https://www.codewars.com/kata/587136ba2eefcb92a9000027)**
-```text
-<img src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/snakesandladders.jpg">
-<img src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/snakesandladdersboard.jpg">
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/7KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
 ```
 
 **[Solve Rubik 's Cube by repetition](https://www.codewars.com/kata/5bb925af40196dfe0f000002)**
@@ -3731,10 +3507,7 @@ alt="7 8 9  \n
 ![alt text](https://images.duckduckgo.com/iu/?u=http%3A%2F%2Fwww.vizzed.com%2Fvizzedboard%2Fretro%2Fuser_screenshots%2Fs
 ```
 
-**[Strongly connected components](https://www.codewars.com/kata/5f74a3b1acfbb20033e5b7d9)**
-```text
-<img src="https://upload.wikimedia.org/wikipedia/commons/5/5c/Scc.png">
-```
+
 
 **[Subcuboids](https://www.codewars.com/kata/5b9e29dc1d5ed219910000a7)**
 ```text
@@ -3771,14 +3544,7 @@ alt="7 8 9  \n
 ![alt text](http://corkwatersafety.ie/wp-content/uploads/2016/02/Sets.jpg)
 ```
 
-**[Switch the Bulb--Play game Series #10](https://www.codewars.com/kata/5a96064cfd57777828000187)**
-```text
-<img alt="Switch the Bulb" src="https://files.gitter.im/myjinxin2015/XP36/blob" style="max-width: 480px; margin: 0 auto;
-![Rule](https://files.gitter.im/myjinxin2015/v8Zb/blob)
-![Test Output](https://files.gitter.im/myjinxin2015/Woqb/thumb/blob.png)
-![](https://files.gitter.im/myjinxin2015/KdQC/thumb/blob.png)
-![](https://files.gitter.im/myjinxin2015/xvc0/thumb/blob.png)
-```
+
 
 **[Symmetry projection on the dihedral group of order 2](https://www.codewars.com/kata/56a2e7373661dfb62c000039)**
 ```text
@@ -3988,38 +3754,7 @@ alt="7 8 9  \n
 <img src='https://i.redd.it/kseuqjh9lf8z.png'/>
 ```
 
-**[Three Dots--Play game Series #8 ](https://www.codewars.com/kata/59a67e34485a4d1ccb0000ae)**
-```text
-<img src="
-data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPQAAACQCAYAAAA/SkayAAAH0ElEQVR4nO2cPW7b2hZGFyBALQUIcM1WgLq0t0n
-<img src="
-data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPQAAACQCAYAAAA/SkayAAAIkUlEQVR4nO2cMW7bWBsABxCgVgIEpGYrwF3abdK
-<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPQAAACQCAYAAAA/SkayAAAF5ElEQVR4nO3c4XXaSBhG4VuCS1APboIG0oPLcAdQ
-<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPQAAACQCAYAAAA/SkayAAAH4UlEQVR4nO3dMU7jWh+G8UeKlNaRIlG7jZRu2ttM
-<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPQAAACQCAYAAAA/SkayAAAI+ElEQVR4nO3dMW7bWBuF4RcQoFYCDKRmK8Bd2mnS
-<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPQAAACQCAYAAAA/SkayAAAI9UlEQVR4nO3dsXLaWB+G8WeGGVqYYSa1Wmbcpd0m
-<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPQAAACQCAYAAAA/SkayAAAI7klEQVR4nO2dMW7bWBsABxCgVgIMpGYrwF3abdK5
-<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPQAAACQCAYAAAA/SkayAAAIhklEQVR4nO2dPW7bShtGDyBALQUISK1WgLq0t0nn
-<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPQAAACQCAYAAAA/SkayAAAIq0lEQVR4nO2dv27iyh9Hj4RECxJSalqkdNveZrsU
-<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPQAAACQCAYAAAA/SkayAAAIqUlEQVR4nO2dMW7bSB9HHyBALQUIcK1WgLq026Rz
-<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPQAAACQCAYAAAA/SkayAAAIvElEQVR4nO2dMW7bSB9HHyBALQUIcK1WgLq026Rz
-<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPQAAACQCAYAAAA/SkayAAAHUUlEQVR4nO3csW7aahyG8UdCYgUpUmdWpGxdu3TL
-<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPQAAACQCAYAAAA/SkayAAAGlElEQVR4nO3cQU7bWhiG4VeqxBSkSnfsKVJn3QQD
-<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPQAAACQCAYAAAA/SkayAAAFzklEQVR4nO3c/1niShxG8VOCJaQHm7CB7cEy7ADq
-<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPQAAACkCAYAAACgoQMJAAAIsklEQVR4nO3dMW7byhqG4RcQoFYCBKRmK8Bd2tOk
-<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPQAAACkCAYAAACgoQMJAAAJsElEQVR4nO2dMW7bWBsABxCgVgIEpGYrwF3abdK5
-<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPQAAACkCAYAAACgoQMJAAAJq0lEQVR4nO3dsW7abB+G8UtCYgUpUmevSNm6vku3
-<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPQAAACkCAYAAACgoQMJAAAJpklEQVR4nO2dMW7iaBhAn4RECxLS1G6R0k27zXQp
-<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPQAAACkCAYAAACgoQMJAAAJkElEQVR4nO3dMW7iWh+G8UdCogUp0tRukdJNe5vp
-<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPQAAACkCAYAAACgoQMJAAAJe0lEQVR4nO2dsW7iWBtAj4RECxLS1G6R0k27zXQp
-<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPQAAACkCAYAAACgoQMJAAAJb0lEQVR4nO2dMW7byAJAHyBArQQISM1WgLu026Rz
-<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPQAAACkCAYAAACgoQMJAAAJbklEQVR4nO2dMW7bSBtAHyBArQQYSM1WgLu026Rz
-<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPQAAACkCAYAAACgoQMJAAAJk0lEQVR4nO2dP27byhpHDyBArQQYSM1WgLu0t0nn
-<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPQAAACkCAYAAACgoQMJAAAJdklEQVR4nO2dPW7bShtGDyBArQQISK1WgLu0t0nn
-<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPQAAACkCAYAAACgoQMJAAAJh0lEQVR4nO2dMU7cWhtAjzTStDMSUuppR6JL+5p0
-<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPQAAACkCAYAAACgoQMJAAAHcklEQVR4nO3cQU7baByG8UeqxBakSrP2Fqm7XoIF
-<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPQAAACkCAYAAACgoQMJAAAGjUlEQVR4nO3c7VXjSBQG4QqBEJQDSZDA5EAYZGDH
-```
+
 
 **[Thue-Morse Sequence](https://www.codewars.com/kata/591aa1752afcb02fa300002a)**
 ```text
@@ -4031,12 +3766,6 @@ data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPQAAACQCAYAAAA/SkayAAAIkUlEQVR4nO
 <img src="https://i.imgur.com/NlG3wai.png" title="source: imgur.com" />
 ```
 
-**[Tiptoe through the circles](https://www.codewars.com/kata/58b617f15705ae68cc0000a9)**
-```text
-![Picture of shortest path through circular obstacles](http://www.stat.auckland.ac.nz/~geoff/codewars/tiptoepic1.png)
-![Example 2](http://www.stat.auckland.ac.nz/~geoff/codewars/tiptoepic2.png)
-![Example 3](http://www.stat.auckland.ac.nz/~geoff/codewars/tiptoepic3.png)
-```
 
 **[Tombola - validation](https://www.codewars.com/kata/5898a751b2edc082f60005f4)**
 ```text
@@ -4086,10 +3815,6 @@ data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPQAAACQCAYAAAA/SkayAAAIkUlEQVR4nO
 <img src="http://i.imgur.com/dMNPsIx.png?1" title="source: imgur.com" />
 ```
 
-**[Transforming Maze Solver](https://www.codewars.com/kata/5b86a6d7a4dcc13cd900000b)**
-```text
-<img src='https://i.imgur.com/N1D2rcI.png'/>
-```
 
 **[Transpose of a Matrix](https://www.codewars.com/kata/559656796d8fb52e17000003)**
 ```text
@@ -4168,25 +3893,7 @@ data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPQAAACQCAYAAAA/SkayAAAIkUlEQVR4nO
 <img src=https://cdn.images.express.co.uk/img/dynamic/24/590x/secondary/New-DVLA-number-plates-2018-1235711.jpg alt="exa
 ```
 
-**[Vending Machine](https://www.codewars.com/kata/586e6d4cb98de09e3800014f)**
-```text
-<img src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/vendingmachine.jpg" alt="Vending Ma
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/7KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-<img style="margin:0px;" src="https://raw.githubusercontent.com/adrianeyre/codewars/master/Ruby/Authored/6KYU.png" alt="
-```
+
 
 **[Vonhyou's Math Class!](https://www.codewars.com/kata/5a5191208803859da10001a7)**
 ```text
@@ -4264,11 +3971,6 @@ data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPQAAACQCAYAAAA/SkayAAAIkUlEQVR4nO
 <img src="https://i.imgur.com/jpjLQXW.png"/>
 ```
 
-**[Wrap a cube with paper nets](https://www.codewars.com/kata/5f4af9c169f1cd0001ae764d)**
-```text
-![](https://github.com/GaryDoooo/public_codewar_info/blob/main/1.png?raw=true)
-![](https://github.com/GaryDoooo/public_codewar_info/blob/main/exs.jpg?raw=true)
-```
 
 **[Yoneda lemma](https://www.codewars.com/kata/5af33bcdde4c7f94a90000b3)**
 ```text
