@@ -8,7 +8,7 @@ Maybe some of the images can be improved/fixed:
 The code block under the name is strings matching pattern `/(:?!\[[^\]]*\]\([^)]+\))|(?:<img [^>]+\/?>)/g` truncated.
 
 **[ Baby shark lyrics generator](https://www.codewars.com/kata/5d076515e102162ac0dc514e)**
-```text
+```text![](http://i.imgur.com/jMml8Tc.png)
 ![baby shark](https://www.gannett-cdn.com/presto/2019/06/05/USAT/95adf0c6-9d32-4fcc-8b60-5b6bd3e04310-Baby_Shark_image.j
 ```
 
@@ -4200,11 +4200,6 @@ data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPQAAACQCAYAAAA/SkayAAAIkUlEQVR4nO
 **[Valid GB number plate?](https://www.codewars.com/kata/5cb63bf98838540012780907)**
 ```text
 <img src=https://cdn.images.express.co.uk/img/dynamic/24/590x/secondary/New-DVLA-number-plates-2018-1235711.jpg alt="exa
-```
-
-**[Vasya and System of Equations](https://www.codewars.com/kata/556eed2836b302917b0000a3)**
-```text
-![](http://i.imgur.com/jMml8Tc.png)
 ```
 
 **[Vending Machine](https://www.codewars.com/kata/586e6d4cb98de09e3800014f)**
