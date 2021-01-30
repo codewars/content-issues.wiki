@@ -98,11 +98,6 @@ The code block under the name is strings matching pattern `/(:?!\[[^\]]*\]\([^)]
 ![](https://i.imgur.com/UOEciP1.png)
 ```
 
-**[16+18=214](https://www.codewars.com/kata/5effa412233ac3002a9e471d)**
-```text
-![caf](https://i.ibb.co/Y01rMJR/caf.png)
-```
-
 **[1RM Calculator](https://www.codewars.com/kata/595bbea8a930ac0b91000130)**
 ```text
 <img src='https://wikimedia.org/api/rest_v1/media/math/render/svg/d6b2b0a5969fc4d1cc15870a866de150f4459198' style="backg
