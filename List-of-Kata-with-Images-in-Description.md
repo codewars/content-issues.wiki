@@ -12,20 +12,10 @@ The code block under the name is strings matching pattern `/(:?!\[[^\]]*\]\([^)]
 ![baby shark](https://www.gannett-cdn.com/presto/2019/06/05/USAT/95adf0c6-9d32-4fcc-8b60-5b6bd3e04310-Baby_Shark_image.j
 ```
 
-**[ Maximum  Possible Amount of Lattice Points That May Be Encountered By a Single Laser Beam.](https://www.codewars.com/kata/56ccc33b29aab18ca4001c64)**
-```text
-<img src="http://i.imgur.com/AjMN86f.png?1" title="source: imgur.com" />
-<img src="http://i.imgur.com/yjAV0qb.png?1" title="source: imgur.com" />
-```
 
 **[ Simple Fun #195: Guess Hat Color](https://www.codewars.com/kata/58c21c4ff130b7cab400009e)**
 ```text
 ![](http://stuffbox.in/wp-content/uploads/2016/08/Guess-hat-colour-604x270.png)
-```
-
-**[ Tangent Lines to a Circle from an External Point](https://www.codewars.com/kata/5602c713f75452a7c500005c)**
-```text
-![Imgur](https://i.imgur.com/69dtG2L.png)
 ```
 
 **["Shoot But As I've Seen It In My Imagination"](https://www.codewars.com/kata/5b8ea6bbcc7c0335f80001a9)**
@@ -66,11 +56,6 @@ The code block under the name is strings matching pattern `/(:?!\[[^\]]*\]\([^)]
 ![](http://i.imgur.com/9eeFMEPl.png)
 ```
 
-**[#1 Matrices : Making  an Alternating Sum](https://www.codewars.com/kata/5720eb05e8d6c5b24a0014c5)**
-```text
-<img src="http://i.imgur.com/0w2EWQb.png?1" title="source: imgur.com" />
-<img src="http://i.imgur.com/WdJ3RJA.png" title="source: imgur.com" />
-```
 
 **[#10 Matrices: Creating Hankel Matrices ](https://www.codewars.com/kata/5a48c7e1e626c56fb7000092)**
 ```text
@@ -3718,10 +3703,6 @@ alt="7 8 9  \n
 <img src="https://latex.codecogs.com/gif.latex?\bg_green&space;\sqrt&space;2&space;\approx&space;1&space;&plus;&space;\f
 ```
 
-**[Square Roots: Simplify/Desimplify](https://www.codewars.com/kata/5850e85c6e997bddd300005d)**
-```text
-![simplify_roots_example.png](https://i.postimg.cc/gjv2NwCm/simplify-roots-example.png)
-```
 
 **[Squared triangular numbers](https://www.codewars.com/kata/5d64d9c0a5aad20001b2d9f8)**
 ```text
