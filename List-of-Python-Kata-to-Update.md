@@ -2824,7 +2824,7 @@ List of Python kata without `@test.it` in submission tests:
 1. [Split-form Addition](https://www.codewars.com/kata/5625ad73931e45d58e0000bb/python)
 1. [Splitting the Workload (part I)](https://www.codewars.com/kata/587387d169b6fddc16000002/python)
 1. [Splitting the Workload (part II)](https://www.codewars.com/kata/586e6b54c66d18ff6c0015cd/python)
-1. [Spoonerize Me](https://www.codewars.com/kata/56b8903933dbe5831e000c76/python)
+1. ~~[Spoonerize Me](https://www.codewars.com/kata/56b8903933dbe5831e000c76/python)~~
 1. [Sports league table - help your local team!](https://www.codewars.com/kata/566fd169d39cf89e1e000044/python)
 1. [Spot the Differences](https://www.codewars.com/kata/5881460c780e0dd207000084/python)
 1. [Spraying trees](https://www.codewars.com/kata/5981a139f5471fd1b2000071/python)
