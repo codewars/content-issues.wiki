@@ -3171,7 +3171,7 @@ List of Python kata without `@test.it` in submission tests:
 1. [Top Down Movement System](https://www.codewars.com/kata/59315ad28f0ebeebee000159/python)
 1. [Topological Image Processing: 4-Connected Components](https://www.codewars.com/kata/5e452a0a5111c7001faa2a71/python)
 1. [Topology #0: Converging Coins](https://www.codewars.com/kata/5f5bef3534d5ad00232c0fa8/python)
-1. [Tortoise racing](https://www.codewars.com/kata/55e2adece53b4cdcb900006c/python)
+1. ~~[Tortoise racing](https://www.codewars.com/kata/55e2adece53b4cdcb900006c/python)~~
 1. [Total increasing or decreasing numbers up to a power of 10](https://www.codewars.com/kata/55b195a69a6cc409ba000053/python)
 1. [Total pressure calculation](https://www.codewars.com/kata/5b7ea71db90cc0f17c000a5a/python)
 1. [Total Primes](https://www.codewars.com/kata/5a516c2efd56cbd7a8000058/python)
