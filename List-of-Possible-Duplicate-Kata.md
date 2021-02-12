@@ -89,7 +89,7 @@ _Suggestion: retire the beta (ruby only) version._
 
 - [ ] https://www.codewars.com/kata/sum-strings-as-numbers
 - [ ] https://www.codewars.com/kata/adding-big-numbers
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/a-huge-number
+- [x] :small_orange_diamond: ~~https://www.codewars.com/kata/a-huge-number~~
   - C-only, all numbers are of fixed length
 - [ ] https://www.codewars.com/kata/adding-binary-numbers
   - Same thing but with binary numbers
