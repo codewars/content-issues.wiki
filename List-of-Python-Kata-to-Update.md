@@ -1387,7 +1387,7 @@ List of Python kata without `@test.it` in submission tests:
 1. [How Many Unique Consonants?](https://www.codewars.com/kata/5a19226646d843de9000007d/python)
 1. [How many urinals are free?](https://www.codewars.com/kata/5e2733f0e7432a000fb5ecc4/python)
 1. [How much coffee do you need?](https://www.codewars.com/kata/57de78848a8b8df8f10005b1/python)
-1. [How much hex is the fish](https://www.codewars.com/kata/5714eb80e1bf814e53000c06/python)
+1. ~~[How much hex is the fish](https://www.codewars.com/kata/5714eb80e1bf814e53000c06/python)~~
 1. [How much water do I need?](https://www.codewars.com/kata/575fa9afee048b293e000287/python)
 1. [How much will you spend?](https://www.codewars.com/kata/585d7b4685151614190001fd/python)
 1. [How Much?](https://www.codewars.com/kata/55b4d87a3766d9873a0000d4/python)
