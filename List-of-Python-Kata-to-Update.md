@@ -696,7 +696,6 @@ List of Python kata without `@test.it` in submission tests:
 1. [Crouching Distribution, Hidden Constant](https://www.codewars.com/kata/5a0da79b32b8b98b8d000097/python)
 1. [Cryptic Cave: Episode 1](https://www.codewars.com/kata/5a5c5a1ab3bfa8728d00008d/python)
 1. [Cryptography #1 - Viva Cesare](https://www.codewars.com/kata/576fac714bc84c312c0000b7/python)
-1. [CSV representation of array](https://www.codewars.com/kata/5a34af40e1ce0eb1f5000036/python)
 1. [Cumulative Triangle](https://www.codewars.com/kata/5301329926d12b90cc000908/python)
 1. [Curing Arachnophobia](https://www.codewars.com/kata/5bc73331797b005d18000255/python)
 1. [Currency Conversion](https://www.codewars.com/kata/5a5c118380eba8a53d0000ce/python)
