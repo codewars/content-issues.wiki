@@ -2069,7 +2069,7 @@ List of Python kata without `@test.it` in submission tests:
 1. [Pernicious Numbers](https://www.codewars.com/kata/56e195d02bb22479e50016af/python)
 1. [Persistent Bugger.](https://www.codewars.com/kata/55bf01e5a717a0d57e0000ec/python)
 1. [Personalized brand list](https://www.codewars.com/kata/57cb12aa40e3020bb4001d2e/python)
-1. [Pete, the baker](https://www.codewars.com/kata/525c65e51bf619685c000059/python)
+1. ~~[Pete, the baker](https://www.codewars.com/kata/525c65e51bf619685c000059/python)~~
 1. [Pete, the baker (part 2)](https://www.codewars.com/kata/5267e5827526ea15d8000708/python)
 1. [Pete's inappropriate speech](https://www.codewars.com/kata/571d0c80eed4a1c850000ef2/python)
 1. [Phone Directory](https://www.codewars.com/kata/56baeae7022c16dd7400086e/python)
@@ -3260,7 +3260,7 @@ List of Python kata without `@test.it` in submission tests:
 1. [Upper <body> Strength](https://www.codewars.com/kata/571640812ad763313600132b/python)
 1. [Upside-Down Numbers - Challenge Edition](https://www.codewars.com/kata/59f98052120be4abfa000304/python)
 1. [Upstream/Downstream](https://www.codewars.com/kata/58162692c2a518f03a000189/python)
-1. [Urban Dictionary](https://www.codewars.com/kata/5631ac5139795b281d00007d/python)
+1. ~~[Urban Dictionary](https://www.codewars.com/kata/5631ac5139795b281d00007d/python)~~
 1. [User class for Banking System](https://www.codewars.com/kata/5a03af9606d5b65ff7000009/python)
 1. [UVB-76 Message Validator](https://www.codewars.com/kata/56445cc2e5747d513c000033/python)
 1. [V     A     P     O     R     C     O     D     E](https://www.codewars.com/kata/5966eeb31b229e44eb00007a/python)
