@@ -398,7 +398,7 @@ _Suggestions:_
 
 - [ ] [The Look and Say sequence](https://www.codewars.com/kata/5263c5d011f4233c9d000561)
 - [ ] [Look and say numbers](https://www.codewars.com/kata/53ea07c9247bc3fcaa00084d)
-- [ ] :small_orange_diamond: ~~[Look-and-say numbers](https://www.codewars.com/kata/53efa66adcb09cd1cd00003e)~~
+- [ ] :small_red_triangle: [Look-and-say numbers](https://www.codewars.com/kata/53efa66adcb09cd1cd00003e)
 - [ ] [Simple Fun #299: Look And Say And Sum](https://www.codewars.com/kata/5922828c80a27c049c000078)
 - [ ] [Look and say sequence generator](https://www.codewars.com/kata/592421cb7312c23a990000cf)
 - [ ] [Conway's Look and Say - Generalized](https://www.codewars.com/kata/530045e3c7c0f4d3420001af)
