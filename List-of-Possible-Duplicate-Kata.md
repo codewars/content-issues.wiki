@@ -449,6 +449,8 @@ _Suggestions:_
   - Just like [Hello, Name or World!](https://www.codewars.com/kata/57e3f79c9cb119374600046b) minus the default parameter
 - [ ] :small_orange_diamond: [Perimeter of a Rectangle](https://www.codewars.com/kata/58424c2e5692f50715000080)
   - Subset of [Area or Perimeter](https://www.codewars.com/kata/area-or-perimeter)
+- [ ] :small_orange_diamond: [Beginner friendly: remove the letter o](https://www.codewars.com/kata/58d3dd53b0fe8c9ac10000b3)
+  - Similar to [Remove exclamation marks](https://www.codewars.com/kata/58d3dd53b0fe8c9ac10000b3), but calls for removing a letter: maybe could be saved by re-making it into something more challenging?
 ---
 
 Resolved:
