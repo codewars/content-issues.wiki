@@ -441,9 +441,10 @@ _Suggestions:_
   - Close duplicate of https://www.codewars.com/kata/grasshopper-debug-sayhello
 - [ ] https://www.codewars.com/kata/see-you-next-happy-year/
   - same problem as https://www.codewars.com/kata/simple-fun-number-144-distinct-digit-year/, copy-pasted function body to solve in C
-- [ ] 🔸 [This is odd](https://www.codewars.com/kata/554003323fd6af1c4200004e)
+- [ ] :small_orange_diamond: [This is odd](https://www.codewars.com/kata/554003323fd6af1c4200004e)
   - Like [Even or Odd](https://www.codewars.com/kata/53da3dbb4a5168369a0000fe/discuss/python), but throws floats into the problem, and expects bool instead of string
-
+- [ ] :small_orange_diamond: [Sum of values from 1 to n inclusive { nΣn=1 }](https://www.codewars.com/kata/578a55517c77f535a8000064)
+  - The same task as [Grasshopper - Summation](https://www.codewars.com/kata/55d24f55d7dd296eb9000030), but _does not_ accept O(n) solutions.
 
 ---
 
