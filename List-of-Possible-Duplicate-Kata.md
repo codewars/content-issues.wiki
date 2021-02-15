@@ -447,6 +447,8 @@ _Suggestions:_
   - The same task as [Grasshopper - Summation](https://www.codewars.com/kata/55d24f55d7dd296eb9000030), but _does not_ accept O(n) solutions.
 - [ ] :small_orange_diamond: [Thinkful - String Drills: Hello, World](https://www.codewars.com/kata/5859d3325a8a0747180000c6)
   - Just like [Hello, Name or World!](https://www.codewars.com/kata/57e3f79c9cb119374600046b) minus the default parameter
+- [ ] :small_orange_diamond: [Perimeter of a Rectangle](https://www.codewars.com/kata/58424c2e5692f50715000080)
+  - Subset of [Area or Perimeter](https://www.codewars.com/kata/area-or-perimeter)
 ---
 
 Resolved:
