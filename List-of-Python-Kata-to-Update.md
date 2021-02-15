@@ -1565,7 +1565,7 @@ List of Python kata without `@test.it` in submission tests:
 1. [Largest rectangle in background](https://www.codewars.com/kata/595db7e4c1b631ede30004c4/python)
 1. [Largest Square Inside A Circle](https://www.codewars.com/kata/5887a6fe0cfe64850800161c/python)
 1. [Largest Value of a Power Less Than a Number](https://www.codewars.com/kata/5e860c16c7826f002dc60ebb/python)
-1. [Lario and Muigi Pipe Problem](https://www.codewars.com/kata/56b29582461215098d00000f/python)
+1. ~~[Lario and Muigi Pipe Problem](https://www.codewars.com/kata/56b29582461215098d00000f/python)~~
 1. [Last](https://www.codewars.com/kata/541629460b198da04e000bb9/python)
 1. [Last digit of a huge number](https://www.codewars.com/kata/5518a860a73e708c0a000027/python)
 1. [Last digit of a large number](https://www.codewars.com/kata/5511b2f550906349a70004e1/python)
