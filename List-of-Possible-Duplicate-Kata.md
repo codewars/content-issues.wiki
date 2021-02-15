@@ -441,6 +441,9 @@ _Suggestions:_
   - Close duplicate of https://www.codewars.com/kata/grasshopper-debug-sayhello
 - [ ] https://www.codewars.com/kata/see-you-next-happy-year/
   - same problem as https://www.codewars.com/kata/simple-fun-number-144-distinct-digit-year/, copy-pasted function body to solve in C
+- [ ] 🔸 [This is odd](https://www.codewars.com/kata/554003323fd6af1c4200004e)
+  - Like [Even or Odd](https://www.codewars.com/kata/53da3dbb4a5168369a0000fe/discuss/python), but throws floats into the problem, and expects bool instead of string
+
 
 ---
 
