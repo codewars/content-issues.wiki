@@ -1770,7 +1770,7 @@ List of Python kata without `@test.it` in submission tests:
 1. [Mod Sort](https://www.codewars.com/kata/5d5a9f9d04ffd0c2f897d82e/python)
 1. [Mod4 Regex](https://www.codewars.com/kata/54746b7ab2bc2868a0000acf/python)
 1. [Modular Multiplicative Inverse](https://www.codewars.com/kata/53c945d750fe7094ee00016b/python)
-1. [Moduli number system](https://www.codewars.com/kata/54db15b003e88a6a480000b9/python)
+1. ~~[Moduli number system](https://www.codewars.com/kata/54db15b003e88a6a480000b9/python)~~
 1. [Modulus 11 - Check Digit](https://www.codewars.com/kata/568d1ee43ee6afb3ad00001d/python)
 1. [Molecule to atoms](https://www.codewars.com/kata/52f831fa9d332c6591000511/python)
 1. [Mongodb ObjectID](https://www.codewars.com/kata/52fefe6cb0091856db00030e/python)
