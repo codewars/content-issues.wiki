@@ -445,7 +445,8 @@ _Suggestions:_
   - Like [Even or Odd](https://www.codewars.com/kata/53da3dbb4a5168369a0000fe/discuss/python), but throws floats into the problem, and expects bool instead of string
 - [ ] :small_orange_diamond: [Sum of values from 1 to n inclusive { nΣn=1 }](https://www.codewars.com/kata/578a55517c77f535a8000064)
   - The same task as [Grasshopper - Summation](https://www.codewars.com/kata/55d24f55d7dd296eb9000030), but _does not_ accept O(n) solutions.
-
+- [ ] :small_orange_diamond: [Thinkful - String Drills: Hello, World](https://www.codewars.com/kata/5859d3325a8a0747180000c6)
+  - Just like [Hello, Name or World!](https://www.codewars.com/kata/57e3f79c9cb119374600046b) minus the default parameter
 ---
 
 Resolved:
