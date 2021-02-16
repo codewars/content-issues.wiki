@@ -733,7 +733,7 @@ List of Python kata without `@test.it` in submission tests:
 1. [Debug the functions EASY](https://www.codewars.com/kata/5844a422cbd2279a0c000281/python)
 1. [Debugger](https://www.codewars.com/kata/54bebed0d5b56c5b2600027f/python)
 1. [Decimal to any Rational or Irrational Base Converter](https://www.codewars.com/kata/5509609d1dbf20a324000714/python)
-1. [Decimal to Factorial and Back](https://www.codewars.com/kata/54e320dcebe1e583250008fd/python)
+1. ~~[Decimal to Factorial and Back](https://www.codewars.com/kata/54e320dcebe1e583250008fd/python)~~
 1. [decipher student messages](https://www.codewars.com/kata/5a1a144f8ba914bbe800003f/python)
 1. [Decipher the Sentence](https://www.codewars.com/kata/5c401b6a7ae79861c61ffb07/python)
 1. [Decipher this! ](https://www.codewars.com/kata/581e014b55f2c52bb00000f8/python)
