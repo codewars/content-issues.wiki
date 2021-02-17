@@ -2788,7 +2788,6 @@ List of Python kata without `@test.it` in submission tests:
 1. [Sortable Poker Hands](https://www.codewars.com/kata/586423aa39c5abfcec0001e6/python)
 1. [Sortable Shapes](https://www.codewars.com/kata/586669a8442e3fc307000048/python)
 1. [Sorted Union](https://www.codewars.com/kata/5729c30961cecadc4f001878/python)
-1. [Sorted? yes? no? how?](https://www.codewars.com/kata/580a4734d6df748060000045/python)
 1. [Sorting Arrays by the Amount of Perfect Squares that Each Element May Generate](https://www.codewars.com/kata/582fdcc039f654905400001e/python)
 1. [Sorting by bits](https://www.codewars.com/kata/59fa8e2646d8433ee200003f/python)
 1. [Sorting Dictionaries](https://www.codewars.com/kata/53da6a7e112bd15cbc000012/python)
