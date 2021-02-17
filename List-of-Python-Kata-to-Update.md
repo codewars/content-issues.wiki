@@ -1248,7 +1248,6 @@ List of Python kata without `@test.it` in submission tests:
 1. [Grasshopper - Terminal Game Turn Function](https://www.codewars.com/kata/56019d3b2c39ccde76000086/python)
 1. [Gray Code ](https://www.codewars.com/kata/5416ce834c2460b4d300042d/python)
 1. [Great Total Additions of All Possible Arrays from a List.](https://www.codewars.com/kata/568f2d5762282da21d000011/python)
-1. [Greatest common divisor](https://www.codewars.com/kata/5500d54c2ebe0a8e8a0003fd/python)
 1. [Greatest Common Divisor Bitcount](https://www.codewars.com/kata/54b45c37041df0caf800020f/python)
 1. [Greatest Difference](https://www.codewars.com/kata/56b12e3ad2387de332000041/python)
 1. [Greatest Position Distance Between Matching Array Values](https://www.codewars.com/kata/5442e4fc7fc447653a0000d5/python)
