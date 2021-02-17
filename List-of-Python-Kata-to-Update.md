@@ -1667,7 +1667,6 @@ List of Python kata without `@test.it` in submission tests:
 1. [Mahjong - #1 Pure Hand](https://www.codewars.com/kata/56ad7a4978b5162445000056/python)
 1. [Make a LIFO stack to reverse a string](https://www.codewars.com/kata/54eba41003883b738900078b/python)
 1. [Make a spiral](https://www.codewars.com/kata/534e01fbbb17187c7e0000c6/python)
-1. [Make a square box!](https://www.codewars.com/kata/58644e8ddf95f81a38001d8d/python)
 1. [Make acronym](https://www.codewars.com/kata/57a60bad72292d3e93000a5a/python)
 1. [Make Equal](https://www.codewars.com/kata/5d1e1560c193ae0015b601a2/python)
 1. [Make the Deadfish swim](https://www.codewars.com/kata/51e0007c1f9378fa810002a9/python)
