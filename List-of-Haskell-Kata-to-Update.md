@@ -1,7 +1,7 @@
 The following kata are not compatible with the new GHC 8.8.4. Please help with updating.
 
 1. [Regular expression parser](https://www.codewars.com/kata/5470c635304c127cad000f0d/haskell) - reference solution wants unavailable `Text.ParserCombinators.Poly` - replace?
-1. [Simple Interactive Interpreter](https://www.codewars.com/kata/52ffcfa4aff455b3c2000750/haskell)
+1. ~[Simple Interactive Interpreter](https://www.codewars.com/kata/52ffcfa4aff455b3c2000750/haskell)~
 
 ---
 
