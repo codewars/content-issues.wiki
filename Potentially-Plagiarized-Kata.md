@@ -32,7 +32,6 @@ Some topics are very popular, so it can be difficult to tell if some problem is 
  - [Vasya and Stairs](https://www.codewars.com/kata/55251c0d2142d7b4ab000aef) | [Dreamoon and Stairs](https://codeforces.com/problemset/problem/476/A)
  - [Where is Vasya?](https://www.codewars.com/kata/554754ac9d8ac3be120000b2) | [The number of positions](https://codeforces.com/problemset/problem/124/A)
  - [Watermelon](https://www.codewars.com/kata/55192f4ecd82ff826900089e) | [Watermelon](https://codeforces.com/problemset/problem/4/a)
- - [Jackie's Game](https://www.codewars.com/kata/59a727dad0a5fff37f0000cd) | [Godsend](https://codeforces.com/problemset/problem/841/B)
 
 ### Codesignal
 
@@ -135,10 +134,12 @@ This probably means that each problem originating from Project Euler needs credi
    - contains very vague credits note, probably not very useful
  - ~~[Black Square](https://www.codewars.com/kata/598d61807cccda3cdd00000a/discuss#5f1dc6e16ddabc00243af17e)~~ (retired), Copy of [Black Square](https://codeforces.com/problemset/problem/828/B) problem from Codeforces
  - ~~[Caesar's Legions](https://www.codewars.com/kata/598c00487beaca86ba000047)~~ (retired)
-   - Copy of [Caesar's Legions](https://codeforces.com/problemset/problem/118/D) problem with Codeforces
+   - Copy of [Caesar's Legions](https://codeforces.com/problemset/problem/118/D) problem from Codeforces
    - Still in beta
    - contains very vague credits note, probably not very useful
  - ~~[Restoration of permutation](https://www.codewars.com/kata/598827ae6b92e7d58f000001)~~ (retired)
    - Copy of [Restoration of permutation](https://codeforces.com/problemset/problem/67/B) problem from Codeforces
    - Still in beta
    - contains very vague credits note, probably not very useful
+ - ~~[Jackie's Game](https://www.codewars.com/kata/59a727dad0a5fff37f0000cd)~~ (unpublished)
+   - Copy of [Godsend](https://codeforces.com/problemset/problem/841/B) problem from Codeforces
