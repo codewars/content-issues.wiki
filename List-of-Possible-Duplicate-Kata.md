@@ -176,7 +176,7 @@ _Suggestion: retire the beta (ruby only) version._
 - [x] :small_red_triangle: https://www.codewars.com/kata/the-fibonacci-sequence
 - [x] :small_orange_diamond: ~~https://www.codewars.com/kata/fibonacci-numberd~~
 - [x] :small_red_triangle: https://www.codewars.com/kata/efficient-recursive-fibonacci
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/the-fibonacci-code
+- [x] :small_red_triangle: https://www.codewars.com/kata/the-fibonacci-code
     - Fibonacci with custom `f(0)` and `f(1)` cases
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/check-if-integer-is-part-of-fibonacci-sequence-or-not
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/fibonacci-number-1
