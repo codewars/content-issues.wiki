@@ -178,13 +178,13 @@ _Suggestion: retire the beta (ruby only) version._
 - [x] :small_red_triangle: https://www.codewars.com/kata/efficient-recursive-fibonacci
 - [x] :small_red_triangle: https://www.codewars.com/kata/the-fibonacci-code
     - Fibonacci with custom `f(0)` and `f(1)` cases
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/check-if-integer-is-part-of-fibonacci-sequence-or-not
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/fibonacci-number-1
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/javascript-codegolf-fibonacci-sequence
+- [x] :small_red_triangle: https://www.codewars.com/kata/check-if-integer-is-part-of-fibonacci-sequence-or-not
+- [x] :small_red_triangle: https://www.codewars.com/kata/fibonacci-number-1
+- [x] :small_red_triangle: https://www.codewars.com/kata/javascript-codegolf-fibonacci-sequence
     - Basically, "write the recursive solution without space characters"
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/fibonacci-sequence-with-linq
     - *Maybe* a good challenge due to the requirements, but very bad implementation
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/fool-me-once-jokes-on-you-fool-me-twice-jokes-on-me-fool-me-thrice-fibonacci
+- [x] :small_red_triangle: https://www.codewars.com/kata/fool-me-once-jokes-on-you-fool-me-twice-jokes-on-me-fool-me-thrice-fibonacci
     - Asks to write 3 different algorithms
 - [ ] https://www.codewars.com/kata/reverse-fibonacci-series
     - reverse Fibonacci numbers
