@@ -283,8 +283,8 @@ _Suggestion: retire the beta (ruby only) version._
 
 ## Prime Counting
 
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/count-prime
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/count-primes-easy
+- [x] :small_red_triangle: https://www.codewars.com/kata/count-prime
+- [x] :small_red_triangle: https://www.codewars.com/kata/count-primes-easy
 - [ ] https://www.codewars.com/kata/prime-number-generator-intermediate-with-inputs-version
     - variant: n-th prime
 - [ ] https://www.codewars.com/kata/nth-prime-number
@@ -310,15 +310,15 @@ _Suggestion: retire the beta (ruby only) version._
 ## Primes (Sum of )
 
 - [ ] https://www.codewars.com/kata/sum-of-primes-1
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/sum-of-primes
+- [ ] :small_orange_diamond: https://www.codewars.com/kata/sum-of-primes (haskell)
 
 ## Rot-13:
 
 - [ ] https://www.codewars.com/kata/rot13
 - [ ] https://www.codewars.com/kata/rot13-1
 - [x]  ~~https://www.codewars.com/kata/rot13-2~~
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/hail-caesar
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/caesars-cypher-2
+- [x] :small_red_triangle: https://www.codewars.com/kata/hail-caesar
+- [x] :small_red_triangle: https://www.codewars.com/kata/caesars-cypher-2
 
 ## Sieve
 
