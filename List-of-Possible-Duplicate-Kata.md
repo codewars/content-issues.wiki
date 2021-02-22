@@ -172,7 +172,7 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] https://www.codewars.com/kata/big-fibonacci-numbers-1
 - [ ] https://www.codewars.com/kata/fibonaccis-fizzbuzz
 - [x] :small_red_triangle: https://www.codewars.com/kata/all-star-code-challenge-number-10
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/fibonacci-number
+- [x] :small_red_triangle: https://www.codewars.com/kata/fibonacci-number
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/the-fibonacci-sequence
 - [x] :small_orange_diamond: ~~https://www.codewars.com/kata/fibonacci-numberd~~
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/efficient-recursive-fibonacci
