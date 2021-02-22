@@ -324,7 +324,7 @@ _Suggestion: retire the beta (ruby only) version._
 
 - [ ] https://www.codewars.com/kata/master-your-primes-sieve-with-memoization
 - [ ] https://www.codewars.com/kata/sieve-of-eratosthenes
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/sieve-of-eratosthenes-1
+- [x] :small_red_triangle: https://www.codewars.com/kata/sieve-of-eratosthenes-1
 
 ## BFS Path finding
 
