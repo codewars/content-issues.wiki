@@ -128,9 +128,9 @@ _Suggestion: retire the beta (ruby only) version._
   - 6 kyu(!); Python only; some words need to be excluded
 - [ ] https://www.codewars.com/kata/word-count
   - JS only
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/word-count-1
+- [x] :small_red_triangle: https://www.codewars.com/kata/word-count-1
   - PHP, Ruby
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/count-the-number-of-words-in-a-sentence
+- [x] :small_red_triangle: https://www.codewars.com/kata/count-the-number-of-words-in-a-sentence
   - JS, Python
 
 ## Data Types à la Carte
