@@ -216,11 +216,11 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] https://www.codewars.com/kata/tiy-fizzbuzz
 - [x] :small_orange_diamond: ~~https://www.codewars.com/kata/if-less-fizzbuzz-1~~
 - [x] :small_orange_diamond: ~~https://www.codewars.com/kata/fizzbuzz-4~~
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/pre-fizzbuzz-workout-number-2
+- [x] :small_red_triangle: https://www.codewars.com/kata/pre-fizzbuzz-workout-number-2
 - [x] :small_orange_diamond: ~~https://www.codewars.com/kata/fizz-buzz-2~~
 - [x] :small_orange_diamond: ~~https://www.codewars.com/kata/fizz-buzz-1~~
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/your-basic-fizzbuzz-kata
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/multiples2
+- [x] :small_red_triangle: https://www.codewars.com/kata/your-basic-fizzbuzz-kata
+- [x] :small_red_triangle: https://www.codewars.com/kata/multiples2
 - [ ] https://www.codewars.com/kata/multiples
   - Python only; "cleverly" uses "BangBoom" instead of "FizzBuzz"
 
