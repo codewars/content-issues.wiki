@@ -411,7 +411,7 @@ _Suggestions:_
 - [ ] :small_orange_diamond: [Flatten Object](https://www.codewars.com/kata/5824daf7c4d7f388600002a3)
 - [ ] :small_orange_diamond: [Flatten A Nested Dictionary That Contains Lists](https://www.codewars.com/kata/5cde541f52ed7f000c0aa9a0)
 - [ ] [Flatten a Nested Map](https://www.codewars.com/kata/52859abdf8fc1b12e0000141)
-- [ ] :small_orange_diamond: [Flatten nested map with generators](https://www.codewars.com/kata/5645f5c18ef0b11a84000066)
+- [x] :small_red_triangle: [Flatten nested map with generators](https://www.codewars.com/kata/5645f5c18ef0b11a84000066)
 
 ## Palindrome builder
 
