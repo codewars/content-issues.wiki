@@ -251,9 +251,9 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] https://www.codewars.com/kata/primes-in-numbers
 - [x] :small_red_triangle: https://www.codewars.com/kata/prime-factors-1
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/prime-factorisation-in-index-notation
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/prime-factorisation
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/factorization-1
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/factorization
+- [x] :small_red_triangle: https://www.codewars.com/kata/prime-factorisation
+- [x] :small_red_triangle: https://www.codewars.com/kata/factorization-1
+- [x] :small_red_triangle: https://www.codewars.com/kata/factorization
   - Python only;  many issues
 
 ## Maximum Subarray Sum
@@ -268,7 +268,7 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] https://www.codewars.com/kata/pascal-problem
 - [ ] https://www.codewars.com/kata/simple-fun-number-214-pascal-matrix
 - [ ] https://www.codewars.com/kata/pascals-triangle
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/pascals-triangle-2
+- [x] :small_red_triangle: https://www.codewars.com/kata/pascals-triangle-2
 
 ## Primality Check
 
