@@ -151,8 +151,8 @@ _Suggestion: retire the beta (ruby only) version._
 - [x] :small_orange_diamond: ~~https://www.codewars.com/kata/factorializing-a-number~~
 - [x] :small_orange_diamond: ~~https://www.codewars.com/kata/factorial-fun~~
 - [x] :small_orange_diamond: ~~https://www.codewars.com/kata/unofficial-fcc-challenge-basic-algorithm-scripting-factorialize-a-number~~
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/factorial-2
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/all-star-code-challenge-number-27
+- [x] :small_red_triangle: https://www.codewars.com/kata/factorial-2
+- [x] :small_red_triangle: https://www.codewars.com/kata/all-star-code-challenge-number-27
 
 ## Factorial: Trailing Zeros
 
