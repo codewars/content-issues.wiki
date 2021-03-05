@@ -16,6 +16,6 @@
 - [List of Lean Kata to Update](https://github.com/codewars/content-issues/wiki/List-of-Lean-Kata-to-Update)
 - [List of PHP Kata to Update to PHP 7.4](https://github.com/codewars/content-issues/wiki/List-of-PHP-Kata-to-Update-to-PHP-7.4)
 - [List of Python Kata to Update](https://github.com/codewars/content-issues/wiki/List-of-Python-Kata-to-Update)
-- [List of Rust Kata to Update to 1.49](https://github.com/codewars/content-issues/wiki/List-of-Rust-Kata-to-Update-to-1.49)
+- [List of Rust Kata to Update](https://github.com/codewars/content-issues/wiki/List-of-Rust-Kata-to-Update)
 - [List of Swift Kata to Update to 5.3](https://github.com/codewars/content-issues/wiki/List-of-Swift-Kata-to-Update)
 - [List of TypeScript Kata to Update to 3.x](https://github.com/Codewars/content-issues/wiki/List-of-TypeScript-Kata-to-Update-to-3.x)
