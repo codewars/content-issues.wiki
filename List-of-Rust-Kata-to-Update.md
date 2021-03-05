@@ -1,4 +1,4 @@
-From the next version of Rust, we'll stop concatenating preloaded code and use `preloaded.rs`. This will minimize the awkwardness, and it'll be easier for users to solve locally.
+From the next version of Rust, we'll stop concatenating preloaded code and use `preloaded.rs`. This will fix the line number mismatch, minimize the awkwardness, and it'll be easier for users to solve locally.
 
 This will break existing solutions for kata using preloaded because the solution must include `mod preloaded;` now. But it's better to do this now considering how Rust is getting more and more popular on Codewars.
 
