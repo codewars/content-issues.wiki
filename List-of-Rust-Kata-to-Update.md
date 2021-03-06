@@ -8,26 +8,27 @@ For affected kata, also consider fixing any unidiomatic Rust because it's a brea
 
 ## Remove preloaded
 
-1. [Round up to the next multiple of 5](https://www.codewars.com/kata/55d1d6d5955ec6365400006d/rust) solution in preloaded
-1. [Find Multiples of a Number](https://www.codewars.com/kata/58ca658cc0d6401f2700045f/rust) solution in preloaded
-1. [Nth power rules them all!](https://www.codewars.com/kata/58aed2cafab8faca1d000e20/rust) solution in preloaded
-1. [Reverse or rotate?](https://www.codewars.com/kata/56b5afb4ed1f6d5fb0000991/rust) `str_2_chunks` is only used in the reference solution?
+1. ~~[Round up to the next multiple of 5](https://www.codewars.com/kata/55d1d6d5955ec6365400006d/rust) solution in preloaded~~
+1. ~~[Find Multiples of a Number](https://www.codewars.com/kata/58ca658cc0d6401f2700045f/rust) solution in preloaded~~
+1. ~~[Nth power rules them all!](https://www.codewars.com/kata/58aed2cafab8faca1d000e20/rust) solution in preloaded~~
+1. ~~[Reverse or rotate?](https://www.codewars.com/kata/56b5afb4ed1f6d5fb0000991/rust) `str_2_chunks` is only used in the reference solution?~~
+  
 1. [Strings Mix](https://www.codewars.com/kata/5629db57620258aa9d000014/rust) functions only used by the reference solution?
 1. [Moves in squared strings (IV)](https://www.codewars.com/kata/56dbf59b0a10feb08c000227/rust) functions only used by the reference solution?
 1. [Simple assembler interpreter](https://www.codewars.com/kata/58e24788e24ddee28e000053/rust) don't do this
     ```rust
     use std::collections::HashMap;
     ```
-1. [String destroyer (plus extra credit)](https://www.codewars.com/kata/5872637c2eefcb1216000081/rust) don't do this
+1. ~~[String destroyer (plus extra credit)](https://www.codewars.com/kata/5872637c2eefcb1216000081/rust) don't do this~~
     ```rust
     use std::collections::HashSet;
     ```
-1. [Sum of Two Integers ](https://www.codewars.com/kata/5a9c35e9ba1bb5c54a0001ac/rust)
-    Shouldn't be necessary to do this in preloaded for Rust:
+1. ~~[Sum of Two Integers ](https://www.codewars.com/kata/5a9c35e9ba1bb5c54a0001ac/rust)
+    Shouldn't be necessary to do this in preloaded for Rust:~~
     ```rust
     const SOLUTION: &str = include_str!("/workspace/solution.txt");
     ```
-1. [Word to initial number](https://www.codewars.com/kata/5bb148b840196d1be50000b1/rust) random word helper only used in submission tests
+1. ~~[Word to initial number](https://www.codewars.com/kata/5bb148b840196d1be50000b1/rust) random word helper only used in submission tests~~
 
 These are old translations that was written before having `rand` available, and can be replaced by using `rand`:
 
