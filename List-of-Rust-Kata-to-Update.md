@@ -34,10 +34,10 @@ These are old translations that was written before having `rand` available, and 
 
 1. [A disguised sequence (I)](https://www.codewars.com/kata/563f0c54a22b9345bf000053/rust)
 1. [A Rule of Divisibility by 13](https://www.codewars.com/kata/564057bc348c7200bd0000ff/rust)
-1. [Ball Upwards](https://www.codewars.com/kata/566be96bb3174e155300001b/rust)
-1. [Banker's Plan](https://www.codewars.com/kata/56445c4755d0e45b8c00010a/rust)
-1. [Braking well](https://www.codewars.com/kata/565c0fa6e3a7d39dee000125/rust)
-1. [Disease Spread](https://www.codewars.com/kata/566543703c72200f0b0000c9/rust)
+1. ~~[Ball Upwards](https://www.codewars.com/kata/566be96bb3174e155300001b/rust)~~
+1. ~~[Banker's Plan](https://www.codewars.com/kata/56445c4755d0e45b8c00010a/rust)~~
+1. ~~[Braking well](https://www.codewars.com/kata/565c0fa6e3a7d39dee000125/rust)~~
+1. ~~[Disease Spread](https://www.codewars.com/kata/566543703c72200f0b0000c9/rust)~~
 1. [Disguised sequences (II)](https://www.codewars.com/kata/56fe17fcc25bf3e19a000292/rust)
 1. [Easy Cyclist's Training](https://www.codewars.com/kata/5879f95892074d769f000272/rust)
 1. [Fibo akin](https://www.codewars.com/kata/5772382d509c65de7e000982/rust)
