@@ -3361,7 +3361,6 @@ List of Python kata without `@test.it` in submission tests:
 1. [Write Number in Expanded Form](https://www.codewars.com/kata/5842df8ccbd22792a4000245/python)
 1. [Write Number in Expanded Form - Part 2](https://www.codewars.com/kata/58cda88814e65627c5000045/python)
 1. [Write out expression!](https://www.codewars.com/kata/57e2afb6e108c01da000026e/python)
-1. [Write out numbers](https://www.codewars.com/kata/52724507b149fa120600031d/python)
 1. [Write your own pseudorandom number generator!](https://www.codewars.com/kata/5872a121056584c25400011d/python)
 1. [Wrong palindrome](https://www.codewars.com/kata/5dc559de25911600137d021a/python)
 1. [X marks the spot!](https://www.codewars.com/kata/55cc20eb943f1d8b11000045/python)
