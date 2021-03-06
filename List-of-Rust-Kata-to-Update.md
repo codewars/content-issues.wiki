@@ -13,7 +13,7 @@ For affected kata, also consider fixing any unidiomatic Rust because it's a brea
 1. ~~[Nth power rules them all!](https://www.codewars.com/kata/58aed2cafab8faca1d000e20/rust) solution in preloaded~~
 1. ~~[Reverse or rotate?](https://www.codewars.com/kata/56b5afb4ed1f6d5fb0000991/rust) `str_2_chunks` is only used in the reference solution?~~
   
-1. [Strings Mix](https://www.codewars.com/kata/5629db57620258aa9d000014/rust) functions only used by the reference solution?
+1. ~~[Strings Mix](https://www.codewars.com/kata/5629db57620258aa9d000014/rust) functions only used by the reference solution?~~
 1. [Moves in squared strings (IV)](https://www.codewars.com/kata/56dbf59b0a10feb08c000227/rust) functions only used by the reference solution?
 1. [Simple assembler interpreter](https://www.codewars.com/kata/58e24788e24ddee28e000053/rust) don't do this
     ```rust
