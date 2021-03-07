@@ -43,7 +43,6 @@ List of Python kata without `@test.it` in submission tests:
 1. [1's, 0's and wildcards](https://www.codewars.com/kata/588f3e0dfa74475a2600002a/python)
 1. [15x15 Nonogram Solver](https://www.codewars.com/kata/5a5072a6145c46568800004d/python)
 1. [2 Arrays 1 Sort](https://www.codewars.com/kata/546b22225874d24fbd00005b/python)
-1. [2 DNAs sequences, coding for same protein? ](https://www.codewars.com/kata/57cbb9e240e3024aae000b26/python)
 1. [2 numbers, 1 solution ](https://www.codewars.com/kata/58b81b350e8b4275530000c7/python)
 1. [21 Sticks](https://www.codewars.com/kata/5866a58b9cbc02c4f8000cac/python)
 1. [254 shades of grey](https://www.codewars.com/kata/54d22119beeaaaf663000024/python)
@@ -81,8 +80,6 @@ List of Python kata without `@test.it` in submission tests:
 1. [A functional deck of cards....](https://www.codewars.com/kata/535742c7e727388cdc000297/python)
 1. [A Knight's Tour](https://www.codewars.com/kata/5664740e6072d2eebe00001b/python)
 1. [A Python iterator for people scared of Exceptions.](https://www.codewars.com/kata/5fda527cfb41260010be13f8/python)
-1. ~~[A Rule of Divisibility by 13](https://www.codewars.com/kata/564057bc348c7200bd0000ff/python)~~
-1. ~~[A Rule of Divisibility by 7](https://www.codewars.com/kata/55e6f5e58f7817808e00002e/python)~~
 1. [A Simple Music Encoder](https://www.codewars.com/kata/58db9545facc51e3db00000a/python)
 1. [A Simplistic TCP Finite State Machine (FSM)](https://www.codewars.com/kata/54acc128329e634e9a000362/python)
 1. [A tetrahedron of cannonballs](https://www.codewars.com/kata/530e259c7bc88a4ab9000754/python)
@@ -197,7 +194,6 @@ List of Python kata without `@test.it` in submission tests:
 1. [Arithmetic sequence -  sum of n elements](https://www.codewars.com/kata/55cb0597e12e896ab6000099/python)
 1. [Arithmetic Sequence - find hidden](https://www.codewars.com/kata/5de83380b2079b0028568f25/python)
 1. [Arithmetic Sequence!](https://www.codewars.com/kata/540f8a19a7d43d24ac001018/python)
-1. ~~[Around Fibonacci: chunks and counts](https://www.codewars.com/kata/59bf943cafcda28e31000130/python)~~
 1. [Array  combinations](https://www.codewars.com/kata/59e66e48fc3c499ec5000103/python)
 1. [Array - squareUp b!](https://www.codewars.com/kata/5a8bcd980025e99381000099/python)
 1. [Array Array Array](https://www.codewars.com/kata/57eb936de1051801d500008a/python)
@@ -248,7 +244,6 @@ List of Python kata without `@test.it` in submission tests:
 1. [Bad Exception Handling](https://www.codewars.com/kata/5950eec3a100d72be100003f/python)
 1. [Balance the arrays](https://www.codewars.com/kata/58429d526312ce1d940000ee/python)
 1. [Balance the parentheses ](https://www.codewars.com/kata/5d8365b570a6f6001519ecc8/python)
-1. ~~[Ball Upwards](https://www.codewars.com/kata/566be96bb3174e155300001b/python)~~
 1. [Bananas](https://www.codewars.com/kata/5917fbed9f4056205a00001e/python)
 1. [Band name generator](https://www.codewars.com/kata/59727ff285281a44e3000011/python)
 1. [Base -2](https://www.codewars.com/kata/54c14c1b86b33df1ff000026/python)
@@ -641,7 +636,6 @@ List of Python kata without `@test.it` in submission tests:
 1. [Count Repeats](https://www.codewars.com/kata/598ee7b6ec6cb90dd6000061/python)
 1. [Count the Characters](https://www.codewars.com/kata/577ad961ae2807182f000c29/python)
 1. [Count the days!](https://www.codewars.com/kata/5837fd7d44ff282acd000157/python)
-1. ~~[Count the Digit](https://www.codewars.com/kata/566fc12495810954b1000030/python)~~
 1. [Count the divisible numbers](https://www.codewars.com/kata/55a5c82cd8e9baa49000004c/python)
 1. [Count the Domain Names](https://www.codewars.com/kata/595120ac5afb2e5c1d000001/python)
 1. [Count The Hits Adding Contiguous Powers!](https://www.codewars.com/kata/569d754ec6447d939c000046/python)
@@ -732,8 +726,6 @@ List of Python kata without `@test.it` in submission tests:
 1. [Debug the functions EASY](https://www.codewars.com/kata/5844a422cbd2279a0c000281/python)
 1. [Debugger](https://www.codewars.com/kata/54bebed0d5b56c5b2600027f/python)
 1. [Decimal to any Rational or Irrational Base Converter](https://www.codewars.com/kata/5509609d1dbf20a324000714/python)
-1. ~~[Decimal to Factorial and Back](https://www.codewars.com/kata/54e320dcebe1e583250008fd/python)~~
-1. [decipher student messages](https://www.codewars.com/kata/5a1a144f8ba914bbe800003f/python)
 1. [Decipher the Sentence](https://www.codewars.com/kata/5c401b6a7ae79861c61ffb07/python)
 1. [Decipher this! ](https://www.codewars.com/kata/581e014b55f2c52bb00000f8/python)
 1. [Deciphering bugged phrases](https://www.codewars.com/kata/5ef3ddbeb212270035e5d09e/python)
@@ -3358,7 +3350,6 @@ List of Python kata without `@test.it` in submission tests:
 1. [Would you believe... Talk like Siegfried](https://www.codewars.com/kata/57fd6c4fa5372ead1f0004aa/python)
 1. [Write Number in Expanded Form](https://www.codewars.com/kata/5842df8ccbd22792a4000245/python)
 1. [Write Number in Expanded Form - Part 2](https://www.codewars.com/kata/58cda88814e65627c5000045/python)
-1. [Write out expression!](https://www.codewars.com/kata/57e2afb6e108c01da000026e/python)
 1. [Write your own pseudorandom number generator!](https://www.codewars.com/kata/5872a121056584c25400011d/python)
 1. [Wrong palindrome](https://www.codewars.com/kata/5dc559de25911600137d021a/python)
 1. [X marks the spot!](https://www.codewars.com/kata/55cc20eb943f1d8b11000045/python)
