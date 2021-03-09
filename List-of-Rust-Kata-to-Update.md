@@ -29,7 +29,6 @@ These might be better to duplicate the code to avoid breaking existing solutions
 1. [My smallest code interpreter (aka Brainf\*\*k)](https://www.codewars.com/kata/526156943dfe7ce06200063e/rust) `ez_vec`
 1. [Wave Sorting](https://www.codewars.com/kata/596f28fd9be8ebe6ec0000c1/rust)
 1. [Tiny Three-Pass Compiler](https://www.codewars.com/kata/5265b0885fda8eac5900093b/rust)
-1. [Valid Braces](https://www.codewars.com/kata/5277c8a221e209d3f6000b56/rust)
 1. [Help your granny!](https://www.codewars.com/kata/5536a85b6ed4ee5a78000035/rust) `hash_map!`
 1. [String  array duplicates](https://www.codewars.com/kata/59f08f89a5e129c543000069/rust) `vec_of_strings!`
 
@@ -65,3 +64,7 @@ These should use `once_cell`:
 ## Unidiomatic Rust?
 
 1. [Transforming Maze Solver](https://www.codewars.com/kata/5b86a6d7a4dcc13cd900000b/rust) Return empty `Vec` when no solution.
+
+## Missing Random Tests
+
+1. [Valid Braces](https://www.codewars.com/kata/5277c8a221e209d3f6000b56/rust)
