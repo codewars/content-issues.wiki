@@ -9,10 +9,6 @@ For affected kata, also consider fixing any unidiomatic Rust because it's a brea
 ## Remove preloaded
 
 1. [Moves in squared strings (IV)](https://www.codewars.com/kata/56dbf59b0a10feb08c000227/rust) functions only used by the reference solution?
-1. [Simple assembler interpreter](https://www.codewars.com/kata/58e24788e24ddee28e000053/rust) don't do this
-    ```rust
-    use std::collections::HashMap;
-    ```
 
 These are old translations that was written before having `rand` available, and can be replaced by using `rand`:
 
