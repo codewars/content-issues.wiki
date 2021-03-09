@@ -9,6 +9,7 @@ For affected kata, also consider fixing any unidiomatic Rust because it's a brea
 ## Remove preloaded
 
 1. [Moves in squared strings (IV)](https://www.codewars.com/kata/56dbf59b0a10feb08c000227/rust) functions only used by the reference solution?
+1. [Transforming Maze Solver](https://www.codewars.com/kata/5b86a6d7a4dcc13cd900000b/rust) `preloaded` only used in sample tests?
 
 These are old translations that was written before having `rand` available, and can be replaced by using `rand`:
 
@@ -62,10 +63,3 @@ These should use `once_cell`:
 
 1. [Decode the Morse code ](https://www.codewars.com/kata/54b724efac3d5402db00065e/rust)
 1. [Decode the Morse code, advanced](https://www.codewars.com/kata/54b72c16cd7f5154e9000457/rust)
-
-
-## Uses `mod preloaded {}`
-
-These kata just requires removing `mod preloaded {}` and adding `mod preloaded;` to solution setup.
-
-1. [Transforming Maze Solver](https://www.codewars.com/kata/5b86a6d7a4dcc13cd900000b/rust)
