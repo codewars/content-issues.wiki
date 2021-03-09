@@ -14,7 +14,6 @@ These are old translations that was written before having `rand` available, and 
 
 1. [A disguised sequence (I)](https://www.codewars.com/kata/563f0c54a22b9345bf000053/rust)
 1. [A Rule of Divisibility by 13](https://www.codewars.com/kata/564057bc348c7200bd0000ff/rust)
-1. [Disguised sequences (II)](https://www.codewars.com/kata/56fe17fcc25bf3e19a000292/rust)
 1. [Easy Cyclist's Training](https://www.codewars.com/kata/5879f95892074d769f000272/rust)
 1. [Fibo akin](https://www.codewars.com/kata/5772382d509c65de7e000982/rust)
 1. [Going to zero or to infinity?](https://www.codewars.com/kata/55a29405bc7d2efaff00007c/rust)
