@@ -66,9 +66,6 @@ These should use `once_cell`:
 
 ## Uses `mod preloaded {}`
 
-These kata just requires removing `mod preloaded {}` and adding `mod preloaded;` to solution setup. (I should've approved these after making the change...)
+These kata just requires removing `mod preloaded {}` and adding `mod preloaded;` to solution setup.
 
-1. [Street Fighter 2 - Character Selection](https://www.codewars.com/kata/5853213063adbd1b9b0000be/rust)
-1. [Street Fighter 2 - Character Selection - Part 2](https://www.codewars.com/kata/58583922c1d5b415b00000ff/rust)
-1. [If you can read this...](https://www.codewars.com/kata/586538146b56991861000293/rust)
 1. [Transforming Maze Solver](https://www.codewars.com/kata/5b86a6d7a4dcc13cd900000b/rust)
