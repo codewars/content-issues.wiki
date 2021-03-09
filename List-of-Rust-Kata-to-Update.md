@@ -17,7 +17,6 @@ These are old translations that was written before having `rand` available, and 
 1. [Easy Cyclist's Training](https://www.codewars.com/kata/5879f95892074d769f000272/rust)
 1. [Fibo akin](https://www.codewars.com/kata/5772382d509c65de7e000982/rust)
 1. [Going to zero or to infinity?](https://www.codewars.com/kata/55a29405bc7d2efaff00007c/rust)
-1. [John and Ann sign up for Codewars](https://www.codewars.com/kata/57591ef494aba64d14000526/rust)
 1. [Magnet particules in boxes](https://www.codewars.com/kata/56c04261c3fcf33f2d000534/rust)
 1. [Simpson's Rule - Approximate Integration](https://www.codewars.com/kata/565abd876ed46506d600000d/rust)
 
