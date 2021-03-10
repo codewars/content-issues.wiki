@@ -10,16 +10,6 @@ For affected kata, also consider fixing any unidiomatic Rust because it's a brea
 
 1. [Moves in squared strings (IV)](https://www.codewars.com/kata/56dbf59b0a10feb08c000227/rust) functions only used by the reference solution?
 
-These are old translations that was written before having `rand` available, and can be replaced by using `rand`:
-
-1. [A disguised sequence (I)](https://www.codewars.com/kata/563f0c54a22b9345bf000053/rust)
-1. [A Rule of Divisibility by 13](https://www.codewars.com/kata/564057bc348c7200bd0000ff/rust)
-1. [Easy Cyclist's Training](https://www.codewars.com/kata/5879f95892074d769f000272/rust)
-1. [Fibo akin](https://www.codewars.com/kata/5772382d509c65de7e000982/rust)
-1. [Going to zero or to infinity?](https://www.codewars.com/kata/55a29405bc7d2efaff00007c/rust)
-1. [Magnet particules in boxes](https://www.codewars.com/kata/56c04261c3fcf33f2d000534/rust)
-1. [Simpson's Rule - Approximate Integration](https://www.codewars.com/kata/565abd876ed46506d600000d/rust)
-
 ## Test Helpers
 
 These might be better to duplicate the code to avoid breaking existing solutions instead:
