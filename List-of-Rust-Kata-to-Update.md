@@ -16,7 +16,6 @@ These might be better to duplicate the code to avoid breaking existing solutions
 
 1. [Esolang Interpreters #3 - Custom Paintf\*\*k Interpreter](https://www.codewars.com/kata/5868a68ba44cfc763e00008d/rust) `pretty_print`
 1. [Esolang Interpreters #4 - Boolfuck Interpreter](https://www.codewars.com/kata/5861487fdb20cff3ab000030/rust) `brainfuck_to_boolfuck`
-1. [My smallest code interpreter (aka Brainf\*\*k)](https://www.codewars.com/kata/526156943dfe7ce06200063e/rust) `ez_vec`
 1. [Wave Sorting](https://www.codewars.com/kata/596f28fd9be8ebe6ec0000c1/rust)
 1. [Tiny Three-Pass Compiler](https://www.codewars.com/kata/5265b0885fda8eac5900093b/rust)
 1. [Help your granny!](https://www.codewars.com/kata/5536a85b6ed4ee5a78000035/rust) `hash_map!`
@@ -54,10 +53,12 @@ These should use `once_cell`:
 ## Unidiomatic Rust?
 
 1. [Transforming Maze Solver](https://www.codewars.com/kata/5b86a6d7a4dcc13cd900000b/rust) Return empty `Vec` when no solution.
+1. [My smallest code interpreter (aka Brainf\*\*k)](https://www.codewars.com/kata/526156943dfe7ce06200063e/rust) Takes `Vec<u8>`
 
 ## Missing Random Tests
 
 1. [Valid Braces](https://www.codewars.com/kata/5277c8a221e209d3f6000b56/rust)
+1. [My smallest code interpreter (aka Brainf\*\*k)](https://www.codewars.com/kata/526156943dfe7ce06200063e/rust)
 
 ## Use `float_eq`
 
