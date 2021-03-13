@@ -18,8 +18,6 @@ These might be better to duplicate the code to avoid breaking existing solutions
 1. [Esolang Interpreters #4 - Boolfuck Interpreter](https://www.codewars.com/kata/5861487fdb20cff3ab000030/rust) `brainfuck_to_boolfuck`
 1. [Wave Sorting](https://www.codewars.com/kata/596f28fd9be8ebe6ec0000c1/rust)
 1. [Tiny Three-Pass Compiler](https://www.codewars.com/kata/5265b0885fda8eac5900093b/rust)
-1. [Help your granny!](https://www.codewars.com/kata/5536a85b6ed4ee5a78000035/rust) `hash_map!`
-1. [String  array duplicates](https://www.codewars.com/kata/59f08f89a5e129c543000069/rust) `vec_of_strings!`
 
 These also have some type aliases, so it'll be abreaking change. (move type aliases in solution setup?)
 
@@ -59,6 +57,7 @@ These should use `once_cell`:
 
 1. [Valid Braces](https://www.codewars.com/kata/5277c8a221e209d3f6000b56/rust)
 1. [My smallest code interpreter (aka Brainf\*\*k)](https://www.codewars.com/kata/526156943dfe7ce06200063e/rust)
+1. [Help your granny!](https://www.codewars.com/kata/5536a85b6ed4ee5a78000035/rust)
 
 ## Use `float_eq`
 
