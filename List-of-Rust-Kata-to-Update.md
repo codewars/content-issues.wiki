@@ -12,9 +12,88 @@ These kata seems to have a valid use case for `preloaded` module and will be aff
 
 1. [Algebraic Lists](https://www.codewars.com/kata/529a92d9aba78c356b000353/rust)
 1. [Cafeteria](https://www.codewars.com/kata/59f6a855bee845d3cd000046/rust)
-1. [Find the Capitals](https://www.codewars.com/kata/53573877d5493b4d6e00050c/rust)
 1. [Telephone Pictionary](https://www.codewars.com/kata/5ee2ae78c603d3001fc42f5e/rust) (beta)
 1. [Rust Quiz: We Can Prove It!](https://www.codewars.com/kata/5dd6999d3f75880020af31a2/rust) (beta)
+
+---
+
+1. [Find the Capitals](https://www.codewars.com/kata/53573877d5493b4d6e00050c/rust)
+
+This one is awkward. `Capital` struct _should_ have either `country` or `state` set. There's nothing preventing them to be unset or both set.
+
+<details>
+<summary>Current preloaded</summary>
+
+```rust
+struct Capital<'a> {
+    capital: &'a str,
+    country: Option<&'a str>,
+    state: Option<&'a str>,
+}
+
+impl<'a> Capital<'a> {
+    fn new_country(capital: &'a str, country: &'a str) -> Capital<'a> {
+        Capital {
+            capital: capital,
+            country: Some(country),
+            state: None,
+        }
+    }
+    
+    fn new_state(capital: &'a str, state: &'a str) -> Capital<'a> {
+        Capital {
+            capital: capital,
+            country: None,
+            state: Some(state),
+        }
+    }
+}
+```
+
+</details>
+
+
+Constructors are only used in tests, and using `Into<String>` is less awkward.
+
+<details>
+<summary>Preloaded for 1.50</summary>
+
+```rust
+pub struct Capital {
+    pub capital: String,
+    pub country: Option<String>,
+    pub state: Option<String>,
+}
+impl Capital {
+    fn new_country<S: Into<String>>(capital: S, country: S) -> Capital {
+        Capital {
+            capital: capital.into(),
+            country: Some(country.into()),
+            state: None,
+        }
+    }
+
+    fn new_state<S: Into<String>>(capital: S, state: S) -> Capital {
+        Capital {
+            capital: capital.into(),
+            country: None,
+            state: Some(state.into()),
+        }
+    }
+}
+```
+
+</details>
+
+`enum` is more Rusty:
+```rust
+pub enum Capital {
+  State(String),
+  Country(String),
+}
+```
+
+---
 
 These are valid, but might not worth using `preloaded` and also use `PascalCase` for variants:
 
