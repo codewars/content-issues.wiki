@@ -6,10 +6,6 @@ This page lists affected kata and what we can do about them. Fortunately, it loo
 
 For affected kata, also consider fixing any unidiomatic Rust because it's a breaking change anyway.
 
-## Remove preloaded
-
-1. [Moves in squared strings (IV)](https://www.codewars.com/kata/56dbf59b0a10feb08c000227/rust) functions only used by the reference solution?
-
 ## Test Helpers
 
 These might be better to duplicate the code to avoid breaking existing solutions instead:
@@ -56,6 +52,7 @@ These should use `once_cell`:
 ## Missing Random Tests
 
 1. [Valid Braces](https://www.codewars.com/kata/5277c8a221e209d3f6000b56/rust)
+1. [Moves in squared strings (IV)](https://www.codewars.com/kata/56dbf59b0a10feb08c000227/rust)
 1. [My smallest code interpreter (aka Brainf\*\*k)](https://www.codewars.com/kata/526156943dfe7ce06200063e/rust)
 1. [Help your granny!](https://www.codewars.com/kata/5536a85b6ed4ee5a78000035/rust)
 
