@@ -10,7 +10,6 @@ For affected kata, also consider fixing any unidiomatic Rust because it's a brea
 
 These also have some type aliases, so it'll be a breaking change. (move type aliases in solution setup?)
 
-1. [Point in Polygon](https://www.codewars.com/kata/530265044b7e23379d00076a/rust) Type alias and test helpers
 1. [Molecule to atoms](https://www.codewars.com/kata/52f831fa9d332c6591000511/rust) Type aliases and test helpers
 
 ## Valid
@@ -48,6 +47,12 @@ These should use `once_cell`:
 1. [Moves in squared strings (IV)](https://www.codewars.com/kata/56dbf59b0a10feb08c000227/rust)
 1. [My smallest code interpreter (aka Brainf\*\*k)](https://www.codewars.com/kata/526156943dfe7ce06200063e/rust)
 1. [Help your granny!](https://www.codewars.com/kata/5536a85b6ed4ee5a78000035/rust)
+
+## Use `rand`
+
+These have custom prng, should use `rand`.
+
+1. [Point in Polygon](https://www.codewars.com/kata/530265044b7e23379d00076a/rust)
 
 ## Use `float_eq`
 
