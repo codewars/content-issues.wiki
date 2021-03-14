@@ -88,8 +88,8 @@ impl Capital {
 `enum` is more Rusty:
 ```rust
 pub enum Capital {
-  State(String),
-  Country(String),
+  State { state: String, capital: String },
+  Country { country: String, capital: String },
 }
 ```
 
