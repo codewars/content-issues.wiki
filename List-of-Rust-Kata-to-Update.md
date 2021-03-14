@@ -10,8 +10,6 @@ For affected kata, also consider fixing any unidiomatic Rust because it's a brea
 
 These might be better to duplicate the code to avoid breaking existing solutions instead:
 
-1. [Esolang Interpreters #3 - Custom Paintf\*\*k Interpreter](https://www.codewars.com/kata/5868a68ba44cfc763e00008d/rust) `pretty_print`
-1. [Esolang Interpreters #4 - Boolfuck Interpreter](https://www.codewars.com/kata/5861487fdb20cff3ab000030/rust) `brainfuck_to_boolfuck`
 1. [Wave Sorting](https://www.codewars.com/kata/596f28fd9be8ebe6ec0000c1/rust)
 1. [Tiny Three-Pass Compiler](https://www.codewars.com/kata/5265b0885fda8eac5900093b/rust)
 
