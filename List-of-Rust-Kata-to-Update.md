@@ -8,12 +8,7 @@ For affected kata, also consider fixing any unidiomatic Rust because it's a brea
 
 ## Test Helpers
 
-These might be better to duplicate the code to avoid breaking existing solutions instead:
-
-1. [Wave Sorting](https://www.codewars.com/kata/596f28fd9be8ebe6ec0000c1/rust)
-1. [Tiny Three-Pass Compiler](https://www.codewars.com/kata/5265b0885fda8eac5900093b/rust)
-
-These also have some type aliases, so it'll be abreaking change. (move type aliases in solution setup?)
+These also have some type aliases, so it'll be a breaking change. (move type aliases in solution setup?)
 
 1. [Point in Polygon](https://www.codewars.com/kata/530265044b7e23379d00076a/rust) Type alias and test helpers
 1. [Molecule to atoms](https://www.codewars.com/kata/52f831fa9d332c6591000511/rust) Type aliases and test helpers
