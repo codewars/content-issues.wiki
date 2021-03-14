@@ -6,15 +6,9 @@ This page lists affected kata and what we can do about them. Fortunately, it loo
 
 For affected kata, also consider fixing any unidiomatic Rust because it's a breaking change anyway.
 
-## Test Helpers
-
-These also have some type aliases, so it'll be a breaking change. (move type aliases in solution setup?)
-
-1. [Molecule to atoms](https://www.codewars.com/kata/52f831fa9d332c6591000511/rust) Type aliases and test helpers
-
 ## Valid
 
-These kata seems to have valid use case for `preloaded` module and will be affected by the change.
+These kata seems to have a valid use case for `preloaded` module and will be affected by the change.
 
 1. [Algebraic Lists](https://www.codewars.com/kata/529a92d9aba78c356b000353/rust)
 1. [Cafeteria](https://www.codewars.com/kata/59f6a855bee845d3cd000046/rust)
@@ -43,10 +37,11 @@ These should use `once_cell`:
 
 ## Missing Random Tests
 
-1. [Valid Braces](https://www.codewars.com/kata/5277c8a221e209d3f6000b56/rust)
+1. [Help your granny!](https://www.codewars.com/kata/5536a85b6ed4ee5a78000035/rust)
+1. [Molecule to atoms](https://www.codewars.com/kata/52f831fa9d332c6591000511/rust)
 1. [Moves in squared strings (IV)](https://www.codewars.com/kata/56dbf59b0a10feb08c000227/rust)
 1. [My smallest code interpreter (aka Brainf\*\*k)](https://www.codewars.com/kata/526156943dfe7ce06200063e/rust)
-1. [Help your granny!](https://www.codewars.com/kata/5536a85b6ed4ee5a78000035/rust)
+1. [Valid Braces](https://www.codewars.com/kata/5277c8a221e209d3f6000b56/rust)
 
 ## Use `rand`
 
