@@ -11,7 +11,6 @@ For affected kata, also consider fixing any unidiomatic Rust because it's a brea
 These kata seems to have a valid use case for `preloaded` module and will be affected by the change.
 
 1. [Algebraic Lists](https://www.codewars.com/kata/529a92d9aba78c356b000353/rust)
-1. [Cafeteria](https://www.codewars.com/kata/59f6a855bee845d3cd000046/rust)
 
 ---
 
