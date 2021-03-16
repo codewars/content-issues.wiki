@@ -12,8 +12,6 @@ These kata seems to have a valid use case for `preloaded` module and will be aff
 
 1. [Algebraic Lists](https://www.codewars.com/kata/529a92d9aba78c356b000353/rust)
 1. [Cafeteria](https://www.codewars.com/kata/59f6a855bee845d3cd000046/rust)
-1. [Telephone Pictionary](https://www.codewars.com/kata/5ee2ae78c603d3001fc42f5e/rust) (beta)
-1. [Rust Quiz: We Can Prove It!](https://www.codewars.com/kata/5dd6999d3f75880020af31a2/rust) (beta)
 
 ---
 
