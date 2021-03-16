@@ -92,14 +92,6 @@ pub enum Capital {
 
 ---
 
-These are valid, but might not worth using `preloaded` and also use `PascalCase` for variants:
-
-1. [Directions Reduction](https://www.codewars.com/kata/550f22f4d758534c1100025a/rust)
-    ```rust
-    #[derive(Clone, Copy, Debug, PartialEq, Eq)]
-    enum Direction { NORTH, SOUTH, WEST, EAST }
-    ```
-
 These should use `once_cell`:
 
 1. [Decode the Morse code ](https://www.codewars.com/kata/54b724efac3d5402db00065e/rust)
@@ -113,6 +105,8 @@ These should use `once_cell`:
 
 ## Missing Random Tests
 
+
+1. [Directions Reduction](https://www.codewars.com/kata/550f22f4d758534c1100025a/rust)
 1. [Help your granny!](https://www.codewars.com/kata/5536a85b6ed4ee5a78000035/rust)
 1. [Molecule to atoms](https://www.codewars.com/kata/52f831fa9d332c6591000511/rust)
 1. [Moves in squared strings (IV)](https://www.codewars.com/kata/56dbf59b0a10feb08c000227/rust)
