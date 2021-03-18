@@ -13,6 +13,7 @@
 - [List of Haskell Kata to Update](https://github.com/Codewars/content-issues/wiki/List-of-Haskell-Kata-to-Update)
 - [List of Java Kata to Update](https://github.com/codewars/content-issues/wiki/List-of-Java-Kata-to-Update)
 - [List of JavaScript Kata to Update](https://github.com/codewars/content-issues/wiki/List-of-JavaScript-Kata-to-Update)
+- [List of Julia Kata to Update](https://github.com/codewars/content-issues/wiki/List-of-Julia-Kata-to-Update)
 - [List of Lean Kata to Update](https://github.com/codewars/content-issues/wiki/List-of-Lean-Kata-to-Update)
 - [List of PHP Kata to Update to PHP 7.4](https://github.com/codewars/content-issues/wiki/List-of-PHP-Kata-to-Update-to-PHP-7.4)
 - [List of Python Kata to Update](https://github.com/codewars/content-issues/wiki/List-of-Python-Kata-to-Update)
