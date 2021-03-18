@@ -102,12 +102,6 @@ pub enum Capital {
 1. [My smallest code interpreter (aka Brainf\*\*k)](https://www.codewars.com/kata/526156943dfe7ce06200063e/rust)
 1. [Valid Braces](https://www.codewars.com/kata/5277c8a221e209d3f6000b56/rust)
 
-## Use `rand`
-
-These have custom prng, should use `rand`.
-
-1. [Point in Polygon](https://www.codewars.com/kata/530265044b7e23379d00076a/rust)
-
 ## Use `float_eq`
 
 [`float_eq`](https://docs.rs/float_eq/0.5.0/float_eq/) was added to Rust 1.50. The following kata have tests matching `/assert_fuzzy/`, so it should probably be replaced.
