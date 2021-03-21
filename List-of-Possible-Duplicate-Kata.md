@@ -339,7 +339,7 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] https://www.codewars.com/kata/576986639772456f6f00030c
 - [ ] https://www.codewars.com/kata/58f4cc4e43251b1be6000082
 - [ ] https://www.codewars.com/kata/59669eba1b229e32a300001a
-
+- [ ] https://www.codewars.com/kata/605721e922624800435689e8
 
 ## Sudoku Board Validation
 
