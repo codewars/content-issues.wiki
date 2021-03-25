@@ -6,14 +6,6 @@ This page lists affected kata and what we can do about them. Fortunately, it loo
 
 For affected kata, also consider fixing any unidiomatic Rust because it's a breaking change anyway.
 
-## Valid
-
-These kata seems to have a valid use case for `preloaded` module and will be affected by the change.
-
-1. [Algebraic Lists](https://www.codewars.com/kata/529a92d9aba78c356b000353/rust)
-
----
-
 1. [Find the Capitals](https://www.codewars.com/kata/53573877d5493b4d6e00050c/rust)
 
 This one is awkward. `Capital` struct _should_ have either `country` or `state` set. There's nothing preventing them to be unset or both set.
