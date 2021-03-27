@@ -2147,7 +2147,6 @@ List of Python kata without `@test.it` in submission tests:
 1. [Prize Draw](https://www.codewars.com/kata/5616868c81a0f281e500005c/python)
 1. [PRNG: Linear Congruential Generator](https://www.codewars.com/kata/594979a364becbc1ab00003a/python)
 1. [Probabilities for Sums in Rolling  Cubic Dice](https://www.codewars.com/kata/56f78a42f749ba513b00037f/python)
-1. [Probability to Win an Infinite Tennis Game](https://www.codewars.com/kata/5b756dc4049416c24f000762/python)
 1. [Probable Prime or Composite (Much bigger primes)](https://www.codewars.com/kata/5742e725f81ca04d64000c11/python)
 1. [Process Waterfowl Survey Data Results](https://www.codewars.com/kata/5b0737c724c0686bf8000172/python)
 1. [Processes](https://www.codewars.com/kata/542ea700734f7daff80007fc/python)
