@@ -487,7 +487,7 @@ Any help is appreciated!
 1. [Sum of odd numbers](https://www.codewars.com/kata/55fd2d567d94ac3bc9000064/php)
 1. [Sum of powers of 2](https://www.codewars.com/kata/5d9f95424a336600278a9632/php)
 1. [Sum of Two Integers ](https://www.codewars.com/kata/5a9c35e9ba1bb5c54a0001ac/php)
-1. [Sum up the random string](https://www.codewars.cogrm/kata/55da6c52a94744b379000036/php)
+1. [Sum up the random string](https://www.codewars.com/kata/55da6c52a94744b379000036/php)
 1. [Sum without highest and lowest number](https://www.codewars.com/kata/576b93db1129fcf2200001e6/php)
 1. [Sums of Parts](https://www.codewars.com/kata/5ce399e0047a45001c853c2b/php)
 1. [Super Duper Easy](https://www.codewars.com/kata/55a5bfaa756cfede78000026/php)
