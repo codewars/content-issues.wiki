@@ -5,7 +5,6 @@ From Ruby 3.0, we'll be using RSpec under the hood instead of a custom test fram
 `Test.describe` and `Test.it` are no longer supported. The following kata failed to update automatically (test failed after removing `Test.`, so the change was not persisted):
 
 - [Magic The Gathering #1: Creatures](https://www.codewars.com/kata/567af2c8b46252f78400004d/ruby): sample tests is invalid
-- [Fix the English syntax](https://www.codewars.com/kata/587625527aad39ed590000f4/ruby): sample test is invalid
 - [Master your primes: sieve with memoization](https://www.codewars.com/kata/58603c898989d15e9e000475/ruby)
 - [Challenge Fun #20: Edge Detection](https://www.codewars.com/kata/58bfa40c43fadb4edb0000b5/ruby)
 - [Dominant primes](https://www.codewars.com/kata/59ce11ea9f0cbc8a390000ed/ruby)
