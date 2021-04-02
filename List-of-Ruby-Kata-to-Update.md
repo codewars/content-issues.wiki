@@ -1,6 +1,6 @@
 Ruby 3.0 was added. This page lists the kata requiring manual updates.
 
-From Ruby 3.0, we'll be using RSpec under the hood instead of a custom test framework. Tests should be compatible as long the structure matches `describe -> it -> assertion`. Assertion methods from the old test framework is still available to help with migration, but it should not be used for new tests.
+From Ruby 3.0, we'll be using RSpec under the hood instead of a custom test framework. Tests should be compatible as long as the structure matches `describe -> it -> assertion`. Assertion methods from the old test framework is still available to help with migration, but it should not be used for new tests.
 
 `Test.describe` and `Test.it` are no longer supported. The following kata failed to update automatically (test failed after removing, so the change was not persisted):
 
