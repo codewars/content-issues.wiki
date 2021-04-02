@@ -12,7 +12,7 @@ Crystal 1.0 was added, but the following are not compatible. Please help updatin
 1. [Binary operations #1](https://www.codewars.com/kata/560e80734267381a270000a2/crystal)
 1. [Bonuses](https://www.codewars.com/kata/5d68d05e7a60ba002b0053f6/crystal)
 1. [Boolean logic from scratch](https://www.codewars.com/kata/584d2c19766c2b2f6a00004f/crystal)
-1. [~~Build a pile of Cubes](https://www.codewars.com/kata/5592e3bd57b64d00f3000047/crystal~~)
+1. ~~[Build a pile of Cubes](https://www.codewars.com/kata/5592e3bd57b64d00f3000047/crystal)~~
 1. [Casino chips](https://www.codewars.com/kata/5e0b72d2d772160011133654/crystal)
 1. [Christmas baubles on the tree](https://www.codewars.com/kata/5856c5f7f37aeceaa100008e/crystal)
 1. [Color Choice](https://www.codewars.com/kata/55be10de92aad5ef28000023/crystal)
