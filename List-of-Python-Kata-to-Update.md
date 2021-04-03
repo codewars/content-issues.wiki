@@ -1,3 +1,5 @@
+> NOTE: Simply remove the kata from the list after updating.
+
 ## Python 3.8
 
 This section lists kata that failed to update to Python 3.8 automatically. Some overlaps with the next section about the use of `Test`.
@@ -1190,11 +1192,9 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [easy  logs](https://www.codewars.com/kata/5b68c7029756802aa2000176/python)
 1. [Easy Balance Checking](https://www.codewars.com/kata/59d727d40e8c9dd2dd00009f/python)
 1. [Easy Cyclist's Training](https://www.codewars.com/kata/5879f95892074d769f000272/python)
-1. ~~[Easy Diagonal](https://www.codewars.com/kata/559b8e46fa060b2c6a0000bf/python)~~
 1. [Easy Line](https://www.codewars.com/kata/56e7d40129035aed6c000632/python)
 1. [Easy mathematical callback](https://www.codewars.com/kata/54b7c8d2cd7f51a839000ebf/python)
 1. [Easy Time Convert](https://www.codewars.com/kata/5a084a098ba9146690000969/python)
-1. ~~[Easy wallpaper](https://www.codewars.com/kata/567501aec64b81e252000003/python)~~
 1. [Echo](https://www.codewars.com/kata/5c6dc504abcd1628cd174bea/python)
 1. [Efficient Power Modulo n](https://www.codewars.com/kata/52fe629e48970ad2bd0007e6/python)
 1. [Efficient recursive fibonacci](https://www.codewars.com/kata/5a380e2f1634d1cbf700292e/python)
@@ -1713,7 +1713,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [How Many Unique Consonants?](https://www.codewars.com/kata/5a19226646d843de9000007d/python)
 1. [How many urinals are free?](https://www.codewars.com/kata/5e2733f0e7432a000fb5ecc4/python)
 1. [How much coffee do you need?](https://www.codewars.com/kata/57de78848a8b8df8f10005b1/python)
-1. ~~[How much hex is the fish](https://www.codewars.com/kata/5714eb80e1bf814e53000c06/python)~~
 1. [How much water do I need?](https://www.codewars.com/kata/575fa9afee048b293e000287/python)
 1. [How much will you spend?](https://www.codewars.com/kata/585d7b4685151614190001fd/python)
 1. [How Much?](https://www.codewars.com/kata/55b4d87a3766d9873a0000d4/python)
@@ -1891,7 +1890,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Largest rectangle in background](https://www.codewars.com/kata/595db7e4c1b631ede30004c4/python)
 1. [Largest Square Inside A Circle](https://www.codewars.com/kata/5887a6fe0cfe64850800161c/python)
 1. [Largest Value of a Power Less Than a Number](https://www.codewars.com/kata/5e860c16c7826f002dc60ebb/python)
-1. ~~[Lario and Muigi Pipe Problem](https://www.codewars.com/kata/56b29582461215098d00000f/python)~~
 1. [Last](https://www.codewars.com/kata/541629460b198da04e000bb9/python)
 1. [Last digit of a huge number](https://www.codewars.com/kata/5518a860a73e708c0a000027/python)
 1. [Last digit of a large number](https://www.codewars.com/kata/5511b2f550906349a70004e1/python)
@@ -2357,7 +2355,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Parse the Reporting Week](https://www.codewars.com/kata/5d871b4cdc2362000de23a6f/python)
 1. [Partial Word Searching](https://www.codewars.com/kata/54b81566cd7f51408300022d/python)
 1. [Partition](https://www.codewars.com/kata/5925b28adba3a2e78c000003/python)
-1. ~~[Parts of a list](https://www.codewars.com/kata/56f3a1e899b386da78000732/python)~~
 1. [Pascal's Diagonals](https://www.codewars.com/kata/576b072359b1161a7b000a17/python)
 1. [Pascal's Triangle](https://www.codewars.com/kata/5226eb40316b56c8d500030f/python)
 1. [Pascal's Triangle #2](https://www.codewars.com/kata/52945ce49bb38560fe0001d9/python)
@@ -2394,7 +2391,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Pernicious Numbers](https://www.codewars.com/kata/56e195d02bb22479e50016af/python)
 1. [Persistent Bugger.](https://www.codewars.com/kata/55bf01e5a717a0d57e0000ec/python)
 1. [Personalized brand list](https://www.codewars.com/kata/57cb12aa40e3020bb4001d2e/python)
-1. ~~[Pete, the baker](https://www.codewars.com/kata/525c65e51bf619685c000059/python)~~
 1. [Pete, the baker (part 2)](https://www.codewars.com/kata/5267e5827526ea15d8000708/python)
 1. [Pete's inappropriate speech](https://www.codewars.com/kata/571d0c80eed4a1c850000ef2/python)
 1. [Phone Directory](https://www.codewars.com/kata/56baeae7022c16dd7400086e/python)
@@ -2578,7 +2574,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Recursive Floor Sequence](https://www.codewars.com/kata/56b85fc4f18876abf0000877/python)
 1. [Recursive Replication](https://www.codewars.com/kata/57547f9182655569ab0008c4/python)
 1. [Reducing by rules to get the result](https://www.codewars.com/kata/585ba6dff59b3cef3f000132/python)
-1. ~~[Reducing by steps](https://www.codewars.com/kata/56efab15740d301ab40002ee/python)~~
 1. [Reducing Problems - Bug Fixing #8](https://www.codewars.com/kata/55d2603d506a40e162000056/python)
 1. [Refactored Greeting](https://www.codewars.com/kata/5121303128ef4b495f000001/python)
 1. [regex  validation of 24 hours time.](https://www.codewars.com/kata/56a4a3d4043c316002000042/python)
@@ -3146,7 +3141,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Split-form Addition](https://www.codewars.com/kata/5625ad73931e45d58e0000bb/python)
 1. [Splitting the Workload (part I)](https://www.codewars.com/kata/587387d169b6fddc16000002/python)
 1. [Splitting the Workload (part II)](https://www.codewars.com/kata/586e6b54c66d18ff6c0015cd/python)
-1. ~~[Spoonerize Me](https://www.codewars.com/kata/56b8903933dbe5831e000c76/python)~~
 1. [Sports league table - help your local team!](https://www.codewars.com/kata/566fd169d39cf89e1e000044/python)
 1. [Spot the Differences](https://www.codewars.com/kata/5881460c780e0dd207000084/python)
 1. [Spraying trees](https://www.codewars.com/kata/5981a139f5471fd1b2000071/python)
@@ -3493,7 +3487,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Top Down Movement System](https://www.codewars.com/kata/59315ad28f0ebeebee000159/python)
 1. [Topological Image Processing: 4-Connected Components](https://www.codewars.com/kata/5e452a0a5111c7001faa2a71/python)
 1. [Topology #0: Converging Coins](https://www.codewars.com/kata/5f5bef3534d5ad00232c0fa8/python)
-1. ~~[Tortoise racing](https://www.codewars.com/kata/55e2adece53b4cdcb900006c/python)~~
 1. [Total increasing or decreasing numbers up to a power of 10](https://www.codewars.com/kata/55b195a69a6cc409ba000053/python)
 1. [Total pressure calculation](https://www.codewars.com/kata/5b7ea71db90cc0f17c000a5a/python)
 1. [Total Primes](https://www.codewars.com/kata/5a516c2efd56cbd7a8000058/python)
@@ -3543,14 +3536,12 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Turkish National Identity Number](https://www.codewars.com/kata/556021360863a1708900007b/python)
 1. [Turkish Numbers, 0-99](https://www.codewars.com/kata/5ebd53ea50d0680031190b96/python)
 1. [Turn any word into a beef taco](https://www.codewars.com/kata/59414b46d040b7b8f7000021/python)
-1. ~~[Twice linear](https://www.codewars.com/kata/5672682212c8ecf83e000050/python)~~
 1. [Twice Their Age](https://www.codewars.com/kata/57ec4c00f670e9a47a0004f3/python)
 1. [Twin Prime](https://www.codewars.com/kata/59b7ae14bf10a402d40000f3/python)
 1. [Twisted Sum](https://www.codewars.com/kata/527e4141bb2ea5ea4f00072f/python)
 1. [Two Joggers](https://www.codewars.com/kata/5274d9d3ebc3030802000165/python)
 1. [Two Stacks Make A Queue](https://www.codewars.com/kata/570e8bc993214b30e4001ae0/python)
 1. [Two Sum](https://www.codewars.com/kata/52c31f8e6605bcc646000082/python)
-1. ~~[Two to One](https://www.codewars.com/kata/5656b6906de340bd1b0000ac/python)~~
 1. [Two's complement](https://www.codewars.com/kata/5874d1c9d5abe8e534000235/python)
 1. [Two's Complement](https://www.codewars.com/kata/58d4785a2285e7795c00013b/python)
 1. [Type Transpiler](https://www.codewars.com/kata/59a6949d398b5d6aec000007/python)
@@ -3582,7 +3573,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Upper <body> Strength](https://www.codewars.com/kata/571640812ad763313600132b/python)
 1. [Upside-Down Numbers - Challenge Edition](https://www.codewars.com/kata/59f98052120be4abfa000304/python)
 1. [Upstream/Downstream](https://www.codewars.com/kata/58162692c2a518f03a000189/python)
-1. ~~[Urban Dictionary](https://www.codewars.com/kata/5631ac5139795b281d00007d/python)~~
 1. [User class for Banking System](https://www.codewars.com/kata/5a03af9606d5b65ff7000009/python)
 1. [UVB-76 Message Validator](https://www.codewars.com/kata/56445cc2e5747d513c000033/python)
 1. [V     A     P     O     R     C     O     D     E](https://www.codewars.com/kata/5966eeb31b229e44eb00007a/python)
@@ -3657,7 +3647,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Who has the most money?](https://www.codewars.com/kata/528d36d7cc451cd7e4000339/python)
 1. [Who is going to pay for the wall?](https://www.codewars.com/kata/58bf9bd943fadb2a980000a7/python)
 1. [Who is the killer?](https://www.codewars.com/kata/5f709c8fb0d88300292a7a9d/python)
-1. ~~[Who likes it?](https://www.codewars.com/kata/5266876b8f4bf2da9b000362/python)~~
 1. [Who Took The Car Key?](https://www.codewars.com/kata/57a23c2acf1fa514d0001034/python)
 1. [Who won the election?](https://www.codewars.com/kata/554910d77a3582bbe300009c/python)
 1. [Will it balance?](https://www.codewars.com/kata/5a8328fefd57777fa3000072/python)
@@ -3676,8 +3665,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Words to Hex](https://www.codewars.com/kata/596e91b48c92ceff0c00001f/python)
 1. [WordSquare](https://www.codewars.com/kata/578e07d590f2bb8d3300001d/python)
 1. [Working with arithmetic progressions](https://www.codewars.com/kata/5649b84bf237f5efa5000077/python)
-1. ~~[Working with arrays I (and why your code fails in some katas)](https://www.codewars.com/kata/5a4ff3c5fd56cbaf9800003e/python)~~
-1. ~~[Working with arrays II (and why your code fails in some katas)](https://www.codewars.com/kata/5a7b3d08fd5777bf6a000121/python)~~
 1. [Working With Coloured Numbers](https://www.codewars.com/kata/57f891255cae44b2e10000c5/python)
 1. [Working With Coloured Numbers II](https://www.codewars.com/kata/57fb33039610ce3b490000f9/python)
 1. [Working with Dictionaries](https://www.codewars.com/kata/5639302a802494696d000077/python)
