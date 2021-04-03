@@ -1,4 +1,74 @@
-List of Python kata without `@test.it` in submission tests:
+## Using `Test`
+
+This section lists tests using `Test` instead of `test` which prevents the update to Python 3.8. Most of them were updated automatically, but these kata failed to pass the tests after the change. This is usually caused by the name conflict.
+
+### Submission test failed after replacing `Test`
+
+1. [6 By 6 Skyscrapers](https://www.codewars.com/kata/5679d5a3f2272011d700000d/python)
+1. [Base64 Encoding](https://www.codewars.com/kata/5270f22f862516c686000161/python)
+1. [Best Stock Profit in Single Sale](https://www.codewars.com/kata/58f174ed7e9b1f32b40000ec/python)
+1. [Bus mastering - Who is the most prioritary? ](https://www.codewars.com/kata/5a0366f12b651dbfa300000c/python)
+1. [Climbing the Leaderboard](https://www.codewars.com/kata/5b19f34c7664aacf020000ec/python)
+1. [Constrained GCD](https://www.codewars.com/kata/59f61aada01431e8c200008d/python)
+1. [Crack the PIN](https://www.codewars.com/kata/5efae11e2d12df00331f91a6/python)
+1. [Data mining #1](https://www.codewars.com/kata/58f89357d13bab79dc000208/python)
+1. [Data mining #2](https://www.codewars.com/kata/591748b3f014a2593d0000d9/python)
+1. [Eliminate the intruders! Bit manipulation](https://www.codewars.com/kata/5a0d38c9697598b67a000041/python)
+1. [Evaluate mathematical expression](https://www.codewars.com/kata/52a78825cdfc2cfc87000005/python)
+1. [Extract data from REST Api](https://www.codewars.com/kata/5ee6013ba465620010305e1e/python)
+1. [Factorial Of Factorials](https://www.codewars.com/kata/5ec970f05864da001853b55b/python)
+1. [Factorial](https://www.codewars.com/kata/54ff0d1f355cfd20e60001fc/python)
+1. [Family Relations](https://www.codewars.com/kata/5eaf798e739e39001218a2f4/python)
+1. [Farthest Distance](https://www.codewars.com/kata/5b56e42805f04b1780000073/python)
+1. [Find all pairs](https://www.codewars.com/kata/5c55ad8c9d76d41a62b4ede3/python)
+1. [Find heavy ball - level: conqueror](https://www.codewars.com/kata/54404a06cf36258b08000364/python)
+1. [Find heavy ball - level: master](https://www.codewars.com/kata/544034f426bc6adda200000e/python)
+1. [Find heavy ball - level: novice](https://www.codewars.com/kata/544047f0cf362503e000036e/python)
+1. [Find heavy ball - level: ubermaster](https://www.codewars.com/kata/545c4f7682e55d3c6e0011a1/python)
+1. [Frog jumping](https://www.codewars.com/kata/536950ffc8a5ca9982001371/python)
+1. [HTML Generator](https://www.codewars.com/kata/54eecc187f9142cc4600119e/python)
+1. [Happy traveller [#2]](https://www.codewars.com/kata/586e2bc03f3675a4e70000e1/python)
+1. [Hexadecimal Keys](https://www.codewars.com/kata/5962ddfc2f9addd52200001d/python)
+1. [IP Validation](https://www.codewars.com/kata/515decfd9dcfc23bb6000006/python)
+1. [Instant Runoff Voting](https://www.codewars.com/kata/52996b5c99fdcb5f20000004/python)
+1. [Integer to English](https://www.codewars.com/kata/53c94a82689f84c2dd00007d/python)
+1. [Minimum and Maximum Product of k Elements - Advanced](https://www.codewars.com/kata/5b05867c87566a947a00001c/python)
+1. [Mod4 Regex](https://www.codewars.com/kata/54746b7ab2bc2868a0000acf/python)
+1. [Numbers with d occurences of digit d](https://www.codewars.com/kata/5a40fc7ce1ce0e34440000a3/python)
+1. [Player Contact Manager](https://www.codewars.com/kata/5b203de891c7469b520000b4/python)
+1. [Plural](https://www.codewars.com/kata/52ceafd1f235ce81aa00073a/python)
+1. [Rail Fence Cipher:  Encoding and Decoding ](https://www.codewars.com/kata/58c5577d61aefcf3ff000081/python)
+1. [Retirement Planning as a Service](https://www.codewars.com/kata/5a6a4f2d7852c65b09001b54/python)
+1. [Reversing Euclid's GCD. Parameters out of results](https://www.codewars.com/kata/58cd7f6914e656400100005a/python)
+1. [Route Calculator](https://www.codewars.com/kata/581bc0629ad9ff9873000316/python)
+1. [Series of integers from 0 to n](https://www.codewars.com/kata/5841f4fb673ea2a2ae000111/python)
+1. [Simple array product](https://www.codewars.com/kata/5d0365accfd09600130a00c9/python)
+1. [String prefix and suffix](https://www.codewars.com/kata/5ce969ab07d4b7002dcaa7a1/python)
+1. [The Clockwise Spiral](https://www.codewars.com/kata/536a155256eb459b8700077e/python)
+1. [The Lamp](https://www.codewars.com/kata/56a2e3419f9e920186000004/python)
+1. [Title Case](https://www.codewars.com/kata/5202ef17a402dd033c000009/python)
+1. [Type Transpiler](https://www.codewars.com/kata/59a6949d398b5d6aec000007/python)
+1. [Word a10n (abbreviation)](https://www.codewars.com/kata/5375f921003bf62192000746/python)
+1. [Wordify an integer](https://www.codewars.com/kata/553a2461098c64ae53000041/python)
+
+### Sample test failed after replacing `Test`
+
+1. [Assembling a Circular Genome (Shortest Common Superstring)](https://www.codewars.com/kata/5f0bddf9a5500c0010fca854/python)
+1. [Bad Exception Handling](https://www.codewars.com/kata/5950eec3a100d72be100003f/python)
+1. [Ludicrous Coloured Triangles](https://www.codewars.com/kata/5b84d6d6b2f82f34d00000d7/python)
+1. [Mean, Variance and Standard Deviation of a  Probability Distribution for Discrete Variables.](https://www.codewars.com/kata/5708ccb0fe2d01677c000565/python)
+1. [Pirates!! Time to Plunder -  Don't spoil the  Spoils](https://www.codewars.com/kata/57e2d5f473aa6a476b0000fe/python)
+1. [Regular Expression for Binary Numbers Divisible by n](https://www.codewars.com/kata/5993c1d917bc97d05d000068/python)
+1. [Scraping: Codewars Top 500 Users](https://www.codewars.com/kata/581c06b95cfa838603000435/python)
+1. [Split non spaced string to words](https://www.codewars.com/kata/5a5015a7145c467bd50000a5/python)
+1. [Stock enough coffee to live out the month](https://www.codewars.com/kata/58aefc667e638ab8110000ec/python)
+1. [Temp Tracker: Max, Min, Mean and Mode](https://www.codewars.com/kata/54d512973a742a920d0001be/python)
+1. [What is my name score? #1](https://www.codewars.com/kata/576a29ab726f4bba4b000bb1/python)
+
+
+## Not using decorators
+
+This section lists Python kata without `@test.it` in submission tests. This doesn't not prevent Python 3.8, but we'll be able to make the test framework behave less awkwardly if we can update all kata to the new syntax.
 
 1. [ categorised search results](https://www.codewars.com/kata/55e773ab0d96db01ab00004a/python)
 1. [ Maximum  Possible Amount of Lattice Points That May Be Encountered By a Single Laser Beam.](https://www.codewars.com/kata/56ccc33b29aab18ca4001c64/python)
