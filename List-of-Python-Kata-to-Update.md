@@ -1,6 +1,6 @@
 ## Using `Test`
 
-This section lists tests using `Test` instead of `test` which prevents the update to Python 3.8. Most of them were updated automatically, but these kata failed to pass the tests after the change. This is usually caused by the name conflict.
+This section lists kata using `Test` instead of `test` which prevents the update to Python 3.8. Most of them were updated automatically, but these kata failed to pass the tests after the change. This is usually caused by the name conflict.
 
 ### Submission test failed after replacing `Test`
 
