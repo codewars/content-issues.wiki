@@ -338,7 +338,7 @@ This section lists kata using `Test` instead of `test` which prevents the update
 
 ## Test Framework
 
-This section lists Python kata without `@test.it` in submission tests. This doesn't not prevent Python 3.8, but we'll be able to make the test framework behave less awkwardly if we can update all kata to the new syntax.
+This section lists Python kata without `@test.it` in submission tests. This doesn't prevent Python 3.8 upgrade, but we'll be able to make the test framework behave less awkwardly if we can update all kata to the new syntax.
 
 1. [ categorised search results](https://www.codewars.com/kata/55e773ab0d96db01ab00004a/python)
 1. [ Maximum  Possible Amount of Lattice Points That May Be Encountered By a Single Laser Beam.](https://www.codewars.com/kata/56ccc33b29aab18ca4001c64/python)
