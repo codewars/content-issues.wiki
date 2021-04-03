@@ -4,7 +4,6 @@ This section lists kata using `Test` instead of `test` which prevents the update
 
 ### Submission test failed after replacing `Test`
 
-1. [6 By 6 Skyscrapers](https://www.codewars.com/kata/5679d5a3f2272011d700000d/python)
 1. [Base64 Encoding](https://www.codewars.com/kata/5270f22f862516c686000161/python)
 1. [Best Stock Profit in Single Sale](https://www.codewars.com/kata/58f174ed7e9b1f32b40000ec/python)
 1. [Bus mastering - Who is the most prioritary? ](https://www.codewars.com/kata/5a0366f12b651dbfa300000c/python)
