@@ -1336,7 +1336,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Find all possible number combos that sum to a number](https://www.codewars.com/kata/555b1890a75b930e63000023/python)
 1. [Find All the Possible Numbers Multiple of 3 with the Digits of a Positive Integer.](https://www.codewars.com/kata/5828b9455421a4a4e8000007/python)
 1. [Find All The Unique Substrings](https://www.codewars.com/kata/55a304533d16fd5b0200006b/python)
-1. [Find Amount of Certain Combinations than its Sum of Elements Are Within a Given Range](https://www.codewars.com/kata/5713338968e0cf779b00096e/python)
 1. [Find amplitude of a binary tree](https://www.codewars.com/kata/55eab8c5a15df752cc00002b/python)
 1. [Find an area](https://www.codewars.com/kata/59b166f0a35510270800018d/python)
 1. [Find an employees role in the company](https://www.codewars.com/kata/55c9fb1b407024afe6000055/python)
