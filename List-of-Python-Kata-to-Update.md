@@ -1984,7 +1984,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Magic Dice: Who wins?](https://www.codewars.com/kata/589e2af835999cbe2f000229/python)
 1. [Magic Square Validator](https://www.codewars.com/kata/57be6a612eaf7cc3af000178/python)
 1. [Magic Sum of 3s](https://www.codewars.com/kata/57193a349906afdf67000f50/python)
-1. [Magic The Gathering #1: Creatures](https://www.codewars.com/kata/567af2c8b46252f78400004d/python)
 1. [Magic Zeckendorf](https://www.codewars.com/kata/549013f6f71e7786aa0002a8/python)
 1. [Magnet particules in boxes](https://www.codewars.com/kata/56c04261c3fcf33f2d000534/python)
 1. [Magritte - Golconda](https://www.codewars.com/kata/586edbb935396dba5a0000f4/python)
