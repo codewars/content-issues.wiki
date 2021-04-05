@@ -721,7 +721,6 @@ Unfortunately, there are many from myjinxin. Also, remove/minimize any logs in t
 1. [Enumerable Magic #18 - All Items Except the First...](https://www.codewars.com/kata/545aefb461aa4c3638001177/ruby)
 1. [Enumerable Magic #19 - Skip Array Elements While...](https://www.codewars.com/kata/545af19561aa4c27e5001310/ruby)
 1. [Enumerable Magic #2 - True for Any?](https://www.codewars.com/kata/54598e89cbae2ac001001135/ruby)
-1. [Enumerable Magic #20 - Cascading Subsets](https://www.codewars.com/kata/545af3d185166a3dec001190/ruby)
 1. [Enumerable Magic #21 - Filter that Array!](https://www.codewars.com/kata/545af54961aa4ca58e001334/ruby)
 1. [Enumerable Magic #22 - First Elements of an Array](https://www.codewars.com/kata/545af6d361aa4cd12700135c/ruby)
 1. [Enumerable Magic #23 - Filter Array by Regex](https://www.codewars.com/kata/545af88285166a44e700123a/ruby)
