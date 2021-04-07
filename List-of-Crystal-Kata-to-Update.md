@@ -1,4 +1,18 @@
+> NOTE: Simply remove the kata from the list after updating.
+
 Crystal 1.0 was added, but the following are not compatible. Please help updating them.
+
+---
+
+Common fixes:
+
+- Replace `/` with `//` (floored division)
+
+---
+
+Many of the translations by GiacomoSorbi has nested `it`, and has been displaying a corrupted output for many years, and it's a compile error in newer Crystal. These are also poorly structured, lacks proper indents, and the reference solution is "one-liner". So, please consider improving them as well. If the reference solution is difficult to understand, and prevents upgrade, replace with a better one.
+
+---
 
 1. [8 inch pizza equivalence](https://www.codewars.com/kata/599bb194b7a047b04d000077/crystal)
 1. [Alex & snooker: points earned.](https://www.codewars.com/kata/58b96d99404be9187c000003/crystal)
