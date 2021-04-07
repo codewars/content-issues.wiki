@@ -96,7 +96,6 @@ Many of the translations by GiacomoSorbi has nested `it`, and has been displayin
 1. [Square Roots: Simplify/Desimplify](https://www.codewars.com/kata/5850e85c6e997bddd300005d/crystal)
 1. [Statistics for an Athletic Association](https://www.codewars.com/kata/55b3425df71c1201a800009c/crystal)
 1. [String subpattern recognition III](https://www.codewars.com/kata/5a4a2973d8e14586c700000a/crystal)
-1. [Sum of a nested list](https://www.codewars.com/kata/5a15a4db06d5b6d33c000018/crystal)
 1. [Sum of a Sequence [Hard-Core Version]](https://www.codewars.com/kata/587a88a208236efe8500008b/crystal)
 1. [Sum of Cubes](https://www.codewars.com/kata/59a8570b570190d313000037/crystal)
 1. [Sum of differences between products and LCMs](https://www.codewars.com/kata/56e56756404bb1c950000992/crystal)
