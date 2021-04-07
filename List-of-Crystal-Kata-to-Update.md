@@ -96,10 +96,10 @@ Many of the translations by GiacomoSorbi has nested `it`, and has been displayin
 1. [Square Roots: Simplify/Desimplify](https://www.codewars.com/kata/5850e85c6e997bddd300005d/crystal)
 1. [Statistics for an Athletic Association](https://www.codewars.com/kata/55b3425df71c1201a800009c/crystal)
 1. [String subpattern recognition III](https://www.codewars.com/kata/5a4a2973d8e14586c700000a/crystal)
-1. [Sum of a Sequence [Hard-Core Version]](https://www.codewars.com/kata/587a88a208236efe8500008b/crystal)
-1. [Sum of Cubes](https://www.codewars.com/kata/59a8570b570190d313000037/crystal)
-1. [Sum of differences between products and LCMs](https://www.codewars.com/kata/56e56756404bb1c950000992/crystal)
-1. [Sum of Triangular Numbers](https://www.codewars.com/kata/580878d5d27b84b64c000b51/crystal)
+1. [Sum of a Sequence [Hard-Core Version]](https://www.codewars.com/kata/587a88a208236efe8500008b/crystal): overflows
+1. [Sum of Cubes](https://www.codewars.com/kata/59a8570b570190d313000037/crystal): overflows
+1. [Sum of differences between products and LCMs](https://www.codewars.com/kata/56e56756404bb1c950000992/crystal): overflows
+1. [Sum of Triangular Numbers](https://www.codewars.com/kata/580878d5d27b84b64c000b51/crystal): overflows
 1. [Target Date](https://www.codewars.com/kata/569218bc919ccba77000000b/crystal)
 1. [The Poet And The Pendulum](https://www.codewars.com/kata/5bd776533a7e2720c40000e5/crystal)
 1. [To square(root) or not to square(root)](https://www.codewars.com/kata/57f6ad55cca6e045d2000627/crystal)
