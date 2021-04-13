@@ -47,7 +47,6 @@ This section lists kata that failed to update to Python 3.8 automatically. Some 
 1. [Cause str(x) to raise an exception](https://www.codewars.com/kata/5ae786ad68e644e861000075/python)
 1. [Checkout Line Pricing](https://www.codewars.com/kata/57c8d7f8484cf9c1550000ff/python)
 1. [Chuck Norris VII - True or False? (Beginner)](https://www.codewars.com/kata/570669d8cb7293a2d1001473/python)
-1. [Church Booleans](https://www.codewars.com/kata/5ac739ed3fdf73d3f0000048/python)
 1. [Classic Hello World](https://www.codewars.com/kata/57036f007fd72e3b77000023/python)
 1. [Climbing the Leaderboard](https://www.codewars.com/kata/5b19f34c7664aacf020000ec/python)
 1. [Clone Graph](https://www.codewars.com/kata/5c9a6e225ae9822e70abc7c1/python)
