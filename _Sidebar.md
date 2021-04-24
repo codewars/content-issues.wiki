@@ -8,6 +8,7 @@
 
 ### Lists of kata to update
 
+- [List of C Kata to Update](https://github.com/codewars/content-issues/wiki/List-of-C-Kata-to-Update)
 - [List of C++ Kata to Update](https://github.com/codewars/content-issues/wiki/List-of-Cpp-Kata-to-Update)
 - [List of Crystal Kata to Update](https://github.com/codewars/content-issues/wiki/List-of-Crystal-Kata-to-Update)
 - [List of C# Kata to Update](https://github.com/Codewars/content-issues/wiki/List-of-C-Sharp-Kata-to-Update)
