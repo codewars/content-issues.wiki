@@ -317,4 +317,3 @@ Kata | Count | Bytes | Warnings |
 [Arrays, take n  elements](https://www.codewars.com/kata/594fcafc0462da3aab0000a1) | 1 | 240 | sign-compare
 [Array Leaders (Array Series #3)](https://www.codewars.com/kata/5a651865fd56cb55760000e0) | 1 | 518 | implicit-function-declaration
 [Area or Perimeter](https://www.codewars.com/kata/5ab6538b379d20ad880000ab) | 1 | 269 | implicit-int
-[Ackermann Function ](https://www.codewars.com/kata/53ad69892a27079b34000bd9) | 1 | 109 | return-type
