@@ -32,7 +32,6 @@ Kata | Count | Bytes | Warnings |
 [Mutual Recursion](https://www.codewars.com/kata/53a1eac7e0afd3ad3300008b) | 12 | 2025 | implicit-function-declaration
 [Large Factorials](https://www.codewars.com/kata/557f6437bf8dcdd135000010) | 12 | 5596 | sign-compare
 [Identify Case](https://www.codewars.com/kata/5819a6fdc929bae4f5000a33) | 12 | 3008 | implicit-function-declaration,int-to-pointer-cast,unused-parameter
-[Factorial](https://www.codewars.com/kata/57a049e253ba33ac5e000212) | 12 | 1706 | missing-field-initializers,unused-variable
 [Array plus array](https://www.codewars.com/kata/5a2be17aee1aaefe2a000151) | 12 | 3830 | implicit-int,missing-field-initializers,shift-op-parentheses
 [To BrainFuck Transpiler](https://www.codewars.com/kata/59f9cad032b8b91e12000035) | 11 | 12377 | absolute-value,char-subscripts,dangling-else,format,implicit-function-declaration,logical-op-parentheses,parentheses,unsequenced,unused-value,unused-variable
 [Sum of a sequence](https://www.codewars.com/kata/586f6741c66d18c22800010a) | 11 | 1749 | missing-declarations,missing-field-initializers
