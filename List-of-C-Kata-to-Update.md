@@ -311,7 +311,6 @@ Kata | Count | Bytes | Warnings |
 [Basic Math (Add or Subtract)](https://www.codewars.com/kata/5809b62808ad92e31b000031) | 1 | 492 | parentheses
 [Base Conversion](https://www.codewars.com/kata/526a569ca578d7e6e300034e) | 1 | 417 | sign-compare
 [Ball Upwards](https://www.codewars.com/kata/566be96bb3174e155300001b) | 1 | 610 | implicit-function-declaration
-[Backspaces in string](https://www.codewars.com/kata/5727bb0fe81185ae62000ae3) | 1 | 456 | parentheses
 [Artificial Rain](https://www.codewars.com/kata/5c1bb3d8e514df60b1000242) | 1 | 408 | sign-compare
 [Arrays, take n  elements](https://www.codewars.com/kata/594fcafc0462da3aab0000a1) | 1 | 240 | sign-compare
 [Array Leaders (Array Series #3)](https://www.codewars.com/kata/5a651865fd56cb55760000e0) | 1 | 518 | implicit-function-declaration
