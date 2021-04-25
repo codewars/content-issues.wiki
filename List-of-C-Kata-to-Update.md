@@ -316,4 +316,3 @@ Kata | Count | Bytes | Warnings |
 [Artificial Rain](https://www.codewars.com/kata/5c1bb3d8e514df60b1000242) | 1 | 408 | sign-compare
 [Arrays, take n  elements](https://www.codewars.com/kata/594fcafc0462da3aab0000a1) | 1 | 240 | sign-compare
 [Array Leaders (Array Series #3)](https://www.codewars.com/kata/5a651865fd56cb55760000e0) | 1 | 518 | implicit-function-declaration
-[Area or Perimeter](https://www.codewars.com/kata/5ab6538b379d20ad880000ab) | 1 | 269 | implicit-int
