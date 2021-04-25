@@ -308,7 +308,6 @@ Kata | Count | Bytes | Warnings |
 [Brick pyramid.](https://www.codewars.com/kata/5836f1bb44ff28b068000ba4) | 1 | 297 | implicit-function-declaration
 [Beginner Series #3 Sum of Numbers](https://www.codewars.com/kata/55f2b110f61eb01779000053) | 1 | 309 | implicit-function-declaration
 [Beginner - Lost Without a Map](https://www.codewars.com/kata/57f781872e3d8ca2a000007e) | 1 | 326 | implicit-function-declaration
-[Basic Math (Add or Subtract)](https://www.codewars.com/kata/5809b62808ad92e31b000031) | 1 | 492 | parentheses
 [Base Conversion](https://www.codewars.com/kata/526a569ca578d7e6e300034e) | 1 | 417 | sign-compare
 [Ball Upwards](https://www.codewars.com/kata/566be96bb3174e155300001b) | 1 | 610 | implicit-function-declaration
 [Artificial Rain](https://www.codewars.com/kata/5c1bb3d8e514df60b1000242) | 1 | 408 | sign-compare
