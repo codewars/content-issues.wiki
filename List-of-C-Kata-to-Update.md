@@ -125,7 +125,6 @@ Kata | Count | Bytes | Warnings |
 [BASH commands: Wildcards II](https://www.codewars.com/kata/5942bd8f1dbad76f3e000033) | 4 | 2432 | char-subscripts,ignored-qualifiers,sign-compare,undefined-internal
 [TV Remote (wrap)](https://www.codewars.com/kata/5b2c2c95b6989da552000120) | 3 | 3348 | array-bounds,char-subscripts,implicit-function-declaration,logical-op-parentheses
 [TV Remote](https://www.codewars.com/kata/5a5032f4fd56cb958e00007a) | 3 | 1629 | char-subscripts,implicit-function-declaration,return-type
-[Tower of Hanoi](https://www.codewars.com/kata/5899f1df27926b7d000000eb) | 3 | 610 | implicit-function-declaration
 [Simple prime streaming](https://www.codewars.com/kata/5a908da30025e995880000e3) | 3 | 952 | implicit-function-declaration
 [Simple Fun #323: Bears And Apples](https://www.codewars.com/kata/594cc999d3cc8c883a00003b) | 3 | 1116 | implicit-function-declaration
 [Simple Fun #177: Rank Of Element](https://www.codewars.com/kata/58b8cc7e8e7121740700002d) | 3 | 2204 | format-extra-args,incompatible-pointer-types,int-conversion
