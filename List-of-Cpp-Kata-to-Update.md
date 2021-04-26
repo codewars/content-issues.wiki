@@ -38,7 +38,6 @@ Kata | Count | Bytes | Warnings
 [Counting Change Combinations](https://www.codewars.com/kata/541af676b589989aed0009e7) | 4 | 885 | sign-compare
 [Cartesian neighbors distance](https://www.codewars.com/kata/59cd39a7a25c8c117d00020c) | 4 | 696 | unused-parameter
 [Alphabet war - airstrike - letters massacre](https://www.codewars.com/kata/5938f5b606c3033f4700015a) | 4 | 1004 | sign-compare
-[TV Remote (wrap)](https://www.codewars.com/kata/5b2c2c95b6989da552000120) | 3 | 1037 | logical-op-parentheses,sign-compare
 [Simple letter removal](https://www.codewars.com/kata/5b728f801db5cec7320000c7) | 3 | 932 | sign-compare
 [See You Next Happy Number](https://www.codewars.com/kata/5b234007d74b5b90f20000a8) | 3 | 3527 | sign-compare
 [Lottery Ticket](https://www.codewars.com/kata/57f625992f4d53c24200070e) | 3 | 617 | sign-compare,unused-variable
