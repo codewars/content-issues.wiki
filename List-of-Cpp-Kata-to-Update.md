@@ -169,18 +169,11 @@ Kata | Count | Bytes | Warnings
 [All unique](https://www.codewars.com/kata/553e8b195b853c6db4000048) | 2 | 615 | sign-compare
 [Adapter Pattern - Geese to Ducks](https://www.codewars.com/kata/5792e2e93467db66a000009f) | 2 | 290 | unused-variable
 [80's Kids #2: Help ALF Find His Spaceship](https://www.codewars.com/kata/5660aa3d5e011dfd6e000063) | 2 | 618 | sign-compare
-[Valid Braces](https://www.codewars.com/kata/5277c8a221e209d3f6000b56) | 1 | 308 | sign-compare
 [Tiny Three-Pass Compiler](https://www.codewars.com/kata/5265b0885fda8eac5900093b) | 1 | 260 | sign-compare
 [The Hotel with Infinite Rooms](https://www.codewars.com/kata/5b9cf881d6b09fc9ee0002b1) | 1 | 281 | implicitly-unsigned-literal
 [Symbolic differentiation of prefix expressions](https://www.codewars.com/kata/584daf7215ac503d5a0001ae) | 1 | 245 | sign-compare
-[Simple Fun #79: Delete a Digit](https://www.codewars.com/kata/5894318275f2c75695000146) | 1 | 221 | sign-compare
-[Simple Fun #40:  Timed Reading](https://www.codewars.com/kata/588817db5fb13af14a000020) | 1 | 319 | sign-compare
-[Simple Fun #384: Is Turing's Equation?](https://www.codewars.com/kata/5a1e6323ffe75f71ae000026) | 1 | 113 | return-type
 [Simple Encryption #3 - Turn The Bits Around](https://www.codewars.com/kata/57d0329442e44e65e8000bb5) | 1 | 309 | sign-compare
 [Simple assembler interpreter](https://www.codewars.com/kata/58e24788e24ddee28e000053) | 1 | 222 | sign-compare
-[Shortest Word](https://www.codewars.com/kata/57cebe1dc6fdc20c57000ac9) | 1 | 296 | sign-compare
-[Shift Left](https://www.codewars.com/kata/5bdc191306a8a678f6000187) | 1 | 151 | ignored-qualifiers
-[Selective fear of numbers](https://www.codewars.com/kata/55b1fd84a24ad00b32000075) | 1 | 108 | return-type
 [Redacted!](https://www.codewars.com/kata/5b662d286d0db722bd000013) | 1 | 308 | sign-compare
 [Path Finder #4: where are you?](https://www.codewars.com/kata/5a0573c446d8435b8e00009f) | 1 | 303 | sign-compare
 [N queens problem (with one mandatory queen position) - challenge version](https://www.codewars.com/kata/5985ea20695be6079e000003) | 1 | 238 | sign-compare
