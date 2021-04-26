@@ -197,17 +197,10 @@ Kata | Count | Bytes | Warnings
 [Help  Mrs Jefferson](https://www.codewars.com/kata/59321f29a010d5aa80000066) | 1 | 153 | unused-variable
 [Floating-point Approximation (III)](https://www.codewars.com/kata/5b0c0ec907756ffcff00006e) | 1 | 348 | absolute-value
 [Find the vowels](https://www.codewars.com/kata/5680781b6b7c2be860000036) | 1 | 317 | sign-compare
-[Find The Parity Outlier](https://www.codewars.com/kata/5526fc09a1bbd946250002dc) | 1 | 108 | return-type
 [Find most frequent element in a list](https://www.codewars.com/kata/59b1314d44a4b7b93b000073) | 1 | 358 | unused-variable
 [Esolang Interpreters #4 - Boolfuck Interpreter](https://www.codewars.com/kata/5861487fdb20cff3ab000030) | 1 | 535 | parentheses
-[DNA to RNA Conversion](https://www.codewars.com/kata/5556282156230d0e5e000089) | 1 | 151 | ignored-qualifiers
-[Credit card issuer checking](https://www.codewars.com/kata/5701e43f86306a615c001868) | 1 | 331 | sign-compare
 [Counting Valleys](https://www.codewars.com/kata/5da9973d06119a000e604cb6) | 1 | 207 | unused-parameter
-[Counting sheep...](https://www.codewars.com/kata/54edbc7200b811e956000556) | 1 | 260 | sign-compare
 [Cigar Strings (Easy)](https://www.codewars.com/kata/5b64d2cd83d64828ce000039) | 1 | 346 | sign-compare
 [Calculate Monthly Mortgage Payment](https://www.codewars.com/kata/5886677b9a08e2f9c90000c7) | 1 | 390 | uninitialized
-[Basics 07: Calculate Sin(x) - too easy?](https://www.codewars.com/kata/56bc5f83e8936f3d200009ac) | 1 | 304 | sign-compare
-[Basic Mathematical Operations](https://www.codewars.com/kata/57356c55867b9b7a60000bd7) | 1 | 108 | return-type
-[Artificial Rain](https://www.codewars.com/kata/5c1bb3d8e514df60b1000242) | 1 | 241 | sign-compare
 [Zero Sequence](https://www.codewars.com/kata/5f05e270fa2ae0001be4e345) | 0 | 10471 | None, but outputs to stderr
 [Fibonacci Numbers](https://www.codewars.com/kata/5de21e21e02b3c001dd27479) | 0 | 452 | None, but outputs to stderr
