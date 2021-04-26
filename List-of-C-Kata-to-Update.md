@@ -266,17 +266,8 @@ Kata | Count | Bytes | Warnings |
 [Going to zero or to infinity?](https://www.codewars.com/kata/55a29405bc7d2efaff00007c) | 1 | 302 | implicit-function-declaration
 [Form The Largest ](https://www.codewars.com/kata/5a4ea304b3bfa89a9900008e) | 1 | 849 | implicit-function-declaration
 [FIXME: Hello](https://www.codewars.com/kata/5b0a80ce84a30f4762000069) | 1 | 2901 | format-security,implicit-function-declaration
-[Find X](https://www.codewars.com/kata/5ae71f8c2c5061059e000044) | 1 | 332 | implicit-function-declaration
-[Find the stray number](https://www.codewars.com/kata/57f609022f4d534f05000024) | 1 | 109 | return-type
-[Find the smallest](https://www.codewars.com/kata/573992c724fc289553000e95) | 1 | 160 | unused-function
-[Find the missing letter](https://www.codewars.com/kata/5839edaa6754d6fec10000a2) | 1 | 301 | implicit-function-declaration
 [Find the in-between point](https://www.codewars.com/kata/58a672d6426bf38be4000057) | 1 | 1518 | sign-compare
-[Expressions Matter ](https://www.codewars.com/kata/5ae62fcf252e66d44d00008e) | 1 | 322 | implicit-function-declaration
 [Experimenting with a sequence of complex numbers](https://www.codewars.com/kata/5b06c990908b7eea73000069) | 1 | 349 | implicit-function-declaration
-[Exclamation marks series #4: Remove all exclamation marks from sentence but ensure a exclamation mark at the end of string](https://www.codewars.com/kata/57faf12b21c84b5ba30001b0) | 1 | 239 | sign-compare
-[Enumerable Magic #1 - True for All?](https://www.codewars.com/kata/54598d1fcbae2ae05200112c) | 1 | 446 | parentheses
-[Echo](https://www.codewars.com/kata/5c6dc504abcd1628cd174bea) | 1 | 815 | implicit-function-declaration,parentheses
-[Easy Line](https://www.codewars.com/kata/56e7d40129035aed6c000632) | 1 | 272 | format
 [C Puzzle: Extract Field from a Double Value](https://www.codewars.com/kata/59e5f1b77905df91aa000024) | 1 | 127 | unused-variable
 [Counting Rectangle Triangles ](https://www.codewars.com/kata/57d99f6bbfcdc5b3b0000286) | 1 | 1053 | implicit-function-declaration
 [Count all the sheep on farm in the heights of New Zealand](https://www.codewars.com/kata/58e0f0bf92d04ccf0a000010) | 1 | 174 | implicit-function-declaration
