@@ -135,27 +135,11 @@ Kata | Count | Bytes | Warnings
 [Even numbers in an array](https://www.codewars.com/kata/5a431c0de1ce0ec33a00000c) | 2 | 426 | sign-compare
 [Escape with your booty!](https://www.codewars.com/kata/5b0560ef4e44b721850000e8) | 2 | 4899 | delete-non-abstract-non-virtual-dtor
 [Digital cypher vol 2](https://www.codewars.com/kata/592edfda5be407b9640000b2) | 2 | 577 | sign-compare
-[Deodorant Evaporator](https://www.codewars.com/kata/5506b230a11c0aeab3000c1f) | 2 | 386 | unused-parameter
-[Count of positives / sum of negatives](https://www.codewars.com/kata/576bb71bbbcf0951d5000044) | 2 | 462 | sign-compare
 [Counting ASCII Art Squares](https://www.codewars.com/kata/5bf71b94e50d1b00590000fe) | 2 | 627 | sign-compare
-[Computer problem series #1: Fill the Hard Disk Drive](https://www.codewars.com/kata/5d49c93d089c6e000ff8428c) | 2 | 492 | sign-compare
-[Complementary DNA](https://www.codewars.com/kata/554e4a2f232cdd87d9000038) | 2 | 605 | sign-compare
-[Compare Strings by Sum of Chars](https://www.codewars.com/kata/576bb3c4b1abc497ec000065) | 2 | 586 | sign-compare
-[Bubblesort Once](https://www.codewars.com/kata/56b97b776ffcea598a0006f2) | 2 | 436 | sign-compare
-[Boardgame Fight Resolve](https://www.codewars.com/kata/58558673b6b0e5a16b000028) | 2 | 858 | logical-op-parentheses,sign-compare
-[Bleatrix Trotter (The Counting Sheep)](https://www.codewars.com/kata/59245b3c794d54b06600002a) | 2 | 592 | sign-compare
-[Birthday I - Cake](https://www.codewars.com/kata/5805ed25c2799821cb000005) | 2 | 587 | sign-compare
 [Battleship field validator](https://www.codewars.com/kata/52bb6539a4cf1b12d90005b7) | 2 | 457 | sign-compare
 [Basics 02: String - Array - Result?](https://www.codewars.com/kata/56b5dc05e3a3a7691c000c1e) | 2 | 527 | sign-compare
-[Basic Math (Add or Subtract)](https://www.codewars.com/kata/5809b62808ad92e31b000031) | 2 | 422 | sign-compare,unused-variable
 [Backspaces in string](https://www.codewars.com/kata/5727bb0fe81185ae62000ae3) | 2 | 369 | ignored-qualifiers,sign-compare
-[Averages of numbers](https://www.codewars.com/kata/57d2807295497e652b000139) | 2 | 440 | sign-compare
-[Are the numbers in order?](https://www.codewars.com/kata/56b7f2f3f18876033f000307) | 2 | 469 | sign-compare
 [Alphabet symmetry](https://www.codewars.com/kata/59d9ff9f7905dfeed50000b0) | 2 | 590 | sign-compare
-[Alphabetical Addition](https://www.codewars.com/kata/5d50e3914861a500121e1958) | 2 | 450 | sign-compare
-[All unique](https://www.codewars.com/kata/553e8b195b853c6db4000048) | 2 | 615 | sign-compare
-[Adapter Pattern - Geese to Ducks](https://www.codewars.com/kata/5792e2e93467db66a000009f) | 2 | 290 | unused-variable
-[80's Kids #2: Help ALF Find His Spaceship](https://www.codewars.com/kata/5660aa3d5e011dfd6e000063) | 2 | 618 | sign-compare
 [Tiny Three-Pass Compiler](https://www.codewars.com/kata/5265b0885fda8eac5900093b) | 1 | 260 | sign-compare
 [Symbolic differentiation of prefix expressions](https://www.codewars.com/kata/584daf7215ac503d5a0001ae) | 1 | 245 | sign-compare
 [Simple Encryption #3 - Turn The Bits Around](https://www.codewars.com/kata/57d0329442e44e65e8000bb5) | 1 | 309 | sign-compare
