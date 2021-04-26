@@ -36,11 +36,7 @@ Kata | Count | Bytes | Warnings
 [Cable Matching Problem](https://www.codewars.com/kata/5549dea83e7e6cda420000c4) | 6 | 1506 | sign-compare
 [Boggle Word Checker](https://www.codewars.com/kata/57680d0128ed87c94f000bfd) | 6 | 1473 | sign-compare
 [Bird Mountain](https://www.codewars.com/kata/5c09ccc9b48e912946000157) | 6 | 1348 | reorder,sign-compare,unused-variable
-[TV Remote (shift and space)](https://www.codewars.com/kata/5b277e94b6989dd1d9000009) | 5 | 1800 | logical-op-parentheses,sign-compare
-[Product  Array (Array Series #5)](https://www.codewars.com/kata/5a905c2157c562994900009d) | 5 | 1124 | sign-compare,unused-variable
-[Prime Word](https://www.codewars.com/kata/5b1e2c04553292dacd00009e) | 5 | 1029 | ignored-qualifiers,sign-compare
 [Photocopy decay](https://www.codewars.com/kata/5b6fcd9668cb2e282d00000f) | 5 | 1484 | logical-op-parentheses,sign-compare,unused-variable
-[Length of missing array](https://www.codewars.com/kata/57b6f5aadb5b3d0ae3000611) | 5 | 1950 | sign-compare
 [Whitespace Interpreter](https://www.codewars.com/kata/52dc4688eca89d0f820004c6) | 4 | 1420 | overloaded-virtual,sign-compare
 [Train your skills in writing/reading from files while using classes](https://www.codewars.com/kata/5ba575f239d1afa14c000052) | 4 | 1012 | sign-compare
 [Tic-Tac-Toe (3D)](https://www.codewars.com/kata/5aa67541373c2e69a20000c9) | 4 | 872 | missing-braces,sign-compare
