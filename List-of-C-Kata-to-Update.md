@@ -294,6 +294,3 @@ Kata | Count | Bytes | Warnings |
 [Beginner Series #3 Sum of Numbers](https://www.codewars.com/kata/55f2b110f61eb01779000053) | 1 | 309 | implicit-function-declaration
 [Beginner - Lost Without a Map](https://www.codewars.com/kata/57f781872e3d8ca2a000007e) | 1 | 326 | implicit-function-declaration
 [Base Conversion](https://www.codewars.com/kata/526a569ca578d7e6e300034e) | 1 | 417 | sign-compare
-[Ball Upwards](https://www.codewars.com/kata/566be96bb3174e155300001b) | 1 | 610 | implicit-function-declaration
-[Arrays, take n  elements](https://www.codewars.com/kata/594fcafc0462da3aab0000a1) | 1 | 240 | sign-compare
-[Array Leaders (Array Series #3)](https://www.codewars.com/kata/5a651865fd56cb55760000e0) | 1 | 518 | implicit-function-declaration
