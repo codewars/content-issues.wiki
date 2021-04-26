@@ -11,7 +11,6 @@ Kata | Count | Bytes | Warnings |
 [Berg and the Bloom filters](https://www.codewars.com/kata/5cd955d0a695ae0025f8ea6a) | 17 | 6402 | format,implicit-function-declaration,int-conversion,unused-variable
 [Symbolic differentiation of prefix expressions](https://www.codewars.com/kata/584daf7215ac503d5a0001ae) | 16 | 37148 | implicit-function-declaration,incompatible-pointer-types,incompatible-pointer-types-discards-qualifiers,int-conversion,pointer-type-mismatch
 [Simple remove duplicates](https://www.codewars.com/kata/5ba38ba180824a86850000f7) | 15 | 5771 | format,incompatible-pointer-types-discards-qualifiers,sign-compare
-[Simpler Interactive Interpreter](https://www.codewars.com/kata/53005a7b26d12be55c000243) | 14 | 5538 | implicit-function-declaration,int-conversion,logical-op-parentheses,parentheses,unused-variable
 [Simple Fun #87: Shuffled Array](https://www.codewars.com/kata/589573e3f0902e8919000109) | 13 | 10088 | format,incompatible-pointer-types-discards-qualifiers,sign-compare,unused-variable
 [Create Phone Number](https://www.codewars.com/kata/525f50e3b73515a6db000b83) | 13 | 3900 | format,missing-braces,missing-field-initializers,parentheses
 [Alphabet wars - reinforces massacre](https://www.codewars.com/kata/593e2077edf0d3e2d500002d) | 13 | 4751 | implicit-function-declaration,incompatible-pointer-types-discards-qualifiers,missing-braces,missing-field-initializers
