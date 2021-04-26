@@ -86,15 +86,8 @@ Kata | Count | Bytes | Warnings
 [Minimum and Maximum Product of k Elements - Advanced](https://www.codewars.com/kata/5b05867c87566a947a00001c) | 2 | 422 | sign-compare
 [Indexed capitalization](https://www.codewars.com/kata/59cfc09a86a6fdf6df0000f1) | 2 | 660 | sign-compare
 [Imaginary Base Conversion](https://www.codewars.com/kata/583a47342fb0ba1418000060) | 2 | 572 | sign-compare
-[Grouping in string](https://www.codewars.com/kata/5ee8ba31b44cc30032cbce04) | 2 | 574 | sign-compare
 [GA-DE-RY-PO-LU-KI cypher vol 2](https://www.codewars.com/kata/592b7b16281da94068000107) | 2 | 590 | sign-compare
 [GA-DE-RY-PO-LU-KI cypher](https://www.codewars.com/kata/592a6ad46d6c5a62b600003f) | 2 | 590 | sign-compare
-[Fun with trees: array to tree](https://www.codewars.com/kata/57e5a6a67fbcc9ba900021cd) | 2 | 522 | sign-compare
-[Frequency Analysis With Buckets](https://www.codewars.com/kata/5ac95cb05624bac42e000005) | 2 | 520 | sign-compare
-[Form The Minimum](https://www.codewars.com/kata/5ac6932b2f317b96980000ca) | 2 | 472 | sign-compare
-[Fold an array](https://www.codewars.com/kata/57ea70aa5500adfe8a000110) | 2 | 423 | sign-compare
-[Fix string case](https://www.codewars.com/kata/5b180e9fedaa564a7000009a) | 2 | 728 | sign-compare
-[Find array](https://www.codewars.com/kata/59a2a3ba5eb5d4e609000055) | 2 | 900 | sign-compare
 [Factorial tail](https://www.codewars.com/kata/55c4eb777e07c13528000021) | 2 | 297 | sign-compare,unused-variable
 [Expression Transpiler](https://www.codewars.com/kata/597ccf7613d879c4cb00000f) | 2 | 1586 | parentheses
 [Explosive Sum](https://www.codewars.com/kata/52ec24228a515e620b0005ef) | 2 | 362 | sign-compare
