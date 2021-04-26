@@ -159,7 +159,6 @@ Kata | Count | Bytes | Warnings
 [Bleatrix Trotter (The Counting Sheep)](https://www.codewars.com/kata/59245b3c794d54b06600002a) | 2 | 592 | sign-compare
 [Birthday I - Cake](https://www.codewars.com/kata/5805ed25c2799821cb000005) | 2 | 587 | sign-compare
 [Battleship field validator](https://www.codewars.com/kata/52bb6539a4cf1b12d90005b7) | 2 | 457 | sign-compare
-[Basics 03: Strings, Numbers and Calculation](https://www.codewars.com/kata/56b5dc75d362eac53d000bc8) | 2 | 623 | sign-compare
 [Basics 02: String - Array - Result?](https://www.codewars.com/kata/56b5dc05e3a3a7691c000c1e) | 2 | 527 | sign-compare
 [Basic Math (Add or Subtract)](https://www.codewars.com/kata/5809b62808ad92e31b000031) | 2 | 422 | sign-compare,unused-variable
 [Backspaces in string](https://www.codewars.com/kata/5727bb0fe81185ae62000ae3) | 2 | 369 | ignored-qualifiers,sign-compare
@@ -197,19 +196,14 @@ Kata | Count | Bytes | Warnings
 [Highest and Lowest](https://www.codewars.com/kata/554b4ac871d6813a03000035) | 1 | 278 | sign-compare
 [Help  Mrs Jefferson](https://www.codewars.com/kata/59321f29a010d5aa80000066) | 1 | 153 | unused-variable
 [Floating-point Approximation (III)](https://www.codewars.com/kata/5b0c0ec907756ffcff00006e) | 1 | 348 | absolute-value
-[FIXME: Hello](https://www.codewars.com/kata/5b0a80ce84a30f4762000069) | 1 | 250 | sign-compare
 [Find the vowels](https://www.codewars.com/kata/5680781b6b7c2be860000036) | 1 | 317 | sign-compare
 [Find The Parity Outlier](https://www.codewars.com/kata/5526fc09a1bbd946250002dc) | 1 | 108 | return-type
-[Find the Missing Number](https://www.codewars.com/kata/57f5e7bd60d0a0cfd900032d) | 1 | 225 | sign-compare
 [Find most frequent element in a list](https://www.codewars.com/kata/59b1314d44a4b7b93b000073) | 1 | 358 | unused-variable
-[Exes and Ohs](https://www.codewars.com/kata/55908aad6620c066bc00002a) | 1 | 307 | sign-compare
 [Esolang Interpreters #4 - Boolfuck Interpreter](https://www.codewars.com/kata/5861487fdb20cff3ab000030) | 1 | 535 | parentheses
 [DNA to RNA Conversion](https://www.codewars.com/kata/5556282156230d0e5e000089) | 1 | 151 | ignored-qualifiers
 [Credit card issuer checking](https://www.codewars.com/kata/5701e43f86306a615c001868) | 1 | 331 | sign-compare
 [Counting Valleys](https://www.codewars.com/kata/5da9973d06119a000e604cb6) | 1 | 207 | unused-parameter
 [Counting sheep...](https://www.codewars.com/kata/54edbc7200b811e956000556) | 1 | 260 | sign-compare
-[Cogs](https://www.codewars.com/kata/59e1b9ce7997cbecb9000014) | 1 | 273 | sign-compare
-[Cogs 2](https://www.codewars.com/kata/59e72bdcfc3c4974190000d9) | 1 | 273 | sign-compare
 [Cigar Strings (Easy)](https://www.codewars.com/kata/5b64d2cd83d64828ce000039) | 1 | 346 | sign-compare
 [Calculate Monthly Mortgage Payment](https://www.codewars.com/kata/5886677b9a08e2f9c90000c7) | 1 | 390 | uninitialized
 [Basics 07: Calculate Sin(x) - too easy?](https://www.codewars.com/kata/56bc5f83e8936f3d200009ac) | 1 | 304 | sign-compare
