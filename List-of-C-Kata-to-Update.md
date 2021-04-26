@@ -8,7 +8,6 @@ Kata | Count | Bytes | Warnings |
 [Esolang Interpreters #4 - Boolfuck Interpreter](https://www.codewars.com/kata/5861487fdb20cff3ab000030) | 21 | 28690 | implicit-function-declaration,incompatible-pointer-types-discards-qualifiers,int-conversion,parentheses,unused-variable
 [Transportation on vacation ](https://www.codewars.com/kata/568d0dd208ee69389d000016) | 20 | 2981 | missing-braces,missing-field-initializers
 [Sum Strings as Numbers](https://www.codewars.com/kata/5324945e2ece5e1f32000370) | 20 | 5829 | missing-braces,missing-field-initializers,parentheses
-[Zip it!](https://www.codewars.com/kata/56aaf25213edd3a88a000002) | 18 | 8179 | incompatible-pointer-types,incompatible-pointer-types-discards-qualifiers
 [Berg and the Bloom filters](https://www.codewars.com/kata/5cd955d0a695ae0025f8ea6a) | 17 | 6402 | format,implicit-function-declaration,int-conversion,unused-variable
 [Symbolic differentiation of prefix expressions](https://www.codewars.com/kata/584daf7215ac503d5a0001ae) | 16 | 37148 | implicit-function-declaration,incompatible-pointer-types,incompatible-pointer-types-discards-qualifiers,int-conversion,pointer-type-mismatch
 [Simple remove duplicates](https://www.codewars.com/kata/5ba38ba180824a86850000f7) | 15 | 5771 | format,incompatible-pointer-types-discards-qualifiers,sign-compare
