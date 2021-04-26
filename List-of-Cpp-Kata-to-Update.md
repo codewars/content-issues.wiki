@@ -182,25 +182,17 @@ Kata | Count | Bytes | Warnings
 [Shift Left](https://www.codewars.com/kata/5bdc191306a8a678f6000187) | 1 | 151 | ignored-qualifiers
 [Selective fear of numbers](https://www.codewars.com/kata/55b1fd84a24ad00b32000075) | 1 | 108 | return-type
 [Redacted!](https://www.codewars.com/kata/5b662d286d0db722bd000013) | 1 | 308 | sign-compare
-[Possiblities Array](https://www.codewars.com/kata/59b710ed70a3b7dd8f000027) | 1 | 237 | sign-compare
 [Path Finder #4: where are you?](https://www.codewars.com/kata/5a0573c446d8435b8e00009f) | 1 | 303 | sign-compare
-[Parsing & Automata - Matching Bracket Lists & Context-Free Grammars](https://www.codewars.com/kata/58820ac243ca047e68000012) | 1 | 254 | empty-body
-[Palindromization](https://www.codewars.com/kata/5840107b6fcbf56d2000010b) | 1 | 296 | sign-compare
 [N queens problem (with one mandatory queen position) - challenge version](https://www.codewars.com/kata/5985ea20695be6079e000003) | 1 | 238 | sign-compare
 [Naive subarray](https://www.codewars.com/kata/595a1cd5ae807b48d7000034) | 1 | 347 | mismatched-new-delete
-[Multiple of 11](https://www.codewars.com/kata/581f12491bbdd0ca45000070) | 1 | 321 | sign-compare
 [Minimum Number of Coins](https://www.codewars.com/kata/5ed025a21fb44f002440e751) | 1 | 245 | sign-compare
-[Maximize travelled distance](https://www.codewars.com/kata/5c98e1e3b767460013620351) | 1 | 302 | implicitly-unsigned-literal
 [Kolakoski Sequence](https://www.codewars.com/kata/5c9068b203b4237e32316244) | 1 | 243 | sign-compare
-[I love big nums and I cannot lie](https://www.codewars.com/kata/56121f3312baa28c8500005b) | 1 | 245 | sign-compare
 [Highest and Lowest](https://www.codewars.com/kata/554b4ac871d6813a03000035) | 1 | 278 | sign-compare
 [Help  Mrs Jefferson](https://www.codewars.com/kata/59321f29a010d5aa80000066) | 1 | 153 | unused-variable
-[Floating-point Approximation (III)](https://www.codewars.com/kata/5b0c0ec907756ffcff00006e) | 1 | 348 | absolute-value
 [Find the vowels](https://www.codewars.com/kata/5680781b6b7c2be860000036) | 1 | 317 | sign-compare
 [Find most frequent element in a list](https://www.codewars.com/kata/59b1314d44a4b7b93b000073) | 1 | 358 | unused-variable
 [Esolang Interpreters #4 - Boolfuck Interpreter](https://www.codewars.com/kata/5861487fdb20cff3ab000030) | 1 | 535 | parentheses
 [Counting Valleys](https://www.codewars.com/kata/5da9973d06119a000e604cb6) | 1 | 207 | unused-parameter
 [Cigar Strings (Easy)](https://www.codewars.com/kata/5b64d2cd83d64828ce000039) | 1 | 346 | sign-compare
-[Calculate Monthly Mortgage Payment](https://www.codewars.com/kata/5886677b9a08e2f9c90000c7) | 1 | 390 | uninitialized
 [Zero Sequence](https://www.codewars.com/kata/5f05e270fa2ae0001be4e345) | 0 | 10471 | None, but outputs to stderr
 [Fibonacci Numbers](https://www.codewars.com/kata/5de21e21e02b3c001dd27479) | 0 | 452 | None, but outputs to stderr
