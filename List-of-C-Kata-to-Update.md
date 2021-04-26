@@ -212,7 +212,6 @@ Kata | Count | Bytes | Warnings |
 [Tidy Number (Special Numbers Series  #9)](https://www.codewars.com/kata/5a87449ab1710171300000fd) | 1 | 331 | implicit-function-declaration
 [Three added Characters](https://www.codewars.com/kata/5971b219d5db74843a000052) | 1 | 632 | implicit-function-declaration
 [Thinkful - String Drills: Repeater](https://www.codewars.com/kata/585a1a227cb58d8d740001c3) | 1 | 318 | implicit-function-declaration
-[The Spider and the Fly (Jumping Spider)](https://www.codewars.com/kata/5a30e7e9c5e28454790000c1) | 1 | 349 | implicit-function-declaration
 [The observed PIN](https://www.codewars.com/kata/5263c6999e0f40dee200059d) | 1 | 253 | incompatible-pointer-types-discards-qualifiers
 [Sum of Two Integers ](https://www.codewars.com/kata/5a9c35e9ba1bb5c54a0001ac) | 1 | 171 | implicit-function-declaration
 [Sum of Triangular Numbers](https://www.codewars.com/kata/580878d5d27b84b64c000b51) | 1 | 169 | implicit-function-declaration
