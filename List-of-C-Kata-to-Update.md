@@ -36,7 +36,6 @@ Kata | Count | Bytes | Warnings |
 [Sum of a sequence](https://www.codewars.com/kata/586f6741c66d18c22800010a) | 11 | 1749 | missing-declarations,missing-field-initializers
 [Every nth array element. (Basic)](https://www.codewars.com/kata/5753b987aeb792508d0010e2) | 11 | 3690 | implicit-function-declaration,incompatible-pointer-types-discards-qualifiers
 [Common Denominators](https://www.codewars.com/kata/54d7660d2daf68c619000d95) | 11 | 3113 | implicit-function-declaration,incompatible-pointer-types,int-conversion
-[Vowel Count](https://www.codewars.com/kata/54ff3102c1bad923760001f3) | 10 | 1855 | implicit-function-declaration,missing-braces,missing-field-initializers
 [Reverse a Number](https://www.codewars.com/kata/555bfd6f9f9f52680f0000c5) | 10 | 1712 | missing-field-initializers
 [Lottery Ticket](https://www.codewars.com/kata/57f625992f4d53c24200070e) | 10 | 3391 | implicit-function-declaration,incompatible-pointer-types-discards-qualifiers,int-conversion,sign-compare
 [Histogram - H1](https://www.codewars.com/kata/57d532d2164a67cded0001c7) | 10 | 2837 | format,implicit-function-declaration,implicit-int,int-conversion
