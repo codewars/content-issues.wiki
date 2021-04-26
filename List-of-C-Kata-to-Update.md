@@ -291,7 +291,6 @@ Kata | Count | Bytes | Warnings |
 [Closest and Smallest](https://www.codewars.com/kata/5868b2de442e3fb2bb000119) | 1 | 207 | sign-compare
 [Check same case](https://www.codewars.com/kata/5dd462a573ee6d0014ce715b) | 1 | 176 | ignored-qualifiers
 [Cartesian neighbors](https://www.codewars.com/kata/58989a079c70093f3e00008d) | 1 | 1961 | implicit-function-declaration,int-to-pointer-cast
-[Can You OOP in C? - Polymorphism](https://www.codewars.com/kata/5a2cf46955519e757c000070) | 1 | 403 | incompatible-pointer-types-discards-qualifiers
 [Buying a car](https://www.codewars.com/kata/554a44516729e4d80b000012) | 1 | 905 | implicit-function-declaration,literal-conversion
 [Beginner Series #3 Sum of Numbers](https://www.codewars.com/kata/55f2b110f61eb01779000053) | 1 | 309 | implicit-function-declaration
 [Beginner - Lost Without a Map](https://www.codewars.com/kata/57f781872e3d8ca2a000007e) | 1 | 326 | implicit-function-declaration
