@@ -73,7 +73,6 @@ Kata | Count | Bytes | Warnings |
 [Variable Number of Arguments in C](https://www.codewars.com/kata/59cf525a23dacca37200005a) | 6 | 1201 | implicit-function-declaration
 [TV Remote (shift and space)](https://www.codewars.com/kata/5b277e94b6989dd1d9000009) | 6 | 4878 | array-bounds,char-subscripts,implicit-function-declaration,logical-op-parentheses
 [Triangle type](https://www.codewars.com/kata/53907ac3cd51b69f790006c5) | 6 | 2824 | sometimes-uninitialized
-[Total amount of points](https://www.codewars.com/kata/5bb904724c47249b10000131) | 6 | 2201 | implicit-function-declaration,incompatible-pointer-types-discards-qualifiers,int-conversion,pointer-integer-compare
 [The Walker](https://www.codewars.com/kata/5b40b666dfb4291ad9000049) | 6 | 3566 | implicit-function-declaration
 [Sum of Minimums!](https://www.codewars.com/kata/5d5ee4c35162d9001af7d699) | 6 | 2022 | missing-field-initializers,shift-op-parentheses
 [Report total allocated memory II](https://www.codewars.com/kata/580e09841d90366054000146) | 6 | 11056 | format
