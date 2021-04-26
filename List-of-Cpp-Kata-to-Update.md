@@ -31,7 +31,6 @@ Kata | Count | Bytes | Warnings
 [Regular expression parser](https://www.codewars.com/kata/5470c635304c127cad000f0d) | 6 | 3616 | missing-field-initializers,parentheses
 [Range Extraction](https://www.codewars.com/kata/51ba717bb08c1cd60f00002f) | 6 | 1468 | sign-compare
 [Probability #2 : The "not" Infinite Spinning Wheel](https://www.codewars.com/kata/6061459efce2d40008aa451b) | 6 | 1752 | sign-compare
-[Path Finder #2: shortest path](https://www.codewars.com/kata/57658bfa28ed87ecfa00058a) | 6 | 1588 | sign-compare
 [Less or Equal](https://www.codewars.com/kata/5b9ff042875de917e400024d) | 6 | 1032 | return-type,sign-compare
 [Insane Coloured Triangles](https://www.codewars.com/kata/5a331ea7ee1aae8f24000175) | 6 | 1261 | constant-conversion,ignored-qualifiers
 [Cable Matching Problem](https://www.codewars.com/kata/5549dea83e7e6cda420000c4) | 6 | 1506 | sign-compare
