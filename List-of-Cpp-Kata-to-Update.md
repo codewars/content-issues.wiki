@@ -52,7 +52,6 @@ Kata | Count | Bytes | Warnings
 [My smallest code interpreter (aka Brainf**k)](https://www.codewars.com/kata/526156943dfe7ce06200063e) | 4 | 973 | sign-compare
 [Mexican Wave](https://www.codewars.com/kata/58f5c63f1e26ecda7e000029) | 4 | 1165 | sign-compare
 [Matrix creation](https://www.codewars.com/kata/5a34da5dee1aae516d00004a) | 4 | 961 | sign-compare
-[Matrix Addition](https://www.codewars.com/kata/526233aefd4764272800036f) | 4 | 888 | sign-compare
 [Longest palindrome](https://www.codewars.com/kata/5a0178f66f793bc5b0001728) | 4 | 1464 | logical-op-parentheses
 [Longest Common Subsequence (Performance version)](https://www.codewars.com/kata/593ff8b39e1cc4bae9000070) | 4 | 1126 | sign-compare
 [LCM Cardinality](https://www.codewars.com/kata/5c45bef3b6adcb0001d3cc5f) | 4 | 946 | sign-compare
