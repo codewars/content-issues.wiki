@@ -288,6 +288,3 @@ Kata | Count | Bytes | Warnings |
 [Composing squared strings](https://www.codewars.com/kata/56f253dd75e340ff670002ac) | 1 | 418 | sign-compare
 [Cogs 2](https://www.codewars.com/kata/59e72bdcfc3c4974190000d9) | 1 | 312 | implicit-function-declaration
 [Closest and Smallest](https://www.codewars.com/kata/5868b2de442e3fb2bb000119) | 1 | 207 | sign-compare
-[Check same case](https://www.codewars.com/kata/5dd462a573ee6d0014ce715b) | 1 | 176 | ignored-qualifiers
-[Cartesian neighbors](https://www.codewars.com/kata/58989a079c70093f3e00008d) | 1 | 1961 | implicit-function-declaration,int-to-pointer-cast
-[Buying a car](https://www.codewars.com/kata/554a44516729e4d80b000012) | 1 | 905 | implicit-function-declaration,literal-conversion
