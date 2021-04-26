@@ -27,55 +27,27 @@ Kata | Count | Bytes | Warnings
 [Whitespace Interpreter](https://www.codewars.com/kata/52dc4688eca89d0f820004c6) | 4 | 1420 | overloaded-virtual,sign-compare
 [Train your skills in writing/reading from files while using classes](https://www.codewars.com/kata/5ba575f239d1afa14c000052) | 4 | 1012 | sign-compare
 [Tic-Tac-Toe (3D)](https://www.codewars.com/kata/5aa67541373c2e69a20000c9) | 4 | 872 | missing-braces,sign-compare
-[Simultaneous Equations - Three Variables](https://www.codewars.com/kata/59280c056d6c5a74ca000149) | 4 | 1136 | sizeof-pointer-div
-[■□ Pattern □■ : Zoom](https://www.codewars.com/kata/56e6705b715e72fef0000647) | 4 | 896 | sign-compare
-[■□ Pattern □■ : Wave](https://www.codewars.com/kata/56e67d6166d442121800074c) | 4 | 864 | sign-compare
-[Number Format](https://www.codewars.com/kata/565c4e1303a0a006d7000127) | 4 | 2387 | absolute-value
-[My smallest code interpreter (aka Brainf**k)](https://www.codewars.com/kata/526156943dfe7ce06200063e) | 4 | 973 | sign-compare
 [Mexican Wave](https://www.codewars.com/kata/58f5c63f1e26ecda7e000029) | 4 | 1165 | sign-compare
 [Matrix creation](https://www.codewars.com/kata/5a34da5dee1aae516d00004a) | 4 | 961 | sign-compare
-[Longest palindrome](https://www.codewars.com/kata/5a0178f66f793bc5b0001728) | 4 | 1464 | logical-op-parentheses
 [Longest Common Subsequence (Performance version)](https://www.codewars.com/kata/593ff8b39e1cc4bae9000070) | 4 | 1126 | sign-compare
 [LCM Cardinality](https://www.codewars.com/kata/5c45bef3b6adcb0001d3cc5f) | 4 | 946 | sign-compare
 [Inside Out Strings](https://www.codewars.com/kata/57ebdf1c2d45a0ecd7002cd5) | 4 | 820 | sign-compare
 [How many feelings?](https://www.codewars.com/kata/5a33ec23ee1aaebecf000130) | 4 | 1042 | sign-compare
-[Highest Scoring Word](https://www.codewars.com/kata/57eb8fcdf670e99d9b000272) | 4 | 736 | ignored-qualifiers
-[Find Maximum and Minimum Values of a List](https://www.codewars.com/kata/577a98a6ae28071780000989) | 4 | 930 | sign-compare
 [Fiber Optic Network](https://www.codewars.com/kata/5a288fe68882f3cb420000e0) | 4 | 518 | unused-variable
-[Every possible sum of two digits](https://www.codewars.com/kata/5b4e474305f04bea11000148) | 4 | 1177 | sign-compare
-[Driving Licence](https://www.codewars.com/kata/586a1af1c66d18ad81000134) | 4 | 1357 | sign-compare
 [Digital cypher](https://www.codewars.com/kata/592e830e043b99888600002d) | 4 | 1326 | sign-compare
 [Custom Christmas Tree III: the center of leaves](https://www.codewars.com/kata/5a4076f3e1ce0ee6d4000010) | 4 | 976 | sign-compare
 [Counting Change Combinations](https://www.codewars.com/kata/541af676b589989aed0009e7) | 4 | 885 | sign-compare
-[Complete The Pattern #12](https://www.codewars.com/kata/558ac25e552b51dbc60000c3) | 4 | 936 | sign-compare
-[Cat and Mouse - Harder Version](https://www.codewars.com/kata/57ee2a1b7b45efcf700001bf) | 4 | 1358 | sign-compare
 [Cartesian neighbors distance](https://www.codewars.com/kata/59cd39a7a25c8c117d00020c) | 4 | 696 | unused-parameter
-[CamelCase to underscore](https://www.codewars.com/kata/5b1956a7803388baae00003a) | 4 | 2246 | logical-op-parentheses,missing-declarations,sign-compare
-[Assembler interpreter (part II)](https://www.codewars.com/kata/58e61f3d8ff24f774400002c) | 4 | 912 | sign-compare
 [Alphabet war - airstrike - letters massacre](https://www.codewars.com/kata/5938f5b606c3033f4700015a) | 4 | 1004 | sign-compare
-[Vowel Recognition](https://www.codewars.com/kata/5bed96b9a68c19d394000b1d) | 3 | 828 | ignored-qualifiers,sign-compare
 [TV Remote (wrap)](https://www.codewars.com/kata/5b2c2c95b6989da552000120) | 3 | 1037 | logical-op-parentheses,sign-compare
-[Tribonacci Sequence](https://www.codewars.com/kata/556deca17c58da83c00002db) | 3 | 734 | sign-compare,uninitialized
-[Sqrt approximation](https://www.codewars.com/kata/52ecde1244751a799b00018a) | 3 | 379 | unused-parameter
-[Sort the odd](https://www.codewars.com/kata/578aa45ee9fd15ff4600090d) | 3 | 704 | sign-compare
 [Simple letter removal](https://www.codewars.com/kata/5b728f801db5cec7320000c7) | 3 | 932 | sign-compare
-[Simple Fun #37:  House Numbers Sum](https://www.codewars.com/kata/58880c6e79a0a3e459000004) | 3 | 1009 | sign-compare
 [See You Next Happy Number](https://www.codewars.com/kata/5b234007d74b5b90f20000a8) | 3 | 3527 | sign-compare
-[Row Weights](https://www.codewars.com/kata/5abd66a5ccfd1130b30000a9) | 3 | 731 | sign-compare
-[Path Finder #1: can you reach the exit?](https://www.codewars.com/kata/5765870e190b1472ec0022a2) | 3 | 891 | sign-compare
-[Odd-Even String Sort](https://www.codewars.com/kata/580755730b5a77650500010c) | 3 | 975 | sign-compare
-[Merge two sorted arrays](https://www.codewars.com/kata/5a4b7d85cadebf08eb000088) | 3 | 858 | sign-compare,sizeof-pointer-div
 [Lottery Ticket](https://www.codewars.com/kata/57f625992f4d53c24200070e) | 3 | 617 | sign-compare,unused-variable
 [Leonardo numbers](https://www.codewars.com/kata/5b2117eea454c89d4400005f) | 3 | 770 | sign-compare
-[Fibonacci, Tribonacci and friends](https://www.codewars.com/kata/556e0fccc392c527f20000c5) | 3 | 739 | sign-compare,uninitialized
-[Evaluate mathematical expression](https://www.codewars.com/kata/52a78825cdfc2cfc87000005) | 3 | 724 | sign-compare
 [Counting Rectangle Triangles ](https://www.codewars.com/kata/57d99f6bbfcdc5b3b0000286) | 3 | 749 | sign-compare
-[Convert all the cases!](https://www.codewars.com/kata/59be8c08bf10a49a240000b1) | 3 | 832 | sign-compare,unused-parameter
 [Containers](https://www.codewars.com/kata/5b80dea49895f71f3e00002d) | 3 | 745 | ignored-qualifiers,sign-compare
 [Centre of attention](https://www.codewars.com/kata/58c8c723df10450b21000024) | 3 | 714 | sign-compare
 [C/C++ Puzzle: Arithmetic Maze](https://www.codewars.com/kata/5a0fb51eba2a14cb0a000062) | 3 | 330 | unused-function,unused-variable
-[Airport itinerary](https://www.codewars.com/kata/57a72cb872292dc43100000c) | 3 | 668 | sign-compare
-[Adding words - Part I](https://www.codewars.com/kata/592eaf848c91f248ca000012) | 3 | 284 | return-type
 [Vonhyou's Math Class!](https://www.codewars.com/kata/5a5191208803859da10001a7) | 2 | 466 | sign-compare
 [Vault experience (1): Enough water for how many days?](https://www.codewars.com/kata/576d209bed916d2ea30000f7) | 2 | 506 | sign-compare
 [Tri-Bicolor Tiling](https://www.codewars.com/kata/599266b417bc9785f2000001) | 2 | 474 | sign-compare
