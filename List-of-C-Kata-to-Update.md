@@ -286,7 +286,6 @@ Kata | Count | Bytes | Warnings |
 [Convert a String to a Number!](https://www.codewars.com/kata/544675c6f971f7399a000e79) | 1 | 197 | implicit-function-declaration
 [Convert a linked list to a string](https://www.codewars.com/kata/582c297e56373f0426000098) | 1 | 786 | implicit-function-declaration
 [Composing squared strings](https://www.codewars.com/kata/56f253dd75e340ff670002ac) | 1 | 418 | sign-compare
-[Collatz](https://www.codewars.com/kata/5286b2e162056fd0cb000c20) | 1 | 598 | pointer-bool-conversion
 [Cogs 2](https://www.codewars.com/kata/59e72bdcfc3c4974190000d9) | 1 | 312 | implicit-function-declaration
 [Closest and Smallest](https://www.codewars.com/kata/5868b2de442e3fb2bb000119) | 1 | 207 | sign-compare
 [Check same case](https://www.codewars.com/kata/5dd462a573ee6d0014ce715b) | 1 | 176 | ignored-qualifiers
