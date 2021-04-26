@@ -101,8 +101,6 @@ Kata | Count | Bytes | Warnings
 [Alphabet symmetry](https://www.codewars.com/kata/59d9ff9f7905dfeed50000b0) | 2 | 590 | sign-compare
 [Tiny Three-Pass Compiler](https://www.codewars.com/kata/5265b0885fda8eac5900093b) | 1 | 260 | sign-compare
 [Symbolic differentiation of prefix expressions](https://www.codewars.com/kata/584daf7215ac503d5a0001ae) | 1 | 245 | sign-compare
-[Simple Encryption #3 - Turn The Bits Around](https://www.codewars.com/kata/57d0329442e44e65e8000bb5) | 1 | 309 | sign-compare
-[Simple assembler interpreter](https://www.codewars.com/kata/58e24788e24ddee28e000053) | 1 | 222 | sign-compare
 [Path Finder #4: where are you?](https://www.codewars.com/kata/5a0573c446d8435b8e00009f) | 1 | 303 | sign-compare
 [N queens problem (with one mandatory queen position) - challenge version](https://www.codewars.com/kata/5985ea20695be6079e000003) | 1 | 238 | sign-compare
 [Naive subarray](https://www.codewars.com/kata/595a1cd5ae807b48d7000034) | 1 | 347 | mismatched-new-delete
