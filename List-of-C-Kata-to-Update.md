@@ -284,7 +284,3 @@ Kata | Count | Bytes | Warnings |
 [Counting Rectangle Triangles ](https://www.codewars.com/kata/57d99f6bbfcdc5b3b0000286) | 1 | 1053 | implicit-function-declaration
 [Count all the sheep on farm in the heights of New Zealand](https://www.codewars.com/kata/58e0f0bf92d04ccf0a000010) | 1 | 174 | implicit-function-declaration
 [Convert a String to a Number!](https://www.codewars.com/kata/544675c6f971f7399a000e79) | 1 | 197 | implicit-function-declaration
-[Convert a linked list to a string](https://www.codewars.com/kata/582c297e56373f0426000098) | 1 | 786 | implicit-function-declaration
-[Composing squared strings](https://www.codewars.com/kata/56f253dd75e340ff670002ac) | 1 | 418 | sign-compare
-[Cogs 2](https://www.codewars.com/kata/59e72bdcfc3c4974190000d9) | 1 | 312 | implicit-function-declaration
-[Closest and Smallest](https://www.codewars.com/kata/5868b2de442e3fb2bb000119) | 1 | 207 | sign-compare
