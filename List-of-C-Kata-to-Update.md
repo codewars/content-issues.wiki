@@ -255,7 +255,6 @@ Kata | Count | Bytes | Warnings |
 [Maximum Triplet Sum (Array Series #7) ](https://www.codewars.com/kata/5aa1bcda373c2eb596000112) | 1 | 365 | implicit-function-declaration
 [Maximum Product ](https://www.codewars.com/kata/5a4138acf28b82aa43000117) | 1 | 450 | sign-compare
 [Maximum Multiple](https://www.codewars.com/kata/5aba780a6a176b029800041c) | 1 | 171 | implicit-function-declaration
-[Maximize travelled distance](https://www.codewars.com/kata/5c98e1e3b767460013620351) | 1 | 276 | implicitly-unsigned-literal
 [longest_palindrome](https://www.codewars.com/kata/54bb6f887e5a80180900046b) | 1 | 354 | implicit-function-declaration
 [Laxative Shot Roulette ](https://www.codewars.com/kata/5b02ae6aa2afd8f1b4001ba4) | 1 | 614 | implicit-function-declaration
 [John and Ann sign up for Codewars](https://www.codewars.com/kata/57591ef494aba64d14000526) | 1 | 349 | implicit-function-declaration
