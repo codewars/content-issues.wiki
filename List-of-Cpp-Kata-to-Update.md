@@ -173,7 +173,6 @@ Kata | Count | Bytes | Warnings
 [Naive subarray](https://www.codewars.com/kata/595a1cd5ae807b48d7000034) | 1 | 347 | mismatched-new-delete
 [Minimum Number of Coins](https://www.codewars.com/kata/5ed025a21fb44f002440e751) | 1 | 245 | sign-compare
 [Kolakoski Sequence](https://www.codewars.com/kata/5c9068b203b4237e32316244) | 1 | 243 | sign-compare
-[Highest and Lowest](https://www.codewars.com/kata/554b4ac871d6813a03000035) | 1 | 278 | sign-compare
 [Help  Mrs Jefferson](https://www.codewars.com/kata/59321f29a010d5aa80000066) | 1 | 153 | unused-variable
 [Find the vowels](https://www.codewars.com/kata/5680781b6b7c2be860000036) | 1 | 317 | sign-compare
 [Find most frequent element in a list](https://www.codewars.com/kata/59b1314d44a4b7b93b000073) | 1 | 358 | unused-variable
