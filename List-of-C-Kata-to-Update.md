@@ -282,7 +282,6 @@ Kata | Count | Bytes | Warnings |
 [Decimal to Factorial and Back](https://www.codewars.com/kata/54e320dcebe1e583250008fd) | 1 | 170 | sign-compare
 [C Puzzle: Extract Field from a Double Value](https://www.codewars.com/kata/59e5f1b77905df91aa000024) | 1 | 127 | unused-variable
 [Count the Monkeys!](https://www.codewars.com/kata/56f69d9f9400f508fb000ba7) | 1 | 352 | implicit-function-declaration
-[Count the divisors of a number](https://www.codewars.com/kata/542c0f198e077084c0000c2e) | 1 | 171 | unsequenced
 [Counting Rectangle Triangles ](https://www.codewars.com/kata/57d99f6bbfcdc5b3b0000286) | 1 | 1053 | implicit-function-declaration
 [Count all the sheep on farm in the heights of New Zealand](https://www.codewars.com/kata/58e0f0bf92d04ccf0a000010) | 1 | 174 | implicit-function-declaration
 [Convert a String to a Number!](https://www.codewars.com/kata/544675c6f971f7399a000e79) | 1 | 197 | implicit-function-declaration
