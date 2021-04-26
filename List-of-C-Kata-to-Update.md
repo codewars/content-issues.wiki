@@ -260,7 +260,6 @@ Kata | Count | Bytes | Warnings |
 [Guarding the AlgoLandia](https://www.codewars.com/kata/5d0d1c14c843440026d7958e) | 1 | 594 | implicit-function-declaration
 [Going to zero or to infinity?](https://www.codewars.com/kata/55a29405bc7d2efaff00007c) | 1 | 302 | implicit-function-declaration
 [Form The Largest ](https://www.codewars.com/kata/5a4ea304b3bfa89a9900008e) | 1 | 849 | implicit-function-declaration
-[Find the in-between point](https://www.codewars.com/kata/58a672d6426bf38be4000057) | 1 | 1518 | sign-compare
 [Experimenting with a sequence of complex numbers](https://www.codewars.com/kata/5b06c990908b7eea73000069) | 1 | 349 | implicit-function-declaration
 [C Puzzle: Extract Field from a Double Value](https://www.codewars.com/kata/59e5f1b77905df91aa000024) | 1 | 127 | unused-variable
 [Counting Rectangle Triangles ](https://www.codewars.com/kata/57d99f6bbfcdc5b3b0000286) | 1 | 1053 | implicit-function-declaration
