@@ -10,9 +10,7 @@ Kata | Count | Bytes | Warnings
 [Balancing planes](https://www.codewars.com/kata/5f2b67a2f35718001cc39699) | 13 | 2622 | sign-compare,unused-value
 [Divide integers as strings](https://www.codewars.com/kata/58dea43ff98a7e2124000169) | 12 | 3509 | sign-compare
 [Challenge Fun #10: Integer Square Root](https://www.codewars.com/kata/58a3fa665973c2a6e80000c4) | 12 | 3512 | sign-compare
-[The Lift](https://www.codewars.com/kata/58905bfa1decb981da00009e) | 11 | 3459 | logical-op-parentheses,sign-compare
 [Brainfuck Translator](https://www.codewars.com/kata/58924f2ca8c628f21a0001a1) | 11 | 3521 | sign-compare
-[TV Remote (symbols)](https://www.codewars.com/kata/5b3077019212cbf803000057) | 10 | 3588 | bitwise-op-parentheses,unused-variable
 [Texting with an old-school mobile phone](https://www.codewars.com/kata/5ca24526b534ce0018a137b5) | 9 | 5001 | logical-op-parentheses,sign-compare
 [Music Fun #1 - Major Scale](https://www.codewars.com/kata/5c1b25bc85042749e9000043) | 9 | 2081 | sign-compare
 [[NCP] No Comments Please : erase all comments in a C/C++ code .](https://www.codewars.com/kata/59d4fb429b769948a00008d6) | 8 | 2171 | parentheses-equality,unused-parameter
