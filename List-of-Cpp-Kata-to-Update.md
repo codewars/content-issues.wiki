@@ -11,7 +11,6 @@ Kata | Count | Bytes | Warnings
 [Divide integers as strings](https://www.codewars.com/kata/58dea43ff98a7e2124000169) | 12 | 3509 | sign-compare
 [Challenge Fun #10: Integer Square Root](https://www.codewars.com/kata/58a3fa665973c2a6e80000c4) | 12 | 3512 | sign-compare
 [Brainfuck Translator](https://www.codewars.com/kata/58924f2ca8c628f21a0001a1) | 11 | 3521 | sign-compare
-[Texting with an old-school mobile phone](https://www.codewars.com/kata/5ca24526b534ce0018a137b5) | 9 | 5001 | logical-op-parentheses,sign-compare
 [Music Fun #1 - Major Scale](https://www.codewars.com/kata/5c1b25bc85042749e9000043) | 9 | 2081 | sign-compare
 [[NCP] No Comments Please : erase all comments in a C/C++ code .](https://www.codewars.com/kata/59d4fb429b769948a00008d6) | 8 | 2171 | parentheses-equality,unused-parameter
 [Multiplying numbers as strings](https://www.codewars.com/kata/55911ef14065454c75000062) | 8 | 2696 | sign-compare
@@ -25,7 +24,6 @@ Kata | Count | Bytes | Warnings
 [Insane Coloured Triangles](https://www.codewars.com/kata/5a331ea7ee1aae8f24000175) | 6 | 1261 | constant-conversion,ignored-qualifiers
 [Cable Matching Problem](https://www.codewars.com/kata/5549dea83e7e6cda420000c4) | 6 | 1506 | sign-compare
 [Boggle Word Checker](https://www.codewars.com/kata/57680d0128ed87c94f000bfd) | 6 | 1473 | sign-compare
-[Photocopy decay](https://www.codewars.com/kata/5b6fcd9668cb2e282d00000f) | 5 | 1484 | logical-op-parentheses,sign-compare,unused-variable
 [Whitespace Interpreter](https://www.codewars.com/kata/52dc4688eca89d0f820004c6) | 4 | 1420 | overloaded-virtual,sign-compare
 [Train your skills in writing/reading from files while using classes](https://www.codewars.com/kata/5ba575f239d1afa14c000052) | 4 | 1012 | sign-compare
 [Tic-Tac-Toe (3D)](https://www.codewars.com/kata/5aa67541373c2e69a20000c9) | 4 | 872 | missing-braces,sign-compare
@@ -78,22 +76,14 @@ Kata | Count | Bytes | Warnings
 [C/C++ Puzzle: Arithmetic Maze](https://www.codewars.com/kata/5a0fb51eba2a14cb0a000062) | 3 | 330 | unused-function,unused-variable
 [Airport itinerary](https://www.codewars.com/kata/57a72cb872292dc43100000c) | 3 | 668 | sign-compare
 [Adding words - Part I](https://www.codewars.com/kata/592eaf848c91f248ca000012) | 3 | 284 | return-type
-[Which section did you scroll to?](https://www.codewars.com/kata/5cb05eee03c3ff002153d4ef) | 2 | 449 | sign-compare
-[Weird words ](https://www.codewars.com/kata/57b2020eb69bfcbf64000375) | 2 | 606 | sign-compare
 [Vonhyou's Math Class!](https://www.codewars.com/kata/5a5191208803859da10001a7) | 2 | 466 | sign-compare
 [Vault experience (1): Enough water for how many days?](https://www.codewars.com/kata/576d209bed916d2ea30000f7) | 2 | 506 | sign-compare
-[TV Remote](https://www.codewars.com/kata/5a5032f4fd56cb958e00007a) | 2 | 622 | sign-compare
 [Tri-Bicolor Tiling](https://www.codewars.com/kata/599266b417bc9785f2000001) | 2 | 474 | sign-compare
-[Train your skills in creation of classes.](https://www.codewars.com/kata/5ab4f002379d20e82500008c) | 2 | 400 | unused-variable
-[The Poet And The Pendulum](https://www.codewars.com/kata/5bd776533a7e2720c40000e5) | 2 | 479 | sign-compare
 [The learning game - Machine Learning #1](https://www.codewars.com/kata/5695995cc26a1e90fe00004d) | 2 | 301 | return-type,unused-parameter
 [The Deaf Rats of Hamelin](https://www.codewars.com/kata/598106cb34e205e074000031) | 2 | 614 | sign-compare
 [Target Date](https://www.codewars.com/kata/569218bc919ccba77000000b) | 2 | 344 | missing-field-initializers
-[Sum and Length](https://www.codewars.com/kata/571965ccdf7fdb10a00000ea) | 2 | 480 | sign-compare
-[String Pyramid](https://www.codewars.com/kata/5797d1a9c38ec2de1f00017b) | 2 | 640 | sign-compare
 [Srot the inner ctonnet in dsnnieedcg oredr](https://www.codewars.com/kata/5898b4b71d298e51b600014b) | 2 | 432 | unused-parameter
 [Solve a 3×3 Lights Out game](https://www.codewars.com/kata/5a9b5bec5ee396162000014b) | 2 | 198 | unused-variable
-[Sequence to 1](https://www.codewars.com/kata/5a05fe8a06d5b6208e00010b) | 2 | 518 | sign-compare
 [Separate The Wheat From The Chaff](https://www.codewars.com/kata/5bdcd20478d24e664d00002c) | 2 | 452 | sign-compare
 [See You Next Happy Year ](https://www.codewars.com/kata/5ae7e3f068e6445bc8000046) | 2 | 196 | return-type
 [Schrödinger's Boolean](https://www.codewars.com/kata/5a5f9f80f5dc3f942b002309) | 2 | 348 | unused-parameter
@@ -142,7 +132,6 @@ Kata | Count | Bytes | Warnings
 [Symbolic differentiation of prefix expressions](https://www.codewars.com/kata/584daf7215ac503d5a0001ae) | 1 | 245 | sign-compare
 [Simple Encryption #3 - Turn The Bits Around](https://www.codewars.com/kata/57d0329442e44e65e8000bb5) | 1 | 309 | sign-compare
 [Simple assembler interpreter](https://www.codewars.com/kata/58e24788e24ddee28e000053) | 1 | 222 | sign-compare
-[Redacted!](https://www.codewars.com/kata/5b662d286d0db722bd000013) | 1 | 308 | sign-compare
 [Path Finder #4: where are you?](https://www.codewars.com/kata/5a0573c446d8435b8e00009f) | 1 | 303 | sign-compare
 [N queens problem (with one mandatory queen position) - challenge version](https://www.codewars.com/kata/5985ea20695be6079e000003) | 1 | 238 | sign-compare
 [Naive subarray](https://www.codewars.com/kata/595a1cd5ae807b48d7000034) | 1 | 347 | mismatched-new-delete
