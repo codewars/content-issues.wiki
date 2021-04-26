@@ -80,34 +80,12 @@ Kata | Count | Bytes | Warnings
 [Vault experience (1): Enough water for how many days?](https://www.codewars.com/kata/576d209bed916d2ea30000f7) | 2 | 506 | sign-compare
 [Tri-Bicolor Tiling](https://www.codewars.com/kata/599266b417bc9785f2000001) | 2 | 474 | sign-compare
 [The learning game - Machine Learning #1](https://www.codewars.com/kata/5695995cc26a1e90fe00004d) | 2 | 301 | return-type,unused-parameter
-[The Deaf Rats of Hamelin](https://www.codewars.com/kata/598106cb34e205e074000031) | 2 | 614 | sign-compare
-[Target Date](https://www.codewars.com/kata/569218bc919ccba77000000b) | 2 | 344 | missing-field-initializers
 [Srot the inner ctonnet in dsnnieedcg oredr](https://www.codewars.com/kata/5898b4b71d298e51b600014b) | 2 | 432 | unused-parameter
 [Solve a 3×3 Lights Out game](https://www.codewars.com/kata/5a9b5bec5ee396162000014b) | 2 | 198 | unused-variable
-[Separate The Wheat From The Chaff](https://www.codewars.com/kata/5bdcd20478d24e664d00002c) | 2 | 452 | sign-compare
-[See You Next Happy Year ](https://www.codewars.com/kata/5ae7e3f068e6445bc8000046) | 2 | 196 | return-type
 [Schrödinger's Boolean](https://www.codewars.com/kata/5a5f9f80f5dc3f942b002309) | 2 | 348 | unused-parameter
-[Scheduling (Shortest Job First or SJF)](https://www.codewars.com/kata/550cc572b9e7b563be00054f) | 2 | 475 | sign-compare
-[Scheduling (Round-Robin)](https://www.codewars.com/kata/550cb646b9e7b565d600048a) | 2 | 376 | sign-compare
-[Rock Off!](https://www.codewars.com/kata/5b097da6c3323ac067000036) | 2 | 474 | sign-compare
-[Reversed sequence ](https://www.codewars.com/kata/5a00e05cc374cb34d100000d) | 2 | 518 | sign-compare
-[Primorial Of  a Number ](https://www.codewars.com/kata/5a99a03e4a6b34bb3c000124) | 2 | 465 | sign-compare
-[Pillars](https://www.codewars.com/kata/5bb0c58f484fcd170700063d) | 2 | 355 | unsequenced
-[Password System](https://www.codewars.com/kata/57a23e3753ba332b8e0008da) | 2 | 530 | sign-compare
 [Minimum and Maximum Product of k Elements - Advanced](https://www.codewars.com/kata/5b05867c87566a947a00001c) | 2 | 422 | sign-compare
-[Minimize  Sum Of Array (Array Series #1)   ](https://www.codewars.com/kata/5a523566b3bfa84c2e00010b) | 2 | 430 | unsequenced,unused-variable
-[Micro-World ](https://www.codewars.com/kata/5ba068642ab67b95da00011d) | 2 | 432 | sign-compare
-[Maximum Gap (Array Series #4)](https://www.codewars.com/kata/5a7893ef0025e9eb50000013) | 2 | 426 | sign-compare
-[Ludic numbers](https://www.codewars.com/kata/5d06b607e1021600183f64f7) | 2 | 460 | sign-compare
-[longest_palindrome](https://www.codewars.com/kata/54bb6f887e5a80180900046b) | 2 | 448 | sign-compare
-[Letterbox Paint-Squad](https://www.codewars.com/kata/597d75744f4190857a00008d) | 2 | 772 | sign-compare
-[Lemmings Battle!](https://www.codewars.com/kata/5b7d2cca7a2013f79f000129) | 2 | 196 | return-type
-[(L33T + Grεεκ) Case](https://www.codewars.com/kata/556025c8710009fc2d000011) | 2 | 606 | sign-compare
-[Jumping  Number (Special Numbers Series  #4)](https://www.codewars.com/kata/5a54e796b3bfa8932c0000ed) | 2 | 197 | return-type
 [Indexed capitalization](https://www.codewars.com/kata/59cfc09a86a6fdf6df0000f1) | 2 | 660 | sign-compare
 [Imaginary Base Conversion](https://www.codewars.com/kata/583a47342fb0ba1418000060) | 2 | 572 | sign-compare
-[How good are you really?](https://www.codewars.com/kata/5601409514fc93442500010b) | 2 | 430 | sign-compare
-[Histogram - V1](https://www.codewars.com/kata/57c6c2e1f8392d982a0000f2) | 2 | 495 | sign-compare
 [Grouping in string](https://www.codewars.com/kata/5ee8ba31b44cc30032cbce04) | 2 | 574 | sign-compare
 [GA-DE-RY-PO-LU-KI cypher vol 2](https://www.codewars.com/kata/592b7b16281da94068000107) | 2 | 590 | sign-compare
 [GA-DE-RY-PO-LU-KI cypher](https://www.codewars.com/kata/592a6ad46d6c5a62b600003f) | 2 | 590 | sign-compare
