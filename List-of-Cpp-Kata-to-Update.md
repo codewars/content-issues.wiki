@@ -170,7 +170,6 @@ Kata | Count | Bytes | Warnings
 [Adapter Pattern - Geese to Ducks](https://www.codewars.com/kata/5792e2e93467db66a000009f) | 2 | 290 | unused-variable
 [80's Kids #2: Help ALF Find His Spaceship](https://www.codewars.com/kata/5660aa3d5e011dfd6e000063) | 2 | 618 | sign-compare
 [Tiny Three-Pass Compiler](https://www.codewars.com/kata/5265b0885fda8eac5900093b) | 1 | 260 | sign-compare
-[The Hotel with Infinite Rooms](https://www.codewars.com/kata/5b9cf881d6b09fc9ee0002b1) | 1 | 281 | implicitly-unsigned-literal
 [Symbolic differentiation of prefix expressions](https://www.codewars.com/kata/584daf7215ac503d5a0001ae) | 1 | 245 | sign-compare
 [Simple Encryption #3 - Turn The Bits Around](https://www.codewars.com/kata/57d0329442e44e65e8000bb5) | 1 | 309 | sign-compare
 [Simple assembler interpreter](https://www.codewars.com/kata/58e24788e24ddee28e000053) | 1 | 222 | sign-compare
