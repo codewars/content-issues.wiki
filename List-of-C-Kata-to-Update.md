@@ -8,7 +8,6 @@ Kata | Count | Bytes | Warnings |
 [Esolang Interpreters #4 - Boolfuck Interpreter](https://www.codewars.com/kata/5861487fdb20cff3ab000030) | 21 | 28690 | implicit-function-declaration,incompatible-pointer-types-discards-qualifiers,int-conversion,parentheses,unused-variable
 [Transportation on vacation ](https://www.codewars.com/kata/568d0dd208ee69389d000016) | 20 | 2981 | missing-braces,missing-field-initializers
 [Sum Strings as Numbers](https://www.codewars.com/kata/5324945e2ece5e1f32000370) | 20 | 5829 | missing-braces,missing-field-initializers,parentheses
-[Even and Odd !](https://www.codewars.com/kata/594adadee075005308000122) | 20 | 5663 | implicit-function-declaration,missing-braces,missing-field-initializers
 [Cryptography - Hide in plain sight](https://www.codewars.com/kata/5c530d43bb6379336da58e82) | 20 | 12573 | implicit-function-declaration,int-conversion,unused-parameter
 [Reversed sequence ](https://www.codewars.com/kata/5a00e05cc374cb34d100000d) | 19 | 4830 | format-security,missing-braces,missing-field-initializers
 [Zip it!](https://www.codewars.com/kata/56aaf25213edd3a88a000002) | 18 | 8179 | incompatible-pointer-types,incompatible-pointer-types-discards-qualifiers
