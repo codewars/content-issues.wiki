@@ -21,7 +21,6 @@ Kata | Count | Bytes | Warnings |
 [Berg and the Bloom filters](https://www.codewars.com/kata/5cd955d0a695ae0025f8ea6a) | 17 | 6402 | format,implicit-function-declaration,int-conversion,unused-variable
 [Symbolic differentiation of prefix expressions](https://www.codewars.com/kata/584daf7215ac503d5a0001ae) | 16 | 37148 | implicit-function-declaration,incompatible-pointer-types,incompatible-pointer-types-discards-qualifiers,int-conversion,pointer-type-mismatch
 [Simple remove duplicates](https://www.codewars.com/kata/5ba38ba180824a86850000f7) | 15 | 5771 | format,incompatible-pointer-types-discards-qualifiers,sign-compare
-[Yoga Class](https://www.codewars.com/kata/5c79c07b4ba1e100097f4e1a) | 14 | 2591 | duplicate-decl-specifier,implicit-int,sign-compare
 [Simpler Interactive Interpreter](https://www.codewars.com/kata/53005a7b26d12be55c000243) | 14 | 5538 | implicit-function-declaration,int-conversion,logical-op-parentheses,parentheses,unused-variable
 [Is this number a magic palindrom?](https://www.codewars.com/kata/5eeba6dc7255eb000f3dab7f) | 14 | 3502 | missing-braces,missing-field-initializers
 [Simple Fun #87: Shuffled Array](https://www.codewars.com/kata/589573e3f0902e8919000109) | 13 | 10088 | format,incompatible-pointer-types-discards-qualifiers,sign-compare,unused-variable
