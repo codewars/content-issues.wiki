@@ -7,7 +7,6 @@ Kata | Count | Bytes | Warnings |
 [Cross Product of Vectors](https://www.codewars.com/kata/54566695309908a6590005f1) | 35 | 8637 | format,implicit-function-declaration,incompatible-pointer-types,incompatible-pointer-types-discards-qualifiers,missing-braces,missing-field-initializers
 [Divide integers as strings](https://www.codewars.com/kata/58dea43ff98a7e2124000169) | 34 | 33191 | format-invalid-specifier,return-type,sign-compare
 [BASH commands: Wildcards III](https://www.codewars.com/kata/592c4159ee0ed543690000d5) | 24 | 21360 | implicit-function-declaration,incompatible-pointer-types,incompatible-pointer-types-discards-qualifiers,int-conversion,sign-compare
-[ToLeetSpeak](https://www.codewars.com/kata/57c1ab3949324c321600013f) | 21 | 16897 | implicit-function-declaration,int-conversion,parentheses
 [Esolang Interpreters #4 - Boolfuck Interpreter](https://www.codewars.com/kata/5861487fdb20cff3ab000030) | 21 | 28690 | implicit-function-declaration,incompatible-pointer-types-discards-qualifiers,int-conversion,parentheses,unused-variable
 [Transportation on vacation ](https://www.codewars.com/kata/568d0dd208ee69389d000016) | 20 | 2981 | missing-braces,missing-field-initializers
 [Sum Strings as Numbers](https://www.codewars.com/kata/5324945e2ece5e1f32000370) | 20 | 5829 | missing-braces,missing-field-initializers,parentheses
