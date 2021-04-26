@@ -63,7 +63,6 @@ Kata | Count | Bytes | Warnings |
 [Driving Licence](https://www.codewars.com/kata/586a1af1c66d18ad81000134) | 8 | 4670 | ignored-qualifiers,implicit-function-declaration,incompatible-pointer-types-discards-qualifiers
 [Double Cola](https://www.codewars.com/kata/551dd1f424b7a4cdae0001f0) | 8 | 14611 | incompatible-pointer-types-discards-qualifiers
 [Digital cypher vol 2](https://www.codewars.com/kata/592edfda5be407b9640000b2) | 8 | 2435 | implicit-function-declaration,incompatible-pointer-types-discards-qualifiers,missing-braces,missing-field-initializers
-[The Ladies of ENIAC](https://www.codewars.com/kata/56d31aaefd3a52902a000d66) | 7 | 2506 | incompatible-pointer-types-discards-qualifiers
 [Sort - one, three, two](https://www.codewars.com/kata/56f4ff45af5b1f8cd100067d) | 7 | 3357 | implicit-function-declaration,incompatible-pointer-types-discards-qualifiers,int-conversion,sign-compare
 [Shortest Word](https://www.codewars.com/kata/57cebe1dc6fdc20c57000ac9) | 7 | 2638 | implicit-function-declaration,int-conversion,missing-field-initializers,parentheses
 [Number of trailing zeros of N!](https://www.codewars.com/kata/52f787eb172a8b4ae1000a34) | 7 | 2098 | format,implicit-function-declaration
