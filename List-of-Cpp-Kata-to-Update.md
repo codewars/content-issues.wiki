@@ -9,13 +9,11 @@ Kata | Count | Bytes | Warnings
 [Gerrymander Solver](https://www.codewars.com/kata/5a70285ab17101627a000024) | 17 | 4330 | sign-compare,unused-variable
 [Cut the cake](https://www.codewars.com/kata/586214e1ef065414220000a8) | 13 | 3683 | sign-compare
 [Balancing planes](https://www.codewars.com/kata/5f2b67a2f35718001cc39699) | 13 | 2622 | sign-compare,unused-value
-[Simple Encryption #2 - Index-Difference](https://www.codewars.com/kata/5782b5ad202c0ef42f0012cb) | 12 | 3085 | sign-compare
 [Divide integers as strings](https://www.codewars.com/kata/58dea43ff98a7e2124000169) | 12 | 3509 | sign-compare
 [Challenge Fun #10: Integer Square Root](https://www.codewars.com/kata/58a3fa665973c2a6e80000c4) | 12 | 3512 | sign-compare
 [The Lift](https://www.codewars.com/kata/58905bfa1decb981da00009e) | 11 | 3459 | logical-op-parentheses,sign-compare
 [Brainfuck Translator](https://www.codewars.com/kata/58924f2ca8c628f21a0001a1) | 11 | 3521 | sign-compare
 [TV Remote (symbols)](https://www.codewars.com/kata/5b3077019212cbf803000057) | 10 | 3588 | bitwise-op-parentheses,unused-variable
-[Car Park Escape](https://www.codewars.com/kata/591eab1d192fe0435e000014) | 10 | 2447 | sign-compare
 [Texting with an old-school mobile phone](https://www.codewars.com/kata/5ca24526b534ce0018a137b5) | 9 | 5001 | logical-op-parentheses,sign-compare
 [Music Fun #1 - Major Scale](https://www.codewars.com/kata/5c1b25bc85042749e9000043) | 9 | 2081 | sign-compare
 [[NCP] No Comments Please : erase all comments in a C/C++ code .](https://www.codewars.com/kata/59d4fb429b769948a00008d6) | 8 | 2171 | parentheses-equality,unused-parameter
