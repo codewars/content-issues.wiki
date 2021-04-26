@@ -26,7 +26,6 @@ Kata | Count | Bytes | Warnings |
 [Simple Fun #87: Shuffled Array](https://www.codewars.com/kata/589573e3f0902e8919000109) | 13 | 10088 | format,incompatible-pointer-types-discards-qualifiers,sign-compare,unused-variable
 [Create Phone Number](https://www.codewars.com/kata/525f50e3b73515a6db000b83) | 13 | 3900 | format,missing-braces,missing-field-initializers,parentheses
 [Alphabet wars - reinforces massacre](https://www.codewars.com/kata/593e2077edf0d3e2d500002d) | 13 | 4751 | implicit-function-declaration,incompatible-pointer-types-discards-qualifiers,missing-braces,missing-field-initializers
-[Well of Ideas - Easy Version](https://www.codewars.com/kata/57f222ce69e09c3630000212) | 12 | 2836 | duplicate-decl-specifier,implicit-function-declaration,incompatible-pointer-types-discards-qualifiers
 [Simple string indices](https://www.codewars.com/kata/5a24254fe1ce0ec2eb000078) | 12 | 2572 | missing-braces,missing-field-initializers,parentheses,unused-variable
 [Large Factorials](https://www.codewars.com/kata/557f6437bf8dcdd135000010) | 12 | 5596 | sign-compare
 [Identify Case](https://www.codewars.com/kata/5819a6fdc929bae4f5000a33) | 12 | 3008 | implicit-function-declaration,int-to-pointer-cast,unused-parameter
