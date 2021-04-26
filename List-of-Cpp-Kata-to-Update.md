@@ -2,7 +2,6 @@ The following C++ kata outputs warnings when tested against the reference soluti
 
 Kata | Count | Bytes | Warnings
 ---- | ----: | ----: | --------
-[Binary Representation of an Integer](https://www.codewars.com/kata/5a5f3034cadebf76db000023) | 91 | 13352 | unicode-whitespace,unused-variable
 [ASCII85 Encoding & Decoding](https://www.codewars.com/kata/5277dc3ff4bfbd9a36000c1c) | 25 | 7505 | sign-compare,unused-variable,writable-strings
 [CubaLibre](https://www.codewars.com/kata/5b1d3c2425c2bbe333000070) | 24 | 6460 | sign-compare
 [Break the pieces](https://www.codewars.com/kata/527fde8d24b9309d9b000c4e) | 19 | 5104 | sign-compare
