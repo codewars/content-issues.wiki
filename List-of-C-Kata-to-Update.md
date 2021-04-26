@@ -277,10 +277,6 @@ Kata | Count | Bytes | Warnings |
 [Enumerable Magic #1 - True for All?](https://www.codewars.com/kata/54598d1fcbae2ae05200112c) | 1 | 446 | parentheses
 [Echo](https://www.codewars.com/kata/5c6dc504abcd1628cd174bea) | 1 | 815 | implicit-function-declaration,parentheses
 [Easy Line](https://www.codewars.com/kata/56e7d40129035aed6c000632) | 1 | 272 | format
-[Deodorant Evaporator](https://www.codewars.com/kata/5506b230a11c0aeab3000c1f) | 1 | 400 | unused-parameter
-[Decimal to Factorial and Back](https://www.codewars.com/kata/54e320dcebe1e583250008fd) | 1 | 170 | sign-compare
 [C Puzzle: Extract Field from a Double Value](https://www.codewars.com/kata/59e5f1b77905df91aa000024) | 1 | 127 | unused-variable
-[Count the Monkeys!](https://www.codewars.com/kata/56f69d9f9400f508fb000ba7) | 1 | 352 | implicit-function-declaration
 [Counting Rectangle Triangles ](https://www.codewars.com/kata/57d99f6bbfcdc5b3b0000286) | 1 | 1053 | implicit-function-declaration
 [Count all the sheep on farm in the heights of New Zealand](https://www.codewars.com/kata/58e0f0bf92d04ccf0a000010) | 1 | 174 | implicit-function-declaration
-[Convert a String to a Number!](https://www.codewars.com/kata/544675c6f971f7399a000e79) | 1 | 197 | implicit-function-declaration
