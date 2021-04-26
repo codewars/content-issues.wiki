@@ -2,7 +2,6 @@ The following C kata generates warnings when tested against the reference soluti
 
 Kata | Count | Bytes | Warnings |
 ---- | ---------: | ------: | -------- 
-[HTML Generator](https://www.codewars.com/kata/54eecc187f9142cc4600119e) | 39 | 11548 | implicit-function-declaration,incompatible-pointer-types-discards-qualifiers,int-conversion,return-type,unused-parameter
 [Alphabet war](https://www.codewars.com/kata/59377c53e66267c8f6000027) | 37 | 8502 | format-security,implicit-function-declaration,incompatible-pointer-types-discards-qualifiers,int-conversion,missing-braces,missing-field-initializers
 [Cross Product of Vectors](https://www.codewars.com/kata/54566695309908a6590005f1) | 35 | 8637 | format,implicit-function-declaration,incompatible-pointer-types,incompatible-pointer-types-discards-qualifiers,missing-braces,missing-field-initializers
 [Divide integers as strings](https://www.codewars.com/kata/58dea43ff98a7e2124000169) | 34 | 33191 | format-invalid-specifier,return-type,sign-compare
