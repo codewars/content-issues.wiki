@@ -11,7 +11,6 @@ Kata | Count | Bytes | Warnings
 [Divide integers as strings](https://www.codewars.com/kata/58dea43ff98a7e2124000169) | 12 | 3509 | sign-compare
 [Challenge Fun #10: Integer Square Root](https://www.codewars.com/kata/58a3fa665973c2a6e80000c4) | 12 | 3512 | sign-compare
 [Brainfuck Translator](https://www.codewars.com/kata/58924f2ca8c628f21a0001a1) | 11 | 3521 | sign-compare
-[Music Fun #1 - Major Scale](https://www.codewars.com/kata/5c1b25bc85042749e9000043) | 9 | 2081 | sign-compare
 [[NCP] No Comments Please : erase all comments in a C/C++ code .](https://www.codewars.com/kata/59d4fb429b769948a00008d6) | 8 | 2171 | parentheses-equality,unused-parameter
 [Multiplying numbers as strings](https://www.codewars.com/kata/55911ef14065454c75000062) | 8 | 2696 | sign-compare
 [Square sums](https://www.codewars.com/kata/5a667236145c462103000091) | 7 | 1627 | sign-compare
