@@ -20,24 +20,14 @@ Kata | Count | Bytes | Warnings |
 [Next smaller number with the same digits](https://www.codewars.com/kata/5659c6d896bc135c4c00021e) | 8 | 11864 | sign-compare
 [Insane Coloured Triangles](https://www.codewars.com/kata/5a331ea7ee1aae8f24000175) | 8 | 1474 | implicit-function-declaration
 [Digital cypher vol 2](https://www.codewars.com/kata/592edfda5be407b9640000b2) | 8 | 2435 | implicit-function-declaration,incompatible-pointer-types-discards-qualifiers,missing-braces,missing-field-initializers
-[Sort - one, three, two](https://www.codewars.com/kata/56f4ff45af5b1f8cd100067d) | 7 | 3357 | implicit-function-declaration,incompatible-pointer-types-discards-qualifiers,int-conversion,sign-compare
-[Shortest Word](https://www.codewars.com/kata/57cebe1dc6fdc20c57000ac9) | 7 | 2638 | implicit-function-declaration,int-conversion,missing-field-initializers,parentheses
-[Number of trailing zeros of N!](https://www.codewars.com/kata/52f787eb172a8b4ae1000a34) | 7 | 2098 | format,implicit-function-declaration
-[Number of measurements to spot the counterfeit coin](https://www.codewars.com/kata/59530d2401d6039f8600001f) | 7 | 2102 | implicit-function-declaration
-[Fruit Machine](https://www.codewars.com/kata/590adadea658017d90000039) | 7 | 2014 | implicit-function-declaration,incompatible-pointer-types-discards-qualifiers,sign-compare
-[Fix string case](https://www.codewars.com/kata/5b180e9fedaa564a7000009a) | 7 | 3437 | implicit-function-declaration,int-conversion
-[Encrypt this!](https://www.codewars.com/kata/5848565e273af816fb000449) | 7 | 2442 | implicit-function-declaration,int-conversion,sign-compare,unused-variable
-[Data Reverse](https://www.codewars.com/kata/569d488d61b812a0f7000015) | 7 | 1349 | incompatible-pointer-types-discards-qualifiers,missing-field-initializers,unused-variable
 [Variable Number of Arguments in C](https://www.codewars.com/kata/59cf525a23dacca37200005a) | 6 | 1201 | implicit-function-declaration
 [TV Remote (shift and space)](https://www.codewars.com/kata/5b277e94b6989dd1d9000009) | 6 | 4878 | array-bounds,char-subscripts,implicit-function-declaration,logical-op-parentheses
 [Triangle type](https://www.codewars.com/kata/53907ac3cd51b69f790006c5) | 6 | 2824 | sometimes-uninitialized
-~~[The Walker](https://www.codewars.com/kata/5b40b666dfb4291ad9000049) | 6 | 3566 | implicit-function-declaration~~
 [Sum of Minimums!](https://www.codewars.com/kata/5d5ee4c35162d9001af7d699) | 6 | 2022 | missing-field-initializers,shift-op-parentheses
 [Report total allocated memory II](https://www.codewars.com/kata/580e09841d90366054000146) | 6 | 11056 | format
 [Remove duplicates from list](https://www.codewars.com/kata/57a5b0dfcf1fa526bb000118) | 6 | 3338 | implicit-function-declaration,incompatible-pointer-types,unused-parameter
 [Regular expression parser](https://www.codewars.com/kata/5470c635304c127cad000f0d) | 6 | 5264 | implicit-function-declaration,int-to-void-pointer-cast,missing-field-initializers,parentheses
 [parseInt() reloaded](https://www.codewars.com/kata/525c7c5ab6aecef16e0001a5) | 6 | 9190 | implicit-function-declaration,incompatible-pointer-types-discards-qualifiers,parentheses
-~~[Moves in squared strings (II)](https://www.codewars.com/kata/56dbe7f113c2f63570000b86) | 6 | 1592 | implicit-function-declaration,int-conversion~~
 [How much Wood?](https://www.codewars.com/kata/5b7eb90e402fb7a20f00009c) | 6 | 6078 | implicit-function-declaration,incompatible-pointer-types-discards-qualifiers,int-conversion,parentheses
 [Even or Odd](https://www.codewars.com/kata/53da3dbb4a5168369a0000fe) | 6 | 1477 | implicit-function-declaration,incompatible-pointer-types-discards-qualifiers,sign-compare
 [Escape the maze](https://www.codewars.com/kata/5877027d885d4f6144000404) | 6 | 965 | implicit-function-declaration,int-conversion,unused-parameter,unused-variable
