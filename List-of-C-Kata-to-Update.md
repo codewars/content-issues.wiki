@@ -17,7 +17,6 @@ Kata | Count | Bytes | Warnings |
 [To BrainFuck Transpiler](https://www.codewars.com/kata/59f9cad032b8b91e12000035) | 11 | 12377 | absolute-value,char-subscripts,dangling-else,format,implicit-function-declaration,logical-op-parentheses,parentheses,unsequenced,unused-value,unused-variable
 [Lottery Ticket](https://www.codewars.com/kata/57f625992f4d53c24200070e) | 10 | 3391 | implicit-function-declaration,incompatible-pointer-types-discards-qualifiers,int-conversion,sign-compare
 [Histogram - H1](https://www.codewars.com/kata/57d532d2164a67cded0001c7) | 10 | 2837 | format,implicit-function-declaration,implicit-int,int-conversion
-[Assembler interpreter (part II)](https://www.codewars.com/kata/58e61f3d8ff24f774400002c) | 10 | 8445 | format,implicit-function-declaration,incompatible-pointer-types-discards-qualifiers,int-conversion,pointer-integer-compare,unused-variable
 [Sum of Cubes](https://www.codewars.com/kata/59a8570b570190d313000037) | 9 | 1476 | missing-field-initializers
 [Snail](https://www.codewars.com/kata/521c2db8ddc89b9b7a0000c1) | 9 | 2877 | int-conversion,missing-braces,missing-field-initializers
 [Range Extraction](https://www.codewars.com/kata/51ba717bb08c1cd60f00002f) | 9 | 2045 | implicit-int,missing-field-initializers
