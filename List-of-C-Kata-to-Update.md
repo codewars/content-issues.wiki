@@ -158,7 +158,6 @@ Kata | Count | Bytes | Warnings |
 [N smallest elements in original order](https://www.codewars.com/kata/5aec1ed7de4c7f3517000079) | 2 | 1071 | implicit-function-declaration,sign-compare
 [noobCode 01: SUPERSIZE ME.... or rather, this integer! ](https://www.codewars.com/kata/5709bdd2f088096786000008) | 2 | 1322 | implicit-function-declaration,incompatible-pointer-types
 [Mysterious function](https://www.codewars.com/kata/55217af7ecb43366f8000f76) | 2 | 480 | implicit-function-declaration
-[Longest palindrome](https://www.codewars.com/kata/5a0178f66f793bc5b0001728) | 2 | 1196 | implicit-function-declaration
 [Letterbox Paint-Squad](https://www.codewars.com/kata/597d75744f4190857a00008d) | 2 | 688 | implicit-function-declaration
 [Isograms](https://www.codewars.com/kata/54ba84be607a92aa900000f1) | 2 | 513 | implicit-function-declaration,sign-compare
 [How Green Is My Valley?](https://www.codewars.com/kata/56e3cd1d93c3d940e50006a4) | 2 | 685 | implicit-function-declaration
@@ -217,18 +216,8 @@ Kata | Count | Bytes | Warnings |
 [Reverse list recursively](https://www.codewars.com/kata/57a883cfbb9944a97c000088) | 1 | 1577 | nonnull
 [Return the first M multiples of N](https://www.codewars.com/kata/593c9175933500f33400003e) | 1 | 318 | implicit-function-declaration
 [Return Negative](https://www.codewars.com/kata/55685cd7ad70877c23000102) | 1 | 278 | implicit-function-declaration
-[Replace every nth](https://www.codewars.com/kata/57fcaed83206fb15fd00027a) | 1 | 929 | implicit-function-declaration,incompatible-pointer-types-discards-qualifiers,sign-compare
-[Playing with digits](https://www.codewars.com/kata/5552101f47fc5178b1000050) | 1 | 206 | sign-compare
-[PI approximation ](https://www.codewars.com/kata/550527b108b86f700000073f) | 1 | 166 | unused-parameter
-[Perimeter of a Rectangle](https://www.codewars.com/kata/58424c2e5692f50715000080) | 1 | 120 | unused-variable
 [Parenthesis detector](https://www.codewars.com/kata/5ae36e4f68e644d4a60000cd) | 1 | 149 | unused-function
 [Next bigger number with the same digits](https://www.codewars.com/kata/55983863da40caa2c900004e) | 1 | 139 | unused-variable
-[Moduli number system](https://www.codewars.com/kata/54db15b003e88a6a480000b9) | 1 | 160 | unused-variable
-[MOD 256 without the MOD operator](https://www.codewars.com/kata/581e1d083a4820eb4f00004f) | 1 | 169 | implicit-function-declaration
-[Minimize  Sum Of Array (Array Series #1)   ](https://www.codewars.com/kata/5a523566b3bfa84c2e00010b) | 1 | 231 | implicit-function-declaration
-[Maximum Triplet Sum (Array Series #7) ](https://www.codewars.com/kata/5aa1bcda373c2eb596000112) | 1 | 365 | implicit-function-declaration
-[Maximum Product ](https://www.codewars.com/kata/5a4138acf28b82aa43000117) | 1 | 450 | sign-compare
-[Maximum Multiple](https://www.codewars.com/kata/5aba780a6a176b029800041c) | 1 | 171 | implicit-function-declaration
 [longest_palindrome](https://www.codewars.com/kata/54bb6f887e5a80180900046b) | 1 | 354 | implicit-function-declaration
 [Laxative Shot Roulette ](https://www.codewars.com/kata/5b02ae6aa2afd8f1b4001ba4) | 1 | 614 | implicit-function-declaration
 [Image Processing](https://www.codewars.com/kata/5239078120eeabe18f0000da) | 1 | 1578 | pointer-sign
