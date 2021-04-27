@@ -21,19 +21,11 @@ Kata | Count | Bytes | Warnings |
 [Insane Coloured Triangles](https://www.codewars.com/kata/5a331ea7ee1aae8f24000175) | 8 | 1474 | implicit-function-declaration
 [Digital cypher vol 2](https://www.codewars.com/kata/592edfda5be407b9640000b2) | 8 | 2435 | implicit-function-declaration,incompatible-pointer-types-discards-qualifiers,missing-braces,missing-field-initializers
 [Variable Number of Arguments in C](https://www.codewars.com/kata/59cf525a23dacca37200005a) | 6 | 1201 | implicit-function-declaration
-[TV Remote (shift and space)](https://www.codewars.com/kata/5b277e94b6989dd1d9000009) | 6 | 4878 | array-bounds,char-subscripts,implicit-function-declaration,logical-op-parentheses
-[Triangle type](https://www.codewars.com/kata/53907ac3cd51b69f790006c5) | 6 | 2824 | sometimes-uninitialized
-[Sum of Minimums!](https://www.codewars.com/kata/5d5ee4c35162d9001af7d699) | 6 | 2022 | missing-field-initializers,shift-op-parentheses
-[Report total allocated memory II](https://www.codewars.com/kata/580e09841d90366054000146) | 6 | 11056 | format
-[Remove duplicates from list](https://www.codewars.com/kata/57a5b0dfcf1fa526bb000118) | 6 | 3338 | implicit-function-declaration,incompatible-pointer-types,unused-parameter
 [Regular expression parser](https://www.codewars.com/kata/5470c635304c127cad000f0d) | 6 | 5264 | implicit-function-declaration,int-to-void-pointer-cast,missing-field-initializers,parentheses
-[parseInt() reloaded](https://www.codewars.com/kata/525c7c5ab6aecef16e0001a5) | 6 | 9190 | implicit-function-declaration,incompatible-pointer-types-discards-qualifiers,parentheses
 [How much Wood?](https://www.codewars.com/kata/5b7eb90e402fb7a20f00009c) | 6 | 6078 | implicit-function-declaration,incompatible-pointer-types-discards-qualifiers,int-conversion,parentheses
-[Even or Odd](https://www.codewars.com/kata/53da3dbb4a5168369a0000fe) | 6 | 1477 | implicit-function-declaration,incompatible-pointer-types-discards-qualifiers,sign-compare
 [Escape the maze](https://www.codewars.com/kata/5877027d885d4f6144000404) | 6 | 965 | implicit-function-declaration,int-conversion,unused-parameter,unused-variable
 [Digital cypher](https://www.codewars.com/kata/592e830e043b99888600002d) | 6 | 1936 | missing-braces,missing-field-initializers,parentheses
 [Centre of attention](https://www.codewars.com/kata/58c8c723df10450b21000024) | 6 | 1211 | sign-compare
-[ASCII85 Encoding & Decoding](https://www.codewars.com/kata/5277dc3ff4bfbd9a36000c1c) | 6 | 4452 | implicit-function-declaration,int-conversion,pointer-sign,sign-compare,unused-variable
 [6 By 6 Skyscrapers](https://www.codewars.com/kata/5679d5a3f2272011d700000d) | 6 | 2700 | logical-op-parentheses,parentheses,unsequenced
 [Weight for weight](https://www.codewars.com/kata/55c6126177c9441a570000cc) | 5 | 1763 | incompatible-pointer-types-discards-qualifiers,sign-compare
 [The Poet And The Pendulum](https://www.codewars.com/kata/5bd776533a7e2720c40000e5) | 5 | 1307 | implicit-function-declaration
