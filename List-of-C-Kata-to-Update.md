@@ -231,7 +231,6 @@ Kata | Count | Bytes | Warnings |
 [Perimeter of a Rectangle](https://www.codewars.com/kata/58424c2e5692f50715000080) | 1 | 120 | unused-variable
 [Parenthesis detector](https://www.codewars.com/kata/5ae36e4f68e644d4a60000cd) | 1 | 149 | unused-function
 [Next bigger number with the same digits](https://www.codewars.com/kata/55983863da40caa2c900004e) | 1 | 139 | unused-variable
-[New Cashier Does Not Know About Space or Shift ](https://www.codewars.com/kata/5d23d89906f92a00267bb83d) | 1 | 522 | implicit-function-declaration
 [Moduli number system](https://www.codewars.com/kata/54db15b003e88a6a480000b9) | 1 | 160 | unused-variable
 [MOD 256 without the MOD operator](https://www.codewars.com/kata/581e1d083a4820eb4f00004f) | 1 | 169 | implicit-function-declaration
 [Minimize  Sum Of Array (Array Series #1)   ](https://www.codewars.com/kata/5a523566b3bfa84c2e00010b) | 1 | 231 | implicit-function-declaration
