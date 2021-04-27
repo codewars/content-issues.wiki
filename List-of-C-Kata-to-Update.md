@@ -231,9 +231,7 @@ Kata | Count | Bytes | Warnings |
 [Maximum Multiple](https://www.codewars.com/kata/5aba780a6a176b029800041c) | 1 | 171 | implicit-function-declaration
 [longest_palindrome](https://www.codewars.com/kata/54bb6f887e5a80180900046b) | 1 | 354 | implicit-function-declaration
 [Laxative Shot Roulette ](https://www.codewars.com/kata/5b02ae6aa2afd8f1b4001ba4) | 1 | 614 | implicit-function-declaration
-[John and Ann sign up for Codewars](https://www.codewars.com/kata/57591ef494aba64d14000526) | 1 | 349 | implicit-function-declaration
 [Image Processing](https://www.codewars.com/kata/5239078120eeabe18f0000da) | 1 | 1578 | pointer-sign
-[Hero's root](https://www.codewars.com/kata/55efecb8680f47654c000095) | 1 | 1479 | absolute-value,implicit-function-declaration
 [Guarding the AlgoLandia](https://www.codewars.com/kata/5d0d1c14c843440026d7958e) | 1 | 594 | implicit-function-declaration
 [Experimenting with a sequence of complex numbers](https://www.codewars.com/kata/5b06c990908b7eea73000069) | 1 | 349 | implicit-function-declaration
 [C Puzzle: Extract Field from a Double Value](https://www.codewars.com/kata/59e5f1b77905df91aa000024) | 1 | 127 | unused-variable
