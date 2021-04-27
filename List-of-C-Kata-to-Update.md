@@ -59,7 +59,6 @@ Kata | Count | Bytes | Warnings |
 [parseInt() reloaded](https://www.codewars.com/kata/525c7c5ab6aecef16e0001a5) | 6 | 9190 | implicit-function-declaration,incompatible-pointer-types-discards-qualifiers,parentheses
 ~~[Moves in squared strings (II)](https://www.codewars.com/kata/56dbe7f113c2f63570000b86) | 6 | 1592 | implicit-function-declaration,int-conversion~~
 [How much Wood?](https://www.codewars.com/kata/5b7eb90e402fb7a20f00009c) | 6 | 6078 | implicit-function-declaration,incompatible-pointer-types-discards-qualifiers,int-conversion,parentheses
-[First Variation on Caesar Cipher](https://www.codewars.com/kata/5508249a98b3234f420000fb) | 6 | 1196 | implicit-function-declaration,int-conversion,sign-compare
 [Even or Odd](https://www.codewars.com/kata/53da3dbb4a5168369a0000fe) | 6 | 1477 | implicit-function-declaration,incompatible-pointer-types-discards-qualifiers,sign-compare
 [Escape the maze](https://www.codewars.com/kata/5877027d885d4f6144000404) | 6 | 965 | implicit-function-declaration,int-conversion,unused-parameter,unused-variable
 [Digital cypher](https://www.codewars.com/kata/592e830e043b99888600002d) | 6 | 1936 | missing-braces,missing-field-initializers,parentheses
