@@ -76,7 +76,6 @@ Kata | Count | Bytes | Warnings
 [Minimum Number of Coins](https://www.codewars.com/kata/5ed025a21fb44f002440e751) | 1 | 245 | sign-compare
 [Kolakoski Sequence](https://www.codewars.com/kata/5c9068b203b4237e32316244) | 1 | 243 | sign-compare
 [Help  Mrs Jefferson](https://www.codewars.com/kata/59321f29a010d5aa80000066) | 1 | 153 | unused-variable
-[Find the vowels](https://www.codewars.com/kata/5680781b6b7c2be860000036) | 1 | 317 | sign-compare
 [Find most frequent element in a list](https://www.codewars.com/kata/59b1314d44a4b7b93b000073) | 1 | 358 | unused-variable
 [Esolang Interpreters #4 - Boolfuck Interpreter](https://www.codewars.com/kata/5861487fdb20cff3ab000030) | 1 | 535 | parentheses
 [Counting Valleys](https://www.codewars.com/kata/5da9973d06119a000e604cb6) | 1 | 207 | unused-parameter
