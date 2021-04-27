@@ -16,14 +16,9 @@ Kata | Count | Bytes | Warnings |
 [To BrainFuck Transpiler](https://www.codewars.com/kata/59f9cad032b8b91e12000035) | 11 | 12377 | absolute-value,char-subscripts,dangling-else,format,implicit-function-declaration,logical-op-parentheses,parentheses,unsequenced,unused-value,unused-variable
 [Lottery Ticket](https://www.codewars.com/kata/57f625992f4d53c24200070e) | 10 | 3391 | implicit-function-declaration,incompatible-pointer-types-discards-qualifiers,int-conversion,sign-compare
 [Histogram - H1](https://www.codewars.com/kata/57d532d2164a67cded0001c7) | 10 | 2837 | format,implicit-function-declaration,implicit-int,int-conversion
-[Last digit of a huge number](https://www.codewars.com/kata/5518a860a73e708c0a000027) | 9 | 3097 | extra-tokens,implicit-function-declaration,incompatible-pointer-types-discards-qualifiers,sign-compare
 [Variable Number of Arguments in C, without "va"](https://www.codewars.com/kata/59f3f88c25d57513d600014f) | 8 | 1420 | implicit-function-declaration,unused-variable
-[Simple transposition](https://www.codewars.com/kata/57a153e872292d7c030009d4) | 8 | 2693 | missing-field-initializers,parentheses
-[Partial Word Searching](https://www.codewars.com/kata/54b81566cd7f51408300022d) | 8 | 4674 | incompatible-pointer-types
 [Next smaller number with the same digits](https://www.codewars.com/kata/5659c6d896bc135c4c00021e) | 8 | 11864 | sign-compare
 [Insane Coloured Triangles](https://www.codewars.com/kata/5a331ea7ee1aae8f24000175) | 8 | 1474 | implicit-function-declaration
-[Driving Licence](https://www.codewars.com/kata/586a1af1c66d18ad81000134) | 8 | 4670 | ignored-qualifiers,implicit-function-declaration,incompatible-pointer-types-discards-qualifiers
-[Double Cola](https://www.codewars.com/kata/551dd1f424b7a4cdae0001f0) | 8 | 14611 | incompatible-pointer-types-discards-qualifiers
 [Digital cypher vol 2](https://www.codewars.com/kata/592edfda5be407b9640000b2) | 8 | 2435 | implicit-function-declaration,incompatible-pointer-types-discards-qualifiers,missing-braces,missing-field-initializers
 [Sort - one, three, two](https://www.codewars.com/kata/56f4ff45af5b1f8cd100067d) | 7 | 3357 | implicit-function-declaration,incompatible-pointer-types-discards-qualifiers,int-conversion,sign-compare
 [Shortest Word](https://www.codewars.com/kata/57cebe1dc6fdc20c57000ac9) | 7 | 2638 | implicit-function-declaration,int-conversion,missing-field-initializers,parentheses
