@@ -202,7 +202,6 @@ Kata | Count | Bytes | Warnings |
 [Small enough? - Beginner](https://www.codewars.com/kata/57cc981a58da9e302a000214) | 1 | 216 | sign-compare
 [Simple reversal game](https://www.codewars.com/kata/5b93636ba28ce032600000b7) | 1 | 373 | implicit-function-declaration
 [Simple Fun #74: Growing Plant](https://www.codewars.com/kata/58941fec8afa3618c9000184) | 1 | 131 | unused-function
-[Simple Fun #63: Shape Area](https://www.codewars.com/kata/5893e0c41a88085c330000a0) | 1 | 135 | unused-function
 [Simple Fun #40:  Timed Reading](https://www.codewars.com/kata/588817db5fb13af14a000020) | 1 | 605 | implicit-function-declaration
 [Simple Fun #3: Late Ride](https://www.codewars.com/kata/588422ba4e8efb583d00007d) | 1 | 168 | implicit-function-declaration
 [Simple Fun #198: Cake Slice](https://www.codewars.com/kata/58c8a41bedb423240a000007) | 1 | 201 | implicit-function-declaration
@@ -214,7 +213,6 @@ Kata | Count | Bytes | Warnings |
 [Reverse or rotate?](https://www.codewars.com/kata/56b5afb4ed1f6d5fb0000991) | 1 | 968 | implicit-function-declaration,sign-compare
 [Reverse list recursively](https://www.codewars.com/kata/57a883cfbb9944a97c000088) | 1 | 1577 | nonnull
 [Return the first M multiples of N](https://www.codewars.com/kata/593c9175933500f33400003e) | 1 | 318 | implicit-function-declaration
-[Parenthesis detector](https://www.codewars.com/kata/5ae36e4f68e644d4a60000cd) | 1 | 149 | unused-function
 [Next bigger number with the same digits](https://www.codewars.com/kata/55983863da40caa2c900004e) | 1 | 139 | unused-variable
 [longest_palindrome](https://www.codewars.com/kata/54bb6f887e5a80180900046b) | 1 | 354 | implicit-function-declaration
 [Laxative Shot Roulette ](https://www.codewars.com/kata/5b02ae6aa2afd8f1b4001ba4) | 1 | 614 | implicit-function-declaration
