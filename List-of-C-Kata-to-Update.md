@@ -25,7 +25,6 @@ Kata | Count | Bytes | Warnings |
 [How much Wood?](https://www.codewars.com/kata/5b7eb90e402fb7a20f00009c) | 6 | 6078 | implicit-function-declaration,incompatible-pointer-types-discards-qualifiers,int-conversion,parentheses
 [Escape the maze](https://www.codewars.com/kata/5877027d885d4f6144000404) | 6 | 965 | implicit-function-declaration,int-conversion,unused-parameter,unused-variable
 [Digital cypher](https://www.codewars.com/kata/592e830e043b99888600002d) | 6 | 1936 | missing-braces,missing-field-initializers,parentheses
-[Centre of attention](https://www.codewars.com/kata/58c8c723df10450b21000024) | 6 | 1211 | sign-compare
 [6 By 6 Skyscrapers](https://www.codewars.com/kata/5679d5a3f2272011d700000d) | 6 | 2700 | logical-op-parentheses,parentheses,unsequenced
 [Weight for weight](https://www.codewars.com/kata/55c6126177c9441a570000cc) | 5 | 1763 | incompatible-pointer-types-discards-qualifiers,sign-compare
 [The Poet And The Pendulum](https://www.codewars.com/kata/5bd776533a7e2720c40000e5) | 5 | 1307 | implicit-function-declaration
