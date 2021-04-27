@@ -15,15 +15,9 @@ Kata | Count | Bytes | Warnings |
 [Alphabet wars - reinforces massacre](https://www.codewars.com/kata/593e2077edf0d3e2d500002d) | 13 | 4751 | implicit-function-declaration,incompatible-pointer-types-discards-qualifiers,missing-braces,missing-field-initializers
 [Large Factorials](https://www.codewars.com/kata/557f6437bf8dcdd135000010) | 12 | 5596 | sign-compare
 [To BrainFuck Transpiler](https://www.codewars.com/kata/59f9cad032b8b91e12000035) | 11 | 12377 | absolute-value,char-subscripts,dangling-else,format,implicit-function-declaration,logical-op-parentheses,parentheses,unsequenced,unused-value,unused-variable
-[Reverse a Number](https://www.codewars.com/kata/555bfd6f9f9f52680f0000c5) | 10 | 1712 | missing-field-initializers
 [Lottery Ticket](https://www.codewars.com/kata/57f625992f4d53c24200070e) | 10 | 3391 | implicit-function-declaration,incompatible-pointer-types-discards-qualifiers,int-conversion,sign-compare
 [Histogram - H1](https://www.codewars.com/kata/57d532d2164a67cded0001c7) | 10 | 2837 | format,implicit-function-declaration,implicit-int,int-conversion
-[Grouping in string](https://www.codewars.com/kata/5ee8ba31b44cc30032cbce04) | 10 | 3130 | char-subscripts,dangling-else,missing-braces,missing-field-initializers,parentheses
-[Find the smallest integer in the array](https://www.codewars.com/kata/55a2d7ebe362935a210000b2) | 10 | 2004 | missing-field-initializers
-[Find the missing term in an Arithmetic Progression](https://www.codewars.com/kata/52de553ebb55d1fca3000371) | 10 | 2084 | implicit-function-declaration,missing-field-initializers
-[Computer problem series #1: Fill the Hard Disk Drive](https://www.codewars.com/kata/5d49c93d089c6e000ff8428c) | 10 | 17863 | format,incompatible-pointer-types-discards-qualifiers
 [Assembler interpreter (part II)](https://www.codewars.com/kata/58e61f3d8ff24f774400002c) | 10 | 8445 | format,implicit-function-declaration,incompatible-pointer-types-discards-qualifiers,int-conversion,pointer-integer-compare,unused-variable
-[Arithmetic Sequence!](https://www.codewars.com/kata/540f8a19a7d43d24ac001018) | 10 | 1692 | missing-field-initializers
 [Sum of Cubes](https://www.codewars.com/kata/59a8570b570190d313000037) | 9 | 1476 | missing-field-initializers
 [Snail](https://www.codewars.com/kata/521c2db8ddc89b9b7a0000c1) | 9 | 2877 | int-conversion,missing-braces,missing-field-initializers
 [Range Extraction](https://www.codewars.com/kata/51ba717bb08c1cd60f00002f) | 9 | 2045 | implicit-int,missing-field-initializers
