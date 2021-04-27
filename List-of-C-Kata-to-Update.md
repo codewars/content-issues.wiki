@@ -214,7 +214,6 @@ Kata | Count | Bytes | Warnings |
 [Reverse or rotate?](https://www.codewars.com/kata/56b5afb4ed1f6d5fb0000991) | 1 | 968 | implicit-function-declaration,sign-compare
 [Reverse list recursively](https://www.codewars.com/kata/57a883cfbb9944a97c000088) | 1 | 1577 | nonnull
 [Return the first M multiples of N](https://www.codewars.com/kata/593c9175933500f33400003e) | 1 | 318 | implicit-function-declaration
-[Return Negative](https://www.codewars.com/kata/55685cd7ad70877c23000102) | 1 | 278 | implicit-function-declaration
 [Parenthesis detector](https://www.codewars.com/kata/5ae36e4f68e644d4a60000cd) | 1 | 149 | unused-function
 [Next bigger number with the same digits](https://www.codewars.com/kata/55983863da40caa2c900004e) | 1 | 139 | unused-variable
 [longest_palindrome](https://www.codewars.com/kata/54bb6f887e5a80180900046b) | 1 | 354 | implicit-function-declaration
