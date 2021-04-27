@@ -11,7 +11,6 @@ Kata | Count | Bytes | Warnings |
 [Berg and the Bloom filters](https://www.codewars.com/kata/5cd955d0a695ae0025f8ea6a) | 17 | 6402 | format,implicit-function-declaration,int-conversion,unused-variable
 [Symbolic differentiation of prefix expressions](https://www.codewars.com/kata/584daf7215ac503d5a0001ae) | 16 | 37148 | implicit-function-declaration,incompatible-pointer-types,incompatible-pointer-types-discards-qualifiers,int-conversion,pointer-type-mismatch
 [Simple remove duplicates](https://www.codewars.com/kata/5ba38ba180824a86850000f7) | 15 | 5771 | format,incompatible-pointer-types-discards-qualifiers,sign-compare
-[Simple Fun #87: Shuffled Array](https://www.codewars.com/kata/589573e3f0902e8919000109) | 13 | 10088 | format,incompatible-pointer-types-discards-qualifiers,sign-compare,unused-variable
 [Alphabet wars - reinforces massacre](https://www.codewars.com/kata/593e2077edf0d3e2d500002d) | 13 | 4751 | implicit-function-declaration,incompatible-pointer-types-discards-qualifiers,missing-braces,missing-field-initializers
 [Large Factorials](https://www.codewars.com/kata/557f6437bf8dcdd135000010) | 12 | 5596 | sign-compare
 [To BrainFuck Transpiler](https://www.codewars.com/kata/59f9cad032b8b91e12000035) | 11 | 12377 | absolute-value,char-subscripts,dangling-else,format,implicit-function-declaration,logical-op-parentheses,parentheses,unsequenced,unused-value,unused-variable
