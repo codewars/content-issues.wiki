@@ -44,7 +44,6 @@ Kata | Count | Bytes | Warnings |
 [Shortest Word](https://www.codewars.com/kata/57cebe1dc6fdc20c57000ac9) | 7 | 2638 | implicit-function-declaration,int-conversion,missing-field-initializers,parentheses
 [Number of trailing zeros of N!](https://www.codewars.com/kata/52f787eb172a8b4ae1000a34) | 7 | 2098 | format,implicit-function-declaration
 [Number of measurements to spot the counterfeit coin](https://www.codewars.com/kata/59530d2401d6039f8600001f) | 7 | 2102 | implicit-function-declaration
-~~[How Much?](https://www.codewars.com/kata/55b4d87a3766d9873a0000d4) | 7 | 906 | unused-variable~~
 [Fruit Machine](https://www.codewars.com/kata/590adadea658017d90000039) | 7 | 2014 | implicit-function-declaration,incompatible-pointer-types-discards-qualifiers,sign-compare
 [Fix string case](https://www.codewars.com/kata/5b180e9fedaa564a7000009a) | 7 | 3437 | implicit-function-declaration,int-conversion
 [Encrypt this!](https://www.codewars.com/kata/5848565e273af816fb000449) | 7 | 2442 | implicit-function-declaration,int-conversion,sign-compare,unused-variable
