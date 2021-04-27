@@ -192,12 +192,7 @@ Kata | Count | Bytes | Warnings |
 [Simple Fun #144: Distinct Digit Year](https://www.codewars.com/kata/58aa68605aab54a26c0001a6) | 1 | 174 | implicit-function-declaration
 [See You Next Happy Number](https://www.codewars.com/kata/5b234007d74b5b90f20000a8) | 1 | 321 | implicit-function-declaration
 [Secret Agent Time Travel Calculations](https://www.codewars.com/kata/5c1556f37f0627f75b0000d5) | 1 | 264 | unused-variable
-[Row Weights](https://www.codewars.com/kata/5abd66a5ccfd1130b30000a9) | 1 | 171 | implicit-function-declaration
-[Reverse or rotate?](https://www.codewars.com/kata/56b5afb4ed1f6d5fb0000991) | 1 | 968 | implicit-function-declaration,sign-compare
-[Reverse list recursively](https://www.codewars.com/kata/57a883cfbb9944a97c000088) | 1 | 1577 | nonnull
-[Return the first M multiples of N](https://www.codewars.com/kata/593c9175933500f33400003e) | 1 | 318 | implicit-function-declaration
 [Next bigger number with the same digits](https://www.codewars.com/kata/55983863da40caa2c900004e) | 1 | 139 | unused-variable
-[longest_palindrome](https://www.codewars.com/kata/54bb6f887e5a80180900046b) | 1 | 354 | implicit-function-declaration
 [Laxative Shot Roulette ](https://www.codewars.com/kata/5b02ae6aa2afd8f1b4001ba4) | 1 | 614 | implicit-function-declaration
 [Image Processing](https://www.codewars.com/kata/5239078120eeabe18f0000da) | 1 | 1578 | pointer-sign
 [Guarding the AlgoLandia](https://www.codewars.com/kata/5d0d1c14c843440026d7958e) | 1 | 594 | implicit-function-declaration
