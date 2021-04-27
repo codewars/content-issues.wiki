@@ -43,7 +43,6 @@ Kata | Count | Bytes | Warnings
 [Leonardo numbers](https://www.codewars.com/kata/5b2117eea454c89d4400005f) | 3 | 770 | sign-compare
 [Counting Rectangle Triangles ](https://www.codewars.com/kata/57d99f6bbfcdc5b3b0000286) | 3 | 749 | sign-compare
 [Containers](https://www.codewars.com/kata/5b80dea49895f71f3e00002d) | 3 | 745 | ignored-qualifiers,sign-compare
-[Centre of attention](https://www.codewars.com/kata/58c8c723df10450b21000024) | 3 | 714 | sign-compare
 [C/C++ Puzzle: Arithmetic Maze](https://www.codewars.com/kata/5a0fb51eba2a14cb0a000062) | 3 | 330 | unused-function,unused-variable
 [Vonhyou's Math Class!](https://www.codewars.com/kata/5a5191208803859da10001a7) | 2 | 466 | sign-compare
 [Vault experience (1): Enough water for how many days?](https://www.codewars.com/kata/576d209bed916d2ea30000f7) | 2 | 506 | sign-compare
