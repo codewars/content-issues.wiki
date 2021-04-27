@@ -126,24 +126,10 @@ Kata | Count | Bytes | Warnings |
 [Find the position!](https://www.codewars.com/kata/5808e2006b65bff35500008f) | 2 | 660 | implicit-function-declaration
 [Factorial tail](https://www.codewars.com/kata/55c4eb777e07c13528000021) | 2 | 773 | parentheses,unused-variable
 [Enumerable Magic #3 - Does My List Include This?](https://www.codewars.com/kata/545991b4cbae2a5fda000158) | 2 | 686 | sign-compare
-[Eliminate the intruders! Bit manipulation](https://www.codewars.com/kata/5a0d38c9697598b67a000041) | 2 | 718 | implicit-function-declaration,incompatible-pointer-types-discards-qualifiers,sign-compare
-[Easy wallpaper](https://www.codewars.com/kata/567501aec64b81e252000003) | 2 | 506 | incompatible-pointer-types-discards-qualifiers
-[Credit card issuer checking](https://www.codewars.com/kata/5701e43f86306a615c001868) | 2 | 2363 | implicit-function-declaration,incompatible-pointer-types-discards-qualifiers,sign-compare
-[Count of positives / sum of negatives](https://www.codewars.com/kata/576bb71bbbcf0951d5000044) | 2 | 259 | unused-variable
-[Computer Science 101 - #1 Stacks](https://www.codewars.com/kata/5b24bcecd74b5be066000054) | 2 | 460 | implicit-function-declaration
-[Cogs](https://www.codewars.com/kata/59e1b9ce7997cbecb9000014) | 2 | 457 | implicit-function-declaration
-[Check the Parentheses](https://www.codewars.com/kata/59418c15d040b7ca9100015b) | 2 | 499 | implicit-function-declaration,sign-compare
 [Cheat or you shall not pass: easy](https://www.codewars.com/kata/58f5ae82164573de7c00038c) | 2 | 322 | implicit-function-declaration
-["Center yourself", says the monk.](https://www.codewars.com/kata/596b8a3fc4cb1de46b000001) | 2 | 396 | implicit-function-declaration,int-conversion
 [Cartesian neighbors distance](https://www.codewars.com/kata/59cd39a7a25c8c117d00020c) | 2 | 746 | unused-parameter
-[Binary Genetic Algorithms](https://www.codewars.com/kata/526f35b9c103314662000007) | 2 | 2582 | implicit-function-declaration,incompatible-pointer-types-discards-qualifiers,int-conversion,return-type,unused-parameter
-[BASH commands: Wildcards I](https://www.codewars.com/kata/592dd97fdc403b877e0000c7) | 2 | 913 | implicit-function-declaration,sign-compare
-[BASH commands: head](https://www.codewars.com/kata/594485b5aa3b73f520000022) | 2 | 435 | sign-compare
 [Automorphic Number (Special Numbers Series  #6)](https://www.codewars.com/kata/5a58d889880385c2f40000aa) | 2 | 1156 | implicit-function-declaration
 [At Least n Items](https://www.codewars.com/kata/5b275c459212cbe08d0000a6) | 2 | 554 | conditional-type-mismatch,implicit-function-declaration
-[Are You Playing Banjo?](https://www.codewars.com/kata/53af2b8861023f1d88000832) | 2 | 1152 | implicit-function-declaration
-[Anagram Detection](https://www.codewars.com/kata/529eef7a9194e0cbc1000255) | 2 | 1052 | incompatible-pointer-types
-[All Star Code Challenge #16](https://www.codewars.com/kata/586566b773bd9cbe2b000013) | 2 | 641 | implicit-function-declaration
 [Weird prime generator](https://www.codewars.com/kata/562b384167350ac93b00010c) | 1 | 152 | unused-function
 [Three added Characters](https://www.codewars.com/kata/5971b219d5db74843a000052) | 1 | 632 | implicit-function-declaration
 [String: return formatted string](https://www.codewars.com/kata/580627d7c3c7798449000183) | 1 | 365 | implicit-function-declaration
