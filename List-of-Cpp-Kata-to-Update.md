@@ -28,7 +28,6 @@ Kata | Count | Bytes | Warnings
 [Tic-Tac-Toe (3D)](https://www.codewars.com/kata/5aa67541373c2e69a20000c9) | 4 | 872 | missing-braces,sign-compare
 [Mexican Wave](https://www.codewars.com/kata/58f5c63f1e26ecda7e000029) | 4 | 1165 | sign-compare
 [Matrix creation](https://www.codewars.com/kata/5a34da5dee1aae516d00004a) | 4 | 961 | sign-compare
-[Longest Common Subsequence (Performance version)](https://www.codewars.com/kata/593ff8b39e1cc4bae9000070) | 4 | 1126 | sign-compare
 [LCM Cardinality](https://www.codewars.com/kata/5c45bef3b6adcb0001d3cc5f) | 4 | 946 | sign-compare
 [Inside Out Strings](https://www.codewars.com/kata/57ebdf1c2d45a0ecd7002cd5) | 4 | 820 | sign-compare
 [How many feelings?](https://www.codewars.com/kata/5a33ec23ee1aaebecf000130) | 4 | 1042 | sign-compare
