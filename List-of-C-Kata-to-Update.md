@@ -12,16 +12,9 @@ Kata | Count | Bytes | Warnings |
 [Symbolic differentiation of prefix expressions](https://www.codewars.com/kata/584daf7215ac503d5a0001ae) | 16 | 37148 | implicit-function-declaration,incompatible-pointer-types,incompatible-pointer-types-discards-qualifiers,int-conversion,pointer-type-mismatch
 [Simple remove duplicates](https://www.codewars.com/kata/5ba38ba180824a86850000f7) | 15 | 5771 | format,incompatible-pointer-types-discards-qualifiers,sign-compare
 [Simple Fun #87: Shuffled Array](https://www.codewars.com/kata/589573e3f0902e8919000109) | 13 | 10088 | format,incompatible-pointer-types-discards-qualifiers,sign-compare,unused-variable
-[Create Phone Number](https://www.codewars.com/kata/525f50e3b73515a6db000b83) | 13 | 3900 | format,missing-braces,missing-field-initializers,parentheses
 [Alphabet wars - reinforces massacre](https://www.codewars.com/kata/593e2077edf0d3e2d500002d) | 13 | 4751 | implicit-function-declaration,incompatible-pointer-types-discards-qualifiers,missing-braces,missing-field-initializers
-[Simple string indices](https://www.codewars.com/kata/5a24254fe1ce0ec2eb000078) | 12 | 2572 | missing-braces,missing-field-initializers,parentheses,unused-variable
 [Large Factorials](https://www.codewars.com/kata/557f6437bf8dcdd135000010) | 12 | 5596 | sign-compare
-[Identify Case](https://www.codewars.com/kata/5819a6fdc929bae4f5000a33) | 12 | 3008 | implicit-function-declaration,int-to-pointer-cast,unused-parameter
-[Array plus array](https://www.codewars.com/kata/5a2be17aee1aaefe2a000151) | 12 | 3830 | implicit-int,missing-field-initializers,shift-op-parentheses
 [To BrainFuck Transpiler](https://www.codewars.com/kata/59f9cad032b8b91e12000035) | 11 | 12377 | absolute-value,char-subscripts,dangling-else,format,implicit-function-declaration,logical-op-parentheses,parentheses,unsequenced,unused-value,unused-variable
-[Sum of a sequence](https://www.codewars.com/kata/586f6741c66d18c22800010a) | 11 | 1749 | missing-declarations,missing-field-initializers
-[Every nth array element. (Basic)](https://www.codewars.com/kata/5753b987aeb792508d0010e2) | 11 | 3690 | implicit-function-declaration,incompatible-pointer-types-discards-qualifiers
-~~[Common Denominators](https://www.codewars.com/kata/54d7660d2daf68c619000d95) | 11 | 3113 | implicit-function-declaration,incompatible-pointer-types,int-conversion~~
 [Reverse a Number](https://www.codewars.com/kata/555bfd6f9f9f52680f0000c5) | 10 | 1712 | missing-field-initializers
 [Lottery Ticket](https://www.codewars.com/kata/57f625992f4d53c24200070e) | 10 | 3391 | implicit-function-declaration,incompatible-pointer-types-discards-qualifiers,int-conversion,sign-compare
 [Histogram - H1](https://www.codewars.com/kata/57d532d2164a67cded0001c7) | 10 | 2837 | format,implicit-function-declaration,implicit-int,int-conversion
