@@ -185,28 +185,11 @@ Kata | Count | Bytes | Warnings |
 [Anagram Detection](https://www.codewars.com/kata/529eef7a9194e0cbc1000255) | 2 | 1052 | incompatible-pointer-types
 [All Star Code Challenge #16](https://www.codewars.com/kata/586566b773bd9cbe2b000013) | 2 | 641 | implicit-function-declaration
 [Weird prime generator](https://www.codewars.com/kata/562b384167350ac93b00010c) | 1 | 152 | unused-function
-[Tidy Number (Special Numbers Series  #9)](https://www.codewars.com/kata/5a87449ab1710171300000fd) | 1 | 331 | implicit-function-declaration
 [Three added Characters](https://www.codewars.com/kata/5971b219d5db74843a000052) | 1 | 632 | implicit-function-declaration
-[Thinkful - String Drills: Repeater](https://www.codewars.com/kata/585a1a227cb58d8d740001c3) | 1 | 318 | implicit-function-declaration
-[The observed PIN](https://www.codewars.com/kata/5263c6999e0f40dee200059d) | 1 | 253 | incompatible-pointer-types-discards-qualifiers
-[Sum of Two Integers ](https://www.codewars.com/kata/5a9c35e9ba1bb5c54a0001ac) | 1 | 171 | implicit-function-declaration
-[Sum of Triangular Numbers](https://www.codewars.com/kata/580878d5d27b84b64c000b51) | 1 | 169 | implicit-function-declaration
-[Sum of the first nth term of Series](https://www.codewars.com/kata/555eded1ad94b00403000071) | 1 | 344 | implicit-function-declaration
 [String: return formatted string](https://www.codewars.com/kata/580627d7c3c7798449000183) | 1 | 365 | implicit-function-declaration
 [Srot the inner ctonnet in dsnnieedcg oredr](https://www.codewars.com/kata/5898b4b71d298e51b600014b) | 1 | 335 | implicit-function-declaration
-[Special  Number (Special Numbers Series  #5)](https://www.codewars.com/kata/5a55f04be6be383a50000187) | 1 | 171 | implicit-function-declaration
-[Sorting by bits](https://www.codewars.com/kata/59fa8e2646d8433ee200003f) | 1 | 353 | implicit-function-declaration
-[Sort an array by value and index](https://www.codewars.com/kata/58e0cb3634a3027180000040) | 1 | 169 | implicit-function-declaration
-[Solomon's Quest for the Temporal Crystal](https://www.codewars.com/kata/59d7c910f703c460a2000034) | 1 | 218 | unused-variable
-[Snail crawls up](https://www.codewars.com/kata/5b93fecd8463745630001d05) | 1 | 371 | implicit-function-declaration
-[Small enough? - Beginner](https://www.codewars.com/kata/57cc981a58da9e302a000214) | 1 | 216 | sign-compare
-[Simple reversal game](https://www.codewars.com/kata/5b93636ba28ce032600000b7) | 1 | 373 | implicit-function-declaration
-[Simple Fun #74: Growing Plant](https://www.codewars.com/kata/58941fec8afa3618c9000184) | 1 | 131 | unused-function
-[Simple Fun #40:  Timed Reading](https://www.codewars.com/kata/588817db5fb13af14a000020) | 1 | 605 | implicit-function-declaration
-[Simple Fun #3: Late Ride](https://www.codewars.com/kata/588422ba4e8efb583d00007d) | 1 | 168 | implicit-function-declaration
 [Simple Fun #198: Cake Slice](https://www.codewars.com/kata/58c8a41bedb423240a000007) | 1 | 201 | implicit-function-declaration
 [Simple Fun #144: Distinct Digit Year](https://www.codewars.com/kata/58aa68605aab54a26c0001a6) | 1 | 174 | implicit-function-declaration
-[Shift Left](https://www.codewars.com/kata/5bdc191306a8a678f6000187) | 1 | 208 | implicit-function-declaration
 [See You Next Happy Number](https://www.codewars.com/kata/5b234007d74b5b90f20000a8) | 1 | 321 | implicit-function-declaration
 [Secret Agent Time Travel Calculations](https://www.codewars.com/kata/5c1556f37f0627f75b0000d5) | 1 | 264 | unused-variable
 [Row Weights](https://www.codewars.com/kata/5abd66a5ccfd1130b30000a9) | 1 | 171 | implicit-function-declaration
