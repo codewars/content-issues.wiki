@@ -232,18 +232,9 @@ Kata | Count | Bytes | Warnings |
 [longest_palindrome](https://www.codewars.com/kata/54bb6f887e5a80180900046b) | 1 | 354 | implicit-function-declaration
 [Laxative Shot Roulette ](https://www.codewars.com/kata/5b02ae6aa2afd8f1b4001ba4) | 1 | 614 | implicit-function-declaration
 [John and Ann sign up for Codewars](https://www.codewars.com/kata/57591ef494aba64d14000526) | 1 | 349 | implicit-function-declaration
-[Is he gonna survive?](https://www.codewars.com/kata/59ca8246d751df55cc00014c) | 1 | 237 | sign-compare
-[Is a number prime?](https://www.codewars.com/kata/5262119038c0985a5b00029f) | 1 | 391 | logical-op-parentheses
-[Irreducible Sum of Rationals](https://www.codewars.com/kata/5517fcb0236c8826940003c9) | 1 | 182 | implicit-function-declaration
-[IP Validation](https://www.codewars.com/kata/515decfd9dcfc23bb6000006) | 1 | 519 | implicit-function-declaration,sign-compare
-[Inspiring Strings](https://www.codewars.com/kata/5939ab6eed348a945f0007b2) | 1 | 213 | sign-compare
 [Image Processing](https://www.codewars.com/kata/5239078120eeabe18f0000da) | 1 | 1578 | pointer-sign
-[If you can't sleep, just count sheep!!](https://www.codewars.com/kata/5b077ebdaf15be5c7f000077) | 1 | 271 | incompatible-pointer-types-discards-qualifiers
-[How many lightsabers do you own?](https://www.codewars.com/kata/51f9d93b4095e0a7200001b8) | 1 | 329 | implicit-function-declaration
 [Hero's root](https://www.codewars.com/kata/55efecb8680f47654c000095) | 1 | 1479 | absolute-value,implicit-function-declaration
 [Guarding the AlgoLandia](https://www.codewars.com/kata/5d0d1c14c843440026d7958e) | 1 | 594 | implicit-function-declaration
-[Going to zero or to infinity?](https://www.codewars.com/kata/55a29405bc7d2efaff00007c) | 1 | 302 | implicit-function-declaration
-[Form The Largest ](https://www.codewars.com/kata/5a4ea304b3bfa89a9900008e) | 1 | 849 | implicit-function-declaration
 [Experimenting with a sequence of complex numbers](https://www.codewars.com/kata/5b06c990908b7eea73000069) | 1 | 349 | implicit-function-declaration
 [C Puzzle: Extract Field from a Double Value](https://www.codewars.com/kata/59e5f1b77905df91aa000024) | 1 | 127 | unused-variable
 [Counting Rectangle Triangles ](https://www.codewars.com/kata/57d99f6bbfcdc5b3b0000286) | 1 | 1053 | implicit-function-declaration
