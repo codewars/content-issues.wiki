@@ -88,17 +88,8 @@ Kata | Count | Bytes | Warnings |
 [Tiny Three-Pass Compiler](https://www.codewars.com/kata/5265b0885fda8eac5900093b) | 2 | 5789 | conditional-type-mismatch,implicit-function-declaration,incompatible-pointer-types-discards-qualifiers,parentheses,return-type,sign-compare,switch
 [Texting with an old-school mobile phone](https://www.codewars.com/kata/5ca24526b534ce0018a137b5) | 2 | 656 | incompatible-pointer-types-discards-qualifiers
 [Simple String Find with Regex](https://www.codewars.com/kata/5d401e07ebdcd9001259d0d4) | 2 | 593 | dangling-else,implicit-function-declaration
-[Reducing by rules to get the result](https://www.codewars.com/kata/585ba6dff59b3cef3f000132) | 2 | 387 | unused-parameter,unused-variable
 [Ranking Poker Hands](https://www.codewars.com/kata/5739174624fc28e188000465) | 2 | 1013 | incompatible-pointer-types
-[Print number with character](https://www.codewars.com/kata/5bc5c0f8eba26e792400012a) | 2 | 647 | implicit-function-declaration
-[Principal Diagonal VS Secondary Diagonal](https://www.codewars.com/kata/5a8c1b06fd5777d4c00000dd) | 2 | 446 | sign-compare
-[Playing with passphrases](https://www.codewars.com/kata/559536379512a64472000053) | 2 | 397 | implicit-function-declaration,int-conversion
-[Playing on a chessboard](https://www.codewars.com/kata/55ab4f980f2d576c070000f4) | 2 | 670 | implicit-function-declaration
-[Pillars](https://www.codewars.com/kata/5bb0c58f484fcd170700063d) | 2 | 719 | implicit-function-declaration,unsequenced
-[Password System](https://www.codewars.com/kata/57a23e3753ba332b8e0008da) | 2 | 657 | sign-compare
 [Parsing goto statements](https://www.codewars.com/kata/591f3a2e4e5471989000013d) | 2 | 567 | implicit-function-declaration,sign-compare
-[Odd-Even String Sort](https://www.codewars.com/kata/580755730b5a77650500010c) | 2 | 1419 | implicit-function-declaration,unused-variable
-[N smallest elements in original order](https://www.codewars.com/kata/5aec1ed7de4c7f3517000079) | 2 | 1071 | implicit-function-declaration,sign-compare
 [noobCode 01: SUPERSIZE ME.... or rather, this integer! ](https://www.codewars.com/kata/5709bdd2f088096786000008) | 2 | 1322 | implicit-function-declaration,incompatible-pointer-types
 [Mysterious function](https://www.codewars.com/kata/55217af7ecb43366f8000f76) | 2 | 480 | implicit-function-declaration
 [Letterbox Paint-Squad](https://www.codewars.com/kata/597d75744f4190857a00008d) | 2 | 688 | implicit-function-declaration
