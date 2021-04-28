@@ -85,20 +85,9 @@ Kata | Count | Bytes | Warnings |
 [C/C++ Puzzle: Arithmetic Maze](https://www.codewars.com/kata/5a0fb51eba2a14cb0a000062) | 3 | 324 | unused-function,unused-variable
 [A Needle in the Haystack](https://www.codewars.com/kata/56676e8fabd2d1ff3000000c) | 3 | 1431 | implicit-function-declaration,incompatible-pointer-types-discards-qualifiers,unused-variable
 [Alphabetized](https://www.codewars.com/kata/5970df092ef474680a0000c9) | 3 | 567 | implicit-function-declaration,int-conversion
-[Which are  in?](https://www.codewars.com/kata/550554fd08b86f84fe000a58) | 2 | 446 | implicit-function-declaration,int-conversion
-[Vowel Recognition](https://www.codewars.com/kata/5bed96b9a68c19d394000b1d) | 2 | 1009 | implicit-function-declaration
-[Uglify Word](https://www.codewars.com/kata/5ce6cf94cb83dc0020da1929) | 2 | 372 | implicit-function-declaration,int-conversion
 [Tiny Three-Pass Compiler](https://www.codewars.com/kata/5265b0885fda8eac5900093b) | 2 | 5789 | conditional-type-mismatch,implicit-function-declaration,incompatible-pointer-types-discards-qualifiers,parentheses,return-type,sign-compare,switch
-[Tic-Tac-Toe-like table Generator](https://www.codewars.com/kata/5b817c2a0ce070ace8002be0) | 2 | 2158 | implicit-function-declaration,int-conversion
 [Texting with an old-school mobile phone](https://www.codewars.com/kata/5ca24526b534ce0018a137b5) | 2 | 656 | incompatible-pointer-types-discards-qualifiers
-[Strings Mix](https://www.codewars.com/kata/5629db57620258aa9d000014) | 2 | 806 | sign-compare
 [Simple String Find with Regex](https://www.codewars.com/kata/5d401e07ebdcd9001259d0d4) | 2 | 593 | dangling-else,implicit-function-declaration
-[Simple string division II](https://www.codewars.com/kata/5b8be3ae36332f341e00015e) | 2 | 2608 | implicit-function-declaration,int-conversion
-[Separate The Wheat From The Chaff](https://www.codewars.com/kata/5bdcd20478d24e664d00002c) | 2 | 645 | implicit-function-declaration
-[Scramblies](https://www.codewars.com/kata/55c04b4cc56a697bb0000048) | 2 | 440 | char-subscripts
-[Rock Off!](https://www.codewars.com/kata/5b097da6c3323ac067000036) | 2 | 1140 | implicit-function-declaration
-[Replace With Alphabet Position](https://www.codewars.com/kata/546f922b54af40e1e90001da) | 2 | 636 | implicit-function-declaration
-[Remove First and Last Character](https://www.codewars.com/kata/56bc28ad5bdaeb48760009b0) | 2 | 931 | implicit-function-declaration,parentheses,sign-compare
 [Reducing by rules to get the result](https://www.codewars.com/kata/585ba6dff59b3cef3f000132) | 2 | 387 | unused-parameter,unused-variable
 [Ranking Poker Hands](https://www.codewars.com/kata/5739174624fc28e188000465) | 2 | 1013 | incompatible-pointer-types
 [Print number with character](https://www.codewars.com/kata/5bc5c0f8eba26e792400012a) | 2 | 647 | implicit-function-declaration
