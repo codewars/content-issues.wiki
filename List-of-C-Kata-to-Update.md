@@ -25,21 +25,9 @@ Kata | Count | Bytes | Warnings |
 [Escape the maze](https://www.codewars.com/kata/5877027d885d4f6144000404) | 6 | 965 | implicit-function-declaration,int-conversion,unused-parameter,unused-variable
 [Digital cypher](https://www.codewars.com/kata/592e830e043b99888600002d) | 6 | 1936 | missing-braces,missing-field-initializers,parentheses
 [6 By 6 Skyscrapers](https://www.codewars.com/kata/5679d5a3f2272011d700000d) | 6 | 2700 | logical-op-parentheses,parentheses,unsequenced
-[Weight for weight](https://www.codewars.com/kata/55c6126177c9441a570000cc) | 5 | 1763 | incompatible-pointer-types-discards-qualifiers,sign-compare
-[The Poet And The Pendulum](https://www.codewars.com/kata/5bd776533a7e2720c40000e5) | 5 | 1307 | implicit-function-declaration
 [The dropWhile Function](https://www.codewars.com/kata/54f9c37106098647f400080a) | 5 | 1365 | implicit-function-declaration,int-to-pointer-cast,unused-parameter
-[Sort Out The Men  From Boys ](https://www.codewars.com/kata/5af15a37de4c7f223e00012d) | 5 | 1297 | implicit-function-declaration
-[Scaling Squared Strings](https://www.codewars.com/kata/56ed20a2c4e5d69155000301) | 5 | 1175 | implicit-function-declaration,int-conversion,sign-compare
-[Password Hashes](https://www.codewars.com/kata/54207f9677730acd490000d1) | 5 | 1086 | missing-field-initializers
-[Minimum Steps  (Array Series #6)](https://www.codewars.com/kata/5a91a7c5fd8c061367000002) | 5 | 1105 | implicit-function-declaration
-[Make a function that does arithmetic!](https://www.codewars.com/kata/583f158ea20cfcbeb400000a) | 5 | 920 | return-type,string-compare
-[Integers: Recreation Two](https://www.codewars.com/kata/55e86e212fce2aae75000060) | 5 | 895 | implicit-function-declaration
 [Floating-point Approximation (II)](https://www.codewars.com/kata/581ee0db1bbdd04e010002fd) | 5 | 2079 | implicit-function-declaration,incompatible-pointer-types
-[Exclamation marks series #11: Replace all vowel to exclamation mark in the sentence](https://www.codewars.com/kata/57fb09ef2b5314a8a90001ed) | 5 | 2236 | char-subscripts,implicit-function-declaration,int-conversion
-[Computer Science 101 - #3 Deques](https://www.codewars.com/kata/5b2771fab6989dd87d0000f1) | 5 | 907 | implicit-function-declaration
 [Calculate the Area under the polynomial curve!](https://www.codewars.com/kata/59418eb205b360495100018b) | 5 | 803 | sign-compare,unused-variable
-[Are the numbers in order?](https://www.codewars.com/kata/56b7f2f3f18876033f000307) | 5 | 1128 | incompatible-pointer-types-discards-qualifiers,sign-compare
-[altERnaTIng cAsE <=> ALTerNAtiNG CaSe](https://www.codewars.com/kata/56efc695740d30f963000557) | 5 | 2483 | implicit-function-declaration,sign-compare
 [Add All](https://www.codewars.com/kata/5b7d7ce57a0c9d86c700014b) | 5 | 1286 | implicit-function-declaration
 [7×7 Skyscrapers](https://www.codewars.com/kata/5917a2205ffc30ec3a0000a8) | 5 | 2179 | logical-op-parentheses,parentheses,unsequenced
 [up AND down](https://www.codewars.com/kata/56cac350145912e68b0006f0) | 4 | 760 | int-conversion,pointer-integer-compare
