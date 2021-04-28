@@ -34,29 +34,14 @@ Kata | Count | Bytes | Warnings |
 [Easy Cyclist's Training](https://www.codewars.com/kata/5879f95892074d769f000272) | 4 | 1302 | implicit-function-declaration
 [Brainfuck Translator](https://www.codewars.com/kata/58924f2ca8c628f21a0001a1) | 4 | 3780 | incompatible-pointer-types-discards-qualifiers,parentheses
 [TV Remote (wrap)](https://www.codewars.com/kata/5b2c2c95b6989da552000120) | 3 | 3348 | array-bounds,char-subscripts,implicit-function-declaration,logical-op-parentheses
-[TV Remote](https://www.codewars.com/kata/5a5032f4fd56cb958e00007a) | 3 | 1629 | char-subscripts,implicit-function-declaration,return-type
-[Simple prime streaming](https://www.codewars.com/kata/5a908da30025e995880000e3) | 3 | 952 | implicit-function-declaration
 [Simple Fun #323: Bears And Apples](https://www.codewars.com/kata/594cc999d3cc8c883a00003b) | 3 | 1116 | implicit-function-declaration
 [Simple Fun #177: Rank Of Element](https://www.codewars.com/kata/58b8cc7e8e7121740700002d) | 3 | 2204 | format-extra-args,incompatible-pointer-types,int-conversion
-[See You Next Happy Year ](https://www.codewars.com/kata/5ae7e3f068e6445bc8000046) | 3 | 1173 | format,implicit-function-declaration
-[Roman Numerals Encoder](https://www.codewars.com/kata/51b62bf6a9c58071c600001b) | 3 | 1461 | sign-compare
 [Replace the extension](https://www.codewars.com/kata/59fe01658ba91417880000a0) | 3 | 1165 | sign-compare
-[Points in the circle](https://www.codewars.com/kata/5b55c49d4a317adff500015f) | 3 | 1523 | implicit-function-declaration,undefined-internal
 [Picture Contest - Extract the message](https://www.codewars.com/kata/5a06238a80171f824300003c) | 3 | 1677 | implicit-function-declaration,int-conversion,sign-compare
 [Numbers  Game (Help me play !)](https://www.codewars.com/kata/5949dca57ca3c66f32000081) | 3 | 918 | implicit-function-declaration
 [Is it a Tree?](https://www.codewars.com/kata/5a57b668b3bfa8429d000018) | 3 | 382 | implicit-function-declaration,return-type,unused-variable
-[Is it a palindrome?](https://www.codewars.com/kata/57a1fd2ce298a731b20006a4) | 3 | 889 | implicit-function-declaration,incompatible-pointer-types-discards-qualifiers
 [Expression Transpiler](https://www.codewars.com/kata/597ccf7613d879c4cb00000f) | 3 | 2364 | incompatible-pointer-types-discards-qualifiers,parentheses
-[Enumerable Magic #5- True for Just One?](https://www.codewars.com/kata/54599705cbae2aa60b0011a4) | 3 | 818 | sign-compare,unused-parameter
-[Enumerable Magic #4 - True for None?](https://www.codewars.com/kata/545993ee52756d98ca0010e1) | 3 | 821 | sign-compare,unused-parameter
-[Enumerable Magic #2 - True for Any?](https://www.codewars.com/kata/54598e89cbae2ac001001135) | 3 | 818 | sign-compare,unused-parameter
-[Duplicate Encoder](https://www.codewars.com/kata/54b42f9314d9229fd6000d9c) | 3 | 962 | implicit-function-declaration
-[Curing Arachnophobia](https://www.codewars.com/kata/5bc73331797b005d18000255) | 3 | 919 | implicit-function-declaration
-[Computer Science 101 - #2 Queues](https://www.codewars.com/kata/5b26360bd74b5b2ea5000026) | 3 | 613 | implicit-function-declaration
-[Compare within margin](https://www.codewars.com/kata/56453a12fcee9a6c4700009c) | 3 | 849 | implicit-function-declaration,unused-parameter
 [C/C++ Puzzle: Arithmetic Maze](https://www.codewars.com/kata/5a0fb51eba2a14cb0a000062) | 3 | 324 | unused-function,unused-variable
-[A Needle in the Haystack](https://www.codewars.com/kata/56676e8fabd2d1ff3000000c) | 3 | 1431 | implicit-function-declaration,incompatible-pointer-types-discards-qualifiers,unused-variable
-[Alphabetized](https://www.codewars.com/kata/5970df092ef474680a0000c9) | 3 | 567 | implicit-function-declaration,int-conversion
 [Tiny Three-Pass Compiler](https://www.codewars.com/kata/5265b0885fda8eac5900093b) | 2 | 5789 | conditional-type-mismatch,implicit-function-declaration,incompatible-pointer-types-discards-qualifiers,parentheses,return-type,sign-compare,switch
 [Texting with an old-school mobile phone](https://www.codewars.com/kata/5ca24526b534ce0018a137b5) | 2 | 656 | incompatible-pointer-types-discards-qualifiers
 [Simple String Find with Regex](https://www.codewars.com/kata/5d401e07ebdcd9001259d0d4) | 2 | 593 | dangling-else,implicit-function-declaration
