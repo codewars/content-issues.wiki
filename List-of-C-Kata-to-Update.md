@@ -32,23 +32,9 @@ Kata | Count | Bytes | Warnings |
 [7×7 Skyscrapers](https://www.codewars.com/kata/5917a2205ffc30ec3a0000a8) | 5 | 2179 | logical-op-parentheses,parentheses,unsequenced
 [up AND down](https://www.codewars.com/kata/56cac350145912e68b0006f0) | 4 | 760 | int-conversion,pointer-integer-compare
 [Simple letter removal](https://www.codewars.com/kata/5b728f801db5cec7320000c7) | 4 | 2420 | implicit-function-declaration,int-conversion,sign-compare
-[Sentence Smash](https://www.codewars.com/kata/53dc23c68a0c93699800041d) | 4 | 1422 | incompatible-pointer-types-discards-qualifiers
 [Roman Numerals Helper](https://www.codewars.com/kata/51b66044bce5799a7f000003) | 4 | 674 | implicit-function-declaration,unused-variable
-[RGB To Hex Conversion](https://www.codewars.com/kata/513e08acc600c94f01000001) | 4 | 1591 | format,implicit-function-declaration,sign-compare
-[Plenty of Fish in the Pond](https://www.codewars.com/kata/5904be220881cb68be00007d) | 4 | 955 | implicit-function-declaration
-[Numbers to Letters](https://www.codewars.com/kata/57ebaa8f7b45ef590c00000c) | 4 | 1380 | format,incompatible-pointer-types-discards-qualifiers,unused-variable
-[Nth Smallest Element (Array Series  #4) ](https://www.codewars.com/kata/5a512f6a80eba857280000fc) | 4 | 965 | implicit-function-declaration
-[Moves in squared strings (I)](https://www.codewars.com/kata/56dbe0e313c2f63be4000b25) | 4 | 854 | implicit-function-declaration,int-conversion
-[How long should you cook this for?](https://www.codewars.com/kata/5aefd0a686d075d5f3000091) | 4 | 2399 | implicit-function-declaration
-[Get length of the list recursively](https://www.codewars.com/kata/57a83e447cb1f32de80000d5) | 4 | 724 | implicit-function-declaration,int-conversion
-[Floating-point Approximation (III)](https://www.codewars.com/kata/5b0c0ec907756ffcff00006e) | 4 | 1550 | absolute-value,implicit-function-declaration,unused-parameter
 [Easy Cyclist's Training](https://www.codewars.com/kata/5879f95892074d769f000272) | 4 | 1302 | implicit-function-declaration
-[Conway's Look and Say - Generalized](https://www.codewars.com/kata/530045e3c7c0f4d3420001af) | 4 | 1672 | sign-compare
-[Coding with Squared Strings](https://www.codewars.com/kata/56fcc393c5957c666900024d) | 4 | 765 | implicit-function-declaration,int-conversion
-[Coding 3min : Jumping Dutch act](https://www.codewars.com/kata/570bcd9715944a2c8e000009) | 4 | 1075 | extra-tokens,implicit-function-declaration,int-conversion
 [Brainfuck Translator](https://www.codewars.com/kata/58924f2ca8c628f21a0001a1) | 4 | 3780 | incompatible-pointer-types-discards-qualifiers,parentheses
-[Bin to Decimal](https://www.codewars.com/kata/57a5c31ce298a7e6b7000334) | 4 | 1034 | implicit-function-declaration,unused-parameter,unused-variable
-[BASH commands: Wildcards II](https://www.codewars.com/kata/5942bd8f1dbad76f3e000033) | 4 | 2432 | char-subscripts,ignored-qualifiers,sign-compare,undefined-internal
 [TV Remote (wrap)](https://www.codewars.com/kata/5b2c2c95b6989da552000120) | 3 | 3348 | array-bounds,char-subscripts,implicit-function-declaration,logical-op-parentheses
 [TV Remote](https://www.codewars.com/kata/5a5032f4fd56cb958e00007a) | 3 | 1629 | char-subscripts,implicit-function-declaration,return-type
 [Simple prime streaming](https://www.codewars.com/kata/5a908da30025e995880000e3) | 3 | 952 | implicit-function-declaration
