@@ -90,17 +90,7 @@ Kata | Count | Bytes | Warnings |
 [Simple String Find with Regex](https://www.codewars.com/kata/5d401e07ebdcd9001259d0d4) | 2 | 593 | dangling-else,implicit-function-declaration
 [Ranking Poker Hands](https://www.codewars.com/kata/5739174624fc28e188000465) | 2 | 1013 | incompatible-pointer-types
 [Parsing goto statements](https://www.codewars.com/kata/591f3a2e4e5471989000013d) | 2 | 567 | implicit-function-declaration,sign-compare
-[noobCode 01: SUPERSIZE ME.... or rather, this integer! ](https://www.codewars.com/kata/5709bdd2f088096786000008) | 2 | 1322 | implicit-function-declaration,incompatible-pointer-types
-[Mysterious function](https://www.codewars.com/kata/55217af7ecb43366f8000f76) | 2 | 480 | implicit-function-declaration
-[Letterbox Paint-Squad](https://www.codewars.com/kata/597d75744f4190857a00008d) | 2 | 688 | implicit-function-declaration
-[Isograms](https://www.codewars.com/kata/54ba84be607a92aa900000f1) | 2 | 513 | implicit-function-declaration,sign-compare
-[How Green Is My Valley?](https://www.codewars.com/kata/56e3cd1d93c3d940e50006a4) | 2 | 685 | implicit-function-declaration
-[Grasshopper - Personalized Message](https://www.codewars.com/kata/5772da22b89313a4d50012f7) | 2 | 1008 | incompatible-pointer-types
-[Function Lookup Table Access in C](https://www.codewars.com/kata/59cf26be72851ec20b000501) | 2 | 474 | implicit-function-declaration
-[Function 1 - hello world](https://www.codewars.com/kata/523b4ff7adca849afe000035) | 2 | 678 | implicit-function-declaration
-[Find the position!](https://www.codewars.com/kata/5808e2006b65bff35500008f) | 2 | 660 | implicit-function-declaration
 [Factorial tail](https://www.codewars.com/kata/55c4eb777e07c13528000021) | 2 | 773 | parentheses,unused-variable
-[Enumerable Magic #3 - Does My List Include This?](https://www.codewars.com/kata/545991b4cbae2a5fda000158) | 2 | 686 | sign-compare
 [Cheat or you shall not pass: easy](https://www.codewars.com/kata/58f5ae82164573de7c00038c) | 2 | 322 | implicit-function-declaration
 [Cartesian neighbors distance](https://www.codewars.com/kata/59cd39a7a25c8c117d00020c) | 2 | 746 | unused-parameter
 [Automorphic Number (Special Numbers Series  #6)](https://www.codewars.com/kata/5a58d889880385c2f40000aa) | 2 | 1156 | implicit-function-declaration
