@@ -26,11 +26,9 @@ Kata | Count | Bytes | Warnings |
 [Digital cypher](https://www.codewars.com/kata/592e830e043b99888600002d) | 6 | 1936 | missing-braces,missing-field-initializers,parentheses
 [6 By 6 Skyscrapers](https://www.codewars.com/kata/5679d5a3f2272011d700000d) | 6 | 2700 | logical-op-parentheses,parentheses,unsequenced
 [The dropWhile Function](https://www.codewars.com/kata/54f9c37106098647f400080a) | 5 | 1365 | implicit-function-declaration,int-to-pointer-cast,unused-parameter
-[Floating-point Approximation (II)](https://www.codewars.com/kata/581ee0db1bbdd04e010002fd) | 5 | 2079 | implicit-function-declaration,incompatible-pointer-types
 [Calculate the Area under the polynomial curve!](https://www.codewars.com/kata/59418eb205b360495100018b) | 5 | 803 | sign-compare,unused-variable
 [Add All](https://www.codewars.com/kata/5b7d7ce57a0c9d86c700014b) | 5 | 1286 | implicit-function-declaration
 [7×7 Skyscrapers](https://www.codewars.com/kata/5917a2205ffc30ec3a0000a8) | 5 | 2179 | logical-op-parentheses,parentheses,unsequenced
-[up AND down](https://www.codewars.com/kata/56cac350145912e68b0006f0) | 4 | 760 | int-conversion,pointer-integer-compare
 [Simple letter removal](https://www.codewars.com/kata/5b728f801db5cec7320000c7) | 4 | 2420 | implicit-function-declaration,int-conversion,sign-compare
 [Roman Numerals Helper](https://www.codewars.com/kata/51b66044bce5799a7f000003) | 4 | 674 | implicit-function-declaration,unused-variable
 [Easy Cyclist's Training](https://www.codewars.com/kata/5879f95892074d769f000272) | 4 | 1302 | implicit-function-declaration
