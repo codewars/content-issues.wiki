@@ -41,16 +41,7 @@ Kata | Count | Bytes | Warnings |
 [Is it a Tree?](https://www.codewars.com/kata/5a57b668b3bfa8429d000018) | 3 | 382 | implicit-function-declaration,return-type,unused-variable
 [Expression Transpiler](https://www.codewars.com/kata/597ccf7613d879c4cb00000f) | 3 | 2364 | incompatible-pointer-types-discards-qualifiers,parentheses
 [C/C++ Puzzle: Arithmetic Maze](https://www.codewars.com/kata/5a0fb51eba2a14cb0a000062) | 3 | 324 | unused-function,unused-variable
-[Tiny Three-Pass Compiler](https://www.codewars.com/kata/5265b0885fda8eac5900093b) | 2 | 5789 | conditional-type-mismatch,implicit-function-declaration,incompatible-pointer-types-discards-qualifiers,parentheses,return-type,sign-compare,switch
-[Texting with an old-school mobile phone](https://www.codewars.com/kata/5ca24526b534ce0018a137b5) | 2 | 656 | incompatible-pointer-types-discards-qualifiers
-[Simple String Find with Regex](https://www.codewars.com/kata/5d401e07ebdcd9001259d0d4) | 2 | 593 | dangling-else,implicit-function-declaration
-[Ranking Poker Hands](https://www.codewars.com/kata/5739174624fc28e188000465) | 2 | 1013 | incompatible-pointer-types
-[Parsing goto statements](https://www.codewars.com/kata/591f3a2e4e5471989000013d) | 2 | 567 | implicit-function-declaration,sign-compare
-[Factorial tail](https://www.codewars.com/kata/55c4eb777e07c13528000021) | 2 | 773 | parentheses,unused-variable
-[Cheat or you shall not pass: easy](https://www.codewars.com/kata/58f5ae82164573de7c00038c) | 2 | 322 | implicit-function-declaration
 [Cartesian neighbors distance](https://www.codewars.com/kata/59cd39a7a25c8c117d00020c) | 2 | 746 | unused-parameter
-[Automorphic Number (Special Numbers Series  #6)](https://www.codewars.com/kata/5a58d889880385c2f40000aa) | 2 | 1156 | implicit-function-declaration
-[At Least n Items](https://www.codewars.com/kata/5b275c459212cbe08d0000a6) | 2 | 554 | conditional-type-mismatch,implicit-function-declaration
 [Srot the inner ctonnet in dsnnieedcg oredr](https://www.codewars.com/kata/5898b4b71d298e51b600014b) | 1 | 335 | implicit-function-declaration
 [Simple Fun #198: Cake Slice](https://www.codewars.com/kata/58c8a41bedb423240a000007) | 1 | 201 | implicit-function-declaration
 [Secret Agent Time Travel Calculations](https://www.codewars.com/kata/5c1556f37f0627f75b0000d5) | 1 | 264 | unused-variable
