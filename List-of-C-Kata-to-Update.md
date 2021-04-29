@@ -4,14 +4,9 @@ Kata | Count | Bytes | Warnings |
 ---- | ---------: | ------: | -------- 
 [Alphabet war](https://www.codewars.com/kata/59377c53e66267c8f6000027) | 37 | 8502 | format-security,implicit-function-declaration,incompatible-pointer-types-discards-qualifiers,int-conversion,missing-braces,missing-field-initializers
 [Cross Product of Vectors](https://www.codewars.com/kata/54566695309908a6590005f1) | 35 | 8637 | format,implicit-function-declaration,incompatible-pointer-types,incompatible-pointer-types-discards-qualifiers,missing-braces,missing-field-initializers
-[Esolang Interpreters #4 - Boolfuck Interpreter](https://www.codewars.com/kata/5861487fdb20cff3ab000030) | 21 | 28690 | implicit-function-declaration,incompatible-pointer-types-discards-qualifiers,int-conversion,parentheses,unused-variable
-[Transportation on vacation ](https://www.codewars.com/kata/568d0dd208ee69389d000016) | 20 | 2981 | missing-braces,missing-field-initializers
-[Sum Strings as Numbers](https://www.codewars.com/kata/5324945e2ece5e1f32000370) | 20 | 5829 | missing-braces,missing-field-initializers,parentheses
 [Berg and the Bloom filters](https://www.codewars.com/kata/5cd955d0a695ae0025f8ea6a) | 17 | 6402 | format,implicit-function-declaration,int-conversion,unused-variable
-[Symbolic differentiation of prefix expressions](https://www.codewars.com/kata/584daf7215ac503d5a0001ae) | 16 | 37148 | implicit-function-declaration,incompatible-pointer-types,incompatible-pointer-types-discards-qualifiers,int-conversion,pointer-type-mismatch
 [Simple remove duplicates](https://www.codewars.com/kata/5ba38ba180824a86850000f7) | 15 | 5771 | format,incompatible-pointer-types-discards-qualifiers,sign-compare
 [Alphabet wars - reinforces massacre](https://www.codewars.com/kata/593e2077edf0d3e2d500002d) | 13 | 4751 | implicit-function-declaration,incompatible-pointer-types-discards-qualifiers,missing-braces,missing-field-initializers
-[Large Factorials](https://www.codewars.com/kata/557f6437bf8dcdd135000010) | 12 | 5596 | sign-compare
 [To BrainFuck Transpiler](https://www.codewars.com/kata/59f9cad032b8b91e12000035) | 11 | 12377 | absolute-value,char-subscripts,dangling-else,format,implicit-function-declaration,logical-op-parentheses,parentheses,unsequenced,unused-value,unused-variable
 [Lottery Ticket](https://www.codewars.com/kata/57f625992f4d53c24200070e) | 10 | 3391 | implicit-function-declaration,incompatible-pointer-types-discards-qualifiers,int-conversion,sign-compare
 [Variable Number of Arguments in C, without "va"](https://www.codewars.com/kata/59f3f88c25d57513d600014f) | 8 | 1420 | implicit-function-declaration,unused-variable
