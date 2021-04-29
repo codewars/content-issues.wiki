@@ -32,14 +32,8 @@ Kata | Count | Bytes | Warnings |
 [Roman Numerals Helper](https://www.codewars.com/kata/51b66044bce5799a7f000003) | 4 | 674 | implicit-function-declaration,unused-variable
 [Easy Cyclist's Training](https://www.codewars.com/kata/5879f95892074d769f000272) | 4 | 1302 | implicit-function-declaration
 [Brainfuck Translator](https://www.codewars.com/kata/58924f2ca8c628f21a0001a1) | 4 | 3780 | incompatible-pointer-types-discards-qualifiers,parentheses
-[Simple Fun #323: Bears And Apples](https://www.codewars.com/kata/594cc999d3cc8c883a00003b) | 3 | 1116 | implicit-function-declaration
 [Simple Fun #177: Rank Of Element](https://www.codewars.com/kata/58b8cc7e8e7121740700002d) | 3 | 2204 | format-extra-args,incompatible-pointer-types,int-conversion
-[Replace the extension](https://www.codewars.com/kata/59fe01658ba91417880000a0) | 3 | 1165 | sign-compare
 [Picture Contest - Extract the message](https://www.codewars.com/kata/5a06238a80171f824300003c) | 3 | 1677 | implicit-function-declaration,int-conversion,sign-compare
-[Numbers  Game (Help me play !)](https://www.codewars.com/kata/5949dca57ca3c66f32000081) | 3 | 918 | implicit-function-declaration
-[Is it a Tree?](https://www.codewars.com/kata/5a57b668b3bfa8429d000018) | 3 | 382 | implicit-function-declaration,return-type,unused-variable
-[Expression Transpiler](https://www.codewars.com/kata/597ccf7613d879c4cb00000f) | 3 | 2364 | incompatible-pointer-types-discards-qualifiers,parentheses
-[C/C++ Puzzle: Arithmetic Maze](https://www.codewars.com/kata/5a0fb51eba2a14cb0a000062) | 3 | 324 | unused-function,unused-variable
 [Cartesian neighbors distance](https://www.codewars.com/kata/59cd39a7a25c8c117d00020c) | 2 | 746 | unused-parameter
 [Srot the inner ctonnet in dsnnieedcg oredr](https://www.codewars.com/kata/5898b4b71d298e51b600014b) | 1 | 335 | implicit-function-declaration
 [Simple Fun #198: Cake Slice](https://www.codewars.com/kata/58c8a41bedb423240a000007) | 1 | 201 | implicit-function-declaration
