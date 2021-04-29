@@ -92,16 +92,4 @@ pub enum Capital {
 
 [`float_eq`](https://docs.rs/float_eq/0.5.0/float_eq/) was added to Rust 1.50. The following kata have tests matching `/assert_fuzzy/`, so it should probably be replaced.
 
-1. [Braking well](https://www.codewars.com/kata/565c0fa6e3a7d39dee000125/rust)
-1. [Euler's method for a first-order ODE](https://www.codewars.com/kata/56347fcfd086de8f11000014/rust)
-1. [Floating-point Approximation (I)](https://www.codewars.com/kata/58184387d14fc32f2b0012b2/rust)
-1. [Floating-point Approximation (III)](https://www.codewars.com/kata/5b0c0ec907756ffcff00006e/rust)
-1. [Going to zero or to infinity?](https://www.codewars.com/kata/55a29405bc7d2efaff00007c/rust)
-1. [Magnet particules in boxes](https://www.codewars.com/kata/56c04261c3fcf33f2d000534/rust)
-1. [Parabolic Arc Length](https://www.codewars.com/kata/562e274ceca15ca6e70000d3/rust)
-1. [Positions Average](https://www.codewars.com/kata/59f4a0acbee84576800000af/rust)
-1. [Probabilities for Sums in Rolling  Cubic Dice](https://www.codewars.com/kata/56f78a42f749ba513b00037f/rust)
-1. [Rainfall](https://www.codewars.com/kata/56a32dd6e4f4748cc3000006/rust)
-1. [Robinson Crusoe](https://www.codewars.com/kata/5d95b7644a336600271f52ba/rust)
-1. [Simpson's Rule - Approximate Integration](https://www.codewars.com/kata/565abd876ed46506d600000d/rust)
-1. [Which x for that sum?](https://www.codewars.com/kata/5b1cd19fcd206af728000056/rust)
+*nil*
