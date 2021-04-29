@@ -88,12 +88,6 @@ pub enum Capital {
 
 1. [Transforming Maze Solver](https://www.codewars.com/kata/5b86a6d7a4dcc13cd900000b/rust) Return empty `Vec` when no solution.
 
-## Failing Random Tests
-
-The reference solution sometimes fails random tests.
-
-1. [Prime reduction](https://www.codewars.com/kata/59aa6567485a4d03ff0000ca/rust)
-
 ## Use `float_eq`
 
 [`float_eq`](https://docs.rs/float_eq/0.5.0/float_eq/) was added to Rust 1.50. The following kata have tests matching `/assert_fuzzy/`, so it should probably be replaced.
