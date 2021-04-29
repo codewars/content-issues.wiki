@@ -91,13 +91,6 @@ pub enum Capital {
     > … and will return the output of the interpreted code (**always as a string**), produced by the `.` instruction.
 
 
-## Missing Random Tests
-
-1. [Help your granny!](https://www.codewars.com/kata/5536a85b6ed4ee5a78000035/rust)
-1. [Moves in squared strings (IV)](https://www.codewars.com/kata/56dbf59b0a10feb08c000227/rust)
-1. [My smallest code interpreter (aka Brainf\*\*k)](https://www.codewars.com/kata/526156943dfe7ce06200063e/rust)
-1. [Valid Braces](https://www.codewars.com/kata/5277c8a221e209d3f6000b56/rust)
-
 ## Failing Random Tests
 
 The reference solution sometimes fails random tests.
