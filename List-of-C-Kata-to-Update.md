@@ -24,14 +24,8 @@ Kata | Count | Bytes | Warnings |
 [Escape the maze](https://www.codewars.com/kata/5877027d885d4f6144000404) | 6 | 965 | implicit-function-declaration,int-conversion,unused-parameter,unused-variable
 [Digital cypher](https://www.codewars.com/kata/592e830e043b99888600002d) | 6 | 1936 | missing-braces,missing-field-initializers,parentheses
 [6 By 6 Skyscrapers](https://www.codewars.com/kata/5679d5a3f2272011d700000d) | 6 | 2700 | logical-op-parentheses,parentheses,unsequenced
-[The dropWhile Function](https://www.codewars.com/kata/54f9c37106098647f400080a) | 5 | 1365 | implicit-function-declaration,int-to-pointer-cast,unused-parameter
 [Calculate the Area under the polynomial curve!](https://www.codewars.com/kata/59418eb205b360495100018b) | 5 | 803 | sign-compare,unused-variable
-[Add All](https://www.codewars.com/kata/5b7d7ce57a0c9d86c700014b) | 5 | 1286 | implicit-function-declaration
-[7×7 Skyscrapers](https://www.codewars.com/kata/5917a2205ffc30ec3a0000a8) | 5 | 2179 | logical-op-parentheses,parentheses,unsequenced
 [Simple letter removal](https://www.codewars.com/kata/5b728f801db5cec7320000c7) | 4 | 2420 | implicit-function-declaration,int-conversion,sign-compare
-[Roman Numerals Helper](https://www.codewars.com/kata/51b66044bce5799a7f000003) | 4 | 674 | implicit-function-declaration,unused-variable
-[Easy Cyclist's Training](https://www.codewars.com/kata/5879f95892074d769f000272) | 4 | 1302 | implicit-function-declaration
-[Brainfuck Translator](https://www.codewars.com/kata/58924f2ca8c628f21a0001a1) | 4 | 3780 | incompatible-pointer-types-discards-qualifiers,parentheses
 [Simple Fun #177: Rank Of Element](https://www.codewars.com/kata/58b8cc7e8e7121740700002d) | 3 | 2204 | format-extra-args,incompatible-pointer-types,int-conversion
 [Picture Contest - Extract the message](https://www.codewars.com/kata/5a06238a80171f824300003c) | 3 | 1677 | implicit-function-declaration,int-conversion,sign-compare
 [Cartesian neighbors distance](https://www.codewars.com/kata/59cd39a7a25c8c117d00020c) | 2 | 746 | unused-parameter
