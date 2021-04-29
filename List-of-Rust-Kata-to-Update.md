@@ -23,10 +23,3 @@ For affected kata, also consider fixing any unidiomatic Rust because it's a brea
 1. [Moves in squared strings (IV)](https://www.codewars.com/kata/56dbf59b0a10feb08c000227/rust)
 1. [My smallest code interpreter (aka Brainf\*\*k)](https://www.codewars.com/kata/526156943dfe7ce06200063e/rust)
 1. [Valid Braces](https://www.codewars.com/kata/5277c8a221e209d3f6000b56/rust)
-
-
-## Use `float_eq`
-
-[`float_eq`](https://docs.rs/float_eq/0.5.0/float_eq/) was added to Rust 1.50. The following kata have tests matching `/assert_fuzzy/`, so it should probably be replaced.
-
-*nil*
