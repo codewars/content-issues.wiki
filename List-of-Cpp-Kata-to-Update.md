@@ -14,7 +14,6 @@ Kata | Count | Bytes | Warnings
 [[NCP] No Comments Please : erase all comments in a C/C++ code .](https://www.codewars.com/kata/59d4fb429b769948a00008d6) | 8 | 2171 | parentheses-equality,unused-parameter
 [Multiplying numbers as strings](https://www.codewars.com/kata/55911ef14065454c75000062) | 8 | 2696 | sign-compare
 [Square sums](https://www.codewars.com/kata/5a667236145c462103000091) | 7 | 1627 | sign-compare
-[Sliding Puzzle Solver](https://www.codewars.com/kata/5a20eeccee1aae3cbc000090) | 7 | 1837 | sign-compare
 [BECOME IMMORTAL](https://www.codewars.com/kata/59568be9cc15b57637000054) | 7 | 2617 | format,shift-op-parentheses
 [ASCII Games: Warning: Ice!](https://www.codewars.com/kata/58f4cc4e43251b1be6000082) | 7 | 2513 | sign-compare
 [The boolean order](https://www.codewars.com/kata/59eb1e4a0863c7ff7e000008) | 6 | 1415 | sign-compare
