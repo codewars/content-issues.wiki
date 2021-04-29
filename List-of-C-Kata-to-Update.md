@@ -51,19 +51,9 @@ Kata | Count | Bytes | Warnings |
 [Cartesian neighbors distance](https://www.codewars.com/kata/59cd39a7a25c8c117d00020c) | 2 | 746 | unused-parameter
 [Automorphic Number (Special Numbers Series  #6)](https://www.codewars.com/kata/5a58d889880385c2f40000aa) | 2 | 1156 | implicit-function-declaration
 [At Least n Items](https://www.codewars.com/kata/5b275c459212cbe08d0000a6) | 2 | 554 | conditional-type-mismatch,implicit-function-declaration
-[Weird prime generator](https://www.codewars.com/kata/562b384167350ac93b00010c) | 1 | 152 | unused-function
-[Three added Characters](https://www.codewars.com/kata/5971b219d5db74843a000052) | 1 | 632 | implicit-function-declaration
-[String: return formatted string](https://www.codewars.com/kata/580627d7c3c7798449000183) | 1 | 365 | implicit-function-declaration
 [Srot the inner ctonnet in dsnnieedcg oredr](https://www.codewars.com/kata/5898b4b71d298e51b600014b) | 1 | 335 | implicit-function-declaration
 [Simple Fun #198: Cake Slice](https://www.codewars.com/kata/58c8a41bedb423240a000007) | 1 | 201 | implicit-function-declaration
-[Simple Fun #144: Distinct Digit Year](https://www.codewars.com/kata/58aa68605aab54a26c0001a6) | 1 | 174 | implicit-function-declaration
-[See You Next Happy Number](https://www.codewars.com/kata/5b234007d74b5b90f20000a8) | 1 | 321 | implicit-function-declaration
 [Secret Agent Time Travel Calculations](https://www.codewars.com/kata/5c1556f37f0627f75b0000d5) | 1 | 264 | unused-variable
-[Next bigger number with the same digits](https://www.codewars.com/kata/55983863da40caa2c900004e) | 1 | 139 | unused-variable
 [Laxative Shot Roulette ](https://www.codewars.com/kata/5b02ae6aa2afd8f1b4001ba4) | 1 | 614 | implicit-function-declaration
-[Image Processing](https://www.codewars.com/kata/5239078120eeabe18f0000da) | 1 | 1578 | pointer-sign
 [Guarding the AlgoLandia](https://www.codewars.com/kata/5d0d1c14c843440026d7958e) | 1 | 594 | implicit-function-declaration
-[Experimenting with a sequence of complex numbers](https://www.codewars.com/kata/5b06c990908b7eea73000069) | 1 | 349 | implicit-function-declaration
-[C Puzzle: Extract Field from a Double Value](https://www.codewars.com/kata/59e5f1b77905df91aa000024) | 1 | 127 | unused-variable
-[Counting Rectangle Triangles ](https://www.codewars.com/kata/57d99f6bbfcdc5b3b0000286) | 1 | 1053 | implicit-function-declaration
 [Count all the sheep on farm in the heights of New Zealand](https://www.codewars.com/kata/58e0f0bf92d04ccf0a000010) | 1 | 174 | implicit-function-declaration
