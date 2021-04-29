@@ -1,3 +1,5 @@
+List of Rust kata that needs to be updated. Note that the reason to update is not limited to the runner change. Any content issue that should be addressed can be listed here.
+
 ## Preloaded Code
 
 From Rust 1.50, we stopped concatenating preloaded code and started to use `preloaded.rs`. This fixes the line number mismatch, minimizes the awkwardness, and makes it easier for users to solve locally.
@@ -13,6 +15,15 @@ For affected kata, also consider fixing any unidiomatic Rust because it's a brea
 ## Unidiomatic Rust?
 
 1. [Transforming Maze Solver](https://www.codewars.com/kata/5b86a6d7a4dcc13cd900000b/rust) Return empty `Vec` when no solution.
+
+
+## Missing Random Tests
+
+1. [Help your granny!](https://www.codewars.com/kata/5536a85b6ed4ee5a78000035/rust)
+1. [Moves in squared strings (IV)](https://www.codewars.com/kata/56dbf59b0a10feb08c000227/rust)
+1. [My smallest code interpreter (aka Brainf\*\*k)](https://www.codewars.com/kata/526156943dfe7ce06200063e/rust)
+1. [Valid Braces](https://www.codewars.com/kata/5277c8a221e209d3f6000b56/rust)
+
 
 ## Use `float_eq`
 
