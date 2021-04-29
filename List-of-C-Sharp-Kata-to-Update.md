@@ -24,8 +24,4 @@ Looks like `System.CodeDom` assembly needs to be added as a reference.
 - `Microsoft.CodeAnalysis.CSharp.Scripting` `3.8.0`
 - `System.CodeDom` `5.0.0`
 
-1. [Graphics 04: Complete Function Grapher (~15 Lines of Code?!)](https://www.codewars.com/kata/56bb0aa60e8b298832000bfa/csharp)
-1. [Reflection #2 - Give me all methods](https://www.codewars.com/kata/5770e4a5f7d4d2e0e4000073/csharp)
 1. [Reflection #3  - Add the member-results](https://www.codewars.com/kata/57722700c37fc4cc99000033/csharp)
-1. [Reflection #4 - Complete-Invoke](https://www.codewars.com/kata/57853f88a1b8d5c4030001de/csharp)
-1. [RunTime Compiler](https://www.codewars.com/kata/56b27f35c616d3b889000043/csharp)
