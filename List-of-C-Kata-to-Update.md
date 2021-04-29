@@ -15,8 +15,6 @@ Kata | Count | Bytes | Warnings |
 [To BrainFuck Transpiler](https://www.codewars.com/kata/59f9cad032b8b91e12000035) | 11 | 12377 | absolute-value,char-subscripts,dangling-else,format,implicit-function-declaration,logical-op-parentheses,parentheses,unsequenced,unused-value,unused-variable
 [Lottery Ticket](https://www.codewars.com/kata/57f625992f4d53c24200070e) | 10 | 3391 | implicit-function-declaration,incompatible-pointer-types-discards-qualifiers,int-conversion,sign-compare
 [Variable Number of Arguments in C, without "va"](https://www.codewars.com/kata/59f3f88c25d57513d600014f) | 8 | 1420 | implicit-function-declaration,unused-variable
-[Next smaller number with the same digits](https://www.codewars.com/kata/5659c6d896bc135c4c00021e) | 8 | 11864 | sign-compare
-[Insane Coloured Triangles](https://www.codewars.com/kata/5a331ea7ee1aae8f24000175) | 8 | 1474 | implicit-function-declaration
 [Digital cypher vol 2](https://www.codewars.com/kata/592edfda5be407b9640000b2) | 8 | 2435 | implicit-function-declaration,incompatible-pointer-types-discards-qualifiers,missing-braces,missing-field-initializers
 [Variable Number of Arguments in C](https://www.codewars.com/kata/59cf525a23dacca37200005a) | 6 | 1201 | implicit-function-declaration
 [Regular expression parser](https://www.codewars.com/kata/5470c635304c127cad000f0d) | 6 | 5264 | implicit-function-declaration,int-to-void-pointer-cast,missing-field-initializers,parentheses
