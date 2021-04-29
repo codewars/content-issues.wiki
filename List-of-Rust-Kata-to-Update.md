@@ -87,9 +87,6 @@ pub enum Capital {
 ## Unidiomatic Rust?
 
 1. [Transforming Maze Solver](https://www.codewars.com/kata/5b86a6d7a4dcc13cd900000b/rust) Return empty `Vec` when no solution.
-1. [My smallest code interpreter (aka Brainf\*\*k)](https://www.codewars.com/kata/526156943dfe7ce06200063e/rust) Takes `Vec<u8>` and outputs `Vec<u8>`, while the description states:
-    > … and will return the output of the interpreted code (**always as a string**), produced by the `.` instruction.
-
 
 ## Failing Random Tests
 
