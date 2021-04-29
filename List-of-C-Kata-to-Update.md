@@ -24,7 +24,6 @@ Kata | Count | Bytes | Warnings |
 [Escape the maze](https://www.codewars.com/kata/5877027d885d4f6144000404) | 6 | 965 | implicit-function-declaration,int-conversion,unused-parameter,unused-variable
 [Digital cypher](https://www.codewars.com/kata/592e830e043b99888600002d) | 6 | 1936 | missing-braces,missing-field-initializers,parentheses
 [6 By 6 Skyscrapers](https://www.codewars.com/kata/5679d5a3f2272011d700000d) | 6 | 2700 | logical-op-parentheses,parentheses,unsequenced
-[Calculate the Area under the polynomial curve!](https://www.codewars.com/kata/59418eb205b360495100018b) | 5 | 803 | sign-compare,unused-variable
 [Simple letter removal](https://www.codewars.com/kata/5b728f801db5cec7320000c7) | 4 | 2420 | implicit-function-declaration,int-conversion,sign-compare
 [Simple Fun #177: Rank Of Element](https://www.codewars.com/kata/58b8cc7e8e7121740700002d) | 3 | 2204 | format-extra-args,incompatible-pointer-types,int-conversion
 [Picture Contest - Extract the message](https://www.codewars.com/kata/5a06238a80171f824300003c) | 3 | 1677 | implicit-function-declaration,int-conversion,sign-compare
