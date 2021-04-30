@@ -3443,7 +3443,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Traverse array elements diagonally](https://www.codewars.com/kata/5968fb556875980bd900000f/python)
 1. [Tree to list](https://www.codewars.com/kata/56ef9790740d30a7ff000199/python)
 1. [Tri-Bicolor Tiling](https://www.codewars.com/kata/599266b417bc9785f2000001/python)
-1. [Triangle area.](https://www.codewars.com/kata/59bd84b8a0640e7c49002398/python)
 1. [Triangle number check](https://www.codewars.com/kata/557e8a141ca1f4caa70000a6/python)
 1. [Triangle of Multiples (Easy One)](https://www.codewars.com/kata/58ecc0a8342ee5e920000115/python)
 1. [Triangle type](https://www.codewars.com/kata/53907ac3cd51b69f790006c5/python)
