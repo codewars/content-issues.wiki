@@ -50,13 +50,7 @@ Unfortunately, there are many from myjinxin. Also, remove/minimize any logs in t
 
 > NOTE: If you find a repeating pattern that can be fixed using a Ruby script, let me know.
 
-1. [ Baby shark lyrics generator](https://www.codewars.com/kata/5d076515e102162ac0dc514e/ruby)
-1. [ Calculate Fibonacci  return count of digit occurrences](https://www.codewars.com/kata/5779f894ec8832493f00002d/ruby)
-1. [ Simple Fun #195: Guess Hat Color](https://www.codewars.com/kata/58c21c4ff130b7cab400009e/ruby)
 1. ["Very  Even" Numbers.](https://www.codewars.com/kata/58c9322bedb4235468000019/ruby)
-1. [(Ready for) Prime Time](https://www.codewars.com/kata/521ef596c106a935c0000519/ruby)
-1. [[ Code Golf ] Add 2 values for each](https://www.codewars.com/kata/5a99a1418e503ffb8300384c/ruby)
-1. [[Code Golf] Length of Month](https://www.codewars.com/kata/5fc4e46867a010002b4b5f70/ruby)
 1. [[Code Golf] Leyland Numbers](https://www.codewars.com/kata/6021ab77b00bf1000dd276d3/ruby)
 1. [[Code Golf] Return Odd No Matter What](https://www.codewars.com/kata/5f882dcc272e7a00287743f5/ruby)
 1. [[Code Golf] The Twelve Days of Christmas](https://www.codewars.com/kata/6001a06c6aad37000873b48f/ruby)
