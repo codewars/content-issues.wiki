@@ -75,7 +75,6 @@ Kata | Count | Bytes | Warnings
 [Esolang Interpreters #4 - Boolfuck Interpreter](https://www.codewars.com/kata/5861487fdb20cff3ab000030) | 1 | 535 | parentheses
 [Counting Valleys](https://www.codewars.com/kata/5da9973d06119a000e604cb6) | 1 | 207 | unused-parameter
 [Cigar Strings (Easy)](https://www.codewars.com/kata/5b64d2cd83d64828ce000039) | 1 | 346 | sign-compare
-[Zero Sequence](https://www.codewars.com/kata/5f05e270fa2ae0001be4e345) | 0 | 10471 | None, but outputs to stderr
 
 ## `using namespace std;` in Preloaded
 
