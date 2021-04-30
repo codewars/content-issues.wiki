@@ -13,12 +13,6 @@ Kata | Count | Bytes | Warnings
 [Gerrymander Solver](https://www.codewars.com/kata/5a70285ab17101627a000024) | 17 | 4330 | sign-compare,unused-variable
 [Cut the cake](https://www.codewars.com/kata/586214e1ef065414220000a8) | 13 | 3683 | sign-compare
 [Balancing planes](https://www.codewars.com/kata/5f2b67a2f35718001cc39699) | 13 | 2622 | sign-compare,unused-value
-[The boolean order](https://www.codewars.com/kata/59eb1e4a0863c7ff7e000008) | 6 | 1415 | sign-compare
-[Regular expression parser](https://www.codewars.com/kata/5470c635304c127cad000f0d) | 6 | 3616 | missing-field-initializers,parentheses
-[Range Extraction](https://www.codewars.com/kata/51ba717bb08c1cd60f00002f) | 6 | 1468 | sign-compare
-[Insane Coloured Triangles](https://www.codewars.com/kata/5a331ea7ee1aae8f24000175) | 6 | 1261 | constant-conversion,ignored-qualifiers
-[Cable Matching Problem](https://www.codewars.com/kata/5549dea83e7e6cda420000c4) | 6 | 1506 | sign-compare
-[Boggle Word Checker](https://www.codewars.com/kata/57680d0128ed87c94f000bfd) | 6 | 1473 | sign-compare
 [Whitespace Interpreter](https://www.codewars.com/kata/52dc4688eca89d0f820004c6) | 4 | 1420 | overloaded-virtual,sign-compare
 [Train your skills in writing/reading from files while using classes](https://www.codewars.com/kata/5ba575f239d1afa14c000052) | 4 | 1012 | sign-compare
 [Tic-Tac-Toe (3D)](https://www.codewars.com/kata/5aa67541373c2e69a20000c9) | 4 | 872 | missing-braces,sign-compare
