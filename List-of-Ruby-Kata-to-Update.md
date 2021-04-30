@@ -46,6 +46,9 @@ end
 ```
 Unfortunately, there are many from myjinxin. Also, remove/minimize any logs in test cases.
 
+Assertions can be updated to use RSpec matchers at the same time, but fixing the test structure to make it Ruby 3.0 compatible should be prioritized.
+
+
 ---
 
 > NOTE: If you find a repeating pattern that can be fixed using a Ruby script, let me know.
