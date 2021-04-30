@@ -13,11 +13,6 @@ Kata | Count | Bytes | Warnings
 [Gerrymander Solver](https://www.codewars.com/kata/5a70285ab17101627a000024) | 17 | 4330 | sign-compare,unused-variable
 [Cut the cake](https://www.codewars.com/kata/586214e1ef065414220000a8) | 13 | 3683 | sign-compare
 [Balancing planes](https://www.codewars.com/kata/5f2b67a2f35718001cc39699) | 13 | 2622 | sign-compare,unused-value
-[[NCP] No Comments Please : erase all comments in a C/C++ code .](https://www.codewars.com/kata/59d4fb429b769948a00008d6) | 8 | 2171 | parentheses-equality,unused-parameter
-[Multiplying numbers as strings](https://www.codewars.com/kata/55911ef14065454c75000062) | 8 | 2696 | sign-compare
-[Square sums](https://www.codewars.com/kata/5a667236145c462103000091) | 7 | 1627 | sign-compare
-[BECOME IMMORTAL](https://www.codewars.com/kata/59568be9cc15b57637000054) | 7 | 2617 | format,shift-op-parentheses
-[ASCII Games: Warning: Ice!](https://www.codewars.com/kata/58f4cc4e43251b1be6000082) | 7 | 2513 | sign-compare
 [The boolean order](https://www.codewars.com/kata/59eb1e4a0863c7ff7e000008) | 6 | 1415 | sign-compare
 [Regular expression parser](https://www.codewars.com/kata/5470c635304c127cad000f0d) | 6 | 3616 | missing-field-initializers,parentheses
 [Range Extraction](https://www.codewars.com/kata/51ba717bb08c1cd60f00002f) | 6 | 1468 | sign-compare
