@@ -52,16 +52,11 @@ Kata | Count | Bytes | Warnings
 [Basics 02: String - Array - Result?](https://www.codewars.com/kata/56b5dc05e3a3a7691c000c1e) | 2 | 527 | sign-compare
 [Backspaces in string](https://www.codewars.com/kata/5727bb0fe81185ae62000ae3) | 2 | 369 | ignored-qualifiers,sign-compare
 [Alphabet symmetry](https://www.codewars.com/kata/59d9ff9f7905dfeed50000b0) | 2 | 590 | sign-compare
-[Tiny Three-Pass Compiler](https://www.codewars.com/kata/5265b0885fda8eac5900093b) | 1 | 260 | sign-compare
-[Symbolic differentiation of prefix expressions](https://www.codewars.com/kata/584daf7215ac503d5a0001ae) | 1 | 245 | sign-compare
 [Path Finder #4: where are you?](https://www.codewars.com/kata/5a0573c446d8435b8e00009f) | 1 | 303 | sign-compare
 [N queens problem (with one mandatory queen position) - challenge version](https://www.codewars.com/kata/5985ea20695be6079e000003) | 1 | 238 | sign-compare
-[Naive subarray](https://www.codewars.com/kata/595a1cd5ae807b48d7000034) | 1 | 347 | mismatched-new-delete
-[Minimum Number of Coins](https://www.codewars.com/kata/5ed025a21fb44f002440e751) | 1 | 245 | sign-compare
 [Kolakoski Sequence](https://www.codewars.com/kata/5c9068b203b4237e32316244) | 1 | 243 | sign-compare
 [Help  Mrs Jefferson](https://www.codewars.com/kata/59321f29a010d5aa80000066) | 1 | 153 | unused-variable
 [Find most frequent element in a list](https://www.codewars.com/kata/59b1314d44a4b7b93b000073) | 1 | 358 | unused-variable
-[Esolang Interpreters #4 - Boolfuck Interpreter](https://www.codewars.com/kata/5861487fdb20cff3ab000030) | 1 | 535 | parentheses
 [Counting Valleys](https://www.codewars.com/kata/5da9973d06119a000e604cb6) | 1 | 207 | unused-parameter
 [Cigar Strings (Easy)](https://www.codewars.com/kata/5b64d2cd83d64828ce000039) | 1 | 346 | sign-compare
 
