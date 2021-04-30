@@ -7,9 +7,6 @@ Kata | Count | Bytes | Warnings
 [Gerrymander Solver](https://www.codewars.com/kata/5a70285ab17101627a000024) | 17 | 4330 | sign-compare,unused-variable
 [Cut the cake](https://www.codewars.com/kata/586214e1ef065414220000a8) | 13 | 3683 | sign-compare
 [Balancing planes](https://www.codewars.com/kata/5f2b67a2f35718001cc39699) | 13 | 2622 | sign-compare,unused-value
-[Divide integers as strings](https://www.codewars.com/kata/58dea43ff98a7e2124000169) | 12 | 3509 | sign-compare
-[Challenge Fun #10: Integer Square Root](https://www.codewars.com/kata/58a3fa665973c2a6e80000c4) | 12 | 3512 | sign-compare
-[Brainfuck Translator](https://www.codewars.com/kata/58924f2ca8c628f21a0001a1) | 11 | 3521 | sign-compare
 [[NCP] No Comments Please : erase all comments in a C/C++ code .](https://www.codewars.com/kata/59d4fb429b769948a00008d6) | 8 | 2171 | parentheses-equality,unused-parameter
 [Multiplying numbers as strings](https://www.codewars.com/kata/55911ef14065454c75000062) | 8 | 2696 | sign-compare
 [Square sums](https://www.codewars.com/kata/5a667236145c462103000091) | 7 | 1627 | sign-compare
