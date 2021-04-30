@@ -76,7 +76,6 @@ Kata | Count | Bytes | Warnings
 [Counting Valleys](https://www.codewars.com/kata/5da9973d06119a000e604cb6) | 1 | 207 | unused-parameter
 [Cigar Strings (Easy)](https://www.codewars.com/kata/5b64d2cd83d64828ce000039) | 1 | 346 | sign-compare
 [Zero Sequence](https://www.codewars.com/kata/5f05e270fa2ae0001be4e345) | 0 | 10471 | None, but outputs to stderr
-[Fibonacci Numbers](https://www.codewars.com/kata/5de21e21e02b3c001dd27479) | 0 | 452 | None, but outputs to stderr
 
 ## `using namespace std;` in Preloaded
 
