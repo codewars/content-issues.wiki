@@ -1,3 +1,6 @@
+- [Update to Python 3.8](#python-38) List of kata stuck in older Python version. Should be prioritized so we can get rid of the older version.
+- [Update to decorator syntax](#test-framework) List of kata not using the new decorator syntax.
+
 > NOTE: Simply remove the kata from the list after updating.
 
 ## Python 3.8
