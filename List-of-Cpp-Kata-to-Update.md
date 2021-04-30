@@ -28,12 +28,8 @@ Kata | Count | Bytes | Warnings
 [Cartesian neighbors distance](https://www.codewars.com/kata/59cd39a7a25c8c117d00020c) | 4 | 696 | unused-parameter
 [Alphabet war - airstrike - letters massacre](https://www.codewars.com/kata/5938f5b606c3033f4700015a) | 4 | 1004 | sign-compare
 [Simple letter removal](https://www.codewars.com/kata/5b728f801db5cec7320000c7) | 3 | 932 | sign-compare
-[See You Next Happy Number](https://www.codewars.com/kata/5b234007d74b5b90f20000a8) | 3 | 3527 | sign-compare
 [Lottery Ticket](https://www.codewars.com/kata/57f625992f4d53c24200070e) | 3 | 617 | sign-compare,unused-variable
-[Leonardo numbers](https://www.codewars.com/kata/5b2117eea454c89d4400005f) | 3 | 770 | sign-compare
-[Counting Rectangle Triangles ](https://www.codewars.com/kata/57d99f6bbfcdc5b3b0000286) | 3 | 749 | sign-compare
 [Containers](https://www.codewars.com/kata/5b80dea49895f71f3e00002d) | 3 | 745 | ignored-qualifiers,sign-compare
-[C/C++ Puzzle: Arithmetic Maze](https://www.codewars.com/kata/5a0fb51eba2a14cb0a000062) | 3 | 330 | unused-function,unused-variable
 [Vonhyou's Math Class!](https://www.codewars.com/kata/5a5191208803859da10001a7) | 2 | 466 | sign-compare
 [Vault experience (1): Enough water for how many days?](https://www.codewars.com/kata/576d209bed916d2ea30000f7) | 2 | 506 | sign-compare
 [Tri-Bicolor Tiling](https://www.codewars.com/kata/599266b417bc9785f2000001) | 2 | 474 | sign-compare
