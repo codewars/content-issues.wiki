@@ -4,7 +4,6 @@ Kata | Count | Bytes | Warnings |
 ---- | ---------: | ------: | -------- 
 [Alphabet war](https://www.codewars.com/kata/59377c53e66267c8f6000027) | 37 | 8502 | format-security,implicit-function-declaration,incompatible-pointer-types-discards-qualifiers,int-conversion,missing-braces,missing-field-initializers
 [Cross Product of Vectors](https://www.codewars.com/kata/54566695309908a6590005f1) | 35 | 8637 | format,implicit-function-declaration,incompatible-pointer-types,incompatible-pointer-types-discards-qualifiers,missing-braces,missing-field-initializers
-[Berg and the Bloom filters](https://www.codewars.com/kata/5cd955d0a695ae0025f8ea6a) | 17 | 6402 | format,implicit-function-declaration,int-conversion,unused-variable
 [Simple remove duplicates](https://www.codewars.com/kata/5ba38ba180824a86850000f7) | 15 | 5771 | format,incompatible-pointer-types-discards-qualifiers,sign-compare
 [Alphabet wars - reinforces massacre](https://www.codewars.com/kata/593e2077edf0d3e2d500002d) | 13 | 4751 | implicit-function-declaration,incompatible-pointer-types-discards-qualifiers,missing-braces,missing-field-initializers
 [Lottery Ticket](https://www.codewars.com/kata/57f625992f4d53c24200070e) | 10 | 3391 | implicit-function-declaration,incompatible-pointer-types-discards-qualifiers,int-conversion,sign-compare
