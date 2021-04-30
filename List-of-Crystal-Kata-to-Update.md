@@ -14,23 +14,18 @@ Many of the translations by one user have nested `it`, and apparently have been 
 
 ---
 
-1. [8 inch pizza equivalence](https://www.codewars.com/kata/599bb194b7a047b04d000077/crystal)
 1. [Alex & snooker: points earned.](https://www.codewars.com/kata/58b96d99404be9187c000003/crystal)
 1. [Alex & snooker: scores.](https://www.codewars.com/kata/58b28e5830473070e5000007/crystal)
-1. [All Star Code Challenge #28](https://www.codewars.com/kata/5866e6992e8d9cdbcd00040a/crystal)
-1. [Are the numbers in order?](https://www.codewars.com/kata/56b7f2f3f18876033f000307/crystal)
+1. [All Star Code Challenge #28](https://www.codewars.com/kata/5866e6992e8d9cdbcd00040a/crystal)//
 1. [Arrays and hex color codes](https://www.codewars.com/kata/597a660f59873cc353000061/crystal)
 1. [Balanced Number (Special Numbers Series #1 ) ](https://www.codewars.com/kata/5a4e3782880385ba68000018/crystal)
 1. [Basics 08: Find next higher number with same Bits (1's)](https://www.codewars.com/kata/56bdd0aec5dc03d7780010a5/crystal)
-1. [Beginner - Reduce but Grow](https://www.codewars.com/kata/57f780909f7e8e3183000078/crystal)
 1. [Binary operations #1](https://www.codewars.com/kata/560e80734267381a270000a2/crystal)
 1. [Bonuses](https://www.codewars.com/kata/5d68d05e7a60ba002b0053f6/crystal)
 1. [Boolean logic from scratch](https://www.codewars.com/kata/584d2c19766c2b2f6a00004f/crystal)
 1. [Casino chips](https://www.codewars.com/kata/5e0b72d2d772160011133654/crystal)
 1. [Christmas baubles on the tree](https://www.codewars.com/kata/5856c5f7f37aeceaa100008e/crystal)
 1. [Color Choice](https://www.codewars.com/kata/55be10de92aad5ef28000023/crystal)
-1. [Common Denominators](https://www.codewars.com/kata/54d7660d2daf68c619000d95/crystal)
-1. [Compare powers](https://www.codewars.com/kata/55b2549a781b5336c0000103/crystal)
 1. [Computer problem series #1: Fill the Hard Disk Drive](https://www.codewars.com/kata/5d49c93d089c6e000ff8428c/crystal)
 1. [Consecutive k-Primes](https://www.codewars.com/kata/573182c405d14db0da00064e/crystal)
 1. [Convert number to reversed array of digits](https://www.codewars.com/kata/5583090cbe83f4fd8c000051/crystal)
@@ -60,8 +55,6 @@ Many of the translations by one user have nested `it`, and apparently have been 
 1. [How many numbers III?](https://www.codewars.com/kata/5877e7d568909e5ff90017e6/crystal)
 1. [Integers: Recreation One](https://www.codewars.com/kata/55aa075506463dac6600010d/crystal)
 1. [Is  my friend cheating?](https://www.codewars.com/kata/5547cc7dcad755e480000004/crystal)
-1. [isEven? - Bitwise Series](https://www.codewars.com/kata/592a33e549fe9840a8000ba1/crystal)
-1. [Jumping  Number (Special Numbers Series  #4)](https://www.codewars.com/kata/5a54e796b3bfa8932c0000ed/crystal)
 1. [k-Primes](https://www.codewars.com/kata/5726f813c8dcebf5ed000a6b/crystal)
 1. [Longest palindrome](https://www.codewars.com/kata/5a0178f66f793bc5b0001728/crystal)
 1. [Master your primes: sieve with memoization](https://www.codewars.com/kata/58603c898989d15e9e000475/crystal)
@@ -78,7 +71,6 @@ Many of the translations by one user have nested `it`, and apparently have been 
 1. [Password generator](https://www.codewars.com/kata/58ade2233c9736b01d0000b3/crystal)
 1. [Password System](https://www.codewars.com/kata/57a23e3753ba332b8e0008da/crystal)
 1. [PRNG: Linear Congruential Generator](https://www.codewars.com/kata/594979a364becbc1ab00003a/crystal)
-1. [Product  Array (Array Series #5)](https://www.codewars.com/kata/5a905c2157c562994900009d/crystal)
 1. [Progressive Spiral Number Branch](https://www.codewars.com/kata/5a26ca51e1ce0e987b0000ee/crystal)
 1. [Quadruple M](https://www.codewars.com/kata/57e56c416cb50810f300002d/crystal)
 1. [Queue time counter [hard core version]](https://www.codewars.com/kata/5b56fdf94c82f1f1c3000cd3/crystal)
@@ -90,18 +82,13 @@ Many of the translations by one user have nested `it`, and apparently have been 
 1. [SCHEDULE YOUR DA(RRA)Y](https://www.codewars.com/kata/581de9a5b7bad5d369000150/crystal)
 1. [Scramblies](https://www.codewars.com/kata/55c04b4cc56a697bb0000048/crystal)
 1. [SHA-256 Cracker](https://www.codewars.com/kata/587f0abdd8730aafd4000035/crystal)
-1. [Smallest possible sum ](https://www.codewars.com/kata/52f677797c461daaf7000740/crystal)
 1. [Some Egyptian fractions](https://www.codewars.com/kata/54f8693ea58bce689100065f/crystal)
-1. [Split Strings](https://www.codewars.com/kata/515de9ae9dcfc28eb6000001/crystal)
-1. [Square Roots: Simplify/Desimplify](https://www.codewars.com/kata/5850e85c6e997bddd300005d/crystal)
 1. [Statistics for an Athletic Association](https://www.codewars.com/kata/55b3425df71c1201a800009c/crystal)
 1. [String subpattern recognition III](https://www.codewars.com/kata/5a4a2973d8e14586c700000a/crystal)
 1. [Sum of a Sequence [Hard-Core Version]](https://www.codewars.com/kata/587a88a208236efe8500008b/crystal): overflows
-1. [Sum of Cubes](https://www.codewars.com/kata/59a8570b570190d313000037/crystal): overflows
 1. [Sum of differences between products and LCMs](https://www.codewars.com/kata/56e56756404bb1c950000992/crystal): overflows
 1. [Sum of Triangular Numbers](https://www.codewars.com/kata/580878d5d27b84b64c000b51/crystal): overflows
 1. [Target Date](https://www.codewars.com/kata/569218bc919ccba77000000b/crystal)
-1. [The Poet And The Pendulum](https://www.codewars.com/kata/5bd776533a7e2720c40000e5/crystal)
 1. [To square(root) or not to square(root)](https://www.codewars.com/kata/57f6ad55cca6e045d2000627/crystal)
 1. [Tortoise racing](https://www.codewars.com/kata/55e2adece53b4cdcb900006c/crystal)
 1. [Tram Capacity](https://www.codewars.com/kata/5b190aa7803388ec97000054/crystal)
