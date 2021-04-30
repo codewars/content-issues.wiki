@@ -50,7 +50,6 @@ Unfortunately, there are many from myjinxin. Also, remove/minimize any logs in t
 
 > NOTE: If you find a repeating pattern that can be fixed using a Ruby script, let me know.
 
-1. ["Very  Even" Numbers.](https://www.codewars.com/kata/58c9322bedb4235468000019/ruby)
 1. [[Code Golf] Leyland Numbers](https://www.codewars.com/kata/6021ab77b00bf1000dd276d3/ruby)
 1. [[Code Golf] Return Odd No Matter What](https://www.codewars.com/kata/5f882dcc272e7a00287743f5/ruby)
 1. [[Code Golf] The Twelve Days of Christmas](https://www.codewars.com/kata/6001a06c6aad37000873b48f/ruby)
