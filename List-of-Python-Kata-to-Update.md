@@ -6,7 +6,6 @@ This section lists kata that failed to update to Python 3.8 automatically. Some 
 
 1. [ Baby shark lyrics generator](https://www.codewars.com/kata/5d076515e102162ac0dc514e/python)
 1. [ RPG Simulator - Defeat the Demon Lord! [Part 2]](https://www.codewars.com/kata/5ea806698dbd1a001af955f3/python)
-1. [[ Code Golf ] Add 2 values for each](https://www.codewars.com/kata/5a99a1418e503ffb8300384c/python)
 1. [[ Code Golf ] Remove duplicated nodes](https://www.codewars.com/kata/5c237d7c1ea8b34b32000244/python)
 1. [[Code Golf] blue ball counter](https://www.codewars.com/kata/5e68b3c5a2e8070029f87280/python)
 1. [@memoize](https://www.codewars.com/kata/59ffef8246d8434b0700001d/python)
