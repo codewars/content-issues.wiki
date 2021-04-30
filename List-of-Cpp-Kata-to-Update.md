@@ -2,7 +2,6 @@ The following C++ kata outputs warnings when tested against the reference soluti
 
 Kata | Count | Bytes | Warnings
 ---- | ----: | ----: | --------
-[CubaLibre](https://www.codewars.com/kata/5b1d3c2425c2bbe333000070) | 24 | 6460 | sign-compare
 [Break the pieces](https://www.codewars.com/kata/527fde8d24b9309d9b000c4e) | 19 | 5104 | sign-compare
 [Blaine is a pain](https://www.codewars.com/kata/59b47ff18bcb77a4d1000076) | 18 | 5205 | sign-compare,unused-function,unused-lambda-capture
 [Gerrymander Solver](https://www.codewars.com/kata/5a70285ab17101627a000024) | 17 | 4330 | sign-compare,unused-variable
