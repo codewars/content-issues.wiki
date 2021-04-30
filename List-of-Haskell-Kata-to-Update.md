@@ -66,4 +66,3 @@ The following kata doesn't have GHC 8.2 supported:
 ### List of Kata with `import System.Random`
 
 1. ~~[Befunge Interpreter](https://www.codewars.com/kata/526c7b931666d07889000a3c/haskell)~~ _Required_
-1. [Spies!  Expose the dirty  double crossers](https://www.codewars.com/kata/58b5e8e0c7500953100000f2/haskell)
