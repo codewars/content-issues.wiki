@@ -51,3 +51,4 @@ For affected kata, also consider fixing any unidiomatic Rust because it's a brea
 1. [Valid Braces](https://www.codewars.com/kata/5277c8a221e209d3f6000b56/rust)
 1. [Highest Scoring Word](https://www.codewars.com/kata/57eb8fcdf670e99d9b000272/rust)
 1. [Good vs Evil](https://www.codewars.com/kata/52761ee4cffbc69732000738/rust)
+1. [Shortest Word](https://www.codewars.com/kata/57cebe1dc6fdc20c57000ac9/rust)
