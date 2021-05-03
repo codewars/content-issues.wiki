@@ -12,11 +12,6 @@ For affected kata, also consider fixing any unidiomatic Rust because it's a brea
 
 1. ~~[Find the Capitals](https://www.codewars.com/kata/53573877d5493b4d6e00050c/rust)~~ *Consider removing the Rust version as the kata is not suitable for Rust*
 
-## Unidiomatic Rust?
-
-1. [Transforming Maze Solver](https://www.codewars.com/kata/5b86a6d7a4dcc13cd900000b/rust) Return empty `Vec` when no solution.
-
-
 ## Missing Random Tests
 
 1. [Help your granny!](https://www.codewars.com/kata/5536a85b6ed4ee5a78000035/rust)
