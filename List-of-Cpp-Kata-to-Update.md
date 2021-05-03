@@ -30,14 +30,8 @@ Kata | Count | Bytes | Warnings
 [Minimum and Maximum Product of k Elements - Advanced](https://www.codewars.com/kata/5b05867c87566a947a00001c) | 2 | 422 | sign-compare
 [GA-DE-RY-PO-LU-KI cypher vol 2](https://www.codewars.com/kata/592b7b16281da94068000107) | 2 | 590 | sign-compare
 [GA-DE-RY-PO-LU-KI cypher](https://www.codewars.com/kata/592a6ad46d6c5a62b600003f) | 2 | 590 | sign-compare
-[Factorial tail](https://www.codewars.com/kata/55c4eb777e07c13528000021) | 2 | 297 | sign-compare,unused-variable
-[Expression Transpiler](https://www.codewars.com/kata/597ccf7613d879c4cb00000f) | 2 | 1586 | parentheses
-[Explosive Sum](https://www.codewars.com/kata/52ec24228a515e620b0005ef) | 2 | 362 | sign-compare
-[Even numbers in an array](https://www.codewars.com/kata/5a431c0de1ce0ec33a00000c) | 2 | 426 | sign-compare
-[Escape with your booty!](https://www.codewars.com/kata/5b0560ef4e44b721850000e8) | 2 | 4899 | delete-non-abstract-non-virtual-dtor
 [Digital cypher vol 2](https://www.codewars.com/kata/592edfda5be407b9640000b2) | 2 | 577 | sign-compare
 [Counting ASCII Art Squares](https://www.codewars.com/kata/5bf71b94e50d1b00590000fe) | 2 | 627 | sign-compare
-[Battleship field validator](https://www.codewars.com/kata/52bb6539a4cf1b12d90005b7) | 2 | 457 | sign-compare
 [Basics 02: String - Array - Result?](https://www.codewars.com/kata/56b5dc05e3a3a7691c000c1e) | 2 | 527 | sign-compare
 [Backspaces in string](https://www.codewars.com/kata/5727bb0fe81185ae62000ae3) | 2 | 369 | ignored-qualifiers,sign-compare
 [Alphabet symmetry](https://www.codewars.com/kata/59d9ff9f7905dfeed50000b0) | 2 | 590 | sign-compare
