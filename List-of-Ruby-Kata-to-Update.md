@@ -6,11 +6,7 @@ From Ruby 3.0, we'll be using RSpec under the hood instead of a custom test fram
 
 `/home/codewarrior/solution.txt` no longer exists, use `/workspace/solution.txt`, which is the standard location for all languages and versions (also exists in older language versions).
 
----
-
-`Test.describe` and `Test.it` are no longer supported. The following kata failed to update automatically (test failed after removing `Test.`, so the change was not persisted):
-
-- [Challenge Fun #20: Edge Detection](https://www.codewars.com/kata/58bfa40c43fadb4edb0000b5/ruby): Timeouts
+`Test.describe` and `Test.it` are no longer supported.
 
 
 ## To Update
