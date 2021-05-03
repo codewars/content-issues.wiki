@@ -16,7 +16,6 @@ Kata | Count | Bytes | Warnings
 [Matrix creation](https://www.codewars.com/kata/5a34da5dee1aae516d00004a) | 4 | 961 | sign-compare
 [Inside Out Strings](https://www.codewars.com/kata/57ebdf1c2d45a0ecd7002cd5) | 4 | 820 | sign-compare
 [How many feelings?](https://www.codewars.com/kata/5a33ec23ee1aaebecf000130) | 4 | 1042 | sign-compare
-[Fiber Optic Network](https://www.codewars.com/kata/5a288fe68882f3cb420000e0) | 4 | 518 | unused-variable
 [Digital cypher](https://www.codewars.com/kata/592e830e043b99888600002d) | 4 | 1326 | sign-compare
 [Custom Christmas Tree III: the center of leaves](https://www.codewars.com/kata/5a4076f3e1ce0ee6d4000010) | 4 | 976 | sign-compare
 [Cartesian neighbors distance](https://www.codewars.com/kata/59cd39a7a25c8c117d00020c) | 4 | 696 | unused-parameter
