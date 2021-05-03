@@ -13,18 +13,12 @@ Kata | Count | Bytes | Warnings
 [Gerrymander Solver](https://www.codewars.com/kata/5a70285ab17101627a000024) | 17 | 4330 | sign-compare,unused-variable
 [Cut the cake](https://www.codewars.com/kata/586214e1ef065414220000a8) | 13 | 3683 | sign-compare
 [Balancing planes](https://www.codewars.com/kata/5f2b67a2f35718001cc39699) | 13 | 2622 | sign-compare,unused-value
-[Whitespace Interpreter](https://www.codewars.com/kata/52dc4688eca89d0f820004c6) | 4 | 1420 | overloaded-virtual,sign-compare
-[Train your skills in writing/reading from files while using classes](https://www.codewars.com/kata/5ba575f239d1afa14c000052) | 4 | 1012 | sign-compare
-[Tic-Tac-Toe (3D)](https://www.codewars.com/kata/5aa67541373c2e69a20000c9) | 4 | 872 | missing-braces,sign-compare
-[Mexican Wave](https://www.codewars.com/kata/58f5c63f1e26ecda7e000029) | 4 | 1165 | sign-compare
 [Matrix creation](https://www.codewars.com/kata/5a34da5dee1aae516d00004a) | 4 | 961 | sign-compare
-[LCM Cardinality](https://www.codewars.com/kata/5c45bef3b6adcb0001d3cc5f) | 4 | 946 | sign-compare
 [Inside Out Strings](https://www.codewars.com/kata/57ebdf1c2d45a0ecd7002cd5) | 4 | 820 | sign-compare
 [How many feelings?](https://www.codewars.com/kata/5a33ec23ee1aaebecf000130) | 4 | 1042 | sign-compare
 [Fiber Optic Network](https://www.codewars.com/kata/5a288fe68882f3cb420000e0) | 4 | 518 | unused-variable
 [Digital cypher](https://www.codewars.com/kata/592e830e043b99888600002d) | 4 | 1326 | sign-compare
 [Custom Christmas Tree III: the center of leaves](https://www.codewars.com/kata/5a4076f3e1ce0ee6d4000010) | 4 | 976 | sign-compare
-[Counting Change Combinations](https://www.codewars.com/kata/541af676b589989aed0009e7) | 4 | 885 | sign-compare
 [Cartesian neighbors distance](https://www.codewars.com/kata/59cd39a7a25c8c117d00020c) | 4 | 696 | unused-parameter
 [Alphabet war - airstrike - letters massacre](https://www.codewars.com/kata/5938f5b606c3033f4700015a) | 4 | 1004 | sign-compare
 [Simple letter removal](https://www.codewars.com/kata/5b728f801db5cec7320000c7) | 3 | 932 | sign-compare
