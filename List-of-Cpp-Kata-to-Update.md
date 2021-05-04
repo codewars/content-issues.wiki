@@ -22,11 +22,6 @@ Kata | Count | Bytes | Warnings
 [Alphabet war - airstrike - letters massacre](https://www.codewars.com/kata/5938f5b606c3033f4700015a) | 4 | 1004 | sign-compare
 [Simple letter removal](https://www.codewars.com/kata/5b728f801db5cec7320000c7) | 3 | 932 | sign-compare
 [Lottery Ticket](https://www.codewars.com/kata/57f625992f4d53c24200070e) | 3 | 617 | sign-compare,unused-variable
-[Vault experience (1): Enough water for how many days?](https://www.codewars.com/kata/576d209bed916d2ea30000f7) | 2 | 506 | sign-compare
-[Tri-Bicolor Tiling](https://www.codewars.com/kata/599266b417bc9785f2000001) | 2 | 474 | sign-compare
-[Srot the inner ctonnet in dsnnieedcg oredr](https://www.codewars.com/kata/5898b4b71d298e51b600014b) | 2 | 432 | unused-parameter
-[Schrödinger's Boolean](https://www.codewars.com/kata/5a5f9f80f5dc3f942b002309) | 2 | 348 | unused-parameter
-[Minimum and Maximum Product of k Elements - Advanced](https://www.codewars.com/kata/5b05867c87566a947a00001c) | 2 | 422 | sign-compare
 [GA-DE-RY-PO-LU-KI cypher vol 2](https://www.codewars.com/kata/592b7b16281da94068000107) | 2 | 590 | sign-compare
 [GA-DE-RY-PO-LU-KI cypher](https://www.codewars.com/kata/592a6ad46d6c5a62b600003f) | 2 | 590 | sign-compare
 [Digital cypher vol 2](https://www.codewars.com/kata/592edfda5be407b9640000b2) | 2 | 577 | sign-compare
