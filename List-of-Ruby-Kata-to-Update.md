@@ -49,8 +49,8 @@ Assertions can be updated to use RSpec matchers at the same time, but fixing the
 
 > NOTE: If you find a repeating pattern that can be fixed using a Ruby script, let me know.
 
-1. [[Code Golf] Leyland Numbers](https://www.codewars.com/kata/6021ab77b00bf1000dd276d3/ruby)
-1. [[Code Golf] Return Odd No Matter What](https://www.codewars.com/kata/5f882dcc272e7a00287743f5/ruby)
+1. ~~[[Code Golf] Leyland Numbers](https://www.codewars.com/kata/6021ab77b00bf1000dd276d3/ruby)~~
+1. ~~[[Code Golf] Return Odd No Matter What](https://www.codewars.com/kata/5f882dcc272e7a00287743f5/ruby)~~
 1. [[Minecraft Series #1] Steve wants to build a beacon pyramid](https://www.codewars.com/kata/5839cd780426f5d0ec00009a/ruby)
 1. [[Minecraft Series #2] Minimum amount of fuel needed to get some iron ingots](https://www.codewars.com/kata/583a02740b0a9fdf5900007c/ruby)
 1. [[Minecraft Series #3] Lava is amazing!](https://www.codewars.com/kata/583a23d40cf946ec380002c2/ruby)
@@ -1238,7 +1238,7 @@ Assertions can be updated to use RSpec matchers at the same time, but fixing the
 1. [Miles per gallon to kilometers per liter](https://www.codewars.com/kata/557b5e0bddf29d861400005d/ruby)
 1. [Milk and Cookies for Santa](https://www.codewars.com/kata/52af7bf41f5a1291a6000025/ruby)
 1. [Minimum and Maximum Product of k Elements](https://www.codewars.com/kata/5afd81d0de4c7f45f4000239/ruby)
-1. [Minimum and Maximum Product of k Elements - Advanced](https://www.codewars.com/kata/5b05867c87566a947a00001c/ruby)
+1. ~~~[Minimum and Maximum Product of k Elements - Advanced](https://www.codewars.com/kata/5b05867c87566a947a00001c/ruby)~~
 1. [Minimum Steps  (Array Series #6)](https://www.codewars.com/kata/5a91a7c5fd8c061367000002/ruby)
 1. [Minimum unfairness of a list/array](https://www.codewars.com/kata/577bcb5dd48e5180030004de/ruby)
 1. [Mirror, mirror, on the wall...](https://www.codewars.com/kata/5f55ecd770692e001484af7d/ruby)
