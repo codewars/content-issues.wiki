@@ -247,7 +247,6 @@ This section lists kata that failed to update to Python 3.8 automatically. Some 
 1. [Sum Factorial](https://www.codewars.com/kata/56b0f6243196b9d42d000034/python)
 1. [Sum of all arguments](https://www.codewars.com/kata/540c33513b6532cd58000259/python)
 1. [Techno Barman](https://www.codewars.com/kata/5e78df9c1f936d00321485ab/python)
-1. [Temp Tracker: Max, Min, Mean and Mode](https://www.codewars.com/kata/54d512973a742a920d0001be/python)
 1. [Terrible Exception Handling](https://www.codewars.com/kata/5b277a1e9212cb27f10000bd/python)
 1. [The Clockwise Spiral](https://www.codewars.com/kata/536a155256eb459b8700077e/python)
 1. [The Doppelganger Enigma](https://www.codewars.com/kata/5da558c930187300114d874e/python)
@@ -334,7 +333,6 @@ This section lists kata using `Test` instead of `test` which prevents the update
 1. [Scraping: Codewars Top 500 Users](https://www.codewars.com/kata/581c06b95cfa838603000435/python)
 1. [Split non spaced string to words](https://www.codewars.com/kata/5a5015a7145c467bd50000a5/python)
 1. [Stock enough coffee to live out the month](https://www.codewars.com/kata/58aefc667e638ab8110000ec/python)
-1. [Temp Tracker: Max, Min, Mean and Mode](https://www.codewars.com/kata/54d512973a742a920d0001be/python)
 1. [What is my name score? #1](https://www.codewars.com/kata/576a29ab726f4bba4b000bb1/python)
 
 
@@ -3234,7 +3232,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Tarot Score](https://www.codewars.com/kata/5868022b36959fa4a4000527/python)
 1. [Tax Calculator](https://www.codewars.com/kata/56314d3c326bbcf386000007/python)
 1. [telephone words](https://www.codewars.com/kata/5653d33e78e3d9dfe600004e/python)
-1. [Temp Tracker: Max, Min, Mean and Mode](https://www.codewars.com/kata/54d512973a742a920d0001be/python)
 1. [Temperature analysis I](https://www.codewars.com/kata/588e0f11b7b4a5b373000041/python)
 1. [Temperature analysis II](https://www.codewars.com/kata/588e10c5f051b147ff00004b/python)
 1. [Temperature converter](https://www.codewars.com/kata/54ce9497975ca65e1a0008c6/python)
