@@ -11,4 +11,3 @@ Kata | Count | Bytes | Warnings |
 [Simple Fun #198: Cake Slice](https://www.codewars.com/kata/58c8a41bedb423240a000007) | 1 | 201 | implicit-function-declaration
 [Secret Agent Time Travel Calculations](https://www.codewars.com/kata/5c1556f37f0627f75b0000d5) | 1 | 264 | unused-variable
 [Laxative Shot Roulette ](https://www.codewars.com/kata/5b02ae6aa2afd8f1b4001ba4) | 1 | 614 | implicit-function-declaration
-[Guarding the AlgoLandia](https://www.codewars.com/kata/5d0d1c14c843440026d7958e) | 1 | 594 | implicit-function-declaration
