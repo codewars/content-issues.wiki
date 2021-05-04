@@ -7,6 +7,37 @@ Crystal 1.0 was added, but the following are not compatible. Please help updatin
 Common fixes:
 
 - Replace `/` with `//` (floored division)
+- Refactor the fixed tests if it is assigning the same variable inside `describe` but outside `it`, e.g:
+
+```crystal
+def square(n) n*n end
+
+describe "Test" do
+  n = 1
+  it "{n}" do
+    square(n).should eq 1
+  end
+  n = 5
+  it "{n}" do
+    square(n).should eq 25
+  end
+end
+```
+
+Would fail because `it` blocks are run asynchronously(?), hence when all `it` blocks are run they all receive the last `n`. Either put `n` inside `it` block or refactor the test into a list iteration:
+
+```crystal
+def square(n) n*n end
+
+describe "Test" do
+  test_cases = [[1,1], [5,25]]
+  test_cases.each do |(n, ex)|
+    it "#{n}" do
+      square(n).should eq ex
+    end
+  end
+end
+```
 
 ---
 
