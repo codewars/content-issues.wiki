@@ -420,7 +420,6 @@ Assertions can be updated to use RSpec matchers at the same time, but fixing the
 1. [Comma, comma and and](https://www.codewars.com/kata/565c88c862901d1ad9000074/ruby)
 1. [Command line parameters](https://www.codewars.com/kata/53689951c8a5ca91ac000566/ruby)
 1. [Command-line Option Parser](https://www.codewars.com/kata/5280f37d2687a6a9f2000b64/ruby)
-1. [Common Denominators](https://www.codewars.com/kata/54d7660d2daf68c619000d95/ruby)
 1. [Common Substrings](https://www.codewars.com/kata/5669a5113c8ebf16ed00004c/ruby)
 1. [Compare powers](https://www.codewars.com/kata/55b2549a781b5336c0000103/ruby)
 1. [Compare Strings by Sum of Chars](https://www.codewars.com/kata/576bb3c4b1abc497ec000065/ruby)
