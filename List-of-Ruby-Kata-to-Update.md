@@ -1284,7 +1284,7 @@ Assertions can be updated to use RSpec matchers at the same time, but fixing the
 1. [Music Fun #1 - Major Scale](https://www.codewars.com/kata/5c1b25bc85042749e9000043/ruby)
 1. [Mutate My Strings](https://www.codewars.com/kata/59bc0059bf10a498a6000025/ruby)
 1. [Mutual Recursion](https://www.codewars.com/kata/53a1eac7e0afd3ad3300008b/ruby)
-1. [My Languages](https://www.codewars.com/kata/5b16490986b6d336c900007d/ruby)
+1. ~~[My Languages](https://www.codewars.com/kata/5b16490986b6d336c900007d/ruby)~~
 1. [My smallest code interpreter (aka Brainf**k)](https://www.codewars.com/kata/526156943dfe7ce06200063e/ruby)
 1. [Mysterious function](https://www.codewars.com/kata/55217af7ecb43366f8000f76/ruby)
 1. [Mysterious Pattern](https://www.codewars.com/kata/580ec64394291d946b0002a1/ruby)
