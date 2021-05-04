@@ -859,7 +859,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Comic Book Hero - The Flash - Saving Lives](https://www.codewars.com/kata/58dba4d8b9f4178483000181/python)
 1. [Command line parameters](https://www.codewars.com/kata/53689951c8a5ca91ac000566/python)
 1. [Common array elements](https://www.codewars.com/kata/5a6225e5d8e145b540000127/python)
-1. [Common Denominators](https://www.codewars.com/kata/54d7660d2daf68c619000d95/python)
 1. [Common Substrings](https://www.codewars.com/kata/5669a5113c8ebf16ed00004c/python)
 1. [Compare powers](https://www.codewars.com/kata/55b2549a781b5336c0000103/python)
 1. [Compare section numbers](https://www.codewars.com/kata/5829c6fe7da141bbf000021b/python)
