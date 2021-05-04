@@ -2,21 +2,14 @@ The following C kata generates warnings when tested against the reference soluti
 
 Kata | Count | Bytes | Warnings |
 ---- | ---------: | ------: | -------- 
-[Alphabet war](https://www.codewars.com/kata/59377c53e66267c8f6000027) | 37 | 8502 | format-security,implicit-function-declaration,incompatible-pointer-types-discards-qualifiers,int-conversion,missing-braces,missing-field-initializers
-[Cross Product of Vectors](https://www.codewars.com/kata/54566695309908a6590005f1) | 35 | 8637 | format,implicit-function-declaration,incompatible-pointer-types,incompatible-pointer-types-discards-qualifiers,missing-braces,missing-field-initializers
 [Simple remove duplicates](https://www.codewars.com/kata/5ba38ba180824a86850000f7) | 15 | 5771 | format,incompatible-pointer-types-discards-qualifiers,sign-compare
 [Alphabet wars - reinforces massacre](https://www.codewars.com/kata/593e2077edf0d3e2d500002d) | 13 | 4751 | implicit-function-declaration,incompatible-pointer-types-discards-qualifiers,missing-braces,missing-field-initializers
-[Lottery Ticket](https://www.codewars.com/kata/57f625992f4d53c24200070e) | 10 | 3391 | implicit-function-declaration,incompatible-pointer-types-discards-qualifiers,int-conversion,sign-compare
 [Variable Number of Arguments in C, without "va"](https://www.codewars.com/kata/59f3f88c25d57513d600014f) | 8 | 1420 | implicit-function-declaration,unused-variable
-[Digital cypher vol 2](https://www.codewars.com/kata/592edfda5be407b9640000b2) | 8 | 2435 | implicit-function-declaration,incompatible-pointer-types-discards-qualifiers,missing-braces,missing-field-initializers
 [Escape the maze](https://www.codewars.com/kata/5877027d885d4f6144000404) | 6 | 965 | implicit-function-declaration,int-conversion,unused-parameter,unused-variable
-[Digital cypher](https://www.codewars.com/kata/592e830e043b99888600002d) | 6 | 1936 | missing-braces,missing-field-initializers,parentheses
 [Simple letter removal](https://www.codewars.com/kata/5b728f801db5cec7320000c7) | 4 | 2420 | implicit-function-declaration,int-conversion,sign-compare
 [Simple Fun #177: Rank Of Element](https://www.codewars.com/kata/58b8cc7e8e7121740700002d) | 3 | 2204 | format-extra-args,incompatible-pointer-types,int-conversion
 [Picture Contest - Extract the message](https://www.codewars.com/kata/5a06238a80171f824300003c) | 3 | 1677 | implicit-function-declaration,int-conversion,sign-compare
-[Cartesian neighbors distance](https://www.codewars.com/kata/59cd39a7a25c8c117d00020c) | 2 | 746 | unused-parameter
 [Simple Fun #198: Cake Slice](https://www.codewars.com/kata/58c8a41bedb423240a000007) | 1 | 201 | implicit-function-declaration
 [Secret Agent Time Travel Calculations](https://www.codewars.com/kata/5c1556f37f0627f75b0000d5) | 1 | 264 | unused-variable
 [Laxative Shot Roulette ](https://www.codewars.com/kata/5b02ae6aa2afd8f1b4001ba4) | 1 | 614 | implicit-function-declaration
 [Guarding the AlgoLandia](https://www.codewars.com/kata/5d0d1c14c843440026d7958e) | 1 | 594 | implicit-function-declaration
-[Count all the sheep on farm in the heights of New Zealand](https://www.codewars.com/kata/58e0f0bf92d04ccf0a000010) | 1 | 174 | implicit-function-declaration
