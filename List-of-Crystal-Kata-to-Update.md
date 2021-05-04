@@ -46,7 +46,6 @@ Many of the translations by one user have nested `it`, and apparently have been 
 ---
 
 1. [Alex & snooker: points earned.](https://www.codewars.com/kata/58b96d99404be9187c000003/crystal)
-1. [Alex & snooker: scores.](https://www.codewars.com/kata/58b28e5830473070e5000007/crystal)
 1. [All Star Code Challenge #28](https://www.codewars.com/kata/5866e6992e8d9cdbcd00040a/crystal)//
 1. [Arrays and hex color codes](https://www.codewars.com/kata/597a660f59873cc353000061/crystal)
 1. [Balanced Number (Special Numbers Series #1 ) ](https://www.codewars.com/kata/5a4e3782880385ba68000018/crystal)
