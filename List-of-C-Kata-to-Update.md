@@ -8,6 +8,4 @@ Kata | Count | Bytes | Warnings |
 [Simple letter removal](https://www.codewars.com/kata/5b728f801db5cec7320000c7) | 4 | 2420 | implicit-function-declaration,int-conversion,sign-compare
 [Simple Fun #177: Rank Of Element](https://www.codewars.com/kata/58b8cc7e8e7121740700002d) | 3 | 2204 | format-extra-args,incompatible-pointer-types,int-conversion
 [Picture Contest - Extract the message](https://www.codewars.com/kata/5a06238a80171f824300003c) | 3 | 1677 | implicit-function-declaration,int-conversion,sign-compare
-[Simple Fun #198: Cake Slice](https://www.codewars.com/kata/58c8a41bedb423240a000007) | 1 | 201 | implicit-function-declaration
 [Secret Agent Time Travel Calculations](https://www.codewars.com/kata/5c1556f37f0627f75b0000d5) | 1 | 264 | unused-variable
-[Laxative Shot Roulette ](https://www.codewars.com/kata/5b02ae6aa2afd8f1b4001ba4) | 1 | 614 | implicit-function-declaration
