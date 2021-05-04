@@ -13,17 +13,7 @@ Kata | Count | Bytes | Warnings
 [Gerrymander Solver](https://www.codewars.com/kata/5a70285ab17101627a000024) | 17 | 4330 | sign-compare,unused-variable
 [Cut the cake](https://www.codewars.com/kata/586214e1ef065414220000a8) | 13 | 3683 | sign-compare
 [Balancing planes](https://www.codewars.com/kata/5f2b67a2f35718001cc39699) | 13 | 2622 | sign-compare,unused-value
-[Matrix creation](https://www.codewars.com/kata/5a34da5dee1aae516d00004a) | 4 | 961 | sign-compare
-[Inside Out Strings](https://www.codewars.com/kata/57ebdf1c2d45a0ecd7002cd5) | 4 | 820 | sign-compare
-[How many feelings?](https://www.codewars.com/kata/5a33ec23ee1aaebecf000130) | 4 | 1042 | sign-compare
-[Custom Christmas Tree III: the center of leaves](https://www.codewars.com/kata/5a4076f3e1ce0ee6d4000010) | 4 | 976 | sign-compare
-[Alphabet war - airstrike - letters massacre](https://www.codewars.com/kata/5938f5b606c3033f4700015a) | 4 | 1004 | sign-compare
 [Simple letter removal](https://www.codewars.com/kata/5b728f801db5cec7320000c7) | 3 | 932 | sign-compare
-[GA-DE-RY-PO-LU-KI cypher vol 2](https://www.codewars.com/kata/592b7b16281da94068000107) | 2 | 590 | sign-compare
-[GA-DE-RY-PO-LU-KI cypher](https://www.codewars.com/kata/592a6ad46d6c5a62b600003f) | 2 | 590 | sign-compare
-[Counting ASCII Art Squares](https://www.codewars.com/kata/5bf71b94e50d1b00590000fe) | 2 | 627 | sign-compare
-[Basics 02: String - Array - Result?](https://www.codewars.com/kata/56b5dc05e3a3a7691c000c1e) | 2 | 527 | sign-compare
-[Backspaces in string](https://www.codewars.com/kata/5727bb0fe81185ae62000ae3) | 2 | 369 | ignored-qualifiers,sign-compare
 [Alphabet symmetry](https://www.codewars.com/kata/59d9ff9f7905dfeed50000b0) | 2 | 590 | sign-compare
 [N queens problem (with one mandatory queen position) - challenge version](https://www.codewars.com/kata/5985ea20695be6079e000003) | 1 | 238 | sign-compare
 
