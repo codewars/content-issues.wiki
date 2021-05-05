@@ -1102,7 +1102,7 @@ Assertions can be updated to use RSpec matchers at the same time, but fixing the
 1. [Kooka-Counter](https://www.codewars.com/kata/58e8cad9fd89ea0c6c000258/ruby)
 1. [Lambdas as a mechanism for Open/Closed](https://www.codewars.com/kata/53574972e727385ad10002ca/ruby)
 1. [Langton's ant](https://www.codewars.com/kata/58e6996019af2cff71000081/ruby)
-1. [Langton's Ant - Advanced Version](https://www.codewars.com/kata/5c99553d5c67244b60cb5722/ruby)
+1. ~~[Langton's Ant - Advanced Version](https://www.codewars.com/kata/5c99553d5c67244b60cb5722/ruby)~~
 1. [Largest 5 digit number in a series](https://www.codewars.com/kata/51675d17e0c1bed195000001/ruby)
 1. [Largest Number Arrangement](https://www.codewars.com/kata/59d902f627ee004281000160/ruby)
 1. [Largest Numeric Palindrome](https://www.codewars.com/kata/556f4a5baa4ea7afa1000046/ruby)
