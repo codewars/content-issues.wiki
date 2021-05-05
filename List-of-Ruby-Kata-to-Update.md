@@ -2225,7 +2225,7 @@ Assertions can be updated to use RSpec matchers at the same time, but fixing the
 1. [Tortoise racing](https://www.codewars.com/kata/55e2adece53b4cdcb900006c/ruby)
 1. [Total increasing or decreasing numbers up to a power of 10](https://www.codewars.com/kata/55b195a69a6cc409ba000053/ruby)
 1. [Total Primes](https://www.codewars.com/kata/5a516c2efd56cbd7a8000058/ruby)
-1. [Total Primes - Advanced Version](https://www.codewars.com/kata/5d2351b313dba8000eecd5ee/ruby)
+1. ~~[Total Primes - Advanced Version](https://www.codewars.com/kata/5d2351b313dba8000eecd5ee/ruby)~~
 1. [Total Sums of Coefficients of a Binomial Raised to the Nth-Power](https://www.codewars.com/kata/584a6d9d7d22f8fa09000094/ruby)
 1. [Touchdown?](https://www.codewars.com/kata/5455697f02fc70135d0008ff/ruby)
 1. [Tower of Hanoi](https://www.codewars.com/kata/5899f1df27926b7d000000eb/ruby)
