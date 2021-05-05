@@ -11,7 +11,6 @@ Kata | Count | Bytes | Warnings
 [Break the pieces](https://www.codewars.com/kata/527fde8d24b9309d9b000c4e) | 19 | 5104 | sign-compare
 [Blaine is a pain](https://www.codewars.com/kata/59b47ff18bcb77a4d1000076) | 18 | 5205 | sign-compare,unused-function,unused-lambda-capture
 [Gerrymander Solver](https://www.codewars.com/kata/5a70285ab17101627a000024) | 17 | 4330 | sign-compare,unused-variable
-[Simple letter removal](https://www.codewars.com/kata/5b728f801db5cec7320000c7) | 3 | 932 | sign-compare
 [Alphabet symmetry](https://www.codewars.com/kata/59d9ff9f7905dfeed50000b0) | 2 | 590 | sign-compare
 [N queens problem (with one mandatory queen position) - challenge version](https://www.codewars.com/kata/5985ea20695be6079e000003) | 1 | 238 | sign-compare
 
