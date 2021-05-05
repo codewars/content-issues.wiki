@@ -2,7 +2,6 @@ The following C kata generates warnings when tested against the reference soluti
 
 Kata | Count | Bytes | Warnings |
 ---- | ---------: | ------: | -------- 
-[Simple remove duplicates](https://www.codewars.com/kata/5ba38ba180824a86850000f7) | 15 | 5771 | format,incompatible-pointer-types-discards-qualifiers,sign-compare
 [Variable Number of Arguments in C, without "va"](https://www.codewars.com/kata/59f3f88c25d57513d600014f) | 8 | 1420 | implicit-function-declaration,unused-variable
 [Escape the maze](https://www.codewars.com/kata/5877027d885d4f6144000404) | 6 | 965 | implicit-function-declaration,int-conversion,unused-parameter,unused-variable
 [Simple letter removal](https://www.codewars.com/kata/5b728f801db5cec7320000c7) | 4 | 2420 | implicit-function-declaration,int-conversion,sign-compare
