@@ -1652,7 +1652,7 @@ Assertions can be updated to use RSpec matchers at the same time, but fixing the
 1. [Reversing Fun](https://www.codewars.com/kata/566efcfbf521a3cfd2000056/ruby)
 1. [RGB To Hex Conversion](https://www.codewars.com/kata/513e08acc600c94f01000001/ruby)
 1. [Rigged Dice](https://www.codewars.com/kata/573acc8cffc3d13f61000533/ruby)
-1. [Right Truncatable Harshad numbers](https://www.codewars.com/kata/5c824b7b9775761ada934500/ruby)
+1. ~~[Right Truncatable Harshad numbers](https://www.codewars.com/kata/5c824b7b9775761ada934500/ruby)~~
 1. [RNA to Protein Sequence Translation](https://www.codewars.com/kata/555a03f259e2d1788c000077/ruby)
 1. [RoboScript #2 - Implement the RS1 Specification](https://www.codewars.com/kata/5870fa11aa0428da750000da/ruby)
 1. [Robot Walk](https://www.codewars.com/kata/574e0af02be0e2dca00004c6/ruby)
