@@ -928,7 +928,7 @@ Assertions can be updated to use RSpec matchers at the same time, but fixing the
 1. [Guess the string pattern #1 - Advanced](https://www.codewars.com/kata/59be7f975fb133828f000027/ruby)
 1. [Guess the Word: Count Matching Letters](https://www.codewars.com/kata/5912ded3f9f87fd271000120/ruby)
 1. [Guess Who?](https://www.codewars.com/kata/58b2c5de4cf8b90723000051/ruby)
-1. [Haiku Checker](https://www.codewars.com/kata/5c765a4f29e50e391e1414d4/ruby)
+1. ~~[Haiku Checker](https://www.codewars.com/kata/5c765a4f29e50e391e1414d4/ruby)~~
 1. [Haiku Wizard](https://www.codewars.com/kata/595f4df2e8f12961ab00007f/ruby)
 1. [Half Life](https://www.codewars.com/kata/59f33b86a01431d5ae000032/ruby)
 1. [Halving Sum](https://www.codewars.com/kata/5a58d46cfd56cb4e8600009d/ruby)
