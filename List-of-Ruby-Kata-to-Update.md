@@ -937,7 +937,7 @@ Assertions can be updated to use RSpec matchers at the same time, but fixing the
 1. [Hamster me](https://www.codewars.com/kata/595ddfe2fc339d8a7d000089/ruby)
 1. [Handshake problem](https://www.codewars.com/kata/5574835e3e404a0bed00001b/ruby)
 1. [Hangman](https://www.codewars.com/kata/567dbc875fc8f12b3900002c/ruby)
-1. [Happy Birthday, Darling!](https://www.codewars.com/kata/5e96332d18ac870032eb735f/ruby)
+1. ~~[Happy Birthday, Darling!](https://www.codewars.com/kata/5e96332d18ac870032eb735f/ruby)~~
 1. [Happy numbers](https://www.codewars.com/kata/5464cbfb1e0c08e9b3000b3e/ruby)
 1. [Happy numbers to the n power](https://www.codewars.com/kata/578597a122542a7d24000018/ruby)
 1. [Hard Sudoku Solver](https://www.codewars.com/kata/55171d87236c880cea0004c6/ruby)
