@@ -2155,7 +2155,7 @@ Assertions can be updated to use RSpec matchers at the same time, but fixing the
 1. [The old switcheroo](https://www.codewars.com/kata/55d410c492e6ed767000004f/ruby)
 1. [The old switcheroo 2](https://www.codewars.com/kata/55d6a0e4ededb894be000005/ruby)
 1. [The Poet And The Pendulum](https://www.codewars.com/kata/5bd776533a7e2720c40000e5/ruby)
-1. [The Poisoned Bottle](https://www.codewars.com/kata/5e4558914a29200032b63aaf/ruby)
+1. ~~[The Poisoned Bottle](https://www.codewars.com/kata/5e4558914a29200032b63aaf/ruby)~~
 1. [The Pony Express](https://www.codewars.com/kata/5b18e9e06aefb52e1d0001e9/ruby)
 1. [The Pony Express (missing rider)](https://www.codewars.com/kata/5b204d1d9212cb6ef3000111/ruby)
 1. [The Power of Exponents](https://www.codewars.com/kata/53270633b7320eeb0500031d/ruby)
