@@ -117,8 +117,3 @@ Many of the translations by one user have nested `it`, and apparently have been 
 1. [Sum of a Sequence [Hard-Core Version]](https://www.codewars.com/kata/587a88a208236efe8500008b/crystal): overflows
 1. [Sum of differences between products and LCMs](https://www.codewars.com/kata/56e56756404bb1c950000992/crystal): overflows
 1. [Sum of Triangular Numbers](https://www.codewars.com/kata/580878d5d27b84b64c000b51/crystal): overflows
-1. [Target Date](https://www.codewars.com/kata/569218bc919ccba77000000b/crystal)
-1. [To square(root) or not to square(root)](https://www.codewars.com/kata/57f6ad55cca6e045d2000627/crystal)
-1. [Tortoise racing](https://www.codewars.com/kata/55e2adece53b4cdcb900006c/crystal)
-1. [Tram Capacity](https://www.codewars.com/kata/5b190aa7803388ec97000054/crystal)
-1. [Tribonacci Sequence](https://www.codewars.com/kata/556deca17c58da83c00002db/crystal)
