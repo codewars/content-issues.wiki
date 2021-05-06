@@ -85,5 +85,3 @@ Kata | Count | Bytes | Warnings
 1. [Tram Capacity](https://www.codewars.com/kata/5b190aa7803388ec97000054/cpp)
 1. [TV Remote (symbols)](https://www.codewars.com/kata/5b3077019212cbf803000057/cpp)
 1. [Two Oldest Ages](https://www.codewars.com/kata/511f11d355fe575d2c000001/cpp)
-1. [Unique Pairs](https://www.codewars.com/kata/540c013634e6bac0350000a5/cpp)
-1. [Vowel Recognition](https://www.codewars.com/kata/5bed96b9a68c19d394000b1d/cpp)
