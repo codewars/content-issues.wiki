@@ -201,7 +201,7 @@ Assertions can be updated to use RSpec matchers at the same time, but fixing the
 1. [ATM money counter](https://www.codewars.com/kata/5665a6a07b5afe0aba00003a/ruby)
 1. [Autocomplete! Yay!](https://www.codewars.com/kata/5389864ec72ce03383000484/ruby)
 1. [Average Array](https://www.codewars.com/kata/596f6385e7cd727fff0000d6/ruby)
-1. [Average Fuel Consumption](https://www.codewars.com/kata/5d96030e4a3366001d24b3b7/ruby)
+1. ~~[Average Fuel Consumption](https://www.codewars.com/kata/5d96030e4a3366001d24b3b7/ruby)~~
 1. [Average Scores](https://www.codewars.com/kata/57b68bc7b69bfc8209000307/ruby)
 1. [Avoid trillion years of calculations !!](https://www.codewars.com/kata/5b1027fe5b07a105f4000092/ruby)
 1. [Baby Magpies](https://www.codewars.com/kata/59bb02f5623654a0dc000119/ruby)
