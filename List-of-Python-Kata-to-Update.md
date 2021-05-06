@@ -2748,7 +2748,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Simple Fun #113: Number Increasing](https://www.codewars.com/kata/589d1e88e8afb7a85e00004e/python)
 1. [Simple Fun #114: "abacaba"](https://www.codewars.com/kata/589d237fdfdef0239a00002e/python)
 1. [Simple Fun #115: Factor Sum](https://www.codewars.com/kata/589d2bf7dfdef0817e0001aa/python)
-1. [Simple Fun #116: Prime String](https://www.codewars.com/kata/589d36bbb6c071f7c20000f7/python)
 1. [Simple Fun #119: Sub Sets Parity](https://www.codewars.com/kata/589d5c80c31aa590e300006b/python)
 1. [Simple Fun #12: Count Sum of Two Representions](https://www.codewars.com/kata/5884615cbd573356ab000050/python)
 1. [Simple Fun #120: Range Collapse Representation](https://www.codewars.com/kata/589d6bc33b368ea992000035/python)
