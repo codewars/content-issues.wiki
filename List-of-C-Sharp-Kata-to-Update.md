@@ -24,4 +24,4 @@ Looks like `System.CodeDom` assembly needs to be added as a reference.
 - `Microsoft.CodeAnalysis.CSharp.Scripting` `3.8.0`
 - `System.CodeDom` `5.0.0`
 
-1. [Reflection #3  - Add the member-results](https://www.codewars.com/kata/57722700c37fc4cc99000033/csharp)
+*nil*
