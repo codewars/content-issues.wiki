@@ -8,7 +8,6 @@ The following C++ kata outputs warnings when tested against the reference soluti
 
 Kata | Count | Bytes | Warnings
 ---- | ----: | ----: | --------
-[Break the pieces](https://www.codewars.com/kata/527fde8d24b9309d9b000c4e) | 19 | 5104 | sign-compare
 [Blaine is a pain](https://www.codewars.com/kata/59b47ff18bcb77a4d1000076) | 18 | 5205 | sign-compare,unused-function,unused-lambda-capture
 [N queens problem (with one mandatory queen position) - challenge version](https://www.codewars.com/kata/5985ea20695be6079e000003) | 1 | 238 | sign-compare
 
