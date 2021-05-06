@@ -52,9 +52,7 @@ Many of the translations by one user have nested `it`, and apparently have been 
 
 1. [Alex & snooker: points earned.](https://www.codewars.com/kata/58b96d99404be9187c000003/crystal)
 1. [Arrays and hex color codes](https://www.codewars.com/kata/597a660f59873cc353000061/crystal)
-1. [Balanced Number (Special Numbers Series #1 ) ](https://www.codewars.com/kata/5a4e3782880385ba68000018/crystal)
 1. [Basics 08: Find next higher number with same Bits (1's)](https://www.codewars.com/kata/56bdd0aec5dc03d7780010a5/crystal)
-1. [Binary operations #1](https://www.codewars.com/kata/560e80734267381a270000a2/crystal)
 1. [Bonuses](https://www.codewars.com/kata/5d68d05e7a60ba002b0053f6/crystal)
 1. [Boolean logic from scratch](https://www.codewars.com/kata/584d2c19766c2b2f6a00004f/crystal)
 1. [Casino chips](https://www.codewars.com/kata/5e0b72d2d772160011133654/crystal)
@@ -125,8 +123,6 @@ Many of the translations by one user have nested `it`, and apparently have been 
 
 [GiacomoSorbi](https://www.codewars.com/users/548b6d3d513505233f000f1c)
 1. [Arrays and hex color codes](https://www.codewars.com/kata/597a660f59873cc353000061/crystal)
-1. [Balanced Number (Special Numbers Series #1 ) ](https://www.codewars.com/kata/5a4e3782880385ba68000018/crystal)
-1. [Binary operations #1](https://www.codewars.com/kata/560e80734267381a270000a2/crystal)
 1. [Boolean logic from scratch](https://www.codewars.com/kata/584d2c19766c2b2f6a00004f/crystal)
 1. [Christmas baubles on the tree](https://www.codewars.com/kata/5856c5f7f37aeceaa100008e/crystal)
 1. [Correct the time-string](https://www.codewars.com/kata/57873ab5e55533a2890000c7/crystal)
