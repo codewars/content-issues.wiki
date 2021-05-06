@@ -49,8 +49,6 @@ Assertions can be updated to use RSpec matchers at the same time, but fixing the
 
 > NOTE: If you find a repeating pattern that can be fixed using a Ruby script, let me know.
 
-1. ~~[[Code Golf] Leyland Numbers](https://www.codewars.com/kata/6021ab77b00bf1000dd276d3/ruby)~~
-1. ~~[[Code Golf] Return Odd No Matter What](https://www.codewars.com/kata/5f882dcc272e7a00287743f5/ruby)~~
 1. [[Minecraft Series #1] Steve wants to build a beacon pyramid](https://www.codewars.com/kata/5839cd780426f5d0ec00009a/ruby)
 1. [[Minecraft Series #2] Minimum amount of fuel needed to get some iron ingots](https://www.codewars.com/kata/583a02740b0a9fdf5900007c/ruby)
 1. [[Minecraft Series #3] Lava is amazing!](https://www.codewars.com/kata/583a23d40cf946ec380002c2/ruby)
@@ -1765,7 +1763,6 @@ Assertions can be updated to use RSpec matchers at the same time, but fixing the
 1. [Simple Fun #110: Array Operations](https://www.codewars.com/kata/589aca25fef1a81a10000057/ruby)
 1. [Simple Fun #111: Reverse Brackets](https://www.codewars.com/kata/589ace5eeef39faf49000061/ruby)
 1. [Simple Fun #114: "abacaba"](https://www.codewars.com/kata/589d237fdfdef0239a00002e/ruby)
-1. [Simple Fun #116: Prime String](https://www.codewars.com/kata/589d36bbb6c071f7c20000f7/ruby)
 1. [Simple Fun #120: Range Collapse Representation](https://www.codewars.com/kata/589d6bc33b368ea992000035/ruby)
 1. [Simple Fun #121: Mr.Odd](https://www.codewars.com/kata/589d74722cae97a7260000d9/ruby)
 1. [Simple Fun #122: String Constructing](https://www.codewars.com/kata/58a3a735cebc0630830000c0/ruby)
