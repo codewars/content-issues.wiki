@@ -2459,12 +2459,6 @@ These are grouped by the translator unless the translator only did one.
 1. [Magic Sum of 3s](https://www.codewars.com/kata/57193a349906afdf67000f50/ruby)
 
 
-### PG1
-
-1. [Sort by Last Char](https://www.codewars.com/kata/57eba158e8ca2c8aba0002a0/ruby)
-1. [Switcheroo](https://www.codewars.com/kata/57f759bb664021a30300007d/ruby)
-
-
 ### nza
 
 1. [Basic Math (Add or Subtract)](https://www.codewars.com/kata/5809b62808ad92e31b000031/ruby)
