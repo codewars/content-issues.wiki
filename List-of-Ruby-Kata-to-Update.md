@@ -1426,16 +1426,6 @@ These are grouped by the translator unless the translator only did one.
 
 ### FArekkusu
 
-1. [Artificial Rain](https://www.codewars.com/kata/5c1bb3d8e514df60b1000242/ruby)
-1. [Assembler interpreter (part II)](https://www.codewars.com/kata/58e61f3d8ff24f774400002c/ruby)
-1. [Blocks in an Irregular Pyramid](https://www.codewars.com/kata/5ca6c0a2783dec001da025ee/ruby)
-1. [Bugs Life](https://www.codewars.com/kata/5b71af678adeae41df00008c/ruby)
-1. [Burrows-Wheeler-Transformation](https://www.codewars.com/kata/54ce4c6804fcc440a1000ecb/ruby)
-1. [Closest elevator](https://www.codewars.com/kata/5c374b346a5d0f77af500a5a/ruby)
-1. [Convert the score](https://www.codewars.com/kata/5b6c220fa0a661fbf200005d/ruby)
-1. [Covered pawns](https://www.codewars.com/kata/597cfe0a38015079a0000006/ruby)
-1. [Curing Arachnophobia](https://www.codewars.com/kata/5bc73331797b005d18000255/ruby)
-1. [Differentiate a polynomial](https://www.codewars.com/kata/566584e3309db1b17d000027/ruby)
 1. [Exponential Comparison](https://www.codewars.com/kata/5b1cce03777ab73442000134/ruby)
 1. [Grocer Grouping](https://www.codewars.com/kata/593c0ebf8b90525a62000221/ruby)
 1. [Infix to Postfix Converter](https://www.codewars.com/kata/52e864d1ffb6ac25db00017f/ruby)
