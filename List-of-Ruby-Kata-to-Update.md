@@ -1039,7 +1039,7 @@ These are grouped by the translator unless the translator only did one.
 
 ### myjinxin2015
 
-1. [Chess Fun #10: Chess Encryption](https://www.codewars.com/kata/58a3f0662f949eba5c00004f/ruby)
+
 1. [Chess Fun #2: Bishop And Pawn](https://www.codewars.com/kata/589425c2561a35dd1a0000a2/ruby)
 1. [Chess Fun #3: Chess Knight](https://www.codewars.com/kata/589433358420bf25950000b6/ruby)
 1. [Chess Fun #4: Bishop Diagonal](https://www.codewars.com/kata/5897e394fcc4b9c310000051/ruby)
@@ -1281,7 +1281,6 @@ These are grouped by the translator unless the translator only did one.
 1. [Generate  Numbers From Digits #2](https://www.codewars.com/kata/584e936ae82520a397000027/ruby)
 1. [Generating Numbers  From Digits #1](https://www.codewars.com/kata/584d05422609c8890f0000be/ruby)
 1. [Help  Mrs Jefferson](https://www.codewars.com/kata/59321f29a010d5aa80000066/ruby)
-1. [How many numbers III?](https://www.codewars.com/kata/5877e7d568909e5ff90017e6/ruby)
 1. [Identical Elements](https://www.codewars.com/kata/583ebb9328a0c034490001ba/ruby)
 1. [Identifying Top Users  and their Corresponding Purchases On a Website](https://www.codewars.com/kata/5838b5eb1adeb6b7220000f5/ruby)
 1. [Lorraine Wants to Win the TV Contest](https://www.codewars.com/kata/562dbaf65d4ab6685c0000ed/ruby)
