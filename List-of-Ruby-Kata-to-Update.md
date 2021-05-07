@@ -1252,6 +1252,7 @@ These are grouped by the translator unless the translator only did one.
 
 ### raulbc777
 
+> Can be updated by `s/it .+\n\s+(.+)\s+end/\1/`
 1. [#10 Matrices: Creating Hankel Matrices ](https://www.codewars.com/kata/5a48c7e1e626c56fb7000092/ruby)
 1. [#4 Matrices: Process for a Square Matrix](https://www.codewars.com/kata/58fef91f184b6dcc07000179/ruby)
 1. [#8 Matrices: Up and Down Sorting For Each Column](https://www.codewars.com/kata/590b8d5cee471472f40000aa/ruby)
