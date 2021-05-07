@@ -1459,7 +1459,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Fuel Calculator ](https://www.codewars.com/kata/57b58827d2a31c57720012e8/python)
 1. [Fuel economy converter (mpg  <-> L/100 km)](https://www.codewars.com/kata/558aa460dcfb4a94c40001d7/python)
 1. [Fuel usage reporting](https://www.codewars.com/kata/55cb8b5ddd6a67fef7000070/python)
-1. [Full Metal Chemist #1: build me...](https://www.codewars.com/kata/5a27ca7ab6cfd70f9300007a/python)
 1. [Fun with binary numbers](https://www.codewars.com/kata/5ce04eadd103f4001edd8986/python)
 1. [Function Composition](https://www.codewars.com/kata/5421c6a2dda52688f6000af8/python)
 1. [Function iteration](https://www.codewars.com/kata/54b679eaac3d54e6ca0008c9/python)
