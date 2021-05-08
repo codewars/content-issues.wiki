@@ -540,7 +540,6 @@ These are grouped by the translator unless the translator only did one.
 1. [Simple Fun #45: New Numeral System](https://www.codewars.com/kata/5888445107a0d57711000032/ruby)
 1. [Simple Fun #61: Crossing Sum](https://www.codewars.com/kata/5889ab4928c08c08da00009b/ruby)
 1. [Simple Fun #7: Will You?](https://www.codewars.com/kata/58844a13aa037ff143000072/ruby)
-1. [Simple Fun #87: Shuffled Array](https://www.codewars.com/kata/589573e3f0902e8919000109/ruby)
 1. [Simple Maths Test](https://www.codewars.com/kata/5507309481b8bd3b7e001638/ruby)
 1. [Simple fraction to mixed number converter](https://www.codewars.com/kata/556b85b433fb5e899200003f/ruby)
 1. [Simple validation of a username with regex](https://www.codewars.com/kata/56a3f08aa9a6cc9b75000023/ruby)
