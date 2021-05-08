@@ -9,7 +9,7 @@ The following C++ kata outputs warnings when tested against the reference soluti
 Kata | Count | Bytes | Warnings
 ---- | ----: | ----: | --------
 [Blaine is a pain](https://www.codewars.com/kata/59b47ff18bcb77a4d1000076) | 18 | 5205 | sign-compare,unused-function,unused-lambda-capture
-[N queens problem (with one mandatory queen position) - challenge version](https://www.codewars.com/kata/5985ea20695be6079e000003) | 1 | 238 | sign-compare
+
 
 ## `using namespace std;` in Preloaded
 
