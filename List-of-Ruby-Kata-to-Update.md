@@ -1155,7 +1155,6 @@ These are grouped by the translator unless the translator only did one.
 1. [Simple Fun #72: Absolute Values Sum Minimization](https://www.codewars.com/kata/589414918afa367b4800015c/ruby)
 1. [Simple Fun #75: Digit Degree](https://www.codewars.com/kata/589422431a88082ea600002a/ruby)
 1. [Simple Fun #78: Build Palindrome](https://www.codewars.com/kata/58942f9175f2c78f4b000108/ruby)
-1. [Simple Fun #81: Digits Product](https://www.codewars.com/kata/589436311a8808bf560000f9/ruby)
 1. [Simple Fun #8: Kill K-th Bit](https://www.codewars.com/kata/58844f1a76933b1cd0000023/ruby)
 1. [T.T.T.#4: Key of door](https://www.codewars.com/kata/57530135aeb792ba42000620/ruby)
 
