@@ -1162,7 +1162,6 @@ These are grouped by the translator unless the translator only did one.
 1. [Simple Fun #89: Boxes Packing](https://www.codewars.com/kata/58957c5041c979cf9e00002f/ruby)
 1. [Simple Fun #8: Kill K-th Bit](https://www.codewars.com/kata/58844f1a76933b1cd0000023/ruby)
 1. [Simple Fun #91: Unique Digit Products](https://www.codewars.com/kata/5897d94dd07028546c00009d/ruby)
-1. [Simple Fun #97: Video Part](https://www.codewars.com/kata/589809f0fcc4b92ea200033a/ruby)
 1. [T.T.T.#4: Key of door](https://www.codewars.com/kata/57530135aeb792ba42000620/ruby)
 
 ### jhoffner
