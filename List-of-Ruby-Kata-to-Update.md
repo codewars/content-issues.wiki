@@ -1240,7 +1240,6 @@ These are grouped by the translator unless the translator only did one.
 1. [Transposing a song](https://www.codewars.com/kata/55b6a3a3c776ce185c000021/ruby)
 1. [Typer.js](https://www.codewars.com/kata/541a077539c5ef3fd8001133/ruby)
 1. [Union of Intervals](https://www.codewars.com/kata/5495bfa82eced2146100002f/ruby)
-1. [shorter concat [reverse longer]](https://www.codewars.com/kata/54557d61126a00423b000a45/ruby)
 
 ### raulbc777
 
