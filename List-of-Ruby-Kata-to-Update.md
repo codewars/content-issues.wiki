@@ -1058,7 +1058,6 @@ These are grouped by the translator unless the translator only did one.
 1. [Simple Fun #124: Lamps](https://www.codewars.com/kata/58a3c1f12f949e21b300005c/ruby)
 1. [Simple Fun #125: Array Equalization](https://www.codewars.com/kata/58a3c836623e8c72eb000188/ruby)
 1. [Simple Fun #126: Decrypt Number](https://www.codewars.com/kata/58a3cb34623e8c119d0000d5/ruby)
-1. [Simple Fun #127: Prime Operations](https://www.codewars.com/kata/58a3e2978bdda5a0d9000187/ruby)
 1. [Simple Fun #128: Doubly Not Less](https://www.codewars.com/kata/58a3ea0a8bdda5093800000e/ruby)
 1. [Simple Fun #130: Robot Walk](https://www.codewars.com/kata/58a64b48586e9828df000109/ruby)
 1. [Simple Fun #131: Learn Charitable Game](https://www.codewars.com/kata/58a651ff27f95429f80000d0/ruby)
