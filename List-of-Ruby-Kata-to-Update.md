@@ -1091,7 +1091,6 @@ These are grouped by the translator unless the translator only did one.
 1. [Simple Fun #16: Apple Boxes](https://www.codewars.com/kata/58846b46f4456a8919000025/ruby)
 1. [Simple Fun #171: Get Candy Position](https://www.codewars.com/kata/58b626ee2da07adf3e00009c/ruby)
 1. [Simple Fun #175: Same Encryption](https://www.codewars.com/kata/58b6c403a38abaaf6c00006b/ruby)
-1. [Simple Fun #178: Faulty Odometer](https://www.codewars.com/kata/58b8d22560873d9068000085/ruby)
 1. [Simple Fun #179: Fraction](https://www.codewars.com/kata/58b8db810f40ea7788000126/ruby)
 1. [Simple Fun #17: Rounders](https://www.codewars.com/kata/58846d50f54f021d90000012/ruby)
 1. [Simple Fun #181: Rounding](https://www.codewars.com/kata/58bccdf56f25ff6b6d00002f/ruby)
