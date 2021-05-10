@@ -13,10 +13,7 @@ Kata | Count | Bytes | Warnings
 
 ## `using namespace std;` in Preloaded
 
-1. [Add All](https://www.codewars.com/kata/5b7d7ce57a0c9d86c700014b/cpp)
-1. [altERnaTIng cAsE <=> ALTerNAtiNG CaSe](https://www.codewars.com/kata/56efc695740d30f963000557/cpp)
 1. [Areas of Voronoi cells](https://www.codewars.com/kata/58bf8041aa4014a09e000013/cpp)
-1. [Array  combinations](https://www.codewars.com/kata/59e66e48fc3c499ec5000103/cpp)
 1. [Centre of attention](https://www.codewars.com/kata/58c8c723df10450b21000024/cpp)
 1. [Complete The  Pattern #1 ](https://www.codewars.com/kata/5572f7c346eb58ae9c000047/cpp)
 1. [Complete The Pattern #2](https://www.codewars.com/kata/55733d3ef7c43f8b0700007c/cpp)
