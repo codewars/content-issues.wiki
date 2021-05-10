@@ -1079,7 +1079,6 @@ These are grouped by the translator unless the translator only did one.
 1. [Simple Fun #151: Rocks](https://www.codewars.com/kata/58acf6c20b3b251d6d00002d/ruby)
 1. [Simple Fun #153: Knight Rescue](https://www.codewars.com/kata/58ad0159c9e5b0399b0001b8/ruby)
 1. [Simple Fun #154: Zero And One](https://www.codewars.com/kata/58ad09d6154165a1c80000d1/ruby)
-1. [Simple Fun #155: Pac-Man](https://www.codewars.com/kata/58ad0e0a154165a1c80000ea/ruby)
 1. [Simple Fun #156: Rotate Paper By 180 Degrees](https://www.codewars.com/kata/58ad230ce0201e17080001c5/ruby)
 1. [Simple Fun #157: Counting Triangles](https://www.codewars.com/kata/58ad29bc4b852b14a4000050/ruby)
 1. [Simple Fun #158: Not So Random](https://www.codewars.com/kata/58ad2e9c0e3c08126000003f/ruby)
