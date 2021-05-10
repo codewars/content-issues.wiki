@@ -523,7 +523,6 @@ These are grouped by the translator unless the translator only did one.
 1. [Simple Fun #246: Array Center](https://www.codewars.com/kata/590bdaa251ab8267b800005b/ruby)
 1. [Simple Fun #268: Triangular Sum](https://www.codewars.com/kata/591404294ef3051cbe000035/ruby)
 1. [Simple Fun #270: Evil Code Medal](https://www.codewars.com/kata/5915686ed2563aa6650000ab/ruby)
-1. [Simple Fun #273: Powerset](https://www.codewars.com/kata/59157809f05d9a8ad7000096/ruby)
 1. [Simple Fun #279: Finding K](https://www.codewars.com/kata/5919427e5ffc30804900005f/ruby)
 1. [Simple Fun #290: Sum Of Threes](https://www.codewars.com/kata/591d3375e51f4a0940000052/ruby)
 1. [Simple Fun #299: Look And Say And Sum](https://www.codewars.com/kata/5922828c80a27c049c000078/ruby)
