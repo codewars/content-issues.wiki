@@ -534,7 +534,6 @@ These are grouped by the translator unless the translator only did one.
 1. [Simple Fun #326: The Shortest Time](https://www.codewars.com/kata/5950a4bfc6bf4f433f000031/ruby)
 1. [Simple Fun #327: The Final Attack Value](https://www.codewars.com/kata/5951b409aea9beff3f0000c6/ruby)
 1. [Simple Fun #334: Two Beggars And Gold](https://www.codewars.com/kata/59547688d8e005759e000092/ruby)
-1. [Simple Fun #337: The Original Number](https://www.codewars.com/kata/5959b637030042889500001d/ruby)
 1. [Simple Fun #342: Buy Newspaper](https://www.codewars.com/kata/596c26187bd547f3a6000050/ruby)
 1. [Simple Fun #45: New Numeral System](https://www.codewars.com/kata/5888445107a0d57711000032/ruby)
 1. [Simple Fun #61: Crossing Sum](https://www.codewars.com/kata/5889ab4928c08c08da00009b/ruby)
