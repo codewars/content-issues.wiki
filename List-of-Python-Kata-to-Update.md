@@ -1426,7 +1426,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Floating-point Approximation (II)](https://www.codewars.com/kata/581ee0db1bbdd04e010002fd/python)
 1. [Floating-point Approximation (III)](https://www.codewars.com/kata/5b0c0ec907756ffcff00006e/python)
 1. [Flou--Play game Series #9](https://www.codewars.com/kata/5a93754d0025e98fde000048/python)
-1. [Fluid Volume of a Heightmap](https://www.codewars.com/kata/5b98dfa088d44a8b000001c1/python)
 1. [Fold an array](https://www.codewars.com/kata/57ea70aa5500adfe8a000110/python)
 1. [Folding Tiles Solver](https://www.codewars.com/kata/5d0c2a317211500022ca3f6c/python)
 1. [Following the Paths of Numbers Through Prime Factorization](https://www.codewars.com/kata/58f301633f5066830c000092/python)
