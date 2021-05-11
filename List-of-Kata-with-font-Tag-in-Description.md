@@ -70,7 +70,6 @@ You may also want to clean up the description as well.
 1. [Map and  Filter to Get a Special Sequence of Integers](https://www.codewars.com/kata/58224b5334c53a4294000b5a)
 1. [Mastermind](https://www.codewars.com/kata/58a848258a6909dd35000003)
 1. [myjinxin katas #004 : Soldier's queue training(easy version)](https://www.codewars.com/kata/57e23d378a8b8de758000b41)
-1. [myjinxin katas #005 : Age Of Wind](https://www.codewars.com/kata/57e8b423f9f182e1ac000405)
 1. [not So Easy: Count characters 2](https://www.codewars.com/kata/57fdcc3898f76d74730006d6)
 1. [not So Easy: Create a page index of an article](https://www.codewars.com/kata/57ec8487c7fe1316ac000b05)
 1. [not So Easy: Replace character according to shape](https://www.codewars.com/kata/57f44ed37b70985e01000094)
