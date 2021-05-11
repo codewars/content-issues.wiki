@@ -2424,7 +2424,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Product of consecutive Fib numbers](https://www.codewars.com/kata/5541f58a944b85ce6d00006a/python)
 1. [Product of Largest Pair](https://www.codewars.com/kata/5784c89be5553370e000061b/python)
 1. [Product of the main diagonal of a square matrix.](https://www.codewars.com/kata/551204b7509063d9ba000b45/python)
-1. [Product Partitions I](https://www.codewars.com/kata/56135a61f8b29814340000cd/python)
 1. [Product Partitions II](https://www.codewars.com/kata/5614adad2283aa822f0000b3/python)
 1. [Professor Oak's Trouble - New Pokedex prototype](https://www.codewars.com/kata/57520361f2dac757360018ce/python)
 1. [Program hangs!](https://www.codewars.com/kata/55f9439929875c58a500007a/python)
