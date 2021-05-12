@@ -1138,7 +1138,6 @@ These are grouped by the translator unless the translator only did one.
 1. [Simple Fun #55: Cyclic String](https://www.codewars.com/kata/58899594b832f80348000122/ruby)
 1. [Simple Fun #56: Beautiful Text](https://www.codewars.com/kata/58899b0c97630e0b70000089/ruby)
 1. [Simple Fun #58: Volleyball Positions](https://www.codewars.com/kata/5889f08eb71a7dcee600006c/ruby)
-1. [Simple Fun #59: Reverse On Diagonals](https://www.codewars.com/kata/5889a6b653ad4a22710000d0/ruby)
 1. [Simple Fun #62: Draw Rectangle](https://www.codewars.com/kata/5889ae4f7af7f99a9a000019/ruby)
 1. [Simple Fun #63: Shape Area](https://www.codewars.com/kata/5893e0c41a88085c330000a0/ruby)
 1. [Simple Fun #65: Matrix Elements Sum](https://www.codewars.com/kata/5893eb36779ce5faab0000da/ruby)
