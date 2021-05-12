@@ -2683,7 +2683,6 @@ These are grouped by the translator unless the translator only did one.
 1. [Tree Depth](https://www.codewars.com/kata/55cf9b9e66e66c42fa000013/ruby)
 1. [Polynomial Evaluation - Binomial Form](https://www.codewars.com/kata/56782b25c05cad45f700000f/ruby)
 1. [Find the biggest piece of gold](https://www.codewars.com/kata/571943d59906affd0b001078/ruby)
-1. [Duplicate Array#transpose functionality](https://www.codewars.com/kata/5736bda2fe240a8bfb000402/ruby)
 1. [Lucky Sevens](https://www.codewars.com/kata/58275b63083e128edb00098d/ruby)
 1. [Parse HTML/CSS Colors](https://www.codewars.com/kata/58b57ae2724e3c63df000006/ruby)
 1. [Markings to White Triangles and How to Find Them](https://www.codewars.com/kata/592dcbfedc403be22f00018f/ruby)
