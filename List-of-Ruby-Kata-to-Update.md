@@ -649,7 +649,6 @@ These are grouped by the translator unless the translator only did one.
 1. [UN-usual Sort](https://www.codewars.com/kata/5443b8857fc4473cb90008e4/ruby)
 1. [Unexpected parsing](https://www.codewars.com/kata/54fdaa4a50f167b5c000005f/ruby)
 1. [Unique In Order](https://www.codewars.com/kata/54e6533c92449cc251001667/ruby)
-1. [Unlucky Days](https://www.codewars.com/kata/56eb0be52caf798c630013c0/ruby)
 1. [Upstream/Downstream](https://www.codewars.com/kata/58162692c2a518f03a000189/ruby)
 1. [Urban Dictionary](https://www.codewars.com/kata/5631ac5139795b281d00007d/ruby)
 1. [V     A     P     O     R     C     O     D     E](https://www.codewars.com/kata/5966eeb31b229e44eb00007a/ruby)
@@ -692,7 +691,7 @@ These are grouped by the translator unless the translator only did one.
 1. [validDate Regex](https://www.codewars.com/kata/548db0bd1df5bbf29b0000b7/ruby)
 1. [validate code with simple regex](https://www.codewars.com/kata/56a25ba95df27b7743000016/ruby)
 1. [zero-balanced Array](https://www.codewars.com/kata/59c6fa6972851e8959000067/ruby)
-1. [zipWith](https://www.codewars.com/kata/5825792ada030e9601000782/ruby)
+
 
 ### anter69
 
