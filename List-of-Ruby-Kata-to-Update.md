@@ -649,9 +649,7 @@ These are grouped by the translator unless the translator only did one.
 1. [UN-usual Sort](https://www.codewars.com/kata/5443b8857fc4473cb90008e4/ruby)
 1. [Unexpected parsing](https://www.codewars.com/kata/54fdaa4a50f167b5c000005f/ruby)
 1. [Unique In Order](https://www.codewars.com/kata/54e6533c92449cc251001667/ruby)
-1. [Unique Pairs](https://www.codewars.com/kata/540c013634e6bac0350000a5/ruby)
 1. [Unlucky Days](https://www.codewars.com/kata/56eb0be52caf798c630013c0/ruby)
-1. [Upper <body> Strength](https://www.codewars.com/kata/571640812ad763313600132b/ruby)
 1. [Upstream/Downstream](https://www.codewars.com/kata/58162692c2a518f03a000189/ruby)
 1. [Urban Dictionary](https://www.codewars.com/kata/5631ac5139795b281d00007d/ruby)
 1. [V     A     P     O     R     C     O     D     E](https://www.codewars.com/kata/5966eeb31b229e44eb00007a/ruby)
@@ -777,7 +775,6 @@ These are grouped by the translator unless the translator only did one.
 1. [Langton's ant](https://www.codewars.com/kata/58e6996019af2cff71000081/ruby)
 1. [Largest Number Arrangement](https://www.codewars.com/kata/59d902f627ee004281000160/ruby)
 1. [Largest Value of a Power Less Than a Number](https://www.codewars.com/kata/5e860c16c7826f002dc60ebb/ruby)
-1. [Largest pair sum in array](https://www.codewars.com/kata/556196a6091a7e7f58000018/ruby)
 1. [Last Digit to Appear in Sequence of Powers](https://www.codewars.com/kata/5ccfcfad7306d900269da53f/ruby)
 1. [Leonardo numbers](https://www.codewars.com/kata/5b2117eea454c89d4400005f/ruby)
 1. [Life Path Number](https://www.codewars.com/kata/5a1a76c8a7ad6aa26a0007a0/ruby)
@@ -1036,8 +1033,6 @@ These are grouped by the translator unless the translator only did one.
 ### myjinxin2015
 
 
-1. [Chess Fun #2: Bishop And Pawn](https://www.codewars.com/kata/589425c2561a35dd1a0000a2/ruby)
-1. [Chess Fun #3: Chess Knight](https://www.codewars.com/kata/589433358420bf25950000b6/ruby)
 1. [Chess Fun #4: Bishop Diagonal](https://www.codewars.com/kata/5897e394fcc4b9c310000051/ruby)
 1. [Chess Fun #5: Whose Turn?](https://www.codewars.com/kata/5897e572948beb7858000089/ruby)
 1. [Chess Fun #6: Chess Bishop Dream](https://www.codewars.com/kata/5897ea323387497f460001a0/ruby)
@@ -1700,7 +1695,6 @@ These are grouped by the translator unless the translator only did one.
 1. [Matrix Addition](https://www.codewars.com/kata/526233aefd4764272800036f/ruby)
 1. [Milk and Cookies for Santa](https://www.codewars.com/kata/52af7bf41f5a1291a6000025/ruby)
 1. [Sort Santa's Reindeer](https://www.codewars.com/kata/52ab60b122e82a6375000bad/ruby)
-1. [Sort the Gift Code](https://www.codewars.com/kata/52aeb2f3ad0e952f560005d3/ruby)
 1. [Square Matrix Multiplication](https://www.codewars.com/kata/5263a84ffcadb968b6000513/ruby)
 1. [Throwing Darts](https://www.codewars.com/kata/525dfedb5b62f6954d000006/ruby)
 1. [Valid Phone Number](https://www.codewars.com/kata/525f47c79f2f25a4db000025/ruby)
@@ -2503,7 +2497,6 @@ These are grouped by the translator unless the translator only did one.
 1. [Champernowne's Championship](https://www.codewars.com/kata/5ac53c71376b11df7e0001a9/ruby)
 1. [Read a UPC/Barcode](https://www.codewars.com/kata/5b7dfd8cbfae24e5f200004d/ruby)
 1. [Word Segmentation: MaxMatch](https://www.codewars.com/kata/5be350bcce5afad8020000d6/ruby)
-1. [Error correction #1 - Hamming Code](https://www.codewars.com/kata/5ef9ca8b76be6d001d5e1c3e/ruby)
 1. [Where my anagrams at?](https://www.codewars.com/kata/523a86aa4230ebb5420001e1/ruby)
 1. [Rotate an array matrix](https://www.codewars.com/kata/525a566985a9a47bc8000670/ruby)
 1. [My smallest code interpreter (aka Brainf**k)](https://www.codewars.com/kata/526156943dfe7ce06200063e/ruby)
