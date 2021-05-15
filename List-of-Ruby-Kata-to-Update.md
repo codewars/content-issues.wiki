@@ -359,7 +359,6 @@ These are grouped by the translator unless the translator only did one.
 1. [Modular Multiplicative Inverse](https://www.codewars.com/kata/53c945d750fe7094ee00016b/ruby)
 1. [Monkey's MATH 01:  How many "ZERO"s?](https://www.codewars.com/kata/56c2acc8c44a3ad6e400050a/ruby)
 1. [Morse Encoding](https://www.codewars.com/kata/536602df5d0266e7b0000d31/ruby)
-1. [Most Frequent Weekdays](https://www.codewars.com/kata/56eb16655250549e4b0013f4/ruby)
 1. [Most improved - Puzzles #4](https://www.codewars.com/kata/55da2a419f8361df45000025/ruby)
 1. [Multiply Two Numbers Without Integers](https://www.codewars.com/kata/55429103e302cfd97500004e/ruby)
 1. [Multiply the number](https://www.codewars.com/kata/5708f682c69b48047b000e07/ruby)
