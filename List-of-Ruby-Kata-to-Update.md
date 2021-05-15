@@ -1039,7 +1039,6 @@ These are grouped by the translator unless the translator only did one.
 1. [Simple Fun #109: Segment Cover](https://www.codewars.com/kata/589ac16a0cccbff11d000115/ruby)
 1. [Simple Fun #110: Array Operations](https://www.codewars.com/kata/589aca25fef1a81a10000057/ruby)
 1. [Simple Fun #111: Reverse Brackets](https://www.codewars.com/kata/589ace5eeef39faf49000061/ruby)
-1. [Simple Fun #114: "abacaba"](https://www.codewars.com/kata/589d237fdfdef0239a00002e/ruby)
 1. [Simple Fun #120: Range Collapse Representation](https://www.codewars.com/kata/589d6bc33b368ea992000035/ruby)
 1. [Simple Fun #121: Mr.Odd](https://www.codewars.com/kata/589d74722cae97a7260000d9/ruby)
 1. [Simple Fun #122: String Constructing](https://www.codewars.com/kata/58a3a735cebc0630830000c0/ruby)
