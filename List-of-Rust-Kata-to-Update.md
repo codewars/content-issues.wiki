@@ -35,3 +35,4 @@ List of Rust kata that needs to be updated. Note that the reason to update is no
 1. [Highest Scoring Word](https://www.codewars.com/kata/57eb8fcdf670e99d9b000272/rust)
 1. [Good vs Evil](https://www.codewars.com/kata/52761ee4cffbc69732000738/rust)
 1. [Shortest Word](https://www.codewars.com/kata/57cebe1dc6fdc20c57000ac9/rust)
+1. [Directions Reduction](https://www.codewars.com/kata/550f22f4d758534c1100025a/javascript)
