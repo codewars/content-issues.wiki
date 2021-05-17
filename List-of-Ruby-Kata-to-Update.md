@@ -726,7 +726,7 @@ These are grouped by the translator unless the translator only did one.
 1. [Count characters in your string](https://www.codewars.com/kata/52efefcbcdf57161d4000091/ruby)
 1. [Count the divisible numbers](https://www.codewars.com/kata/55a5c82cd8e9baa49000004c/ruby)
 1. [Create Four Letter Birding Codes from Bird Names](https://www.codewars.com/kata/5a580064e6be38fd34000147/ruby)
-1. [Data Analysis Following Migration](https://www.codewars.com/kata/5bc5cfc9d38567e29600019d/ruby)
+1. ~[Data Analysis Following Migration](https://www.codewars.com/kata/5bc5cfc9d38567e29600019d/ruby)~
 1. [Data Reverse](https://www.codewars.com/kata/569d488d61b812a0f7000015/ruby)
 1. [Data compression using run-length encoding](https://www.codewars.com/kata/578bf2d8daa01a4ee8000046/ruby)
 1. [Death by Coffee](https://www.codewars.com/kata/57db78d3b43dfab59c001abe/ruby)
