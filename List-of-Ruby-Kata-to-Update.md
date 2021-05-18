@@ -1447,14 +1447,11 @@ These are grouped by the translator unless the translator only did one.
 
 ### Blind4Basics
 
-1. [All Balanced Parentheses](https://www.codewars.com/kata/5426d7a2c2c7784365000783/ruby)
 1. [Alphametics Solver](https://www.codewars.com/kata/5b5fe164b88263ad3d00250b/ruby)
-1. [Ant Bridge](https://www.codewars.com/kata/599385ae6ca73b71b8000038/ruby)
 1. [Battleship field validator II](https://www.codewars.com/kata/571ec81d7e8954ce1400014f/ruby)
 1. [Battleship field validator](https://www.codewars.com/kata/52bb6539a4cf1b12d90005b7/ruby)
 1. [Bird Mountain](https://www.codewars.com/kata/5c09ccc9b48e912946000157/ruby)
 1. [Blaine is a pain](https://www.codewars.com/kata/59b47ff18bcb77a4d1000076/ruby)
-1. [Blood Moon](https://www.codewars.com/kata/5cba04533e6dce000eaf6126/ruby)
 1. [Break the pieces (Evilized Edition)](https://www.codewars.com/kata/591f3a2a6368b6658800020e/ruby)
 1. [Cut the cake](https://www.codewars.com/kata/586214e1ef065414220000a8/ruby)
 1. [Expression Transpiler](https://www.codewars.com/kata/597ccf7613d879c4cb00000f/ruby)
@@ -1462,15 +1459,11 @@ These are grouped by the translator unless the translator only did one.
 1. [Hard Sudoku Solver](https://www.codewars.com/kata/55171d87236c880cea0004c6/ruby)
 1. [Hard Sudoku Solver](https://www.codewars.com/kata/5588bd9f28dbb06f43000085/ruby)
 1. [Mahjong - #1 Pure Hand](https://www.codewars.com/kata/56ad7a4978b5162445000056/ruby)
-1. [Music Fun #1 - Major Scale](https://www.codewars.com/kata/5c1b25bc85042749e9000043/ruby)
 1. [Path Finder #3: the Alpinist](https://www.codewars.com/kata/576986639772456f6f00030c/ruby)
 1. [Puzzle Fighter](https://www.codewars.com/kata/5a3cbf29ee1aae06160000c9/ruby)
-1. [Regular Expression for Binary Numbers Divisible by n](https://www.codewars.com/kata/5993c1d917bc97d05d000068/ruby)
 1. [Simplifying](https://www.codewars.com/kata/57f2b753e3b78621da0020e8/ruby)
 1. [Symbolic differentiation of prefix expressions](https://www.codewars.com/kata/584daf7215ac503d5a0001ae/ruby)
-1. [The Deaf Rats of Hamelin](https://www.codewars.com/kata/598106cb34e205e074000031/ruby)
 1. [Transforming Maze Solver](https://www.codewars.com/kata/5b86a6d7a4dcc13cd900000b/ruby)
-1. [Wimbledon  Scoreboard - Game](https://www.codewars.com/kata/5b4bccfabeb865730d000062/ruby)
 
 ### taw
 
