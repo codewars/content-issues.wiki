@@ -24,7 +24,6 @@ Kata | Count | Bytes | Warnings
 1. [Matrix Calculator](https://www.codewars.com/kata/5eb16a63739e3900291d5dd3/cpp)
 1. [Megamind](https://www.codewars.com/kata/5baf21542d15ec9453000147/cpp)
 1. [Micro-World ](https://www.codewars.com/kata/5ba068642ab67b95da00011d/cpp)
-1. [Music Fun #1 - Major Scale](https://www.codewars.com/kata/5c1b25bc85042749e9000043/cpp)
 1. [Optical character recognition ](https://www.codewars.com/kata/5ec9e176721b990029ebce83/cpp)
 1. [Prime Word](https://www.codewars.com/kata/5b1e2c04553292dacd00009e/cpp)
 1. [Rooks](https://www.codewars.com/kata/5bc2c8e230031558900000b5/cpp)
