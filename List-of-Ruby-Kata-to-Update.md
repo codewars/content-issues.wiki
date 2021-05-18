@@ -715,7 +715,7 @@ These are grouped by the translator unless the translator only did one.
 1. [Card Games: Black Jack](https://www.codewars.com/kata/5bebcbf2832c3acc870000f6/ruby)
 1. [Cat and Mouse - 2D Version](https://www.codewars.com/kata/57f8842367c96a89dc00018e/ruby)
 1. [Check three and two](https://www.codewars.com/kata/5a9e86705ee396d6be000091/ruby)
-1. [Circular Primes](https://www.codewars.com/kata/56b2333e2542c2aadb000079/ruby)
+1. ~[Circular Primes](https://www.codewars.com/kata/56b2333e2542c2aadb000079/ruby)~
 1. [Coloured Triangles](https://www.codewars.com/kata/5a25ac6ac5e284cfbe000111/ruby)
 1. [Consecutive Count](https://www.codewars.com/kata/59c3e819d751df54e9000098/ruby)
 1. [Consecutive items](https://www.codewars.com/kata/5f6d533e1475f30001e47514/ruby)
