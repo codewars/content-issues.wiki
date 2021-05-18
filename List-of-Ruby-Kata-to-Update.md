@@ -782,7 +782,7 @@ These are grouped by the translator unless the translator only did one.
 1. [Merge in 2048](https://www.codewars.com/kata/55e1990978c60e5052000011/ruby)
 1. [Message Validator](https://www.codewars.com/kata/5fc7d2d2682ff3000e1a3fbc/ruby)
 1. [Message from Aliens](https://www.codewars.com/kata/598980a41e55117d93000015/ruby)
-1. [Mighty Hero](https://www.codewars.com/kata/5e2aec959bce5c001f090c4d/ruby)
+1. ~[Mighty Hero](https://www.codewars.com/kata/5e2aec959bce5c001f090c4d/ruby)~
 1. [Mirror, mirror, on the wall...](https://www.codewars.com/kata/5f55ecd770692e001484af7d/ruby)
 1. [Mongodb ObjectID](https://www.codewars.com/kata/52fefe6cb0091856db00030e/ruby)
 1. [Mr Martingale](https://www.codewars.com/kata/5eb34624fec7d10016de426e/ruby)
