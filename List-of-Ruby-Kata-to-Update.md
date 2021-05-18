@@ -803,7 +803,7 @@ These are grouped by the translator unless the translator only did one.
 1. [Range of Integers in an Unsorted String](https://www.codewars.com/kata/5b6b67a5ecd0979e5b00000e/ruby)
 1. [Ranking Poker Hands](https://www.codewars.com/kata/5739174624fc28e188000465/ruby)
 1. [Re-organize the weapons!](https://www.codewars.com/kata/5470ae03304c1250b4000e57/ruby)
-1. [Real Password Cracker](https://www.codewars.com/kata/59146f7b4670ba520900000a/ruby)
+1. ~[Real Password Cracker](https://www.codewars.com/kata/59146f7b4670ba520900000a/ruby)~
 1. [Regex for a decimal number divisible by 4](https://www.codewars.com/kata/5bf6bd7a3efceeda4700011f/ruby)
 1. [Relatively Prime Numbers](https://www.codewars.com/kata/56b0f5f84de0afafce00004e/ruby)
 1. [Remove consecutive duplicate words](https://www.codewars.com/kata/5b39e91ee7a2c103300018b3/ruby)
