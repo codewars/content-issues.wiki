@@ -15,12 +15,7 @@ Kata | Count | Bytes | Warnings
 
 1. [Areas of Voronoi cells](https://www.codewars.com/kata/58bf8041aa4014a09e000013/cpp)
 1. [Centre of attention](https://www.codewars.com/kata/58c8c723df10450b21000024/cpp)
-1. [Count ones in a segment](https://www.codewars.com/kata/596d34df24a04ee1e3000a25/cpp)
-1. [Decode the Morse code, for real](https://www.codewars.com/kata/54acd76f7207c6a2880012bb/cpp)
-1. [Disgruntled Employee](https://www.codewars.com/kata/541103f0a0e736c8e40011d5/cpp)
 1. [Eulerian motion](https://www.codewars.com/kata/5ac6ec892f45cef6a7000030/cpp)
-1. [Exes and Ohs](https://www.codewars.com/kata/55908aad6620c066bc00002a/cpp)
-1. [Fantabulous Birthday](https://www.codewars.com/kata/5be83eb488c754f304000185/cpp)
 1. [Find ingredients for making glass](https://www.codewars.com/kata/5aea1b7fd2ee276c4b000011/cpp)
 1. [Find most frequent element in a list](https://www.codewars.com/kata/59b1314d44a4b7b93b000073/cpp)
 1. [Find N smallest points in 2-D plane.](https://www.codewars.com/kata/599212a601726fdadd000008/cpp)
