@@ -58,8 +58,6 @@ Kata | Count | Bytes | Warnings
 1. [Shift Left](https://www.codewars.com/kata/5bdc191306a8a678f6000187/cpp)
 1. [Shortest Word](https://www.codewars.com/kata/57cebe1dc6fdc20c57000ac9/cpp)
 1. [Simple Fun #234: Euler's Totient Function](https://www.codewars.com/kata/5908033e30e4f546bc00003d/cpp)
-1. [Simple Fun #399: Make Ascending Sequences](https://www.codewars.com/kata/5be0f1786279697939000157/cpp)
-1. [Simple Fun #79: Delete a Digit](https://www.codewars.com/kata/5894318275f2c75695000146/cpp)
 1. [Splitting Numbers ](https://www.codewars.com/kata/5b7d72b77a2013975700015c/cpp)
 1. [String ends with?](https://www.codewars.com/kata/51f2d1cafc9c0f745c00037d/cpp)
 1. [Subtract the Sum](https://www.codewars.com/kata/56c5847f27be2c3db20009c3/cpp)
