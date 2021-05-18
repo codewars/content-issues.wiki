@@ -693,9 +693,9 @@ These are grouped by the translator unless the translator only did one.
 
 ### anter69
 
-1. [16+18=214](https://www.codewars.com/kata/5effa412233ac3002a9e471d/ruby)
-1. [21 Sticks](https://www.codewars.com/kata/5866a58b9cbc02c4f8000cac/ruby)
-1. [2D Cellular Neighbourhood](https://www.codewars.com/kata/5b2e5a02a454c82fb9000048/ruby)
+1. ~[16+18=214](https://www.codewars.com/kata/5effa412233ac3002a9e471d/ruby)~
+1. ~[21 Sticks](https://www.codewars.com/kata/5866a58b9cbc02c4f8000cac/ruby)~
+1. ~[2D Cellular Neighbourhood](https://www.codewars.com/kata/5b2e5a02a454c82fb9000048/ruby)~
 1. [99 Bottles of Beer](https://www.codewars.com/kata/52a723508a4d96c6c90005ba/ruby)
 1. [ATM money counter](https://www.codewars.com/kata/5665a6a07b5afe0aba00003a/ruby)
 1. [Absent vowel](https://www.codewars.com/kata/56414fdc6488ee99db00002c/ruby)
