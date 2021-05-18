@@ -15,9 +15,6 @@ Kata | Count | Bytes | Warnings
 
 1. [Areas of Voronoi cells](https://www.codewars.com/kata/58bf8041aa4014a09e000013/cpp)
 1. [Centre of attention](https://www.codewars.com/kata/58c8c723df10450b21000024/cpp)
-1. [Complete The  Pattern #1 ](https://www.codewars.com/kata/5572f7c346eb58ae9c000047/cpp)
-1. [Complete The Pattern #2](https://www.codewars.com/kata/55733d3ef7c43f8b0700007c/cpp)
-1. [Complete The Pattern #3 (Horizontal Image of #2)](https://www.codewars.com/kata/557341907fbf439911000022/cpp)
 1. [Count ones in a segment](https://www.codewars.com/kata/596d34df24a04ee1e3000a25/cpp)
 1. [Decode the Morse code, for real](https://www.codewars.com/kata/54acd76f7207c6a2880012bb/cpp)
 1. [Disgruntled Employee](https://www.codewars.com/kata/541103f0a0e736c8e40011d5/cpp)
