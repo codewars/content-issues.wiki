@@ -696,7 +696,7 @@ These are grouped by the translator unless the translator only did one.
 1. ~[21 Sticks](https://www.codewars.com/kata/5866a58b9cbc02c4f8000cac/ruby)~
 1. ~[2D Cellular Neighbourhood](https://www.codewars.com/kata/5b2e5a02a454c82fb9000048/ruby)~
 1. ~[99 Bottles of Beer](https://www.codewars.com/kata/52a723508a4d96c6c90005ba/ruby)~
-1. [ATM money counter](https://www.codewars.com/kata/5665a6a07b5afe0aba00003a/ruby)
+1. ~[ATM money counter](https://www.codewars.com/kata/5665a6a07b5afe0aba00003a/ruby)~
 1. [Absent vowel](https://www.codewars.com/kata/56414fdc6488ee99db00002c/ruby)
 1. [Adjacent repeated words in a string](https://www.codewars.com/kata/5245a9138ca049e9a10007b8/ruby)
 1. [Aerial Firefighting](https://www.codewars.com/kata/5d10d53a4b67bb00211ca8af/ruby)
