@@ -812,7 +812,7 @@ These are grouped by the translator unless the translator only did one.
 1. [Reversing a Process](https://www.codewars.com/kata/5dad6e5264e25a001918a1fc/ruby)
 1. [RoboScript #2 - Implement the RS1 Specification](https://www.codewars.com/kata/5870fa11aa0428da750000da/ruby)
 1. [Roman numerals, Zeroes and Fractions](https://www.codewars.com/kata/55832eda1430b01275000059/ruby)
-1. [SMS Lottery Bet Validator](https://www.codewars.com/kata/59a3e2897ac7fd05f800005f/ruby)
+1. ~[SMS Lottery Bet Validator](https://www.codewars.com/kata/59a3e2897ac7fd05f800005f/ruby)~
 1. [Santa's Naughty List](https://www.codewars.com/kata/5a0b4dc2ffe75f72f70000ef/ruby)
 1. [Say Me Please Operations](https://www.codewars.com/kata/5b5e0c0d83d64866bc00001d/ruby)
 1. [See You Next Happy Number](https://www.codewars.com/kata/5b234007d74b5b90f20000a8/ruby)
