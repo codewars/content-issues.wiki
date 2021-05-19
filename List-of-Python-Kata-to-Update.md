@@ -3246,7 +3246,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [The 'if' function](https://www.codewars.com/kata/54147087d5c2ebe4f1000805/python)
 1. [The 5 Love Languages](https://www.codewars.com/kata/5aa7a581fd8c06b552000177/python)
 1. [The animals went in two by two](https://www.codewars.com/kata/578de3801499359921000130/python)
-1. [The Barksdale Code](https://www.codewars.com/kata/573d498eb90ccf20a000002a/python)
 1. [The Binary Binary Expansion](https://www.codewars.com/kata/59a818191c55c44f3900053f/python)
 1. [The Book of Mormon](https://www.codewars.com/kata/58373ba351e3b615de0001c3/python)
 1. [The boolean order](https://www.codewars.com/kata/59eb1e4a0863c7ff7e000008/python)
