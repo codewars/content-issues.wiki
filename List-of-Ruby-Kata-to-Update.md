@@ -697,10 +697,10 @@ These are grouped by the translator unless the translator only did one.
 1. ~[2D Cellular Neighbourhood](https://www.codewars.com/kata/5b2e5a02a454c82fb9000048/ruby)~
 1. ~[99 Bottles of Beer](https://www.codewars.com/kata/52a723508a4d96c6c90005ba/ruby)~
 1. ~[ATM money counter](https://www.codewars.com/kata/5665a6a07b5afe0aba00003a/ruby)~
-1. [Absent vowel](https://www.codewars.com/kata/56414fdc6488ee99db00002c/ruby)
+1. ~[Absent vowel](https://www.codewars.com/kata/56414fdc6488ee99db00002c/ruby)~
 1. [Adjacent repeated words in a string](https://www.codewars.com/kata/5245a9138ca049e9a10007b8/ruby)
 1. [Aerial Firefighting](https://www.codewars.com/kata/5d10d53a4b67bb00211ca8af/ruby)
-1. [Amidakuji](https://www.codewars.com/kata/5af4119888214326b4000019/ruby)
+1. ~[Amidakuji](https://www.codewars.com/kata/5af4119888214326b4000019/ruby)~
 1. [Arithmetic Progression of Primes](https://www.codewars.com/kata/5aa7ce59373c2e3ed30000cb/ruby)
 1. [Asterisk it](https://www.codewars.com/kata/5888cba35194f7f5a800008b/ruby)
 1. [Baby Magpies](https://www.codewars.com/kata/59bb02f5623654a0dc000119/ruby)
