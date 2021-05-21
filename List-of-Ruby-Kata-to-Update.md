@@ -702,7 +702,7 @@ These are grouped by the translator unless the translator only did one.
 1. [Aerial Firefighting](https://www.codewars.com/kata/5d10d53a4b67bb00211ca8af/ruby)
 1. ~[Amidakuji](https://www.codewars.com/kata/5af4119888214326b4000019/ruby)~
 1. [Arithmetic Progression of Primes](https://www.codewars.com/kata/5aa7ce59373c2e3ed30000cb/ruby)
-1. [Asterisk it](https://www.codewars.com/kata/5888cba35194f7f5a800008b/ruby)
+1. ~[Asterisk it](https://www.codewars.com/kata/5888cba35194f7f5a800008b/ruby)~
 1. [Baby Magpies](https://www.codewars.com/kata/59bb02f5623654a0dc000119/ruby)
 1. [Bases Everywhere](https://www.codewars.com/kata/5f47e79e18330d001a195b55/ruby)
 1. [Basic subclasses - Adam and Eve](https://www.codewars.com/kata/547274e24481cfc469000416/ruby)
