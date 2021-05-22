@@ -704,8 +704,8 @@ These are grouped by the translator unless the translator only did one.
 1. [Arithmetic Progression of Primes](https://www.codewars.com/kata/5aa7ce59373c2e3ed30000cb/ruby)
 1. ~[Asterisk it](https://www.codewars.com/kata/5888cba35194f7f5a800008b/ruby)~
 1. [Baby Magpies](https://www.codewars.com/kata/59bb02f5623654a0dc000119/ruby)
-1. [Bases Everywhere](https://www.codewars.com/kata/5f47e79e18330d001a195b55/ruby)
-1. [Basic subclasses - Adam and Eve](https://www.codewars.com/kata/547274e24481cfc469000416/ruby)
+1. ~[Bases Everywhere](https://www.codewars.com/kata/5f47e79e18330d001a195b55/ruby)~
+1. ~[Basic subclasses - Adam and Eve](https://www.codewars.com/kata/547274e24481cfc469000416/ruby)~
 1. [Beeramid](https://www.codewars.com/kata/51e04f6b544cf3f6550000c1/ruby)
 1. [Bob's reversing obfuscator](https://www.codewars.com/kata/559ee79ab98119dd0100001d/ruby)
 1. [Bouncy Numbers](https://www.codewars.com/kata/5769a78c6f2dea72b3000027/ruby)
