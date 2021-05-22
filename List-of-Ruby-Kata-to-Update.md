@@ -874,7 +874,7 @@ These are grouped by the translator unless the translator only did one.
 1. [Write out expression!](https://www.codewars.com/kata/57e2afb6e108c01da000026e/ruby)
 1. ~[Yet Another Base Conversion Kata](https://www.codewars.com/kata/5c94b5bac29a2e37dfde5780/ruby)~
 1. ~[Zalgo text reader](https://www.codewars.com/kata/588fe9eaadbbfb44b70001fc/ruby)~
-1. [Zeckendorf representation](https://www.codewars.com/kata/555b605a76962690ea0000c8/ruby)
+1. ~[Zeckendorf representation](https://www.codewars.com/kata/555b605a76962690ea0000c8/ruby)~
 
 ### g964
 
