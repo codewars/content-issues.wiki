@@ -89,7 +89,9 @@ Note: In order to view the problem on codesignal you've to register on the websi
 - [Challenge Fun #3: Correct Nonogram](https://www.codewars.com/kata/58954c4fd1b93a19520000c8) | [Correct Nonogram](https://app.codesignal.com/arcade/code-arcade/waterfall-of-integration/TTsQFn3ppXCk9uTXs)
 - [Challenge Fun #4: Maximum Sum](https://www.codewars.com/kata/589584c0f780ed726b0000c8) | [Maximum Sum](https://app.codesignal.com/arcade/code-arcade/sorting-outpost/64koZSDqndwYxFZj6)
 
+### HackerRank
 
+- [Minimum unfairness of a list/array](https://www.codewars.com/kata/577bcb5dd48e5180030004de) | [Max Min](https://www.hackerrank.com/challenges/angry-children/problem)
 ### SPOJ
  - [STRONGN Strong Number (Special Numbers Series #2)](https://www.codewars.com/kata/5a4d303f880385399b000001)
    - Possibly a copy from SPOJ: https://www.spoj.com/problems/STRONGN/
