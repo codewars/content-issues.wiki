@@ -15,12 +15,7 @@ Kata | Count | Bytes | Warnings
 
 1. [Areas of Voronoi cells](https://www.codewars.com/kata/58bf8041aa4014a09e000013/cpp)
 1. [Centre of attention](https://www.codewars.com/kata/58c8c723df10450b21000024/cpp)
-1. [Find ingredients for making glass](https://www.codewars.com/kata/5aea1b7fd2ee276c4b000011/cpp)
-1. [Find Screen Size](https://www.codewars.com/kata/5bbd279c8f8bbd5ee500000f/cpp)
 1. [Find the centre of a sphere](https://www.codewars.com/kata/5f4dd6dcac9fa3001a65e030/cpp)
-1. [Find the in-between point](https://www.codewars.com/kata/58a672d6426bf38be4000057/cpp)
-1. [Ka Ka Ka cypher - words only vol 1](https://www.codewars.com/kata/5934d648d95386bc8200010b/cpp)
-1. [Lemmings Battle!](https://www.codewars.com/kata/5b7d2cca7a2013f79f000129/cpp)
 1. [Matrix Calculator](https://www.codewars.com/kata/5eb16a63739e3900291d5dd3/cpp)
 1. [Megamind](https://www.codewars.com/kata/5baf21542d15ec9453000147/cpp)
 1. [Micro-World ](https://www.codewars.com/kata/5ba068642ab67b95da00011d/cpp)
