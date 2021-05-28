@@ -1,6 +1,6 @@
 The following kata needs to fixed to enable C# 7.3/8.0. Any help will be appreciated.
 
-1. [Isomorphism](https://www.codewars.com/kata/5922543bf9c15705d0000020/csharp) doesn't compile in any version
+*nil*
 
 ### Preloaded shadowing `System` namespace to disable built-in functions
 
