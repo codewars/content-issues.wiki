@@ -868,8 +868,8 @@ These are grouped by the translator unless the translator only did one.
 1. [What is between?](https://www.codewars.com/kata/55ecd718f46fba02e5000029/ruby)
 1. [What will be the odd one out?](https://www.codewars.com/kata/55b080eabb080cd6f8000035/ruby)
 1. [What's Your Poison?](https://www.codewars.com/kata/58c47a95e4eb57a5b9000094/ruby)
-1. [What's my golf score?](https://www.codewars.com/kata/59f7a0a77eb74bf96b00006a/ruby)
-1. [Which filetypes are you using the most?](https://www.codewars.com/kata/5c7254fcaccda64d01907710/ruby)
+1. ~[What's my golf score?](https://www.codewars.com/kata/59f7a0a77eb74bf96b00006a/ruby)~
+1. ~[Which filetypes are you using the most?](https://www.codewars.com/kata/5c7254fcaccda64d01907710/ruby)~
 1. ~[Words to Hex](https://www.codewars.com/kata/596e91b48c92ceff0c00001f/ruby)~
 1. ~[Write out expression!](https://www.codewars.com/kata/57e2afb6e108c01da000026e/ruby)~
 1. ~[Yet Another Base Conversion Kata](https://www.codewars.com/kata/5c94b5bac29a2e37dfde5780/ruby)~
