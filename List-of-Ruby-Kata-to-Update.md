@@ -436,7 +436,7 @@ These are grouped by the translator unless the translator only did one.
 1. [Polydivisible Numbers](https://www.codewars.com/kata/556206664efbe6376700005c/ruby)
 1. [PopShift](https://www.codewars.com/kata/57cec34272f983e17800001e/ruby)
 1. [Possiblities Array](https://www.codewars.com/kata/59b710ed70a3b7dd8f000027/ruby)
-1. [Powers of i](https://www.codewars.com/kata/5a97387e5ee396e70a00016d/ruby)
+1. ~~[Powers of i](https://www.codewars.com/kata/5a97387e5ee396e70a00016d/ruby)~~
 1. [Prefill an Array](https://www.codewars.com/kata/54129112fb7c188740000162/ruby)
 1. [Price of Mangoes](https://www.codewars.com/kata/57a77726bb9944d000000b06/ruby)
 1. [Prime Factors](https://www.codewars.com/kata/542f3d5fd002f86efc00081a/ruby)
