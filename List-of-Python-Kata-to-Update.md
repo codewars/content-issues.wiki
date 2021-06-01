@@ -3566,7 +3566,7 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Word Spiral](https://www.codewars.com/kata/583726b8aa6717a718000002/python)
 1. [Word Wrap](https://www.codewars.com/kata/55fd8b5e61d47237810000d9/python)
 1. [Wordify an integer](https://www.codewars.com/kata/553a2461098c64ae53000041/python)
-1. [Words to Hex](https://www.codewars.com/kata/596e91b48c92ceff0c00001f/python)
+1. ~[Words to Hex](https://www.codewars.com/kata/596e91b48c92ceff0c00001f/python)~
 1. [WordSquare](https://www.codewars.com/kata/578e07d590f2bb8d3300001d/python)
 1. [Working with arithmetic progressions](https://www.codewars.com/kata/5649b84bf237f5efa5000077/python)
 1. [Working With Coloured Numbers](https://www.codewars.com/kata/57f891255cae44b2e10000c5/python)
