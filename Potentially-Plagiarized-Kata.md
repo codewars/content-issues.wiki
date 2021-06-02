@@ -43,8 +43,9 @@ Note: In order to view the problem on codesignal you've to register on the websi
 - [Simple Fun #3: Late Ride](https://www.codewars.com/kata/588422ba4e8efb583d00007d) | [lateRide](https://app.codesignal.com/arcade/code-arcade/intro-gates/aiKck9MwwAKyF8D4L)
 - [Simple Fun #4: Phone Call](https://www.codewars.com/kata/588425ee4e8efb583d000088) | [Phone Call](https://app.codesignal.com/arcade/code-arcade/intro-gates/mZAucMXhNMmT7JWta)
 - [Simple Fun #5: Knapsack Light](https://www.codewars.com/kata/58842a2b4e8efb92b7000080) | [knapsackLight](https://app.codesignal.com/arcade/intro/level-9/r9azLYp2BDZPyzaG2)
-- [Simple Fun #6: Is Infinite Process?](https://www.codewars.com/kata/588431bb76933b84520000d3/javascript) | [Is Infinite Process?
+- [Simple Fun #6: Is Infinite Process?](https://www.codewars.com/kata/588431bb76933b84520000d3) | [Is Infinite Process?
 ](https://app.codesignal.com/arcade/code-arcade/at-the-crossroads/aFF9HDm2Rsti9j5kc)
+- [Simple Fun #7: Will You?](https://www.codewars.com/kata/58844a13aa037ff143000072) | [Will You?](https://app.codesignal.com/arcade/code-arcade/at-the-crossroads/jZ4ZSiGohzFTeg4yb)
 - [Simple Fun #8: Kill K-th Bit](https://www.codewars.com/kata/58844f1a76933b1cd0000023/) | [Kill k-th bit](https://app.codesignal.com/arcade/code-arcade/corner-of-0s-and-1s/b5z4P2r2CGCtf8HCR/)
 - [Simple Fun #9: Array Packing](https://www.codewars.com/kata/588453ea56daa4af920000ca) | [Array Packing](https://app.codesignal.com/arcade/code-arcade/corner-of-0s-and-1s/b5z4P2r2CGCtf8HCR/)
 - [Simple Fun #10: Range Bit Counting](https://www.codewars.com/kata/58845748bd5733f1b300001f) | [Range Bit Count](https://app.codesignal.com/arcade/code-arcade/corner-of-0s-and-1s/b5z4P2r2CGCtf8HCR/)
