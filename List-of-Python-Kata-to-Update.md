@@ -2014,7 +2014,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Minimum number of taxis](https://www.codewars.com/kata/5e1b37bcc5772a0028c50c5d/python)
 1. [Minimum number of terms needed to find sum in Geometric Series](https://www.codewars.com/kata/5899c1db409cf825f7000627/python)
 1. [Minimum path in squares](https://www.codewars.com/kata/5845e3f680a8cf0bad00017d/python)
-1. [Minimum Reduction](https://www.codewars.com/kata/5ba47374b18e382069000052/python)
 1. [Minimum Steps  (Array Series #6)](https://www.codewars.com/kata/5a91a7c5fd8c061367000002/python)
 1. [Minimum Ticket Cost](https://www.codewars.com/kata/5bdc1558ab6bc57f47000b8e/python)
 1. [Minimum to multiple](https://www.codewars.com/kata/5e030f77cec18900322c535d/python)
