@@ -40,7 +40,6 @@ Since Node 10.x, we've been using Mocha instead of the custom test framework. Th
 1. [#~For Kids~#  Date decryption. ](https://www.codewars.com/kata/5887140d2640aea82f0000d3/javascript)
 1. [#~For Kids~#  Date encryption. ](https://www.codewars.com/kata/58870b572640aeb910000098/javascript)
 1. [#01 - Music theory - Minor/Major chords](https://www.codewars.com/kata/57052ac958b58fbede001616/javascript)
-1. [#1 Matrices : Making  an Alternating Sum](https://www.codewars.com/kata/5720eb05e8d6c5b24a0014c5/javascript)
 1. [#1 Sequences: Pure Even Digit Perfect Squares (P.E.D.P.S)](https://www.codewars.com/kata/59290e641a640c53d000002c/javascript)
 1. [#1 Strings: Find The Longest Substring and Required Data.](https://www.codewars.com/kata/59167d51c63c18af32000055/javascript)
 1. [#4 Matrices: Process for a Square Matrix](https://www.codewars.com/kata/58fef91f184b6dcc07000179/javascript)
