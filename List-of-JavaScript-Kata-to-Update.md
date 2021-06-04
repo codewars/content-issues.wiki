@@ -46,8 +46,6 @@ Since Node 10.x, we've been using Mocha instead of the custom test framework. Th
 1. [#6 Matrices:  How Many Matrices Do These Elements Produce?](https://www.codewars.com/kata/59040fdae1bfd334ca00007a/javascript)
 1. [#7 Matrices: Focused on the Contour](https://www.codewars.com/kata/590572de63bfadf5d4000027/javascript)
 1. [#8 Matrices: Up and Down Sorting For Each Column](https://www.codewars.com/kata/590b8d5cee471472f40000aa/javascript)
-1. [#8: Treasure Map](https://www.codewars.com/kata/57d63b45ec1670518c000259/javascript)
-1. [#9 Matrices: Adding diagonal products](https://www.codewars.com/kata/590bb735517888ae6b000012/javascript)
 1. [+1 Array](https://www.codewars.com/kata/5514e5b77e6b2f38e0000ca9/javascript)
 1. [1 Two 3 Four 5!](https://www.codewars.com/kata/59f2746e50c8c2b55d000085/javascript)
 1. [1's, 0's and wildcards](https://www.codewars.com/kata/588f3e0dfa74475a2600002a/javascript)
