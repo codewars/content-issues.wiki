@@ -3332,7 +3332,7 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [These aren't the numbers you're looking for! (Find a number by approximation)](https://www.codewars.com/kata/57d93978950d8486a3000def/python)
 1. [They say that only the name is long enough to attract attention. They also said that only a simple Kata will have someone to solve it. This is a sadly story #1: Are they opposite?](https://www.codewars.com/kata/574b1916a3ebd6e4fa0012e7/python)
 1. [Thinkful - Dictionary Drills: Multiple Modes](https://www.codewars.com/kata/586f5808aa04285bc800009d/python)
-1. [Thinkful - Dictionary drills: Order filler](https://www.codewars.com/kata/586ee462d0982081bf001f07/python)
+1. ~[Thinkful - Dictionary drills: Order filler](https://www.codewars.com/kata/586ee462d0982081bf001f07/python)~
 1. [Thinkful - Dictionary Drills: User contacts](https://www.codewars.com/kata/586f61bdfd53c6cce50004ee/python)
 1. [Thinkful - List and Loop Drills: Grade calculator](https://www.codewars.com/kata/586e0dc9b98de0064b000247/python)
 1. [Thinkful - List and Loop Drills: Inverse Slicer](https://www.codewars.com/kata/586ec0b8d098206cce001141/python)
