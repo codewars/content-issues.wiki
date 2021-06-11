@@ -14,4 +14,3 @@ Kata | Count | Bytes | Warnings
 ## `using namespace std;` in Preloaded
 
 1. [Matrix Calculator](https://www.codewars.com/kata/5eb16a63739e3900291d5dd3/cpp)
-1. [Tiptoe through the circles](https://www.codewars.com/kata/58b617f15705ae68cc0000a9/cpp)
