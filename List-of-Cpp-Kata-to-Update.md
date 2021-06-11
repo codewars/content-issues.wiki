@@ -13,7 +13,6 @@ Kata | Count | Bytes | Warnings
 
 ## `using namespace std;` in Preloaded
 
-1. [Find the centre of a sphere](https://www.codewars.com/kata/5f4dd6dcac9fa3001a65e030/cpp)
 1. [Matrix Calculator](https://www.codewars.com/kata/5eb16a63739e3900291d5dd3/cpp)
 1. [Optical character recognition ](https://www.codewars.com/kata/5ec9e176721b990029ebce83/cpp)
 1. [Tiptoe through the circles](https://www.codewars.com/kata/58b617f15705ae68cc0000a9/cpp)
