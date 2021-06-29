@@ -1830,7 +1830,6 @@ Since Node 10.x, we've been using Mocha instead of the custom test framework. Th
 1. [Playing with Sets : Sup/Sub](https://www.codewars.com/kata/5885424265fc9c38100017ef/javascript)
 1. [Playing with Sets : Symmetric difference](https://www.codewars.com/kata/5884f4727987a2a561000147/javascript)
 1. [Playing with Sets : Union](https://www.codewars.com/kata/5884ce61f36b6d738b000053/javascript)
-1. [Playing With Toy Blocks ~ Can you build a 4x4 square?](https://www.codewars.com/kata/5cab471da732b30018968071/javascript)
 1. [Playing with types](https://www.codewars.com/kata/543e308b23ccbda148001526/javascript)
 1. [Plenty of Fish in the Pond](https://www.codewars.com/kata/5904be220881cb68be00007d/javascript)
 1. [Plus - minus - plus - plus - ... - Count](https://www.codewars.com/kata/5bbb8887484fcd36fb0020ca/javascript)
