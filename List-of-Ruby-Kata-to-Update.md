@@ -499,7 +499,7 @@ These are grouped by the translator unless the translator only did one.
 1. [Sequence classifier](https://www.codewars.com/kata/5921c0bc6b8f072e840000c0/ruby)
 1. [Sequence to 1](https://www.codewars.com/kata/5a05fe8a06d5b6208e00010b/ruby)
 1. [SevenAte9](https://www.codewars.com/kata/559f44187fa851efad000087/ruby)
-1. [Sexy Primes <3](https://www.codewars.com/kata/56b58d11e3a3a7cade000792/ruby)
+1. ~[Sexy Primes <3](https://www.codewars.com/kata/56b58d11e3a3a7cade000792/ruby)~
 1. [Sharpen up](https://www.codewars.com/kata/563ba37e1f518cf5d2000032/ruby)
 1. [Shaving the Beard](https://www.codewars.com/kata/57efa1a2108d3f73f60000e9/ruby)
 1. [Shop Inventory Manager](https://www.codewars.com/kata/55d1d06def244b18c100007c/ruby)
