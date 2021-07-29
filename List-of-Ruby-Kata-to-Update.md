@@ -2459,7 +2459,6 @@ These are grouped by the translator unless the translator only did one.
 1. [Pythagorean Triplets](https://www.codewars.com/kata/59c32c609f0cbce0ea000073/ruby)
 1. [Vonhyou's Math Class!](https://www.codewars.com/kata/5a5191208803859da10001a7/ruby)
 1. [Squares in a Rectangle](https://www.codewars.com/kata/5a62da60d39ec5d947000093/ruby)
-1. [Champernowne's Championship](https://www.codewars.com/kata/5ac53c71376b11df7e0001a9/ruby)
 1. [Read a UPC/Barcode](https://www.codewars.com/kata/5b7dfd8cbfae24e5f200004d/ruby)
 1. [Word Segmentation: MaxMatch](https://www.codewars.com/kata/5be350bcce5afad8020000d6/ruby)
 1. [Where my anagrams at?](https://www.codewars.com/kata/523a86aa4230ebb5420001e1/ruby)
