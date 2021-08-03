@@ -851,7 +851,6 @@ These are grouped by the translator unless the translator only did one.
 1. [The falling speed of petals](https://www.codewars.com/kata/5a0be7ea8ba914fc9c00006b/ruby)
 1. [The nth smallest integer](https://www.codewars.com/kata/57a03b8872292dd851000069/ruby)
 1. [Thinkful - List Drills: Longest word](https://www.codewars.com/kata/58670300f04e7449290000e5/ruby)
-1. [Thinkful - Logic Drills: Traffic light](https://www.codewars.com/kata/58649884a1659ed6cb000072/ruby)
 1. [Thinking & Testing : Math of Primary School](https://www.codewars.com/kata/56d9b46113f38864b8000c5a/ruby)
 1. [Thinking & Testing : Retention and discard](https://www.codewars.com/kata/56ee0448588cbb60740013b9/ruby)
 1. [Thinking & Testing : Sport Star](https://www.codewars.com/kata/56dd927e4c9055f8470013a5/ruby)
