@@ -718,7 +718,6 @@ These are grouped by the translator unless the translator only did one.
 1. [Coloured Triangles](https://www.codewars.com/kata/5a25ac6ac5e284cfbe000111/ruby)
 1. [Consecutive Count](https://www.codewars.com/kata/59c3e819d751df54e9000098/ruby)
 1. [Consecutive items](https://www.codewars.com/kata/5f6d533e1475f30001e47514/ruby)
-1. [Convert A Hex String To RGB](https://www.codewars.com/kata/5282b48bb70058e4c4000fa7/ruby)
 1. [Converting Measures](https://www.codewars.com/kata/5acfab8d23c81836c90000eb/ruby)
 1. [Coprime Validator](https://www.codewars.com/kata/585c50e75d0930e6a7000336/ruby)
 1. [Corner circle](https://www.codewars.com/kata/5898761a9c700939ee000011/ruby)
