@@ -731,7 +731,6 @@ Since Node 10.x, we've been using Mocha instead of the custom test framework. Th
 1. [DOS era #2: Attrib](https://www.codewars.com/kata/57503baa87f0bf184c0012e6/javascript)
 1. [Dota 2 Bots - Pudge's Meat Hook](https://www.codewars.com/kata/5a0511b8697598c8c9000069/javascript)
 1. [Double Rainbow!](https://www.codewars.com/kata/5a15d9b0ffe75f3199000191/javascript)
-1. [Double Sort](https://www.codewars.com/kata/57cc79ec484cf991c900018d/javascript)
 1. [Double Trouble](https://www.codewars.com/kata/57f7796697d62fc93d0001b8/javascript)
 1. [Down Arrow With Numbers](https://www.codewars.com/kata/5645b24e802c6326f7000049/javascript)
 1. [DP - Edit Distance Part 2](https://www.codewars.com/kata/58d82486ba7462035000005f/javascript)
