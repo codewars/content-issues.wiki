@@ -698,15 +698,15 @@ These are grouped by the translator unless the translator only did one.
 1. ~[99 Bottles of Beer](https://www.codewars.com/kata/52a723508a4d96c6c90005ba/ruby)~
 1. ~[ATM money counter](https://www.codewars.com/kata/5665a6a07b5afe0aba00003a/ruby)~
 1. ~[Absent vowel](https://www.codewars.com/kata/56414fdc6488ee99db00002c/ruby)~
-1. [Adjacent repeated words in a string](https://www.codewars.com/kata/5245a9138ca049e9a10007b8/ruby)
+1. ~[Adjacent repeated words in a string](https://www.codewars.com/kata/5245a9138ca049e9a10007b8/ruby)~
 1. ~[Aerial Firefighting](https://www.codewars.com/kata/5d10d53a4b67bb00211ca8af/ruby)~
 1. ~[Amidakuji](https://www.codewars.com/kata/5af4119888214326b4000019/ruby)~
-1. [Arithmetic Progression of Primes](https://www.codewars.com/kata/5aa7ce59373c2e3ed30000cb/ruby)
+1. ~[Arithmetic Progression of Primes](https://www.codewars.com/kata/5aa7ce59373c2e3ed30000cb/ruby)~
 1. ~[Asterisk it](https://www.codewars.com/kata/5888cba35194f7f5a800008b/ruby)~
-1. [Baby Magpies](https://www.codewars.com/kata/59bb02f5623654a0dc000119/ruby)
+1. ~[Baby Magpies](https://www.codewars.com/kata/59bb02f5623654a0dc000119/ruby)~
 1. ~[Bases Everywhere](https://www.codewars.com/kata/5f47e79e18330d001a195b55/ruby)~
 1. ~[Basic subclasses - Adam and Eve](https://www.codewars.com/kata/547274e24481cfc469000416/ruby)~
-1. [Beeramid](https://www.codewars.com/kata/51e04f6b544cf3f6550000c1/ruby)
+1. ~[Beeramid](https://www.codewars.com/kata/51e04f6b544cf3f6550000c1/ruby)~
 1. [Bob's reversing obfuscator](https://www.codewars.com/kata/559ee79ab98119dd0100001d/ruby)
 1. [Bouncy Numbers](https://www.codewars.com/kata/5769a78c6f2dea72b3000027/ruby)
 1. [Build a square](https://www.codewars.com/kata/59a96d71dbe3b06c0200009c/ruby)
