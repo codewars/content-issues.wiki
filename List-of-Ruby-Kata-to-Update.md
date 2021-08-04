@@ -827,7 +827,7 @@ These are grouped by the translator unless the translator only did one.
 1. [Split and then add both sides of an array together.](https://www.codewars.com/kata/5946a0a64a2c5b596500019a/ruby)
 1. [Square Pi's](https://www.codewars.com/kata/5cd12646cf44af0020c727dd/ruby)
 1. [Square sums (simple)](https://www.codewars.com/kata/5a6b24d4e626c59d5b000066/ruby)
-1. [Stern-Brocot Sequence Part I](https://www.codewars.com/kata/59986011d85bdd7fd7000621/ruby)
+1. ~[Stern-Brocot Sequence Part I](https://www.codewars.com/kata/59986011d85bdd7fd7000621/ruby)~
 1. [String -> N iterations -> String](https://www.codewars.com/kata/5ae43ed6252e666a6b0000a4/ruby)
 1. [String Letter Counting](https://www.codewars.com/kata/59e19a747905df23cb000024/ruby)
 1. [Strong Number (Special Numbers Series #2)  ](https://www.codewars.com/kata/5a4d303f880385399b000001/ruby)
