@@ -862,7 +862,7 @@ These are grouped by the translator unless the translator only did one.
 1. [Update inventory  in your smartphone store](https://www.codewars.com/kata/57a31ce7cf1fa5a1e1000227/ruby)
 1. [Upside-Down Pyramid Addition...REVERSED!](https://www.codewars.com/kata/5cc1e284ece231001ccf7014/ruby)
 1. [What Color is Your Name?](https://www.codewars.com/kata/5705c699cb729350870003b7/ruby)
-1. [What century is it?](https://www.codewars.com/kata/52fb87703c1351ebd200081f/ruby)
+1. ~[What century is it?](https://www.codewars.com/kata/52fb87703c1351ebd200081f/ruby)~
 1. [What is between?](https://www.codewars.com/kata/55ecd718f46fba02e5000029/ruby)
 1. [What will be the odd one out?](https://www.codewars.com/kata/55b080eabb080cd6f8000035/ruby)
 1. [What's Your Poison?](https://www.codewars.com/kata/58c47a95e4eb57a5b9000094/ruby)
