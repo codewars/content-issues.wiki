@@ -3531,7 +3531,7 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [What's in a name?](https://www.codewars.com/kata/59daf400beec9780a9000045/python)
 1. [What's the Password?](https://www.codewars.com/kata/60061e524c5c7a0022bdf4ad/python)
 1. [What's the pattern?](https://www.codewars.com/kata/596185fe9c3097a345000a18/python)
-1. [What's Your Poison?](https://www.codewars.com/kata/58c47a95e4eb57a5b9000094/python)
+1. ~[What's Your Poison?](https://www.codewars.com/kata/58c47a95e4eb57a5b9000094/python)~
 1. [Wheel of Fortune](https://www.codewars.com/kata/55191f78cd82ff246f000784/python)
 1. [When greatest is less than smallest](https://www.codewars.com/kata/55f2a1c2cb3c95af75000045/python)
 1. [When Sigma1 Function Has Equals Values For an Integer and Its Reversed One](https://www.codewars.com/kata/5619dbc22e69620e5a000010/python)
