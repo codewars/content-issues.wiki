@@ -713,7 +713,7 @@ These are grouped by the translator unless the translator only did one.
 1. [Calculate Derivative #1 - Single Integer Equation](https://www.codewars.com/kata/5a0350c380171ffd7b00012a/ruby)
 1. [Card Games: Black Jack](https://www.codewars.com/kata/5bebcbf2832c3acc870000f6/ruby)
 1. [Cat and Mouse - 2D Version](https://www.codewars.com/kata/57f8842367c96a89dc00018e/ruby)
-1. [Check three and two](https://www.codewars.com/kata/5a9e86705ee396d6be000091/ruby)
+1. ~[Check three and two](https://www.codewars.com/kata/5a9e86705ee396d6be000091/ruby)~
 1. ~[Circular Primes](https://www.codewars.com/kata/56b2333e2542c2aadb000079/ruby)~
 1. [Coloured Triangles](https://www.codewars.com/kata/5a25ac6ac5e284cfbe000111/ruby)
 1. [Consecutive Count](https://www.codewars.com/kata/59c3e819d751df54e9000098/ruby)
@@ -753,7 +753,7 @@ These are grouped by the translator unless the translator only did one.
 1. [Graceful Tipping](https://www.codewars.com/kata/5eb27d81077a7400171c6820/ruby)
 1. [Gravity Flip (3D version)](https://www.codewars.com/kata/5f849ab530b05d00145b9495/ruby)
 1. [Guess the Sequence](https://www.codewars.com/kata/5b45e4b3f41dd36bf9000090/ruby)
-1. [Halving Sum](https://www.codewars.com/kata/5a58d46cfd56cb4e8600009d/ruby)
+1. ~[Halving Sum](https://www.codewars.com/kata/5a58d46cfd56cb4e8600009d/ruby)~
 1. [Happy numbers](https://www.codewars.com/kata/5464cbfb1e0c08e9b3000b3e/ruby)
 1. [Hex Hash Sum](https://www.codewars.com/kata/5ab363ff6a176b29880000dd/ruby)
 1. [Hex Word Sum](https://www.codewars.com/kata/5c46ea433dd41b19af1ca3b3/ruby)
