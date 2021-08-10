@@ -1602,11 +1602,11 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Heroes of Might & Magic II: Chain Lightning](https://www.codewars.com/kata/5b09cd44ee196bf290000082/python)
 1. [Heron's formula](https://www.codewars.com/kata/57aa218e72292d98d500240f/python)
 1. [Hex cipher](https://www.codewars.com/kata/59c191df4f98a8a70b00001e/python)
-1. [Hex Dump](https://www.codewars.com/kata/5ab3be5f6a176bef4e00012d/python)
-1. [Hex Word Sum](https://www.codewars.com/kata/5c46ea433dd41b19af1ca3b3/python)
+1. ~[Hex Dump](https://www.codewars.com/kata/5ab3be5f6a176bef4e00012d/python)~
+1. ~[Hex Word Sum](https://www.codewars.com/kata/5c46ea433dd41b19af1ca3b3/python)~
 1. [Hexadecimal conversion](https://www.codewars.com/kata/58ae5fbed50275c5e6000d6a/python)
 1. [Hexadecimal Keys](https://www.codewars.com/kata/5962ddfc2f9addd52200001d/python)
-1. ~~[Hidden "Cubic" numbers](https://www.codewars.com/kata/55031bba8cba40ada90011c4/python)~~
+1. ~[Hidden "Cubic" numbers](https://www.codewars.com/kata/55031bba8cba40ada90011c4/python)~
 1. [Hidden pixels](https://www.codewars.com/kata/5d2ba61f6ea26c00111936d2/python)
 1. [Hide a message in a deck of playing cards](https://www.codewars.com/kata/59b9a92a6236547247000110/python)
 1. [High score table](https://www.codewars.com/kata/5962bbea6878a381ed000036/python)
