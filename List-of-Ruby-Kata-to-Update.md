@@ -755,8 +755,8 @@ These are grouped by the translator unless the translator only did one.
 1. [Guess the Sequence](https://www.codewars.com/kata/5b45e4b3f41dd36bf9000090/ruby)
 1. ~[Halving Sum](https://www.codewars.com/kata/5a58d46cfd56cb4e8600009d/ruby)~
 1. [Happy numbers](https://www.codewars.com/kata/5464cbfb1e0c08e9b3000b3e/ruby)
-1. [Hex Hash Sum](https://www.codewars.com/kata/5ab363ff6a176b29880000dd/ruby)
-1. [Hex Word Sum](https://www.codewars.com/kata/5c46ea433dd41b19af1ca3b3/ruby)
+1. ~[Hex Hash Sum](https://www.codewars.com/kata/5ab363ff6a176b29880000dd/ruby)~
+1. ~[Hex Word Sum](https://www.codewars.com/kata/5c46ea433dd41b19af1ca3b3/ruby)~
 1. [Hexadecimal Keys](https://www.codewars.com/kata/5962ddfc2f9addd52200001d/ruby)
 1. [High score table](https://www.codewars.com/kata/5962bbea6878a381ed000036/ruby)
 1. [Highest Rank Number in an Array](https://www.codewars.com/kata/5420fc9bb5b2c7fd57000004/ruby)
