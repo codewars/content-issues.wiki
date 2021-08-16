@@ -1363,7 +1363,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Find the Next Powers Higher than a Given Value  With Given Constraints](https://www.codewars.com/kata/56b8889bf188760f84000b90/python)
 1. [Find the Nexus of the Codewars Universe](https://www.codewars.com/kata/5453dce502949307cf000bff/python)
 1. [Find the non-unique number](https://www.codewars.com/kata/5b62031b97568072da0003db/python)
-1. [Find the odd int](https://www.codewars.com/kata/54da5a58ea159efa38000836/python)
 1. [Find The Parity Outlier](https://www.codewars.com/kata/5526fc09a1bbd946250002dc/python)
 1. [Find the Partition with Maximum Product Value](https://www.codewars.com/kata/5716a4c2794d305f4900156b/python)
 1. [Find the random seed ](https://www.codewars.com/kata/5a106ce7ffe75f4c200000f7/python)
