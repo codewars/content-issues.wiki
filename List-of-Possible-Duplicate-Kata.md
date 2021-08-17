@@ -427,6 +427,12 @@ _Suggestions:_
 - [ ] [Minimum Number of Coins](https://www.codewars.com/kata/557f138eb472f5caa7000062)
 - [ ] [Minimum dollar bill's count](https://www.codewars.com/kata/58e4d3530e1018e155000058)
 
+## Vector class
+
+- [ ] [Vector Class](https://www.codewars.com/kata/532a69ee484b0e27120000b6)
+- [ ] [Vector class](https://www.codewars.com/kata/526dad7f8c0eb5c4640000a4)
+- [ ] [Program a Calculator #2 - 3D Vectors](https://www.codewars.com/kata/58ee4962dc4f81d6f400001c)
+
 ## Other
 - [ ] https://www.codewars.com/kata/summarize-ranges
   - 3 languages only; duplicate of https://www.codewars.com/kata/range-extraction
