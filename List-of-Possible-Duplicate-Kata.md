@@ -433,6 +433,10 @@ _Suggestions:_
 - [ ] [Vector class](https://www.codewars.com/kata/526dad7f8c0eb5c4640000a4)
 - [ ] [Program a Calculator #2 - 3D Vectors](https://www.codewars.com/kata/58ee4962dc4f81d6f400001c)
 
+## Vowel count
+- [ ] [Vowel Count](https://www.codewars.com/kata/54ff3102c1bad923760001f3)
+- [ ] [Count vowels](https://www.codewars.com/kata/57a1dd9fcf1fa5d0d100005f)
+
 ## Read the time
 - [ ] [What time is it?](https://www.codewars.com/kata/596218bb6878a33ca20000aa)
 - [ ] [Read the time](https://www.codewars.com/kata/5c2b4182ac111c05cf388858)
