@@ -256,6 +256,11 @@ _Suggestion: retire the beta (ruby only) version._
 - [x] :small_red_triangle: https://www.codewars.com/kata/factorization
   - Python only;  many issues
 
+## Is negative zero?
+- [ ] https://www.codewars.com/kata/5c5086287bc6600001c7589a
+- [ ] https://www.codewars.com/kata/563c39f92f7bed9572000011
+ - same katas except on the second, in JS and CoffeeScript only, input is not always a number
+
 ## Maximum Subarray Sum
 
 - [ ] https://www.codewars.com/kata/54521e9ec8e60bc4de000d6c
