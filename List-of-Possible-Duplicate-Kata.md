@@ -427,6 +427,11 @@ _Suggestions:_
 - [ ] [Minimum Number of Coins](https://www.codewars.com/kata/557f138eb472f5caa7000062)
 - [ ] [Minimum dollar bill's count](https://www.codewars.com/kata/58e4d3530e1018e155000058)
 
+## Trim string
+- [ ] [Trimming a string](https://www.codewars.com/kata/563fb342f47611dae800003c/)
+- [ ] [Truncate a string!](https://www.codewars.com/kata/57af26297f75b57d1f000225)
+  - Differ only on details, when string must be trimmed to 0.
+
 ## Vector class
 
 - [ ] [Vector Class](https://www.codewars.com/kata/532a69ee484b0e27120000b6)
@@ -436,10 +441,12 @@ _Suggestions:_
 ## Vowel count
 - [ ] [Vowel Count](https://www.codewars.com/kata/54ff3102c1bad923760001f3)
 - [ ] [Count vowels](https://www.codewars.com/kata/57a1dd9fcf1fa5d0d100005f)
+ - Same katas
 
 ## Read the time
 - [ ] [What time is it?](https://www.codewars.com/kata/596218bb6878a33ca20000aa)
 - [ ] [Read the time](https://www.codewars.com/kata/5c2b4182ac111c05cf388858)
+ - Differ only on use of hyphen.
 
 ## Other
 - [ ] https://www.codewars.com/kata/summarize-ranges
