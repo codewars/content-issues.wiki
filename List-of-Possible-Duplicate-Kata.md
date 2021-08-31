@@ -442,6 +442,8 @@ _Suggestions:_
 - [ ] [Vowel Count](https://www.codewars.com/kata/54ff3102c1bad923760001f3)
 - [ ] [Count vowels](https://www.codewars.com/kata/57a1dd9fcf1fa5d0d100005f)
  - Same katas
+- [ ] [Count consonants](https://www.codewars.com/kata/564e7fc20f0b53eb02000106)
+ - very similar
 
 ## Read the time
 - [ ] [What time is it?](https://www.codewars.com/kata/596218bb6878a33ca20000aa)
