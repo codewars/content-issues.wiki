@@ -214,6 +214,7 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] https://www.codewars.com/kata/fizz-buzz
 - [ ] https://www.codewars.com/kata/pre-fizzbuzz-workout-number-1
 - [ ] https://www.codewars.com/kata/tiy-fizzbuzz
+- [ ] https://www.codewars.com/kata/Ping-Pong [Only in Typescript, should be retired]
 - [x] :small_orange_diamond: ~~https://www.codewars.com/kata/if-less-fizzbuzz-1~~
 - [x] :small_orange_diamond: ~~https://www.codewars.com/kata/fizzbuzz-4~~
 - [x] :small_red_triangle: https://www.codewars.com/kata/pre-fizzbuzz-workout-number-2
