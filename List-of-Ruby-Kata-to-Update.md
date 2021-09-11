@@ -2050,7 +2050,7 @@ These are grouped by the translator unless the translator only did one.
 
 1. [N-th Fibonacci](https://www.codewars.com/kata/522551eee9abb932420004a0/ruby)
 1. [Pascal's Triangle](https://www.codewars.com/kata/5226eb40316b56c8d500030f/ruby)
-1. [Sum of (Two) Squares](https://www.codewars.com/kata/52217066578afbcc260002d0/ruby)
+1. ~[Sum of (Two) Squares](https://www.codewars.com/kata/52217066578afbcc260002d0/ruby)~
 
 ### agram
 
