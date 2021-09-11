@@ -662,7 +662,7 @@ These are grouped by the translator unless the translator only did one.
 1. [Where is Vasya?](https://www.codewars.com/kata/554754ac9d8ac3be120000b2/ruby)
 1. [Where is my parent!?(cry)](https://www.codewars.com/kata/58539230879867a8cd00011c/ruby)
 1. [Where's Wally](https://www.codewars.com/kata/55f91a98db47502cfc00001b/ruby)
-1. [Who likes it?](https://www.codewars.com/kata/5266876b8f4bf2da9b000362/ruby)
+1. ~[Who likes it?](https://www.codewars.com/kata/5266876b8f4bf2da9b000362/ruby)~
 1. [Who won the election?](https://www.codewars.com/kata/554910d77a3582bbe300009c/ruby)
 1. [Width-Height Ratio](https://www.codewars.com/kata/55486cb94c9d3251560000ff/ruby)
 1. [Without the letter 'E'](https://www.codewars.com/kata/594b8e182fa0a0d7fc000875/ruby)
