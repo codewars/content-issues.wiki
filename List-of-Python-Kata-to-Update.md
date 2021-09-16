@@ -1821,7 +1821,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Land perimeter](https://www.codewars.com/kata/5839c48f0cf94640a20001d3/python)
 1. [Langton's ant](https://www.codewars.com/kata/58e6996019af2cff71000081/python)
 1. [Langton's Ant - Advanced Version](https://www.codewars.com/kata/5c99553d5c67244b60cb5722/python)
-1. [Largest 5 digit number in a series](https://www.codewars.com/kata/51675d17e0c1bed195000001/python)
 1. [Largest Elements](https://www.codewars.com/kata/53d32bea2f2a21f666000256/python)
 1. [Largest integer exponent](https://www.codewars.com/kata/59b139d69c56e8939700009d/python)
 1. [Largest Number Arrangement](https://www.codewars.com/kata/59d902f627ee004281000160/python)
