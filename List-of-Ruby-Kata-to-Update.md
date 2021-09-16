@@ -671,7 +671,7 @@ These are grouped by the translator unless the translator only did one.
 1. [Wordify an integer](https://www.codewars.com/kata/553a2461098c64ae53000041/ruby)
 1. [World Bits War](https://www.codewars.com/kata/58865bfb41e04464240000b0/ruby)
 1. [X marks the spot!](https://www.codewars.com/kata/55cc20eb943f1d8b11000045/ruby)
-1. [Xmas Tree](https://www.codewars.com/kata/577c349edf78c178a1000108/ruby)
+1. ~[Xmas Tree](https://www.codewars.com/kata/577c349edf78c178a1000108/ruby)~
 1. [Yes No Yes No](https://www.codewars.com/kata/573c84bf0addf9568d001299/ruby)
 1. [You are a Cube!](https://www.codewars.com/kata/57da5365a82a1998440000a9/ruby)
 1. [Zebulan's Nightmare](https://www.codewars.com/kata/570fd7ad34e6130455001835/ruby)
