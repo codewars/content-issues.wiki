@@ -858,7 +858,7 @@ These are grouped by the translator unless the translator only did one.
 1. [Turkish Numbers, 0-99](https://www.codewars.com/kata/5ebd53ea50d0680031190b96/ruby)
 1. [Ulam Sequences](https://www.codewars.com/kata/5995ff073acba5fa3a00011d/ruby)
 1. [Unary Messages](https://www.codewars.com/kata/5e5ccbda30e9d0001ec77bb6/ruby)
-1. [Uncollapse Digits](https://www.codewars.com/kata/5a626fc7fd56cb63c300008c/ruby)
+1. ~[Uncollapse Digits](https://www.codewars.com/kata/5a626fc7fd56cb63c300008c/ruby)~
 1. [Update inventory  in your smartphone store](https://www.codewars.com/kata/57a31ce7cf1fa5a1e1000227/ruby)
 1. [Upside-Down Pyramid Addition...REVERSED!](https://www.codewars.com/kata/5cc1e284ece231001ccf7014/ruby)
 1. [What Color is Your Name?](https://www.codewars.com/kata/5705c699cb729350870003b7/ruby)
