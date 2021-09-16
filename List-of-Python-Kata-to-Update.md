@@ -3451,7 +3451,7 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Typoglycemia Generator](https://www.codewars.com/kata/55953e906851cf2441000032/python)
 1. [Ulam Sequences](https://www.codewars.com/kata/5995ff073acba5fa3a00011d/python)
 1. [UN-usual Sort](https://www.codewars.com/kata/5443b8857fc4473cb90008e4/python)
-1. [Uncollapse Digits](https://www.codewars.com/kata/5a626fc7fd56cb63c300008c/python)
+1. ~[Uncollapse Digits](https://www.codewars.com/kata/5a626fc7fd56cb63c300008c/python)~
 1. [Understanding epidemic.](https://www.codewars.com/kata/5e91d9e5911cba0016844516/python)
 1. [Undirected  weighted graph](https://www.codewars.com/kata/5aaea7a25084d71006000082/python)
 1. [Unexpected parsing](https://www.codewars.com/kata/54fdaa4a50f167b5c000005f/python)
