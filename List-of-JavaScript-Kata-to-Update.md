@@ -950,7 +950,6 @@ Since Node 10.x, we've been using Mocha instead of the custom test framework. Th
 1. [Fix your code before the garden dies! ](https://www.codewars.com/kata/57158fb92ad763bb180004e7/javascript)
 1. [Fixed length palindromes](https://www.codewars.com/kata/59f0ee47a5e12962cb0000bf/javascript)
 1. [FIXME:  Get Full Name](https://www.codewars.com/kata/597c684822bc9388f600010f/javascript)
-1. [Fizz / Buzz](https://www.codewars.com/kata/51dda84f91f5b5608b0004cc/javascript)
 1. [Fizz Buzz - Without ifs](https://www.codewars.com/kata/584c702256c98fc0a0000043/javascript)
 1. [Fizz Buzz Reloaded](https://www.codewars.com/kata/5adbc57f0774dbaa5600011b/javascript)
 1. [FizzBuzz Backwards](https://www.codewars.com/kata/59ad13d5589d2a1d84000020/javascript)
