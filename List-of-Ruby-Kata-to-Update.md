@@ -1169,7 +1169,6 @@ These are grouped by the translator unless the translator only did one.
 1. [Human readable duration format](https://www.codewars.com/kata/52742f58faf5485cae000b9a/ruby)
 1. [Integer with the longest Collatz sequence](https://www.codewars.com/kata/57acc8c3e298a7ae4e0007e3/ruby)
 1. [Is that a real phone number?  (British version)](https://www.codewars.com/kata/581a52d305fe7756720002eb/ruby)
-1. [Largest 5 digit number in a series](https://www.codewars.com/kata/51675d17e0c1bed195000001/ruby)
 1. [Length of the line segment](https://www.codewars.com/kata/55f1786c296de4952f000014/ruby)
 1. [Linear Regression of Y on X](https://www.codewars.com/kata/5515395b9cd40b2c3e00116c/ruby)
 1. [Linked Lists - Get Nth Node](https://www.codewars.com/kata/55befc42bfe4d13ab1000007/ruby)
