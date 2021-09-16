@@ -1175,7 +1175,6 @@ These are grouped by the translator unless the translator only did one.
 1. [Logical Disjunctions](https://www.codewars.com/kata/55b019265ff4eeef8c000039/ruby)
 1. [Mr. Freeze](https://www.codewars.com/kata/514a3996d22ce03198000003/ruby)
 1. [Multiples of 3 and 5 redux](https://www.codewars.com/kata/54bb6ee72c4715684d0008f9/ruby)
-1. [Multiples of 3 or 5](https://www.codewars.com/kata/514b92a657cdc65150000006/ruby)
 1. [Multiply characters](https://www.codewars.com/kata/52e9aa89b5acdd26d3000127/ruby)
 1. [Nesting Structure Comparison](https://www.codewars.com/kata/520446778469526ec0000001/ruby)
 1. [New season, new league](https://www.codewars.com/kata/58de08d376f875dbb40000f1/ruby)
