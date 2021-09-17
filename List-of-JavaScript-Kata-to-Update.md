@@ -2685,7 +2685,6 @@ Since Node 10.x, we've been using Mocha instead of the custom test framework. Th
 1. [UriBuilder](https://www.codewars.com/kata/51eead3461ccf7db04000017/javascript)
 1. [USD => CNY](https://www.codewars.com/kata/5977618080ef220766000022/javascript)
 1. [UVB-76 Message Validator](https://www.codewars.com/kata/56445cc2e5747d513c000033/javascript)
-1. [V     A     P     O     R     C     O     D     E](https://www.codewars.com/kata/5966eeb31b229e44eb00007a/javascript)
 1. [Valid Curly Braces (Code Golf)](https://www.codewars.com/kata/5b64173e7dae89b7510000e5/javascript)
 1. [Valid GB number plate?](https://www.codewars.com/kata/5cb63bf98838540012780907/javascript)
 1. [Valid HK Phone Number](https://www.codewars.com/kata/56f54d45af5b1fec4b000cce/javascript)
