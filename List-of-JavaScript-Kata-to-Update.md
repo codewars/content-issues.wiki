@@ -2792,7 +2792,6 @@ Since Node 10.x, we've been using Mocha instead of the custom test framework. Th
 1. [Yes No Yes No](https://www.codewars.com/kata/573c84bf0addf9568d001299/javascript)
 1. [You are a Cube!](https://www.codewars.com/kata/57da5365a82a1998440000a9/javascript)
 1. [You Can't Code Under Pressure #2](https://www.codewars.com/kata/5546ea9bddfc5c0c38000026/javascript)
-1. [You Got Change?](https://www.codewars.com/kata/5966f6343c0702d1dc00004c/javascript)
 1. [You're not my type](https://www.codewars.com/kata/57157a7c2ad76331360002d0/javascript)
 1. [Your Ride Is Here](https://www.codewars.com/kata/55491e9e50f2fc92f3000074/javascript)
 1. [Zebulan's Nightmare](https://www.codewars.com/kata/570fd7ad34e6130455001835/javascript)
