@@ -665,7 +665,6 @@ These are grouped by the translator unless the translator only did one.
 1. ~[Who likes it?](https://www.codewars.com/kata/5266876b8f4bf2da9b000362/ruby)~
 1. [Who won the election?](https://www.codewars.com/kata/554910d77a3582bbe300009c/ruby)
 1. [Width-Height Ratio](https://www.codewars.com/kata/55486cb94c9d3251560000ff/ruby)
-1. [Without the letter 'E'](https://www.codewars.com/kata/594b8e182fa0a0d7fc000875/ruby)
 1. [Word Patterns](https://www.codewars.com/kata/562846dd1f77ab7c00000033/ruby)
 1. [WordSquare](https://www.codewars.com/kata/578e07d590f2bb8d3300001d/ruby)
 1. [Wordify an integer](https://www.codewars.com/kata/553a2461098c64ae53000041/ruby)
@@ -2608,7 +2607,6 @@ These are grouped by the translator unless the translator only did one.
 1. [TIY-FizzBuzz](https://www.codewars.com/kata/5889177bf148eddd150002cc/ruby)
 1. [Return the first M multiples of N](https://www.codewars.com/kata/593c9175933500f33400003e/ruby)
 1. [Reverse the bits in an integer](https://www.codewars.com/kata/5959ec605595565f5c00002b/ruby)
-1. [You Got Change?](https://www.codewars.com/kata/5966f6343c0702d1dc00004c/ruby)
 1. [Odder Than the Rest](https://www.codewars.com/kata/5983cba828b2f1fd55000114/ruby)
 1. [Multiply the strings in the array](https://www.codewars.com/kata/59b2963132779166d2001018/ruby)
 1. [Remove B M W](https://www.codewars.com/kata/59de795c289ef9197f000c48/ruby)
