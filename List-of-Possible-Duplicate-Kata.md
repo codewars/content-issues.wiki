@@ -321,7 +321,7 @@ _Suggestion: retire the beta (ruby only) version._
 ## Prime String - String subpattern recognition I
 - [ ] https://www.codewars.com/kata/5a49f074b3bfa89b4c00002b
 - [ ] https://www.codewars.com/kata/589d36bbb6c071f7c20000f7
- - Exactly same katas, just one expects true when the other expects false (and reciprocally).
+ - Exactly same katas, except that one expects true when the other expects false (and reciprocally).
 
 ## Rot-13:
 
