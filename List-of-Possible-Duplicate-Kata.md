@@ -245,6 +245,10 @@ _Suggestion: retire the beta (ruby only) version._
 - [x] :small_red_triangle: https://www.codewars.com/kata/happy-numbers-1
   - draft
 
+## HTML markups 
+- [ ] https://www.codewars.com/kata/56bcaedfcf6b7f2125001118 (8kyu, 5 languages, in good shape)
+- [ ] https://www.codewars.com/kata/52c7c425f80c299ac60003df (6kyu, only in JS, many issues, should be retired)
+
 ## Integer Factorization
 
 - [ ] https://www.codewars.com/kata/prime-factorization
