@@ -280,6 +280,12 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] https://www.codewars.com/kata/pascals-triangle
 - [x] :small_red_triangle: https://www.codewars.com/kata/pascals-triangle-2
 
+## Pascal Triangle
+- [ ] https://www.codewars.com/kata/59c01248bf10a47bd1000046 (6kyu, 2 languages)
+- [ ] https://www.codewars.com/kata/52e1476c8147a7547a000811 (5kyu, 4 languages, high completion)
+- [ ] https://www.codewars.com/kata/56a921fa8c5167d8e7000053 (7kyu, 3 languages)
+Basically, they're all asking the same requirements.
+
 ## Primality Check
 
 - [ ] https://www.codewars.com/kata/is-a-number-prime - many language versions, redone to allow only O(sqrt n) solutions in all languages, suggested to be kept
