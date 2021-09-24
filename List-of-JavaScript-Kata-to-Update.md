@@ -2534,7 +2534,6 @@ Since Node 10.x, we've been using Mocha instead of the custom test framework. Th
 1. [Thue-Morse Sequence](https://www.codewars.com/kata/591aa1752afcb02fa300002a/javascript)
 1. [Tic-Tac-Toe Checker](https://www.codewars.com/kata/525caa5c1bf619d28c000335/javascript)
 1. [Tic-Tac-Toe-like table Generator](https://www.codewars.com/kata/5b817c2a0ce070ace8002be0/javascript)
-1. [Tick Toward](https://www.codewars.com/kata/54bd06539f075cece0000feb/javascript)
 1. [Ticker](https://www.codewars.com/kata/5a959662373c2e761d000183/javascript)
 1. [Tidy Number (Special Numbers Series  #9)](https://www.codewars.com/kata/5a87449ab1710171300000fd/javascript)
 1. [Tidy up the toy shop - refactor with closure / revealing module pattern](https://www.codewars.com/kata/5866cf3436959fdf720000ec/javascript)
