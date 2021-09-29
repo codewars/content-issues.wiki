@@ -261,7 +261,7 @@ _Suggestion: retire the beta (ruby only) version._
 - [x] :small_red_triangle: https://www.codewars.com/kata/factorization
   - Python only;  many issues
 
-# Interval union length
+## Interval union length
 - [ ] [Sum of Intervals](https://www.codewars.com/kata/52b7ed099cdc285c300001cd)
 - [ ] [How many days are we represented in a foreign country?](https://www.codewars.com/kata/58e93b4706db4d24ee000096)
  - Same katas, except that the upper bound is included in the second one and excluded the first.
