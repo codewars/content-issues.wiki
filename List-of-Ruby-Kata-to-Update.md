@@ -66,8 +66,8 @@ These are grouped by the translator unless the translator only did one.
 1. [A Strange Trip to the Market](https://www.codewars.com/kata/55ccdf1512938ce3ac000056/ruby)
 1. [A tetrahedron of cannonballs](https://www.codewars.com/kata/530e259c7bc88a4ab9000754/ruby)
 1. [AD2070: Help Lorimar troubleshoot his robots-  ultrasonic distance analysis](https://www.codewars.com/kata/57102bbfd860a3369300089c/ruby)
-1. [ASCII Fun #1: X- Shape](https://www.codewars.com/kata/5906436806d25f846400009b/ruby)
-1. [ASCII Fun #2: Funny Dots](https://www.codewars.com/kata/59098c39d8d24d12b6000020/ruby)
+1. ~[ASCII Fun #1: X- Shape](https://www.codewars.com/kata/5906436806d25f846400009b/ruby)~
+1. ~[ASCII Fun #2: Funny Dots](https://www.codewars.com/kata/59098c39d8d24d12b6000020/ruby)~
 1. [ASCII Total](https://www.codewars.com/kata/572b6b2772a38bc1e700007a/ruby)
 1. [Acronym Buster](https://www.codewars.com/kata/58397ee871df657929000209/ruby)
 1. [Add Length](https://www.codewars.com/kata/559d2284b5bb6799e9000047/ruby)
