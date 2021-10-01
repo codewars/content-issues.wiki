@@ -2132,7 +2132,7 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Nice Array](https://www.codewars.com/kata/59b844528bcb7735560000a0/python)
 1. [Nickname Generator](https://www.codewars.com/kata/593b1909e68ff627c9000186/python)
 1. [NIM the game](https://www.codewars.com/kata/54120de842dff35232000195/python)
-1. [Ninety Nine Thousand Nine Hundred Ninety Nine](https://www.codewars.com/kata/5463c8db865001c1710003b2/python)
+1. ~[Ninety Nine Thousand Nine Hundred Ninety Nine](https://www.codewars.com/kata/5463c8db865001c1710003b2/python)~
 1. [Ninja vs Samurai: Attack + Block](https://www.codewars.com/kata/517b2bcf8557c200b8000015/python)
 1. [Ninja vs Samurai: Strike](https://www.codewars.com/kata/517b0f33cd023d848d000001/python)
 1. [No adjacent integers sequence generator](https://www.codewars.com/kata/59a20f283203e8bd8c000006/python)
