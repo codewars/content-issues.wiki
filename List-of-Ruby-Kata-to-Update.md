@@ -2469,7 +2469,7 @@ These are grouped by the translator unless the translator only did one.
 1. [Blackjack Scorer](https://www.codewars.com/kata/534ffb35edb1241eda0015fe/ruby)
 1. [Integer to English](https://www.codewars.com/kata/53c94a82689f84c2dd00007d/ruby)
 1. [Cycle Detection: Floyd's The  Tortoise and the The Hare](https://www.codewars.com/kata/5416f1b54c24607e4c00069f/ruby)
-1. [Ninety Nine Thousand Nine Hundred Ninety Nine](https://www.codewars.com/kata/5463c8db865001c1710003b2/ruby)
+1. ~[Ninety Nine Thousand Nine Hundred Ninety Nine](https://www.codewars.com/kata/5463c8db865001c1710003b2/ruby)~
 1. [self_converge](https://www.codewars.com/kata/54ab259e15613ce0c8001bab/ruby)
 1. [Earliest Occurring Unique Value  in Stream](https://www.codewars.com/kata/5567a3eec36c96a414000060/ruby)
 1. [Endianness Conversion](https://www.codewars.com/kata/56f2dd31e40b7042ad001026/ruby)
