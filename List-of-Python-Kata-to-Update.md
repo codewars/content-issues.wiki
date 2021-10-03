@@ -3088,7 +3088,7 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Stop gninnipS My sdroW!](https://www.codewars.com/kata/5264d2b162488dc400000001/python)
 1. [Stop the loop after n seconds](https://www.codewars.com/kata/5a147735ffe75f1c75000199/python)
 1. [Strange roman numbers](https://www.codewars.com/kata/5b983dcd660b1227d00002c9/python)
-1. [Strange Strings Parser!](https://www.codewars.com/kata/584d88622609c8bda30000cf/python)
+1. ~[Strange Strings Parser!](https://www.codewars.com/kata/584d88622609c8bda30000cf/python)~
 1. [Streaky Patterns in Coin Flips](https://www.codewars.com/kata/5c1ac4f002c59c725900003f/python)
 1. [Street Fighter 2 - Character Selection](https://www.codewars.com/kata/5853213063adbd1b9b0000be/python)
 1. [Street Fighter 2 - Character Selection - Part 2](https://www.codewars.com/kata/58583922c1d5b415b00000ff/python)
