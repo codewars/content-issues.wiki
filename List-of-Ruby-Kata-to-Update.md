@@ -563,7 +563,7 @@ These are grouped by the translator unless the translator only did one.
 1. [Sports league table - help your local team!](https://www.codewars.com/kata/566fd169d39cf89e1e000044/ruby)
 1. [Statistics in Kata 1: OR case - Unfair dice](https://www.codewars.com/kata/575eac1f484486d4600000b2/ruby)
 1. [Statistics in Kata 2: AND case - Ball bags](https://www.codewars.com/kata/576a527ea25aae70b7000c77/ruby)
-1. [Strange Strings Parser!](https://www.codewars.com/kata/584d88622609c8bda30000cf/ruby)
+1. ~[Strange Strings Parser!](https://www.codewars.com/kata/584d88622609c8bda30000cf/ruby)~
 1. [Strange principal](https://www.codewars.com/kata/55fc061cc4f485a39900001f/ruby)
 1. [String Suffixes](https://www.codewars.com/kata/559d34cb2e65e765b90000f0/ruby)
 1. [String Templates - Bug Fixing #5](https://www.codewars.com/kata/55c90cad4b0fe31a7200001f/ruby)
