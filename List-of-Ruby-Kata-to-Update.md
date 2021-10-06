@@ -63,7 +63,7 @@ These are grouped by the translator unless the translator only did one.
 1. [80's Kids #7: She's a Small Wonder](https://www.codewars.com/kata/56743fd3a12043ffbb000049/ruby)
 1. [8kyu interpreters: HQ9+](https://www.codewars.com/kata/591588d49f4056e13f000001/ruby)
 1. [A Needle in the Haystack](https://www.codewars.com/kata/56676e8fabd2d1ff3000000c/ruby)
-1. [A Strange Trip to the Market](https://www.codewars.com/kata/55ccdf1512938ce3ac000056/ruby)
+1. ~[A Strange Trip to the Market](https://www.codewars.com/kata/55ccdf1512938ce3ac000056/ruby)~
 1. [A tetrahedron of cannonballs](https://www.codewars.com/kata/530e259c7bc88a4ab9000754/ruby)
 1. [AD2070: Help Lorimar troubleshoot his robots-  ultrasonic distance analysis](https://www.codewars.com/kata/57102bbfd860a3369300089c/ruby)
 1. ~[ASCII Fun #1: X- Shape](https://www.codewars.com/kata/5906436806d25f846400009b/ruby)~
