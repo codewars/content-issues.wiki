@@ -139,6 +139,10 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] https://www.codewars.com/kata/data-types-a-la-carte-fork
   - Forked because it was impossible to fix the original at the time
 
+## Exponent comparison
+- [ ] https://www.codewars.com/kata/5b1cce03777ab73442000134 (less languages, no issues)
+- [ ] https://www.codewars.com/kata/compare-powers (more languages, counts for tie condition, several issues)
+
 ## Factorial
 
 - [ ] https://www.codewars.com/kata/recursion-number-1-factorial
