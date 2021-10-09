@@ -2754,7 +2754,6 @@ Since Node 10.x, we've been using Mocha instead of the custom test framework. Th
 1. [Words to Hex](https://www.codewars.com/kata/596e91b48c92ceff0c00001f/javascript)
 1. [Wordsearch](https://www.codewars.com/kata/5545f847bd94d050be00011d/javascript)
 1. [WordSquare](https://www.codewars.com/kata/578e07d590f2bb8d3300001d/javascript)
-1. [Work out is it falsy or truthy?](https://www.codewars.com/kata/583310c5dbeb310c34000352/javascript)
 1. [Working from Home - Lunchtime Beer](https://www.codewars.com/kata/58120969784095e1c8000090/javascript)
 1. [Working With Coloured Numbers](https://www.codewars.com/kata/57f891255cae44b2e10000c5/javascript)
 1. [Working With Coloured Numbers II](https://www.codewars.com/kata/57fb33039610ce3b490000f9/javascript)
