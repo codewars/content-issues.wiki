@@ -4,9 +4,7 @@ Any help is appreciated!
 
 ### Summary of Changes
 
-- Files are no longer concatenated, but it should work very similarly as before
-  - Runner detects the appropriate file name to be loaded with `psr-4` convention.
-  - If the file does not declare a class, it's written to `_solution.php` or `_preloaded.php` which is autoloaded
+- Files are no longer concatenated, but it should work very similarly as before because solution and preloaded files are autoloaded
 - The name of the test class now required to end with `Test`
 - Solution and Preloaded file _should_ have `<?php`
   - Runner prepends this if missing for backwards compatibility, but any new code should include it
