@@ -1076,7 +1076,7 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Did you mean ...?](https://www.codewars.com/kata/5259510fc76e59579e0009d4/python)
 1. [Die Rolling](https://www.codewars.com/kata/54809175ab03a2cecb000ae4/python)
 1. [Diff That Poly!](https://www.codewars.com/kata/54f4b6e7576d7af70900092b/python)
-1. [Difference between two collections](https://www.codewars.com/kata/594093784aafb857f0000122/python)
+1. ~[Difference between two collections](https://www.codewars.com/kata/594093784aafb857f0000122/python)~
 1. [Difference between years. (Level 1)](https://www.codewars.com/kata/588f5a38ec641b411200005b/python)
 1. [Digit Sum](https://www.codewars.com/kata/56282147d7b335c1d2000013/python)
 1. [Digital cypher](https://www.codewars.com/kata/592e830e043b99888600002d/python)
