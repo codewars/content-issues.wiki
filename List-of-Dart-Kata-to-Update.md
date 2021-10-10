@@ -83,4 +83,3 @@ The following kata needs some update to enable Dart 2.14.
 1. [TV Remote (wrap)](https://www.codewars.com/kata/5b2c2c95b6989da552000120/dart)
 1. [Twice linear](https://www.codewars.com/kata/5672682212c8ecf83e000050/dart)
 1. [Two to One](https://www.codewars.com/kata/5656b6906de340bd1b0000ac/dart)
-1. [Valid Parentheses](https://www.codewars.com/kata/52774a314c2333f0a7000688/dart)
