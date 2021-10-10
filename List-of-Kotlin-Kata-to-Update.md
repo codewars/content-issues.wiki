@@ -19,8 +19,4 @@ The following kata needs some update to enable Kotlin 1.5.
 1. [Throw without throwing](https://www.codewars.com/kata/5943db60800cebe12000003d/kotlin)
 1. [To BrainFuck Transpiler](https://www.codewars.com/kata/59f9cad032b8b91e12000035/kotlin)
 1. [Tower Defense: Risk Analysis](https://www.codewars.com/kata/5a57faad880385f3b60000d0/kotlin)
-1. [Tricky Kotlin #3: define a function](https://www.codewars.com/kata/59b3d479623654e11000006f/kotlin)
-1. [Tricky Kotlin #4: prevent StackOverflow](https://www.codewars.com/kata/59eb80eea95427d81a0000fc/kotlin)
-1. [Tricky Kotlin #7: Do multiple replacement](https://www.codewars.com/kata/5a537ad4145c4615350000ff/kotlin)
-1. [Tricky Kotlin #8: Simple for-comprehension](https://www.codewars.com/kata/5a6f71185084d76d2000001b/kotlin)
 1. [Ziggurat Ride of Fortune](https://www.codewars.com/kata/5a8cacb2d5261f53ec0031f3/kotlin)
