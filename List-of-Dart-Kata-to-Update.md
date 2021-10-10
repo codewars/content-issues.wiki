@@ -4,7 +4,6 @@ The following kata needs some update to enable Dart 2.14.
 1. [Alphabetical Addition](https://www.codewars.com/kata/5d50e3914861a500121e1958/dart)
 1. [An Intro to Quantum Concepts #2](https://www.codewars.com/kata/600450d670281e00253a9cbc/dart)
 1. [Are they the "same"?](https://www.codewars.com/kata/550498447451fbbd7600041c/dart)
-1. [Automorphic Number (Special Numbers Series  #6)](https://www.codewars.com/kata/5a58d889880385c2f40000aa/dart)
 1. [Balanced Number (Special Numbers Series #1 ) ](https://www.codewars.com/kata/5a4e3782880385ba68000018/dart)
 1. [Bases Everywhere](https://www.codewars.com/kata/5f47e79e18330d001a195b55/dart)
 1. [Best travel](https://www.codewars.com/kata/55e7280b40e1c4a06d0000aa/dart)
