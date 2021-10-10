@@ -188,7 +188,7 @@ These are grouped by the translator unless the translator only did one.
 1. [Diagonals sum](https://www.codewars.com/kata/5592fc599a7f40adac0000a8/ruby)
 1. [Did she say hallo?](https://www.codewars.com/kata/56a4addbfd4a55694100001f/ruby)
 1. [Difference between biggest 2 numbers](https://www.codewars.com/kata/55e3f27d5dee52d8dd0000a9/ruby)
-1. [Difference between two collections](https://www.codewars.com/kata/594093784aafb857f0000122/ruby)
+1. ~[Difference between two collections](https://www.codewars.com/kata/594093784aafb857f0000122/ruby)~
 1. [Digit Sum](https://www.codewars.com/kata/56bcae6366a2ab99f10011ec/ruby)
 1. [Dinner Plans](https://www.codewars.com/kata/57212c55b6fa235edc0002a2/ruby)
 1. [Disarium Number (Special Numbers Series  #3)](https://www.codewars.com/kata/5a53a17bfd56cb9c14000003/ruby)
