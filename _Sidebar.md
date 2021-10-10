@@ -18,7 +18,7 @@
 - [List of JavaScript Kata to Update](https://github.com/codewars/content-issues/wiki/List-of-JavaScript-Kata-to-Update)
 - [List of Kotlin Kata to Update](https://github.com/codewars/content-issues/wiki/List-of-Kotlin-Kata-to-Update)
 - [List of Lean Kata to Update](https://github.com/codewars/content-issues/wiki/List-of-Lean-Kata-to-Update)
-- [List of PHP Kata to Update to PHP 7.4](https://github.com/codewars/content-issues/wiki/List-of-PHP-Kata-to-Update-to-PHP-7.4)
+- [List of PHP Kata to Update](https://github.com/codewars/content-issues/wiki/List-of-PHP-Kata-to-Update)
 - [List of Python Kata to Update](https://github.com/codewars/content-issues/wiki/List-of-Python-Kata-to-Update)
 - [List of Racket Kata to Update](https://github.com/codewars/content-issues/wiki/List-of-Racket-Kata-to-Update)
 - [List of Ruby Kata to Update](https://github.com/codewars/content-issues/wiki/List-of-Ruby-Kata-to-Update)
