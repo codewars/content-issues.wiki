@@ -22,7 +22,6 @@ The following kata needs some update to enable Dart 2.14.
 1. [Find the first non-consecutive number](https://www.codewars.com/kata/58f8a3a27a5c28d92e000144/dart)
 1. [Find the stray number](https://www.codewars.com/kata/57f609022f4d534f05000024/dart)
 1. [Fix string case](https://www.codewars.com/kata/5b180e9fedaa564a7000009a/dart)
-1. [Flatten and sort an array](https://www.codewars.com/kata/57ee99a16c8df7b02d00045f/dart)
 1. [Floating-point Approximation (III)](https://www.codewars.com/kata/5b0c0ec907756ffcff00006e/dart)
 1. [Gap in Primes](https://www.codewars.com/kata/561e9c843a2ef5a40c0000a4/dart)
 1. [Get the mean of an array](https://www.codewars.com/kata/563e320cee5dddcf77000158/dart)
