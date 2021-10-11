@@ -3267,7 +3267,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [The fusc function  -- Part 1](https://www.codewars.com/kata/570409d3d80ec699af001bf9/python)
 1. [The Greatest Warrior](https://www.codewars.com/kata/5941c545f5c394fef900000c/python)
 1. [The Hashtag Generator](https://www.codewars.com/kata/52449b062fb80683ec000024/python)
-1. [The Hidden Word](https://www.codewars.com/kata/5906a218dfeb0dbb52000005/python)
 1. [The Hunger Games - Foxes and Chickens](https://www.codewars.com/kata/591144f42e6009675300001f/python)
 1. [The Hunger Games - Foxes and Chickens (Poison)](https://www.codewars.com/kata/5916c21917db4a0ad800002d/python)
 1. [The Hunger Games - Shut the gate](https://www.codewars.com/kata/59218bf66034acb9b7000040/python)
