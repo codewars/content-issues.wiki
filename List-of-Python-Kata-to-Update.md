@@ -3548,7 +3548,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Who Took The Car Key?](https://www.codewars.com/kata/57a23c2acf1fa514d0001034/python)
 1. [Who won the election?](https://www.codewars.com/kata/554910d77a3582bbe300009c/python)
 1. [Will it balance?](https://www.codewars.com/kata/5a8328fefd57777fa3000072/python)
-1. [Will you survive the zombie onslaught?](https://www.codewars.com/kata/5deeb1cc0d5bc9000f70aa74/python)
 1. [Wilson primes](https://www.codewars.com/kata/55dc4520094bbaf50e0000cb/python)
 1. [Wind component calculation](https://www.codewars.com/kata/542c1a6b25808b0e2600017c/python)
 1. [Wise drunk man](https://www.codewars.com/kata/58e953ace87e856a97000046/python)
