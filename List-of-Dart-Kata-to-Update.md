@@ -40,7 +40,6 @@ The following kata needs some update to enable Dart 2.14.
 1. [Maximum Gap (Array Series #4)](https://www.codewars.com/kata/5a7893ef0025e9eb50000013/dart)
 1. [Maximum Multiple](https://www.codewars.com/kata/5aba780a6a176b029800041c/dart)
 1. [Maximum Triplet Sum (Array Series #7) ](https://www.codewars.com/kata/5aa1bcda373c2eb596000112/dart)
-1. [Memoized Log Cutting](https://www.codewars.com/kata/54b058ce56f22dc6fe0011df/dart)
 1. [Minimize  Sum Of Array (Array Series #1)   ](https://www.codewars.com/kata/5a523566b3bfa84c2e00010b/dart)
 1. [Minimum Steps  (Array Series #6)](https://www.codewars.com/kata/5a91a7c5fd8c061367000002/dart)
 1. [Mumbling](https://www.codewars.com/kata/5667e8f4e3f572a8f2000039/dart)
