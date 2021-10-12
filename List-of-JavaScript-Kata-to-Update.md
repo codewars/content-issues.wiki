@@ -2737,7 +2737,6 @@ Since Node 10.x, we've been using Mocha instead of the custom test framework. Th
 1. [Whole of Names](https://www.codewars.com/kata/59b03113504d303e41000035/javascript)
 1. [Whose bicycle?](https://www.codewars.com/kata/5a2cb4bff28b820c33000082/javascript)
 1. [WinH's Kata #2 - JavaScript Array-Parser](https://www.codewars.com/kata/56aa3fc68f9a4aae7f000005/javascript)
-1. [Wise drunk man](https://www.codewars.com/kata/58e953ace87e856a97000046/javascript)
 1. [Word Challenges at School](https://www.codewars.com/kata/580be55ca671827cfd000043/javascript)
 1. [Word Finder](https://www.codewars.com/kata/525d8c20915a399b5600087b/javascript)
 1. [Word Mesh](https://www.codewars.com/kata/5c1ae703ba76f438530000a2/javascript)
