@@ -1259,7 +1259,6 @@ Since Node 10.x, we've been using Mocha instead of the custom test framework. Th
 1. [Is Undefined?](https://www.codewars.com/kata/564a6486c2070faee6000011/javascript)
 1. [Is your period late?](https://www.codewars.com/kata/578a8a01e9fd1549e50001f1/javascript)
 1. [isAN(value)](https://www.codewars.com/kata/534d80775371ece88d0010b5/javascript)
-1. [Isn't that a letter too?](https://www.codewars.com/kata/57cd273ee35eb97735000004/javascript)
 1. [Isolate the keys](https://www.codewars.com/kata/573b4dbdffc3d1a51800137f/javascript)
 1. [ISRC - Significant Figures](https://www.codewars.com/kata/5264c6495fda8eca2e000042/javascript)
 1. [isReallyNaN](https://www.codewars.com/kata/56c24c58e0c0f741d4001aef/javascript)
