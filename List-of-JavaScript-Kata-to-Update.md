@@ -2440,7 +2440,6 @@ Since Node 10.x, we've been using Mocha instead of the custom test framework. Th
 1. [The mean of two means](https://www.codewars.com/kata/583df40bf30065fa9900010c/javascript)
 1. [The money in the bank](https://www.codewars.com/kata/579a1f73c38ec2df3f000178/javascript)
 1. [The most asked question on CodeWars](https://www.codewars.com/kata/5935ecef7705f9614500002d/javascript)
-1. [The most common letter](https://www.codewars.com/kata/5a434a9dc5e284724f000011/javascript)
 1. [The Most Repeated Letter. ](https://www.codewars.com/kata/588bc0c1ee6bd08b3a0000ac/javascript)
 1. [The Most Sacred of Days](https://www.codewars.com/kata/52dd673c80db65531e000488/javascript)
 1. [The nth smallest integer](https://www.codewars.com/kata/57a03b8872292dd851000069/javascript)
