@@ -1914,7 +1914,6 @@ Since Node 10.x, we've been using Mocha instead of the custom test framework. Th
 1. [Regex Match Generator: Alternation](https://www.codewars.com/kata/573b79da301a2d48060001f7/javascript)
 1. [Regex Tic Tac Toe Win Checker](https://www.codewars.com/kata/582e0450fe38013dbc0002d3/javascript)
 1. [Regexp Basics - is it IPv4 address?](https://www.codewars.com/kata/567fe8b50c201947bc000056/javascript)
-1. [Regexp basics - parsing integers](https://www.codewars.com/kata/5682e1082cc7862db5000039/javascript)
 1. [Regexp basics - parsing mana cost](https://www.codewars.com/kata/5686004a2c7fade6b500002d/javascript)
 1. [RegExp for validation string](https://www.codewars.com/kata/58f1419b03388b4d45000081/javascript)
 1. [RegExp Fun #1 - When I miss few days of gym](https://www.codewars.com/kata/5720a81309e1f9b232001c5b/javascript)
