@@ -1440,7 +1440,7 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Free pizza](https://www.codewars.com/kata/595910299197d929a10005ae/python)
 1. [Frequency Analysis With Buckets](https://www.codewars.com/kata/5ac95cb05624bac42e000005/python)
 1. [Frequency sequence](https://www.codewars.com/kata/585a033e3a36cdc50a00011c/python)
-1. [Freudian translator ](https://www.codewars.com/kata/5713bc89c82eff33c60009f7/python)
+1. ~[Freudian translator ](https://www.codewars.com/kata/5713bc89c82eff33c60009f7/python)~
 1. [Friday the 13th Part 1](https://www.codewars.com/kata/5925acf31a9825d616000e74/python)
 1. [Friendly Pairs  I](https://www.codewars.com/kata/59974515b4c40be3cc000263/python)
 1. [Friends](https://www.codewars.com/kata/5ad29cd95e8240dd85000b54/python)
