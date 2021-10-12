@@ -428,7 +428,6 @@ Since Node 10.x, we've been using Mocha instead of the custom test framework. Th
 1. [Chuck Norris I - Push Ups](https://www.codewars.com/kata/570564e838428f2eca001d73/javascript)
 1. [Chuck Norris II - One Punch](https://www.codewars.com/kata/57057a035eef1f7e790009ef/javascript)
 1. [Chuck Norris III - Cage Match](https://www.codewars.com/kata/57061b6fcb7293901a000ac7/javascript)
-1. [Chuck Norris IV - Bearded Fist](https://www.codewars.com/kata/57066708cb7293901a0013a1/javascript)
 1. [Chuck Norris V - Body Count](https://www.codewars.com/kata/57066ad6cb72934c8400149e/javascript)
 1. [Chuck Norris VI - Shopping with Chuck](https://www.codewars.com/kata/5706be574f2c297a7b00060d/javascript)
 1. [Chuck Norris VII - True or False? (Beginner)](https://www.codewars.com/kata/570669d8cb7293a2d1001473/javascript)
