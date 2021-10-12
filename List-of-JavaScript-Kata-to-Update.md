@@ -1832,7 +1832,6 @@ Since Node 10.x, we've been using Mocha instead of the custom test framework. Th
 1. [Pretty date](https://www.codewars.com/kata/53988ee02c2414dbad000baa/javascript)
 1. [Price is right](https://www.codewars.com/kata/5af0a5fc783bb49e9500007d/javascript)
 1. [Price of Mangoes](https://www.codewars.com/kata/57a77726bb9944d000000b06/javascript)
-1. [Prime Happy](https://www.codewars.com/kata/59b2ae6b1b5ca3ca240000c1/javascript)
 1. [Prime reduction](https://www.codewars.com/kata/59aa6567485a4d03ff0000ca/javascript)
 1. [Prime reversion](https://www.codewars.com/kata/59b46276afcda204ed000094/javascript)
 1. [Prime Word](https://www.codewars.com/kata/5b1e2c04553292dacd00009e/javascript)
