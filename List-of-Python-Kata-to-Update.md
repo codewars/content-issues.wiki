@@ -3547,7 +3547,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Will it balance?](https://www.codewars.com/kata/5a8328fefd57777fa3000072/python)
 1. [Wilson primes](https://www.codewars.com/kata/55dc4520094bbaf50e0000cb/python)
 1. [Wind component calculation](https://www.codewars.com/kata/542c1a6b25808b0e2600017c/python)
-1. [Wise drunk man](https://www.codewars.com/kata/58e953ace87e856a97000046/python)
 1. [Word a10n (abbreviation)](https://www.codewars.com/kata/5375f921003bf62192000746/python)
 1. [Word Challenges at School](https://www.codewars.com/kata/580be55ca671827cfd000043/python)
 1. [Word Mesh](https://www.codewars.com/kata/5c1ae703ba76f438530000a2/python)
