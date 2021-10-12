@@ -260,7 +260,6 @@ Since Node 10.x, we've been using Mocha instead of the custom test framework. Th
 1. [BECOME IMMORTAL](https://www.codewars.com/kata/59568be9cc15b57637000054/javascript)
 1. [Beeramid](https://www.codewars.com/kata/51e04f6b544cf3f6550000c1/javascript)
 1. [Begin your day with a challenge, but an easy one.](https://www.codewars.com/kata/5873b2010565844b9100026d/javascript)
-1. [Beginner friendly: Lowercase letters](https://www.codewars.com/kata/58aacf3e048560c705000799/javascript)
 1. [Beginner Series #2 Clock](https://www.codewars.com/kata/55f9bca8ecaa9eac7100004a/javascript)
 1. [Behind Enemy Lines](https://www.codewars.com/kata/5acb89bc9df8b942fb00006b/javascript)
 1. [Berlin Clock](https://www.codewars.com/kata/5a1463678ba9145a670000f9/javascript)
