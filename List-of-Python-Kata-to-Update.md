@@ -2507,7 +2507,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Regex Tic Tac Toe Win Checker](https://www.codewars.com/kata/582e0450fe38013dbc0002d3/python)
 1. [Regex to Match Significant Figures](https://www.codewars.com/kata/5c690911ff00de3c284d41d9/python)
 1. [Regexp Basics - is it IPv4 address?](https://www.codewars.com/kata/567fe8b50c201947bc000056/python)
-1. [Regexp basics - parsing integers](https://www.codewars.com/kata/5682e1082cc7862db5000039/python)
 1. [Regexp basics - parsing mana cost](https://www.codewars.com/kata/5686004a2c7fade6b500002d/python)
 1. [RegExp Fun #1 - When I miss few days of gym](https://www.codewars.com/kata/5720a81309e1f9b232001c5b/python)
 1. [Regular Expression - Check if divisible by 0b111 (7)](https://www.codewars.com/kata/56a73d2194505c29f600002d/python)
