@@ -1770,7 +1770,6 @@ Since Node 10.x, we've been using Mocha instead of the custom test framework. Th
 1. [Personalising Spammy Marketing Emails](https://www.codewars.com/kata/57e402969cb1193746000744/javascript)
 1. [Personalized brand list](https://www.codewars.com/kata/57cb12aa40e3020bb4001d2e/javascript)
 1. [Pete, the baker](https://www.codewars.com/kata/525c65e51bf619685c000059/javascript)
-1. [Pete's inappropriate speech](https://www.codewars.com/kata/571d0c80eed4a1c850000ef2/javascript)
 1. [Physics - Mechanics - Atwood Machines in Series](https://www.codewars.com/kata/5408d81ccd2e25dc0b000d28/javascript)
 1. [Piano Kata, Part 1](https://www.codewars.com/kata/589273272fab865136000108/javascript)
 1. [Piano Kata, Part 2](https://www.codewars.com/kata/589631d24a7323d18d00016f/javascript)
