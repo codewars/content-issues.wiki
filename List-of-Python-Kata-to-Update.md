@@ -2387,7 +2387,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Prime factorization](https://www.codewars.com/kata/534a0c100d03ad9772000539/python)
 1. [Prime Factors](https://www.codewars.com/kata/542f3d5fd002f86efc00081a/python)
 1. [Prime Factors](https://www.codewars.com/kata/587e4b656c87d3e7f4000143/python)
-1. [Prime Happy](https://www.codewars.com/kata/59b2ae6b1b5ca3ca240000c1/python)
 1. [Prime number decompositions](https://www.codewars.com/kata/53c93982689f84e321000d62/python)
 1. [Prime or not. [Hard mode] JK](https://www.codewars.com/kata/5ae9933f783bb40ae800008a/python)
 1. [Prime Primes](https://www.codewars.com/kata/57ba58d68dcd97e98c00012b/python)
