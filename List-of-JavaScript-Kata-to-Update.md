@@ -184,7 +184,6 @@ Since Node 10.x, we've been using Mocha instead of the custom test framework. Th
 1. [Array element parity](https://www.codewars.com/kata/5a092d9e46d843b9db000064/javascript)
 1. [Array Graphics - Lines](https://www.codewars.com/kata/568caf77e0dfcdd057000055/javascript)
 1. [Array Info](https://www.codewars.com/kata/57f12b4d5f2f22651c00256d/javascript)
-1. [Array Mappings](https://www.codewars.com/kata/56e20642ddeb0f4fac000344/javascript)
 1. [Array of Morse, find unique and dublicate elements](https://www.codewars.com/kata/5c6a4668ca80ec0239190701/javascript)
 1. [Array power](https://www.codewars.com/kata/596e5b0fdba3fa5fa7000026/javascript)
 1. [Array reduction](https://www.codewars.com/kata/5a6761be145c4691ee000090/javascript)
