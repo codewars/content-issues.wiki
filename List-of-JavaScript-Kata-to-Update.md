@@ -1273,7 +1273,6 @@ Since Node 10.x, we've been using Mocha instead of the custom test framework. Th
 1. [Joe_fe's Kata #2](https://www.codewars.com/kata/5780a8a1a56c88f04800096f/javascript)
 1. [John and Ann sign up for Codewars](https://www.codewars.com/kata/57591ef494aba64d14000526/javascript)
 1. [Join command (simplified)](https://www.codewars.com/kata/58d64c8d14286ca558000083/javascript)
-1. [JoJo's Bizarre Kata](https://www.codewars.com/kata/55327e12f5363713200000e4/javascript)
 1. [Jokes you've been 'awaiting' for ... promise](https://www.codewars.com/kata/5a353a478f27f244a1000076/javascript)
 1. [Josephus Permutation](https://www.codewars.com/kata/5550d638a99ddb113e0000a2/javascript)
 1. [Josephus Survivor](https://www.codewars.com/kata/555624b601231dc7a400017a/javascript)
