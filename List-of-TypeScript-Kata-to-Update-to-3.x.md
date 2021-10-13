@@ -24,7 +24,6 @@ The following kata needs to be updated. Any help will be appreciated.
 1. [Digital cypher](https://www.codewars.com/kata/592e830e043b99888600002d/typescript)
 1. [Digital cypher vol 2](https://www.codewars.com/kata/592edfda5be407b9640000b2/typescript)
 1. [Do you know how to make Query String?](https://www.codewars.com/kata/595249fc10b69f4f7a000003/typescript)
-1. [Domino Reaction](https://www.codewars.com/kata/584cfac5bd160694640000ae/typescript)
 1. [Ease the StockBroker](https://www.codewars.com/kata/54de3257f565801d96001200/typescript)
 1. [Easy Cyclist's Training](https://www.codewars.com/kata/5879f95892074d769f000272/typescript)
 1. [Equalize the array!](https://www.codewars.com/kata/580a1a4af195dbc9ed00006c/typescript)
