@@ -100,6 +100,11 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] https://www.codewars.com/kata/large-factorials
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/exponentiation-of-numbers
 
+## Case swapping
+- [ ] https://www.codewars.com/kata/5590961e6620c0825000008f (letters and digits as inputs)
+- [ ] https://www.codewars.com/kata/56efc695740d30f963000557 (Only letters as inputs, inconsistency between languages [classes, prototypes...])
+- [ ] https://www.codewars.com/kata/5803c0c6ab6c20a06f000026 (swap vowels' casing)
+
 ## Ceasar Cipher
 
 - [ ] https://www.codewars.com/kata/caeser-encryption
