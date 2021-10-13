@@ -559,7 +559,6 @@ Since Node 10.x, we've been using Mocha instead of the custom test framework. Th
 1. [Convert the score](https://www.codewars.com/kata/5b6c220fa0a661fbf200005d/javascript)
 1. [Converter](https://www.codewars.com/kata/596fd97f65ad2fc072000037/javascript)
 1. [Converting integer to currency format](https://www.codewars.com/kata/54e9554c92ad5650fe00022b/javascript)
-1. [Converting Measures](https://www.codewars.com/kata/5acfab8d23c81836c90000eb/javascript)
 1. [Conway's Game of Life](https://www.codewars.com/kata/525fbff0594da0665c0003a3/javascript)
 1. [Conway's Game of Life  - Unlimited Edition](https://www.codewars.com/kata/52423db9add6f6fc39000354/javascript)
 1. [Cookie Creator](https://www.codewars.com/kata/59b4ce36afcda2d82d000001/javascript)
