@@ -2159,7 +2159,6 @@ Since Node 10.x, we've been using Mocha instead of the custom test framework. Th
 1. [Simultaneous Equations - Three Variables](https://www.codewars.com/kata/59280c056d6c5a74ca000149/javascript)
 1. [Single character palindromes](https://www.codewars.com/kata/5a2c22271f7f709eaa0005d3/javascript)
 1. [Single character palindromes II](https://www.codewars.com/kata/5a66ea69e6be38219f000110/javascript)
-1. [Single Word Pig Latin](https://www.codewars.com/kata/558878ab7591c911a4000007/javascript)
 1. [Single-Use Tickets: Don't Let Anyone Sneak In!](https://www.codewars.com/kata/53a3240ced8465f048000302/javascript)
 1. [Singleton Pattern](https://www.codewars.com/kata/534fcca5edb124cfe6000f60/javascript)
 1. [Sir , showMe  yourID ](https://www.codewars.com/kata/574c51aa3e4ea6de22001363/javascript)
