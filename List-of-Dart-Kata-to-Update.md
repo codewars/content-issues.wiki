@@ -36,7 +36,6 @@ The following kata needs some update to enable Dart 2.14.
 1. [My smallest code interpreter (aka Brainf**k)](https://www.codewars.com/kata/526156943dfe7ce06200063e/dart)
 1. [New Cashier Does Not Know About Space or Shift ](https://www.codewars.com/kata/5d23d89906f92a00267bb83d/dart)
 1. [Product  Array (Array Series #5)](https://www.codewars.com/kata/5a905c2157c562994900009d/dart)
-1. [Product Of Maximums Of Array (Array Series #2) ](https://www.codewars.com/kata/5a63948acadebff56f000018/dart)
 1. [Projectile Motion](https://www.codewars.com/kata/5af96cea3e9715ec670001dd/dart)
 1. [Reversing a Process](https://www.codewars.com/kata/5dad6e5264e25a001918a1fc/dart)
 1. [Schrödinger's Boolean](https://www.codewars.com/kata/5a5f9f80f5dc3f942b002309/dart)
