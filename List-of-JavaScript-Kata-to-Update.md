@@ -1243,7 +1243,6 @@ Since Node 10.x, we've been using Mocha instead of the custom test framework. Th
 1. [Is it a vowel on this position?](https://www.codewars.com/kata/5a2b7edcb6486a856e00005b/javascript)
 1. [Is It In?](https://www.codewars.com/kata/5811fd2ed960019fb2000a2d/javascript)
 1. [Is my girlfriend right?](https://www.codewars.com/kata/5877c57388976801ad0004cb/javascript)
-1. [Is my string repeating the same character over and over ?](https://www.codewars.com/kata/584fa5ae25dd087e6b000070/javascript)
 1. [Is n divisible by (...)?](https://www.codewars.com/kata/558ee8415872565824000007/javascript)
 1. [Is the string uppercase?](https://www.codewars.com/kata/56cd44e1aa4ac7879200010b/javascript)
 1. [Is there a sequence re-occuring in the list](https://www.codewars.com/kata/5a7e6bd576c0e2f27d00237a/javascript)
