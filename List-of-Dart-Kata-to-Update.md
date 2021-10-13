@@ -27,7 +27,6 @@ The following kata needs some update to enable Dart 2.14.
 1. [How good are you really?](https://www.codewars.com/kata/5601409514fc93442500010b/dart)
 1. [If you can't beat 'em, join 'em!](https://www.codewars.com/kata/5d37899a3b34c6002df273ee/dart)
 1. [John and Ann sign up for Codewars](https://www.codewars.com/kata/57591ef494aba64d14000526/dart)
-1. [Josephus Permutation](https://www.codewars.com/kata/5550d638a99ddb113e0000a2/dart)
 1. [Jumping  Number (Special Numbers Series  #4)](https://www.codewars.com/kata/5a54e796b3bfa8932c0000ed/dart)
 1. [k-Primes](https://www.codewars.com/kata/5726f813c8dcebf5ed000a6b/dart)
 1. [Longest vowel chain](https://www.codewars.com/kata/59c5f4e9d751df43cf000035/dart)
