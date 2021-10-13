@@ -2137,7 +2137,6 @@ Since Node 10.x, we've been using Mocha instead of the custom test framework. Th
 1. [Simple rotated palindromes](https://www.codewars.com/kata/5a8fbe73373c2e904700008c/javascript)
 1. [Simple Ruby code formatter](https://www.codewars.com/kata/591b3cbc40ef9503700000ef/javascript)
 1. [Simple safecracking](https://www.codewars.com/kata/5556136b7ebc7c786000005e/javascript)
-1. [Simple Sequence Validator](https://www.codewars.com/kata/553f01db29490a69ff000049/javascript)
 1. [Simple Simple Simple String Expansion](https://www.codewars.com/kata/5ae326342f8cbc72220000d2/javascript)
 1. [Simple string characters](https://www.codewars.com/kata/5a29a0898f27f2d9c9000058/javascript)
 1. [Simple string division](https://www.codewars.com/kata/5b83c1c44a6acac33400009a/javascript)
