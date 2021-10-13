@@ -716,7 +716,7 @@ These are grouped by the translator unless the translator only did one.
 1. [Find the missing term in an Arithmetic Progression](https://www.codewars.com/kata/52de553ebb55d1fca3000371/ruby)
 1. [FizzBuzz Backwards](https://www.codewars.com/kata/59ad13d5589d2a1d84000020/ruby)
 1. [Football - Yellow and Red Cards](https://www.codewars.com/kata/5cde4e3f52910d00130dc92c/ruby)
-1. [Friendly Pairs  I](https://www.codewars.com/kata/59974515b4c40be3cc000263/ruby)
+1. ~[Friendly Pairs  I](https://www.codewars.com/kata/59974515b4c40be3cc000263/ruby)~
 1. [GCD Matrix](https://www.codewars.com/kata/58a30be22d5b6ca8d9000012/ruby)
 1. [Generala - Dice Game](https://www.codewars.com/kata/5f70c55c40b1c90032847588/ruby)
 1. [Geometric Progression Sequence](https://www.codewars.com/kata/55caef80d691f65cb6000040/ruby)
