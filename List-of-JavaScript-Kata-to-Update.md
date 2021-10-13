@@ -763,7 +763,6 @@ Since Node 10.x, we've been using Mocha instead of the custom test framework. Th
 1. [Emily's Eccentric Encoding](https://www.codewars.com/kata/585c284d06512958820001a6/javascript)
 1. [Emirps](https://www.codewars.com/kata/55de8eabd9bef5205e0000ba/javascript)
 1. [Emoji-ergency!](https://www.codewars.com/kata/59fb962a69759868020000b3/javascript)
-1. [Empty that array!](https://www.codewars.com/kata/58e3ffb01f878507e00005b0/javascript)
 1. [English beggars](https://www.codewars.com/kata/59590976838112bfea0000fa/javascript)
 1. [Enumerable Magic #1 - True for All?](https://www.codewars.com/kata/54598d1fcbae2ae05200112c/javascript)
 1. [Enumerable Magic #3 - Does My List Include This?](https://www.codewars.com/kata/545991b4cbae2a5fda000158/javascript)
