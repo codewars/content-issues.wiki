@@ -728,7 +728,6 @@ Since Node 10.x, we've been using Mocha instead of the custom test framework. Th
 1. [Down Arrow With Numbers](https://www.codewars.com/kata/5645b24e802c6326f7000049/javascript)
 1. [DP - Edit Distance Part 2](https://www.codewars.com/kata/58d82486ba7462035000005f/javascript)
 1. [Draw a Circle.](https://www.codewars.com/kata/59c804d923dacc6c41000004/javascript)
-1. [Drawing a Cross!](https://www.codewars.com/kata/5a036ecb2b651d696f00007c/javascript)
 1. [Dream Or Reality](https://www.codewars.com/kata/5864ab9c83f7e6333a0002a8/javascript)
 1. [Dreidel dreidel](https://www.codewars.com/kata/52b013920b1d45c8b4000355/javascript)
 1. [Driving Licence](https://www.codewars.com/kata/586a1af1c66d18ad81000134/javascript)
