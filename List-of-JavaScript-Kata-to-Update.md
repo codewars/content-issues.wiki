@@ -770,7 +770,6 @@ Since Node 10.x, we've been using Mocha instead of the custom test framework. Th
 1. [Enumerable Magic #3 - Does My List Include This?](https://www.codewars.com/kata/545991b4cbae2a5fda000158/javascript)
 1. [Enumerable Magic #4 - True for None?](https://www.codewars.com/kata/545993ee52756d98ca0010e1/javascript)
 1. [Enumerable Magic #5- True for Just One?](https://www.codewars.com/kata/54599705cbae2aa60b0011a4/javascript)
-1. [Equalize the array!](https://www.codewars.com/kata/580a1a4af195dbc9ed00006c/javascript)
 1. [Equation Discovery](https://www.codewars.com/kata/59dfa63727ee00ac4700023d/javascript)
 1. [Equivalent Dice](https://www.codewars.com/kata/5b26047b9e40b9f4ec00002b/javascript)
 1. [Error Throwing - Error Handling #2](https://www.codewars.com/kata/55e7650c8d894146be000095/javascript)
