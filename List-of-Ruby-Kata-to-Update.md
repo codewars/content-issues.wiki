@@ -801,7 +801,7 @@ These are grouped by the translator unless the translator only did one.
 1. [Sum even numbers](https://www.codewars.com/kata/586beb5ba44cfc44ed0006c3/ruby)
 1. [Sum of a Beach](https://www.codewars.com/kata/5b37a50642b27ebf2e000010/ruby)
 1. [Sum of all numbers with the same digits (performance edition)](https://www.codewars.com/kata/5eb9a92898f59000184c8e34/ruby)
-1. [Swap Case Using N](https://www.codewars.com/kata/5f3afc40b24f090028233490/ruby)
+1. ~[Swap Case Using N](https://www.codewars.com/kata/5f3afc40b24f090028233490/ruby)~
 1. [T9 Predictor](https://www.codewars.com/kata/5b085335abe956c1ef000266/ruby)
 1. [Tail Swap](https://www.codewars.com/kata/5868812b15f0057e05000001/ruby)
 1. [Take the Derivative](https://www.codewars.com/kata/5963c18ecb97be020b0000a2/ruby)
