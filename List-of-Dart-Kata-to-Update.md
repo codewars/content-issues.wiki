@@ -1,14 +1,12 @@
 The following kata needs some update to enable Dart 2.14.
 
 1. [Alphabet symmetry](https://www.codewars.com/kata/59d9ff9f7905dfeed50000b0/dart)
-1. [Alphabetical Addition](https://www.codewars.com/kata/5d50e3914861a500121e1958/dart)
 1. [An Intro to Quantum Concepts #2](https://www.codewars.com/kata/600450d670281e00253a9cbc/dart)
 1. [Are they the "same"?](https://www.codewars.com/kata/550498447451fbbd7600041c/dart)
 1. [Balanced Number (Special Numbers Series #1 ) ](https://www.codewars.com/kata/5a4e3782880385ba68000018/dart)
 1. [Best travel](https://www.codewars.com/kata/55e7280b40e1c4a06d0000aa/dart)
 1. [Bonuses](https://www.codewars.com/kata/5d68d05e7a60ba002b0053f6/dart)
 1. [Buddy Pairs](https://www.codewars.com/kata/59ccf051dcc4050f7800008f/dart)
-1. [Calculate the area of a regular n sides polygon inside a circle of radius r](https://www.codewars.com/kata/5a58ca28e626c55ae000018a/dart)
 1. [Computer problem series #1: Fill the Hard Disk Drive](https://www.codewars.com/kata/5d49c93d089c6e000ff8428c/dart)
 1. [Consecutive letters](https://www.codewars.com/kata/5ce6728c939bf80029988b57/dart)
 1. [Consecutive strings](https://www.codewars.com/kata/56a5d994ac971f1ac500003e/dart)
