@@ -1385,7 +1385,6 @@ Since Node 10.x, we've been using Mocha instead of the custom test framework. Th
 1. [Lucas numbers](https://www.codewars.com/kata/55a7de09273f6652b200002e/javascript)
 1. [Lucas-Lehmer Test for Mersenne Primes](https://www.codewars.com/kata/5416fac7932c1dcc4f0006b4/javascript)
 1. [Luck check](https://www.codewars.com/kata/5314b3c6bb244a48ab00076c/javascript)
-1. [Lucky Bus Ticket](https://www.codewars.com/kata/58902f676f4873338700011f/javascript)
 1. [Lucky Sevens](https://www.codewars.com/kata/58275b63083e128edb00098d/javascript)
 1. [Lychrel numbers](https://www.codewars.com/kata/58d4634b14286c0302000593/javascript)
 1. [LZW Compression - Squeeze that data!](https://www.codewars.com/kata/57329b7e791aaf6807000df2/javascript)
