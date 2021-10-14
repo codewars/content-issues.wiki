@@ -240,6 +240,10 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] https://www.codewars.com/kata/goldbachs-conjecture-prime-numbers
 - [ ] https://www.codewars.com/kata/goldbachs-conjecture
 
+## Group consecutive numbers
+- [ ] https://www.codewars.com/kata/559ecfd712d412121000001d/csharp
+- [ ] https://www.codewars.com/kata/57d83dfc950d842dcb00005b/javascript
+
 ## Happy Numbers
 
 - [ ] https://www.codewars.com/kata/happy-numbers-5
