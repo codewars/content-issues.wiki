@@ -2616,7 +2616,6 @@ Since Node 10.x, we've been using Mocha instead of the custom test framework. Th
 1. [Turn any word into a beef taco](https://www.codewars.com/kata/59414b46d040b7b8f7000021/javascript)
 1. [TV  channels](https://www.codewars.com/kata/5836dce6966f8d1d43000007/javascript)
 1. [Twice Their Age](https://www.codewars.com/kata/57ec4c00f670e9a47a0004f3/javascript)
-1. [Twin Prime](https://www.codewars.com/kata/59b7ae14bf10a402d40000f3/javascript)
 1. [Two arrays -- Zero rows and zero columns](https://www.codewars.com/kata/584425e1101928a1bc00003b/javascript)
 1. [Two cube sums](https://www.codewars.com/kata/55fd4919ce2a1d7c0d0000f3/javascript)
 1. [Two fighters, one winner.](https://www.codewars.com/kata/577bd8d4ae2807c64b00045b/javascript)
