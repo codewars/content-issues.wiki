@@ -374,7 +374,7 @@ These are grouped by the translator unless the translator only did one.
 1. [No Loops 3 - Copy Within](https://www.codewars.com/kata/57cc5f9258da9e47bc000143/ruby)
 1. [No Modulo Mk II](https://www.codewars.com/kata/54fd8340b58689c43e001061/ruby)
 1. [Noonerize Me](https://www.codewars.com/kata/56dbed3a13c2f61ae3000bcd/ruby)
-1. [Nth Root of a Number](https://www.codewars.com/kata/5520714decb43308ea000083/ruby)
+1. ~[Nth Root of a Number](https://www.codewars.com/kata/5520714decb43308ea000083/ruby)~
 1. [Nth Smallest Element (Array Series  #4) ](https://www.codewars.com/kata/5a512f6a80eba857280000fc/ruby)
 1. [Number , number ... wait LETTER !](https://www.codewars.com/kata/5782dd86202c0e43410001f6/ruby)
 1. [Number Decoding](https://www.codewars.com/kata/5940ec284aafb87ef3000028/ruby)
