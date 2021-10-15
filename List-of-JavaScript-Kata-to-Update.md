@@ -2287,7 +2287,6 @@ Since Node 10.x, we've been using Mocha instead of the custom test framework. Th
 1. [Students' names list](https://www.codewars.com/kata/552d408407fdbd0a45000050/javascript)
 1. [Stutter function](https://www.codewars.com/kata/59f77ab881b4efdd1c00017a/javascript)
 1. [Sub-array division](https://www.codewars.com/kata/59eb64cba954273cd4000099/javascript)
-1. [Sub-array elements sum](https://www.codewars.com/kata/5b5e0ef007a26632c400002a/javascript)
 1. [Subnet Calculating](https://www.codewars.com/kata/5370d7403dbb0bda42000c6f/javascript)
 1. [Subsequences](https://www.codewars.com/kata/5a0127028ba91430e80000a8/javascript)
 1. [Sum #2](https://www.codewars.com/kata/5873a8890565844b910001f8/javascript)
