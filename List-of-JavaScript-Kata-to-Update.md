@@ -402,7 +402,6 @@ Since Node 10.x, we've been using Mocha instead of the custom test framework. Th
 1. [Character limits: How long is your piece of string?](https://www.codewars.com/kata/58af4ed8673e88a719000116/javascript)
 1. [Cheating a bit...](https://www.codewars.com/kata/536cce5f49aa8b3648000b52/javascript)
 1. [Check a Curious Divisibility. (Brute force version)](https://www.codewars.com/kata/5681e4ff81ba1b0cdb000031/javascript)
-1. [Check digit](https://www.codewars.com/kata/5a2e8c0955519e54bf0000bd/javascript)
 1. [check for winning box in dots and boxes  game](https://www.codewars.com/kata/5acdf3f9df5234251900010c/javascript)
 1. [Check if  a triangle is an equable triangle!](https://www.codewars.com/kata/57d0089e05c186ccb600035e/javascript)
 1. [Check if number is prime without loops](https://www.codewars.com/kata/58878393fc23972533001434/javascript)
