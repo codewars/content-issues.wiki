@@ -1801,7 +1801,6 @@ Since Node 10.x, we've been using Mocha instead of the custom test framework. Th
 1. [Portion of Array](https://www.codewars.com/kata/598e3859f289bb47ba00000a/javascript)
 1. [Possibilities of throwing a coin n times](https://www.codewars.com/kata/5ad6266b673f2f067b000004/javascript)
 1. [Possible Triangles Formed with Available Iron Rods](https://www.codewars.com/kata/57fed94368d4775c320000c2/javascript)
-1. [Possiblities Array](https://www.codewars.com/kata/59b710ed70a3b7dd8f000027/javascript)
 1. [Potenciation](https://www.codewars.com/kata/59fc72fe235f93838b002235/javascript)
 1. [Potion Class 101](https://www.codewars.com/kata/5981ff1daf72e8747d000091/javascript)
 1. [Power](https://www.codewars.com/kata/562926c855ca9fdc4800005b/javascript)
