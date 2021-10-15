@@ -1935,7 +1935,6 @@ Since Node 10.x, we've been using Mocha instead of the custom test framework. Th
 1. [Return the first M multiples of N](https://www.codewars.com/kata/593c9175933500f33400003e/javascript)
 1. [Return TIMESTAMP from date](https://www.codewars.com/kata/582cc36ecd858349b40000c5/javascript)
 1. [Reverse a Number](https://www.codewars.com/kata/555bfd6f9f9f52680f0000c5/javascript)
-1. [Reverse and Invert](https://www.codewars.com/kata/5899e054aa1498da6b0000cc/javascript)
 1. [Reverse DNS delegation (RFC4183)](https://www.codewars.com/kata/5500b23dfed40f50e00001aa/javascript)
 1. [Reverse every other word in the string](https://www.codewars.com/kata/58d76854024c72c3e20000de/javascript)
 1. [Reverse fibonacci series](https://www.codewars.com/kata/550fac5249073256380002c0/javascript)
