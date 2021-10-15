@@ -2164,7 +2164,7 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [nPascal](https://www.codewars.com/kata/567b3f226275b18f98000069/python)
 1. [nth Floyd line](https://www.codewars.com/kata/5b096efeaf15bef812000010/python)
 1. [Nth Perfect Number](https://www.codewars.com/kata/56aefaaf429a2c4000000001/python)
-1. [Nth Root of a Number](https://www.codewars.com/kata/5520714decb43308ea000083/python)
+1. ~[Nth Root of a Number](https://www.codewars.com/kata/5520714decb43308ea000083/python)~
 1. [Number , number ... wait LETTER !](https://www.codewars.com/kata/5782dd86202c0e43410001f6/python)
 1. [Number climber](https://www.codewars.com/kata/559760bae64c31556c00006b/python)
 1. [Number Decoding](https://www.codewars.com/kata/5940ec284aafb87ef3000028/python)
