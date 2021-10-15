@@ -297,7 +297,6 @@ Since Node 10.x, we've been using Mocha instead of the custom test framework. Th
 1. [Boardgame Fight Resolve](https://www.codewars.com/kata/58558673b6b0e5a16b000028/javascript)
 1. [Bob - The Automated Manager](https://www.codewars.com/kata/57f8109267c96aa0d2000243/javascript)
 1. [Bob's Secret Cipher](https://www.codewars.com/kata/5c9b73e79ee4186693dff82c/javascript)
-1. [Bob's Short Forms](https://www.codewars.com/kata/570cbe88f616a8f4f50011ac/javascript)
 1. [Body Mass Index (BMI) calculator](https://www.codewars.com/kata/58db8adbb9f417c74b000049/javascript)
 1. [Body mass index calculation](https://www.codewars.com/kata/55f810474dc34c5a25000016/javascript)
 1. [Boggle Word Checker](https://www.codewars.com/kata/57680d0128ed87c94f000bfd/javascript)
