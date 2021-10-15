@@ -628,7 +628,6 @@ Since Node 10.x, we've been using Mocha instead of the custom test framework. Th
 1. [D&D Character generator #1: attribute modifiers and spells](https://www.codewars.com/kata/596a690510ffee5c0b00006a/javascript)
 1. [D&D Character generator #2: psion power points](https://www.codewars.com/kata/596b1d44224071b9f5000010/javascript)
 1. [D&D Character generator #3: carrying capacity](https://www.codewars.com/kata/596b467d61c22e9afe00000b/javascript)
-1. [Dad is Commatose](https://www.codewars.com/kata/56a24b309f3671608b00003a/javascript)
 1. [Dana White needs your help...  Can you help the UFC?](https://www.codewars.com/kata/5a5a2e4dfd56cb8e1e000088/javascript)
 1. [Dangerous Dates](https://www.codewars.com/kata/53a257d83cacabb1fd0007d3/javascript)
 1. [Dashatize it](https://www.codewars.com/kata/58223370aef9fc03fd000071/javascript)
