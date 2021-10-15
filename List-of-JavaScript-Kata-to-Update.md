@@ -2692,7 +2692,6 @@ Since Node 10.x, we've been using Mocha instead of the custom test framework. Th
 1. [What Happened To My Object?](https://www.codewars.com/kata/5b59a841beb865c9550000b8/javascript)
 1. [What happened to the vowels? ](https://www.codewars.com/kata/596e7c6960de9525c9000155/javascript)
 1. [What is love?](https://www.codewars.com/kata/588882cc8a595fd897000503/javascript)
-1. [What is my name score? #1](https://www.codewars.com/kata/576a29ab726f4bba4b000bb1/javascript)
 1. [What rank is this card?](https://www.codewars.com/kata/59cbcb4523dacc2ccd000030/javascript)
 1. [What The Biggest Search Keys?](https://www.codewars.com/kata/58ac1abdff4e78738f000805/javascript)
 1. [What's a Perfect Power  anyway?](https://www.codewars.com/kata/54d4c8b08776e4ad92000835/javascript)
