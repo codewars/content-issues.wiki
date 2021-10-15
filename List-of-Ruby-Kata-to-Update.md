@@ -2093,9 +2093,9 @@ These are grouped by the translator unless the translator only did one.
 
 ### kkavita92
 
-1. [Code Breaker #1 ](https://www.codewars.com/kata/5907856bcece22eb6b000099/ruby)
-1. [Incrementer ](https://www.codewars.com/kata/590e03aef55cab099a0002e8/ruby)
-1. [What comes after? ](https://www.codewars.com/kata/590f5b4a7bbb3e246000007d/ruby)
+1. [Code Breaker #1](https://www.codewars.com/kata/5907856bcece22eb6b000099/ruby)
+1. ~[Incrementer](https://www.codewars.com/kata/590e03aef55cab099a0002e8/ruby)~
+1. [What comes after?](https://www.codewars.com/kata/590f5b4a7bbb3e246000007d/ruby)
 
 ### phaul
 
