@@ -138,7 +138,6 @@ Since Node 10.x, we've been using Mocha instead of the custom test framework. Th
 1. [Alternating Loops](https://www.codewars.com/kata/55e529bf6c6497394a0000b5/javascript)
 1. [Alternating Operations On A Nested Array](https://www.codewars.com/kata/5b5b4ec2beb865fd4000007d/javascript)
 1. [Alternative Truth Machine](https://www.codewars.com/kata/589959bf5eda2c742f000177/javascript)
-1. [Always perfect](https://www.codewars.com/kata/55f3facb78a9fd5b26000036/javascript)
 1. [Am I safe to drive?](https://www.codewars.com/kata/58ce88427e6c3f41c2000087/javascript)
 1. [Amidakuji](https://www.codewars.com/kata/5af4119888214326b4000019/javascript)
 1. [Amount to Coins - Universal](https://www.codewars.com/kata/574f19f114b9ad878600178a/javascript)
