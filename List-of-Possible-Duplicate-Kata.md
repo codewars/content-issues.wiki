@@ -178,7 +178,7 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] https://www.codewars.com/kata/memoized-fibonacci
 - [ ] https://www.codewars.com/kata/fast-fibonacci
 - [ ] https://www.codewars.com/kata/recursion-number-2-fibonacci
-- [ ] https://www.codewars.com/kata/big-fibonacci-numbers-1
+- [x] ~~https://www.codewars.com/kata/big-fibonacci-numbers-1~~
 - [ ] https://www.codewars.com/kata/fibonaccis-fizzbuzz
 - [x] :small_red_triangle: https://www.codewars.com/kata/all-star-code-challenge-number-10
 - [x] :small_red_triangle: https://www.codewars.com/kata/fibonacci-number
