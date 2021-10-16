@@ -18,7 +18,6 @@ The following kata needs some update to enable Dart 2.14.
 1. [Evaluate mathematical expression](https://www.codewars.com/kata/52a78825cdfc2cfc87000005/dart)
 1. [Factorial decomposition](https://www.codewars.com/kata/5a045fee46d843effa000070/dart)
 1. [Fix string case](https://www.codewars.com/kata/5b180e9fedaa564a7000009a/dart)
-1. [Floating-point Approximation (III)](https://www.codewars.com/kata/5b0c0ec907756ffcff00006e/dart)
 1. [Gap in Primes](https://www.codewars.com/kata/561e9c843a2ef5a40c0000a4/dart)
 1. [How good are you really?](https://www.codewars.com/kata/5601409514fc93442500010b/dart)
 1. [If you can't beat 'em, join 'em!](https://www.codewars.com/kata/5d37899a3b34c6002df273ee/dart)
@@ -47,5 +46,4 @@ The following kata needs some update to enable Dart 2.14.
 1. [TV Remote (shift and space)](https://www.codewars.com/kata/5b277e94b6989dd1d9000009/dart)
 1. [TV Remote (symbols)](https://www.codewars.com/kata/5b3077019212cbf803000057/dart)
 1. [TV Remote (wrap)](https://www.codewars.com/kata/5b2c2c95b6989da552000120/dart)
-1. [Twice linear](https://www.codewars.com/kata/5672682212c8ecf83e000050/dart)
 1. [Two to One](https://www.codewars.com/kata/5656b6906de340bd1b0000ac/dart)
