@@ -69,7 +69,7 @@ related: [Idea: Deduplicate "evaluate math expression" katas. #1563](https://git
   - many languages
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/convert-integer-to-binary-1
   - Ruby only; bin only
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/convert-natural-number-to-its-binary-representation
+- [x] :small_orange_diamond: ~~https://www.codewars.com/kata/convert-natural-number-to-its-binary-representation~~
   - many languages
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/decimal-to-binary-converter
   - JS only
