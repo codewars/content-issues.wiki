@@ -290,6 +290,10 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] https://www.codewars.com/kata/52f4261c95d6bff39a003096
 - [ ] https://www.codewars.com/kata/56001790ac99763af400008c/
 
+## Number of values required before value overflow
+- [ ] https://www.codewars.com/kata/5d49c93d089c6e000ff8428c
+- [ ] https://www.codewars.com/kata/5a84d485742ba347b90006b7
+
 ## Pascal Triangle
 
 - [ ] https://www.codewars.com/kata/pascals-triangle-number-2
