@@ -323,9 +323,9 @@ Basically, they're all asking the same requirements.
     - variant: n-th prime
 - [ ] https://www.codewars.com/kata/nth-prime-number
     - variant: n-th prime
-- [ ] https://www.codewars.com/kata/count-primes-easy
+- [x] ~~https://www.codewars.com/kata/count-primes-easy~~
     - variant: prime counting in an interval
-- [ ] https://www.codewars.com/kata/count-primes
+- [x] ~~https://www.codewars.com/kata/count-primes~~
     - variant: prime counting in an interval
 - [ ] https://www.codewars.com/kata/finding-a-prime-number-in-an-interval
     - variant: prime counting in an interval
