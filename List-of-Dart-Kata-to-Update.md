@@ -17,7 +17,6 @@ The following kata needs some update to enable Dart 2.14.
 1. [Esolang Interpreters #4 - Boolfuck Interpreter](https://www.codewars.com/kata/5861487fdb20cff3ab000030/dart)
 1. [Evaluate mathematical expression](https://www.codewars.com/kata/52a78825cdfc2cfc87000005/dart)
 1. [Factorial decomposition](https://www.codewars.com/kata/5a045fee46d843effa000070/dart)
-1. [Find the first non-consecutive number](https://www.codewars.com/kata/58f8a3a27a5c28d92e000144/dart)
 1. [Fix string case](https://www.codewars.com/kata/5b180e9fedaa564a7000009a/dart)
 1. [Floating-point Approximation (III)](https://www.codewars.com/kata/5b0c0ec907756ffcff00006e/dart)
 1. [Gap in Primes](https://www.codewars.com/kata/561e9c843a2ef5a40c0000a4/dart)
