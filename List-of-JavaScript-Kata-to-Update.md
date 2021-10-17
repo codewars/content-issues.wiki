@@ -1696,7 +1696,6 @@ Since Node 10.x, we've been using Mocha instead of the custom test framework. Th
 1. [Optimum coding school location](https://www.codewars.com/kata/55738b0cffd95756c3000056/javascript)
 1. [Oracle: Coin Method](https://www.codewars.com/kata/56e60e54517a8c167e00154d/javascript)
 1. [Order Elements in an Array](https://www.codewars.com/kata/586edf5fb98de0ffda0002d5/javascript)
-1. [Ordering  the words!](https://www.codewars.com/kata/55d7e5aa7b619a86ed000070/javascript)
 1. [Ordinal number check](https://www.codewars.com/kata/5adb395b2f10c6d8140000c2/javascript)
 1. [Ordinal Numbers](https://www.codewars.com/kata/52dda52d4a88b5708f000024/javascript)
 1. [Ore Numbers](https://www.codewars.com/kata/55ba95a17970ff3e80000064/javascript)
