@@ -2053,7 +2053,6 @@ Since Node 10.x, we've been using Mocha instead of the custom test framework. Th
 1. [Shorten Me: Mad Mathematician's Algorithm IV (Division)](https://www.codewars.com/kata/5a686337880385c0f1000055/javascript)
 1. [Shorten Me: Mad Mathematician's Algorithm V (Modulus)](https://www.codewars.com/kata/5a6944c580eba823100000ac/javascript)
 1. [Shorten Me: Mad Mathematician's Algorithm VI (Power)](https://www.codewars.com/kata/5a69c355d8e145757200008b/javascript)
-1. [Shorten your speech](https://www.codewars.com/kata/5b5b12e705f04b3a740000d0/javascript)
 1. [shorter concat [reverse longer]](https://www.codewars.com/kata/54557d61126a00423b000a45/javascript)
 1. [Shortest Code : Are they symmetrical?](https://www.codewars.com/kata/5705b59f5eef1f04f1000f84/javascript)
 1. [Shortest code : Balance Attraction](https://www.codewars.com/kata/5700c79dc155575b31000265/javascript)
