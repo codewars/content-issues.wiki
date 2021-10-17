@@ -2457,7 +2457,6 @@ Since Node 10.x, we've been using Mocha instead of the custom test framework. Th
 1. [Thinkful - Logic Drills: Red and bumpy](https://www.codewars.com/kata/5864cdc483f7e6df980001c8/javascript)
 1. [Thinkful - Logic Drills: Traffic light](https://www.codewars.com/kata/58649884a1659ed6cb000072/javascript)
 1. [Thinkful - Number Drills: Blue and red marbles](https://www.codewars.com/kata/5862f663b4e9d6f12b00003b/javascript)
-1. [Thinkful - Object Drills: Quarks](https://www.codewars.com/kata/5882b052bdeafec15e0000e6/javascript)
 1. [Thinkful - Object Drills: Vectors](https://www.codewars.com/kata/587f1e1f39d444cee6000ad4/javascript)
 1. [Thinkful - String Drills: Hello,  World](https://www.codewars.com/kata/5859d3325a8a0747180000c6/javascript)
 1. [Thinkful - String Drills: Repeater](https://www.codewars.com/kata/585a1a227cb58d8d740001c3/javascript)
