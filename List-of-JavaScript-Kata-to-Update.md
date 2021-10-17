@@ -2388,7 +2388,6 @@ Since Node 10.x, we've been using Mocha instead of the custom test framework. Th
 1. [The Answer to the Ultimate Question of Life, The Universe, and Everything](https://www.codewars.com/kata/5a6dad20fd5777ee50000099/javascript)
 1. [The Arpeggiator](https://www.codewars.com/kata/563c823393305ec84e000048/javascript)
 1. [The average length](https://www.codewars.com/kata/5a430359e1ce0e35540000b1/javascript)
-1. [The Baby Years II - Poo Roulette](https://www.codewars.com/kata/5bc9bc4e703b2d2081000001/javascript)
 1. [The Baby Years III - First Tooth](https://www.codewars.com/kata/5bcac5a01cbff756e900003e/javascript)
 1. [The Barksdale Code](https://www.codewars.com/kata/573d498eb90ccf20a000002a/javascript)
 1. [The boolean order](https://www.codewars.com/kata/59eb1e4a0863c7ff7e000008/javascript)
