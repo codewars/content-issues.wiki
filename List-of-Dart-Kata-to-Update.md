@@ -39,4 +39,3 @@ The following kata needs some update to enable Dart 2.14.
 1. [TV Remote (shift and space)](https://www.codewars.com/kata/5b277e94b6989dd1d9000009/dart)
 1. [TV Remote (symbols)](https://www.codewars.com/kata/5b3077019212cbf803000057/dart)
 1. [TV Remote (wrap)](https://www.codewars.com/kata/5b2c2c95b6989da552000120/dart)
-1. [Two to One](https://www.codewars.com/kata/5656b6906de340bd1b0000ac/dart)
