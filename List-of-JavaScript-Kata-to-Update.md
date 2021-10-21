@@ -1399,7 +1399,6 @@ Since Node 10.x, we've been using Mocha instead of the custom test framework. Th
 1. [Make a Palindrome](https://www.codewars.com/kata/53629117f81a7f9b9e000d1e/javascript)
 1. [Make a square box!](https://www.codewars.com/kata/58644e8ddf95f81a38001d8d/javascript)
 1. [Make acronym](https://www.codewars.com/kata/57a60bad72292d3e93000a5a/javascript)
-1. [Make every letter after X into caps. ](https://www.codewars.com/kata/596a5e32634dad2a3c00003f/javascript)
 1. [Make Object Into Iterable Array](https://www.codewars.com/kata/58e83205fd89ea48bd00002a/javascript)
 1. [Make the Deadfish swim](https://www.codewars.com/kata/51e0007c1f9378fa810002a9/javascript)
 1. [Make the small words big!](https://www.codewars.com/kata/57b4dd38d2a31c75f7000299/javascript)
