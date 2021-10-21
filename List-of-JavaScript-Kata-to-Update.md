@@ -2197,7 +2197,6 @@ Since Node 10.x, we've been using Mocha instead of the custom test framework. Th
 1. [Space Invaders Underdog](https://www.codewars.com/kata/59fabc2406d5b638f200004a/javascript)
 1. [Spanish Conjugator](https://www.codewars.com/kata/5a81b78d4a6b344638000183/javascript)
 1. [Spanish Pirates off the Treasure Coast](https://www.codewars.com/kata/58b6d8ba1697a5655d00009b/javascript)
-1. [Spanish sentences #1](https://www.codewars.com/kata/5a30ae82ee1aaef63300001a/javascript)
 1. [Sparse  Ruler](https://www.codewars.com/kata/55191a2bcd82ffd5070006fd/javascript)
 1. [Sparse array split function](https://www.codewars.com/kata/562518e2059c742d6900007d/javascript)
 1. [Special  Number (Special Numbers Series  #5)](https://www.codewars.com/kata/5a55f04be6be383a50000187/javascript)
