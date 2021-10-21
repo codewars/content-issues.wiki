@@ -1298,7 +1298,6 @@ Since Node 10.x, we've been using Mocha instead of the custom test framework. Th
 1. [Keys, their drawings and ancient symbols](https://www.codewars.com/kata/5adb228d2f10c6d3b800006c/javascript)
 1. [Keyword Cipher Helper](https://www.codewars.com/kata/535c1c80cdbf5011e600030f/javascript)
 1. [Kids and candies](https://www.codewars.com/kata/56cca888a9d0f25985000036/javascript)
-1. [Kind Rem(a)inder](https://www.codewars.com/kata/5a08a64b7bbb9e237f000a0d/javascript)
 1. [KISS - Keep It Simple Stupid](https://www.codewars.com/kata/57eeb8cc5f79f6465a0015c1/javascript)
 1. [Knapsack Part 1 - The Greedy Solution](https://www.codewars.com/kata/53ffbba24e9e1408ee0008fd/javascript)
 1. [Kontti Language](https://www.codewars.com/kata/570e1271e5c9a0cf2f000d11/javascript)
