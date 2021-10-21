@@ -2375,7 +2375,6 @@ Since Node 10.x, we've been using Mocha instead of the custom test framework. Th
 1. [Texas Hold'em Hands](https://www.codewars.com/kata/524c74f855025e2495000262/javascript)
 1. [Text align justify](https://www.codewars.com/kata/537e18b6147aa838f600001b/javascript)
 1. [Text editor feature!](https://www.codewars.com/kata/57fe37f0a5372e226d00017c/javascript)
-1. [That unites us](https://www.codewars.com/kata/5a3ddf58e1ce0e6f8f000030/javascript)
 1. [The 'if' function](https://www.codewars.com/kata/54147087d5c2ebe4f1000805/javascript)
 1. [The (nearly) Perfect Mirror](https://www.codewars.com/kata/597865f733496b65e900009a/javascript)
 1. [The 196-algorithm and Lychrel numbers](https://www.codewars.com/kata/55e079b1e00f75e1cd00013b/javascript)
