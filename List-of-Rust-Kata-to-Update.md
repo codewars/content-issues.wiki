@@ -29,21 +29,6 @@ Basically, `assert!(x, format!("{} {} {}", a, b, c));` should be `assert!(x, "{}
 1. [Transforming Maze Solver](https://www.codewars.com/kata/5b86a6d7a4dcc13cd900000b)
 1. [Which x for that sum?](https://www.codewars.com/kata/5b1cd19fcd206af728000056)
 
-
-### trait objects must include the `dyn` keyword
-
-[`bare_trait_objects`](https://doc.rust-lang.org/edition-guide/rust-2021/warnings-promoted-to-error.html#bare_trait_objects)
-
-```text
-pub type Func<A, B> = Box<Fn(A) -> B>;
-                          ^^^^^^^^^^
-pub type Func<A, B> = Box<dyn Fn(A) -> B>;
-                          +++
-help: add `dyn` keyword before this trait
-```
-
-1. [Algebraic Isomorphism](https://www.codewars.com/kata/5917f22dd2563a36a200009c)
-
 ### mismatched types
 
 Wait for 1.56. See [`IntoIterator` for arrays](https://doc.rust-lang.org/edition-guide/rust-2021/IntoIterator-for-arrays.html)
