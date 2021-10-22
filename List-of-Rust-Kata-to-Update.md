@@ -6,6 +6,8 @@ Rust 1.56 (`edition = "2021"`) will be added soon. This section lists the incomp
 
 ### format argument must be a string literal
 
+[Panic macro consistency](https://doc.rust-lang.org/edition-guide/rust-2021/panic-macro-consistency.html)
+
 Basically, `assert!(x, format!("{} {} {}", a, b, c));` should be `assert!(x, "{} {} {}", a, b, c);`.
 
 1. [Bloxorz Solver](https://www.codewars.com/kata/5a2a597a8882f392020005e5)
