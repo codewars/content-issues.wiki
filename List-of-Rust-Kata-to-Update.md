@@ -1,5 +1,69 @@
 List of Rust kata that needs to be updated. Note that the reason to update is not limited to the runner change. Any content issue that should be addressed can be listed here.
 
+## Rust 2021 Edition
+
+Rust 1.56 (`edition = "2021"`) will be added soon. This section lists the incompatible kata that was found during testing. Most of these can be updated to prepare for the update.
+
+### format argument must be a string literal
+
+Basically, `assert!(x, format!("{} {} {}", a, b, c));` should be `assert!(x, "{} {} {}", a, b, c);`.
+
+1. [Bloxorz Solver](https://www.codewars.com/kata/5a2a597a8882f392020005e5)
+1. [Braking well](https://www.codewars.com/kata/565c0fa6e3a7d39dee000125)
+1. [Circle area inside square](https://www.codewars.com/kata/5899aa695401a83a5c0000c4)
+1. [Euler's method for a first-order ODE](https://www.codewars.com/kata/56347fcfd086de8f11000014)
+1. [Floating-point Approximation (I)](https://www.codewars.com/kata/58184387d14fc32f2b0012b2)
+1. [Floating-point Approximation (III)](https://www.codewars.com/kata/5b0c0ec907756ffcff00006e)
+1. [Going to zero or to infinity?](https://www.codewars.com/kata/55a29405bc7d2efaff00007c)
+1. [Magnet particules in boxes](https://www.codewars.com/kata/56c04261c3fcf33f2d000534)
+1. [Molecule to atoms](https://www.codewars.com/kata/52f831fa9d332c6591000511)
+1. [Positions Average](https://www.codewars.com/kata/59f4a0acbee84576800000af)
+1. [Probabilities for Sums in Rolling  Cubic Dice](https://www.codewars.com/kata/56f78a42f749ba513b00037f)
+1. [Rainfall](https://www.codewars.com/kata/56a32dd6e4f4748cc3000006)
+1. [Robinson Crusoe](https://www.codewars.com/kata/5d95b7644a336600271f52ba)
+1. [Simpson's Rule - Approximate Integration](https://www.codewars.com/kata/565abd876ed46506d600000d)
+1. [Symbolic differentiation of prefix expressions](https://www.codewars.com/kata/584daf7215ac503d5a0001ae)
+1. [Telephone Pictionary](https://www.codewars.com/kata/5ee2ae78c603d3001fc42f5e)
+1. [Transforming Maze Solver](https://www.codewars.com/kata/5b86a6d7a4dcc13cd900000b)
+1. [Which x for that sum?](https://www.codewars.com/kata/5b1cd19fcd206af728000056)
+
+
+### trait objects must include the `dyn` keyword
+
+```text
+pub type Func<A, B> = Box<Fn(A) -> B>;
+                          ^^^^^^^^^^
+pub type Func<A, B> = Box<dyn Fn(A) -> B>;
+                          +++
+help: add `dyn` keyword before this trait
+```
+
+1. [Algebraic Isomorphism](https://www.codewars.com/kata/5917f22dd2563a36a200009c)
+
+### mismatched types
+
+Wait for 1.56. See [`IntoIterator` for arrays](https://doc.rust-lang.org/edition-guide/rust-2021/IntoIterator-for-arrays.html)
+
+```
+  --> src/lib.rs:14:11
+  |
+4 |       for &(string, reverse) in test_cases.into_iter() {
+  |           ^^^^^^^^^^^^^^^^^^    ---------------------- this expression has type `(&str, &str)`
+  |           |
+  |           expected tuple, found reference
+  |
+  = note:  expected tuple `(&str, &str)`
+          found reference `&_`
+```
+
+1. [Reversed Words](https://www.codewars.com/kata/51c8991dee245d7ddf00000e)
+
+
+### timed out
+
+1. [Some Egyptian fractions](https://www.codewars.com/kata/54f8693ea58bce689100065f)
+
+
 ## Missing Random Tests
 
 1. [Help your granny!](https://www.codewars.com/kata/5536a85b6ed4ee5a78000035/rust)
