@@ -30,6 +30,8 @@ Basically, `assert!(x, format!("{} {} {}", a, b, c));` should be `assert!(x, "{}
 
 ### trait objects must include the `dyn` keyword
 
+[`bare_trait_objects`](https://doc.rust-lang.org/edition-guide/rust-2021/warnings-promoted-to-error.html#bare_trait_objects)
+
 ```text
 pub type Func<A, B> = Box<Fn(A) -> B>;
                           ^^^^^^^^^^
