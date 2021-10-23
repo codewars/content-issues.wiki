@@ -105,6 +105,10 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] https://www.codewars.com/kata/585ddf096d36a5a143000178
  - Same katas, but in different languages - should be merged (?).
 
+## Brainfuck Quine
+- [ ] https://www.codewars.com/kata/59915e75f8222dc4d10000df
+- [ ] https://www.codewars.com/kata/582c39d63fd1cc62790002a7
+
 ## Case swapping
 - [ ] https://www.codewars.com/kata/5590961e6620c0825000008f (letters and digits as inputs)
 - [ ] https://www.codewars.com/kata/56efc695740d30f963000557 (Only letters as inputs, inconsistency between languages [classes, prototypes...])
