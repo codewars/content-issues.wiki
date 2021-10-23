@@ -1788,7 +1788,6 @@ Since Node 10.x, we've been using Mocha instead of the custom test framework. Th
 1. [Polygon Orientation](https://www.codewars.com/kata/557ac2ba9b55bbfb76000051/javascript)
 1. [Pong! [Basics]](https://www.codewars.com/kata/5b432bdf82417e3f39000195/javascript)
 1. [Poor man's spreadsheet API](https://www.codewars.com/kata/5be3485b9bd71e334300008f/javascript)
-1. [PopShift](https://www.codewars.com/kata/57cec34272f983e17800001e/javascript)
 1. [Portion of Array](https://www.codewars.com/kata/598e3859f289bb47ba00000a/javascript)
 1. [Possibilities of throwing a coin n times](https://www.codewars.com/kata/5ad6266b673f2f067b000004/javascript)
 1. [Possible Triangles Formed with Available Iron Rods](https://www.codewars.com/kata/57fed94368d4775c320000c2/javascript)
