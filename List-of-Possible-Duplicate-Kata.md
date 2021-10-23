@@ -100,6 +100,11 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] https://www.codewars.com/kata/large-factorials
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/exponentiation-of-numbers
 
+## Brainfuck generators
+- [ ] https://www.codewars.com/kata/579e646353ba33cce2000093
+- [ ] https://www.codewars.com/kata/585ddf096d36a5a143000178
+ - Same katas, but in different languages - should be merged (?).
+
 ## Case swapping
 - [ ] https://www.codewars.com/kata/5590961e6620c0825000008f (letters and digits as inputs)
 - [ ] https://www.codewars.com/kata/56efc695740d30f963000557 (Only letters as inputs, inconsistency between languages [classes, prototypes...])
