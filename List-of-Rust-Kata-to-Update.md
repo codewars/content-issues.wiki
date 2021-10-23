@@ -1,33 +1,5 @@
 List of Rust kata that needs to be updated. Note that the reason to update is not limited to the runner change. Any content issue that should be addressed can be listed here.
 
-## Rust 2021 Edition
-
-Rust 1.56 (`edition = "2021"`) will be added soon. This section lists the incompatible kata that was found during testing. Most of these can be updated to prepare for the update.
-
-### mismatched types
-
-Wait for 1.56. See [`IntoIterator` for arrays](https://doc.rust-lang.org/edition-guide/rust-2021/IntoIterator-for-arrays.html)
-
-```
-  --> src/lib.rs:14:11
-  |
-4 |       for &(string, reverse) in test_cases.into_iter() {
-  |           ^^^^^^^^^^^^^^^^^^    ---------------------- this expression has type `(&str, &str)`
-  |           |
-  |           expected tuple, found reference
-  |
-  = note:  expected tuple `(&str, &str)`
-          found reference `&_`
-```
-
-1. [Reversed Words](https://www.codewars.com/kata/51c8991dee245d7ddf00000e)
-
-
-### timed out
-
-1. [Some Egyptian fractions](https://www.codewars.com/kata/54f8693ea58bce689100065f)
-
-
 ## Missing Random Tests
 
 1. [Help your granny!](https://www.codewars.com/kata/5536a85b6ed4ee5a78000035/rust)
