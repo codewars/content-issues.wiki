@@ -1715,7 +1715,6 @@ Since Node 10.x, we've been using Mocha instead of the custom test framework. Th
 1. [Parse all my XML please - Angular #1](https://www.codewars.com/kata/56d3a1413323a852590000df/javascript)
 1. [Parse HTML/CSS Colors](https://www.codewars.com/kata/58b57ae2724e3c63df000006/javascript)
 1. [Parse this function! - Puzzles #7](https://www.codewars.com/kata/55f8db0596c6d9720400002e/javascript)
-1. [Parsing Commandline Arguments](https://www.codewars.com/kata/55538e3de348a57f7e000076/javascript)
 1. [Parsing musical notes into MIDI](https://www.codewars.com/kata/5799fadd39f33a30d70002ea/javascript)
 1. [Part 1: Evil Programming Government Restrictions](https://www.codewars.com/kata/5255892719453db6d2000a23/javascript)
 1. [Partial Word Searching](https://www.codewars.com/kata/54b81566cd7f51408300022d/javascript)
