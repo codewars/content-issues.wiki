@@ -12,7 +12,6 @@ The following kata needs some update to enable Kotlin 1.5.
 1. [Next bigger number with the same digits](https://www.codewars.com/kata/55983863da40caa2c900004e/kotlin)
 1. [Primes in numbers](https://www.codewars.com/kata/54d512e62a5e54c96200019e/kotlin)
 1. [SHA-256 Cracker](https://www.codewars.com/kata/587f0abdd8730aafd4000035/kotlin)
-1. [Shortest Word](https://www.codewars.com/kata/57cebe1dc6fdc20c57000ac9/kotlin)
 1. [Sum by Factors](https://www.codewars.com/kata/54d496788776e49e6b00052f/kotlin)
 1. [To BrainFuck Transpiler](https://www.codewars.com/kata/59f9cad032b8b91e12000035/kotlin)
 1. [Tower Defense: Risk Analysis](https://www.codewars.com/kata/5a57faad880385f3b60000d0/kotlin)
