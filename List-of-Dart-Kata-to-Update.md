@@ -32,7 +32,5 @@ The following kata needs some update to enable Dart 2.14.
 1. [Tiny Three-Pass Compiler](https://www.codewars.com/kata/5265b0885fda8eac5900093b/dart)
 1. [To BrainFuck Transpiler](https://www.codewars.com/kata/59f9cad032b8b91e12000035/dart)
 1. [Total area covered by rectangles](https://www.codewars.com/kata/55dcdd2c5a73bdddcb000044/dart)
-1. [TV Remote](https://www.codewars.com/kata/5a5032f4fd56cb958e00007a/dart)
-1. [TV Remote (shift and space)](https://www.codewars.com/kata/5b277e94b6989dd1d9000009/dart)
 1. [TV Remote (symbols)](https://www.codewars.com/kata/5b3077019212cbf803000057/dart)
 1. [TV Remote (wrap)](https://www.codewars.com/kata/5b2c2c95b6989da552000120/dart)
