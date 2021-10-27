@@ -1146,7 +1146,6 @@ Since Node 10.x, we've been using Mocha instead of the custom test framework. Th
 1. [How many palindromes can you find ? (performance)](https://www.codewars.com/kata/58456ab6fc7d0f019b000123/javascript)
 1. [How many stairs will Suzuki climb in 20 years?](https://www.codewars.com/kata/56fc55cd1f5a93d68a001d4e/javascript)
 1. [How many times should I go?](https://www.codewars.com/kata/57efcb78e77282f4790003d8/javascript)
-1. [How Many Unique Consonants?](https://www.codewars.com/kata/5a19226646d843de9000007d/javascript)
 1. [How much coffee do you need?](https://www.codewars.com/kata/57de78848a8b8df8f10005b1/javascript)
 1. [How Much Lines](https://www.codewars.com/kata/59e31e68a9f97d70a90009fc/javascript)
 1. [How much tax?](https://www.codewars.com/kata/596c95c2ec20a3cc87000797/javascript)
