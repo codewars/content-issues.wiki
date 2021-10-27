@@ -1430,7 +1430,6 @@ Since Node 10.x, we've been using Mocha instead of the custom test framework. Th
 1. [Max Accessor Function](https://www.codewars.com/kata/54341ff882b0fdec9c000011/javascript)
 1. [max diff - easy](https://www.codewars.com/kata/588a3c3ef0fbc9c8e1000095/javascript)
 1. [Max number of people and year in a specific place](https://www.codewars.com/kata/5c01c1525486bf12bd0001cd/javascript)
-1. [Max span](https://www.codewars.com/kata/5a3f26dbb6486aa9c3000081/javascript)
 1. [Max-min arrays](https://www.codewars.com/kata/5a090c4e697598d0b9000004/javascript)
 1. [Maxed Out](https://www.codewars.com/kata/584bf3b969ebc573ed00000f/javascript)
 1. [Maximum  Product of Parts](https://www.codewars.com/kata/5a3a95c2e1ce0efe2c0001b0/javascript)
