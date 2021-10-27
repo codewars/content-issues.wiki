@@ -1751,7 +1751,6 @@ Since Node 10.x, we've been using Mocha instead of the custom test framework. Th
 1. [Piano Kata, Part 1](https://www.codewars.com/kata/589273272fab865136000108/javascript)
 1. [Piano Kata, Part 2](https://www.codewars.com/kata/589631d24a7323d18d00016f/javascript)
 1. [pick a set of first elements](https://www.codewars.com/kata/572b77262bedd351e9000076/javascript)
-1. [Pictures #1 - Rebuilding the Tower of Babel](https://www.codewars.com/kata/5722cc50785220ac8b00129b/javascript)
 1. [Pig Sursurunga](https://www.codewars.com/kata/5536aba6e4609cc6a600003d/javascript)
 1. [Pillow on the Fridge](https://www.codewars.com/kata/57d147bcc98a521016000320/javascript)
 1. [Ping-Pong service problem](https://www.codewars.com/kata/544bdc2ec29fb3456e00064a/javascript)
