@@ -4,7 +4,6 @@ The following kata needs some update to enable Kotlin 1.5.
 1. [Blobservation](https://www.codewars.com/kata/5abab55b20746bc32e000008/kotlin)
 1. [Blobservation 2: Merge Inert Blobs](https://www.codewars.com/kata/5f8fb3c06c8f520032c1e091/kotlin)
 1. [Decode the Morse code, advanced](https://www.codewars.com/kata/54b72c16cd7f5154e9000457/kotlin)
-1. [Find the smallest integer in the array](https://www.codewars.com/kata/55a2d7ebe362935a210000b2/kotlin)
 1. [Highest and Lowest](https://www.codewars.com/kata/554b4ac871d6813a03000035/kotlin)
 1. [Matchmaking Algorithm for Competetive Game](https://www.codewars.com/kata/5f04a3e74e788a002e90b788/kotlin)
 1. [Mine Sweeper](https://www.codewars.com/kata/57ff9d3b8f7dda23130015fa/kotlin)
