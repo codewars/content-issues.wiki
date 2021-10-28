@@ -61,7 +61,7 @@ related: [Idea: Deduplicate "evaluate math expression" katas. #1563](https://git
   - Ruby only; no random tests; low quality
 
 #### Hex/bin only
-- [ ] https://www.codewars.com/kata/55d1b0782aa1152115000037/javascript 
+- [x] :small_red_triangle: https://www.codewars.com/kata/55d1b0782aa1152115000037/javascript 
   - loosy restriction on banned modules / functions
   - 4 languages
 - [ ] https://www.codewars.com/kata/converting-from-base-10-to-16-dare-you
