@@ -85,7 +85,6 @@ Since Node 10.x, we've been using Mocha instead of the custom test framework. Th
 1. [A Promise is a Promise](https://www.codewars.com/kata/5b61d6ef07a266d40b000097/javascript)
 1. [A simple Tic-tac-toe class](https://www.codewars.com/kata/529b9ec8064ec38636000134/javascript)
 1. [A Taste of Curry](https://www.codewars.com/kata/52d629bb5feccfd4c100022d/javascript)
-1. [A twisted way to select an element from an array.](https://www.codewars.com/kata/5a1c84c1c374cb6f7e000104/javascript)
 1. [Aaaaaand theeeeeen](https://www.codewars.com/kata/564408d8cc886dc27b00006b/javascript)
 1. [ABC - Esoteric programming #2](https://www.codewars.com/kata/55df8bb5b435f0628a0000c8/javascript)
 1. [Abstract Model Magic](https://www.codewars.com/kata/54f6a06f5133754696000669/javascript)
