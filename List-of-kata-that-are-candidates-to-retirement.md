@@ -43,11 +43,11 @@ This page currently uses the following format:
 
 - [ ] [Function 3 - multiplying two numbers](https://www.codewars.com/kata/523b66342d0c301ae400003b) - another "Multiply" kata
 
-- [ ] [Is it a rainbow?](https://www.codewars.com/kata/59e7202ffc3c4952940000a9/javascript) - low quality, close duplicate of a lot of others. It adds nothing to the database.
+- [ ] ~~[:small_orange_diamond:Is it a rainbow?](https://www.codewars.com/kata/59e7202ffc3c4952940000a9/javascript)~~ - low quality, close duplicate of a lot of others. It adds nothing to the database.
 
 - [ ] [List Students by Class](https://www.codewars.com/kata/55046415decf05f45c0007dc) - task is uninteresting, only 1 test, no random tests, so, task is artificial like hell, uses `/n` instead of `\n`, sort of a duplicate. => doesn't worth the work to be fixed.
 
-- [ ] [Number toString](https://www.codewars.com/kata/53934feec44762736c00044b) - assigning a variable is not a task deserving to be a kata
+- [ ] ~~[:small_orange_diamond:Number toString](https://www.codewars.com/kata/53934feec44762736c00044b)~~ - assigning a variable is not a task deserving to be a kata
 
 - [ ] [Template Strings](https://www.codewars.com/kata/55a14f75ceda999ced000048) - the requirements are not enforced, and nobody will waste their time on fixing such low-effort task; concatenating strings is not something worth being a kata (at least in high-level languages), and doing so using template strings is not worthwhile either
 
