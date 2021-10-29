@@ -337,7 +337,7 @@ Basically, they're all asking the same requirements.
 - [x] :small_red_triangle: https://www.codewars.com/kata/count-primes-easy
 - [ ] https://www.codewars.com/kata/prime-number-generator-intermediate-with-inputs-version
     - variant: n-th prime
-- [ ] https://www.codewars.com/kata/nth-prime-number
+- [x] ~~https://www.codewars.com/kata/nth-prime-number~~
     - variant: n-th prime
 - [x] ~~https://www.codewars.com/kata/count-primes-easy~~
     - variant: prime counting in an interval
@@ -521,11 +521,11 @@ _Suggestions:_
   - same problem as https://www.codewars.com/kata/simple-fun-number-144-distinct-digit-year/, copy-pasted function body to solve in C
 - [ ] :small_orange_diamond: [This is odd](https://www.codewars.com/kata/554003323fd6af1c4200004e)
   - Like [Even or Odd](https://www.codewars.com/kata/53da3dbb4a5168369a0000fe/discuss/python), but throws floats into the problem, and expects bool instead of string
-- [ ] :small_orange_diamond: [Sum of values from 1 to n inclusive { nΣn=1 }](https://www.codewars.com/kata/578a55517c77f535a8000064)
+- [x] :small_orange_diamond: ~~[Sum of values from 1 to n inclusive { nΣn=1 }](https://www.codewars.com/kata/578a55517c77f535a8000064)~~
   - The same task as [Grasshopper - Summation](https://www.codewars.com/kata/55d24f55d7dd296eb9000030), but _does not_ accept O(n) solutions.
 - [ ] :small_orange_diamond: [Thinkful - String Drills: Hello, World](https://www.codewars.com/kata/5859d3325a8a0747180000c6)
   - Just like [Hello, Name or World!](https://www.codewars.com/kata/57e3f79c9cb119374600046b) minus the default parameter
-- [ ] :small_orange_diamond: [Perimeter of a Rectangle](https://www.codewars.com/kata/58424c2e5692f50715000080)
+- [x] :small_orange_diamond: ~~[Perimeter of a Rectangle](https://www.codewars.com/kata/58424c2e5692f50715000080)~~
   - Subset of [Area or Perimeter](https://www.codewars.com/kata/area-or-perimeter)
 - [ ] :small_orange_diamond: [Beginner friendly: remove the letter o](https://www.codewars.com/kata/58d3dd53b0fe8c9ac10000b3)
   - Similar to [Remove exclamation marks](https://www.codewars.com/kata/58d3dd53b0fe8c9ac10000b3), but calls for removing a letter: maybe could be saved by re-making it into something more challenging?
