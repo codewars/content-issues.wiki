@@ -1,7 +1,6 @@
 The following kata needs some update to enable Dart 2.14.
 
 1. [An Intro to Quantum Concepts #2](https://www.codewars.com/kata/600450d670281e00253a9cbc/dart)
-1. [Best travel](https://www.codewars.com/kata/55e7280b40e1c4a06d0000aa/dart)
 1. [Buddy Pairs](https://www.codewars.com/kata/59ccf051dcc4050f7800008f/dart)
 1. [Consecutive strings](https://www.codewars.com/kata/56a5d994ac971f1ac500003e/dart)
 1. [Consonant value](https://www.codewars.com/kata/59c633e7dcc4053512000073/dart)
