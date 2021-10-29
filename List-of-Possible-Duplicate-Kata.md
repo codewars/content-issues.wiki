@@ -280,7 +280,7 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] https://www.codewars.com/kata/prime-factors
 - [ ] https://www.codewars.com/kata/primes-in-numbers
 - [x] :small_red_triangle: https://www.codewars.com/kata/prime-factors-1
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/prime-factorisation-in-index-notation
+- [x] :small_orange_diamond: ~~https://www.codewars.com/kata/prime-factorisation-in-index-notation~~
 - [x] :small_red_triangle: https://www.codewars.com/kata/prime-factorisation
 - [x] :small_red_triangle: https://www.codewars.com/kata/factorization-1
 - [x] :small_red_triangle: https://www.codewars.com/kata/factorization
