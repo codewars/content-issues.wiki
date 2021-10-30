@@ -3,7 +3,6 @@ The following kata needs some update to enable Dart 2.14.
 1. [An Intro to Quantum Concepts #2](https://www.codewars.com/kata/600450d670281e00253a9cbc/dart)
 1. [Buddy Pairs](https://www.codewars.com/kata/59ccf051dcc4050f7800008f/dart)
 1. [Consecutive strings](https://www.codewars.com/kata/56a5d994ac971f1ac500003e/dart)
-1. [Count the smiley faces!](https://www.codewars.com/kata/583203e6eb35d7980400002a/dart)
 1. [Esolang Interpreters #3 - Custom Paintf**k Interpreter](https://www.codewars.com/kata/5868a68ba44cfc763e00008d/dart)
 1. [Esolang Interpreters #4 - Boolfuck Interpreter](https://www.codewars.com/kata/5861487fdb20cff3ab000030/dart)
 1. [Evaluate mathematical expression](https://www.codewars.com/kata/52a78825cdfc2cfc87000005/dart)
