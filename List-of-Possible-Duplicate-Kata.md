@@ -311,6 +311,11 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] https://www.codewars.com/kata/5d49c93d089c6e000ff8428c
 - [ ] https://www.codewars.com/kata/5a84d485742ba347b90006b7
 
+## NATO Phonetic Alphabet
+- [ ] https://www.codewars.com/kata/54530f75699b53e558002076
+- [ ] https://www.codewars.com/kata/548113c7d68e97048a00026a
+ - The second is a duplicate badly designed (provides an array with typos), available only in Ruby. The first is older, available in Ruby and several others. No reason to keep the second one. 
+
 ## Pascal Triangle
 
 - [ ] https://www.codewars.com/kata/pascals-triangle-number-2
