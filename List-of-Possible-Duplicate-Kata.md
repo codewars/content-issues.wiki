@@ -150,6 +150,11 @@ _Suggestion: retire the beta (ruby only) version._
 - [x] :small_red_triangle: https://www.codewars.com/kata/count-the-number-of-words-in-a-sentence
   - JS, Python
 
+## Create power set
+- [ ] https://www.codewars.com/kata/53d3173cf4eb7605c10001a8/python (overranked at 5kyu, 5 languages)
+- [ ] https://www.codewars.com/kata/5a0127028ba91430e80000a8 (6kyu, JS only, should be kept)
+- [ ] https://www.codewars.com/kata/571c0124d63e2c5eb8000608/ruby (beta, ruby only, should be retired)
+
 ## Data Types à la Carte
 
 - [ ] https://www.codewars.com/kata/data-types-a-la-carte
