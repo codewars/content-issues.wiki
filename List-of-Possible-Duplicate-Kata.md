@@ -312,7 +312,7 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] https://www.codewars.com/kata/56001790ac99763af400008c/
 
 ## Median
-- [ ] https://www.codewars.com/kata/5864eb8039c5ab9cd400005c/ (7kyu, 2 languages temporarily, one issue)
+- [ ] https://www.codewars.com/kata/5864eb8039c5ab9cd400005c/ (7kyu, 6 languages, one issue)
 - [ ] https://www.codewars.com/kata/582609930626631a9600003e (7kyu, 6 languages)
 
 ## Number of values required before value overflow
