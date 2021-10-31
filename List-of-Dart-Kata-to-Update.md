@@ -11,7 +11,6 @@ The following kata needs some update to enable Dart 2.14.
 1. [If you can't beat 'em, join 'em!](https://www.codewars.com/kata/5d37899a3b34c6002df273ee/dart)
 1. [John and Ann sign up for Codewars](https://www.codewars.com/kata/57591ef494aba64d14000526/dart)
 1. [k-Primes](https://www.codewars.com/kata/5726f813c8dcebf5ed000a6b/dart)
-1. [Longest vowel chain](https://www.codewars.com/kata/59c5f4e9d751df43cf000035/dart)
 1. [Mumbling](https://www.codewars.com/kata/5667e8f4e3f572a8f2000039/dart)
 1. [My smallest code interpreter (aka Brainf**k)](https://www.codewars.com/kata/526156943dfe7ce06200063e/dart)
 1. [New Cashier Does Not Know About Space or Shift ](https://www.codewars.com/kata/5d23d89906f92a00267bb83d/dart)
