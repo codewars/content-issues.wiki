@@ -301,6 +301,10 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] https://www.codewars.com/kata/563c39f92f7bed9572000011
  - same katas except on the second, in JS and CoffeeScript only, input is not always a number
 
+## Left-to-right mathematical operation
+- [ ] https://www.codewars.com/kata/5e9df3a0a758c80033cefca1 (6kyu, JS & Python, good shape)
+- [ ] https://www.codewars.com/kata/5900f47f9a1d60510c00009f/discuss/javascript (5kyu, JS only, slightly overranked, lots of issues)
+
 ## Maximum Subarray Sum
 
 - [ ] https://www.codewars.com/kata/54521e9ec8e60bc4de000d6c
