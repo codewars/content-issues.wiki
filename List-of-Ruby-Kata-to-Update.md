@@ -1057,7 +1057,7 @@ These are grouped by the translator unless the translator only did one.
 1. [Simple Fun #25: Comfortable Numbers](https://www.codewars.com/kata/5886dbc685d5788715000071/ruby)
 1. [Simple Fun #26: Weak Numbers](https://www.codewars.com/kata/5886dea04703f1712d000051/ruby)
 1. [Simple Fun #28: Html End Tag By Start Tag](https://www.codewars.com/kata/5886f3713a111b620f0000dc/ruby)
-1. [Simple Fun #33:  Construct Square](https://www.codewars.com/kata/58870c87c81516bbdb0000d8/ruby)
+1. ~[Simple Fun #33:  Construct Square](https://www.codewars.com/kata/58870c87c81516bbdb0000d8/ruby)~
 1. [Simple Fun #35:  Different Squares](https://www.codewars.com/kata/588805ca44c7e8c3a100013c/ruby)
 1. [Simple Fun #36:  Most Frequent Digit Sum](https://www.codewars.com/kata/588809279ab1e0e17700002e/ruby)
 1. [Simple Fun #38:  House Of Cats](https://www.codewars.com/kata/588810c99fb63e49e1000606/ruby)
