@@ -218,7 +218,6 @@ This section lists kata that failed to update to Python 3.8 automatically. Some 
 1. [Rubiks cube CFOP algo : Cross](https://www.codewars.com/kata/5e01fbe21f177f000f4995d7/python)
 1. [Rudimentary Pivot Table](https://www.codewars.com/kata/55807f415ff687ecac00005f/python)
 1. [Russian Peasant Multiplication](https://www.codewars.com/kata/5870ef72aa04283934000043/python)
-1. [Scraping: Codewars Top 500 Users](https://www.codewars.com/kata/581c06b95cfa838603000435/python)
 1. [Secret Kata](https://www.codewars.com/kata/5bbbc9fcad558faedd0002a9/python)
 1. [Secret knock](https://www.codewars.com/kata/525f00ec798bc53e8e00004c/python)
 1. [Series of integers from 0 to n](https://www.codewars.com/kata/5841f4fb673ea2a2ae000111/python)
@@ -329,7 +328,6 @@ This section lists kata using `Test` instead of `test` which prevents the update
 1. [Mean, Variance and Standard Deviation of a  Probability Distribution for Discrete Variables.](https://www.codewars.com/kata/5708ccb0fe2d01677c000565/python)
 1. [Pirates!! Time to Plunder -  Don't spoil the  Spoils](https://www.codewars.com/kata/57e2d5f473aa6a476b0000fe/python)
 1. [Regular Expression for Binary Numbers Divisible by n](https://www.codewars.com/kata/5993c1d917bc97d05d000068/python)
-1. [Scraping: Codewars Top 500 Users](https://www.codewars.com/kata/581c06b95cfa838603000435/python)
 1. [Split non spaced string to words](https://www.codewars.com/kata/5a5015a7145c467bd50000a5/python)
 1. [Stock enough coffee to live out the month](https://www.codewars.com/kata/58aefc667e638ab8110000ec/python)
 
@@ -2640,7 +2638,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Scrabble best word](https://www.codewars.com/kata/563f960e3c73813942000015/python)
 1. [Scrabble Word Generator](https://www.codewars.com/kata/5ec44a499f23f600322cefb9/python)
 1. [Scramblies](https://www.codewars.com/kata/55c04b4cc56a697bb0000048/python)
-1. [Scraping: Codewars Top 500 Users](https://www.codewars.com/kata/581c06b95cfa838603000435/python)
 1. [Scraping: Get the Year a CodeWarrior Joined](https://www.codewars.com/kata/58ab2ed1acbab2eacc00010e/python)
 1. [Scrolling Text](https://www.codewars.com/kata/5a995c2aba1bb57f660001fd/python)
 1. [SEAN! SEAN! SEAN!](https://www.codewars.com/kata/5760b0e70c3a69850600004c/python)
