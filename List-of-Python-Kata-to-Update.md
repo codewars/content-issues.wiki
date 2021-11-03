@@ -31,7 +31,6 @@ This section lists kata that failed to update to Python 3.8 automatically. Some 
 1. [Bad Apples](https://www.codewars.com/kata/59766edb9bfe7cd5b000006e/python)
 1. [Bad Exception Handling](https://www.codewars.com/kata/5950eec3a100d72be100003f/python)
 1. [Battleship field validator II](https://www.codewarso.com/kata/571ec81d7e8954ce1400014f/python)
-1. [Best Stock Profit in Single Sale](https://www.codewars.com/kata/58f174ed7e9b1f32b40000ec/python)
 1. [Biggest Sum](https://www.codewars.com/kata/5741df13077bdf57af00109c/python)
 1. [Bin to Hex and back](https://www.codewars.com/kata/55d1b0782aa1152115000037/python)
 1. [Binary Tree to Ordered List](https://www.codewars.com/kata/54cec50f975ca6388a000b36/python)
@@ -272,7 +271,6 @@ This section lists kata using `Test` instead of `test` which prevents the update
 
 #### Submission test failed after replacing `Test`
 
-1. [Best Stock Profit in Single Sale](https://www.codewars.com/kata/58f174ed7e9b1f32b40000ec/python)
 1. [Bus mastering - Who is the most prioritary? ](https://www.codewars.com/kata/5a0366f12b651dbfa300000c/python)
 1. [Climbing the Leaderboard](https://www.codewars.com/kata/5b19f34c7664aacf020000ec/python)
 1. [Constrained GCD](https://www.codewars.com/kata/59f61aada01431e8c200008d/python)
