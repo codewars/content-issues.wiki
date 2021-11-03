@@ -63,16 +63,5 @@ This probably means that each problem originating from Project Euler needs credi
 
 ## Kata which have been already handled
 
- - ~~[Fancy number](https://www.codewars.com/kata/598abbe504c6a8ca2d0000a4)~~ (retired), Copy of [Fancy number](https://codeforces.com/problemset/problem/118/C) problem from Codeforces
-   - contains very vague credits note, probably not very useful
- - ~~[Black Square](https://www.codewars.com/kata/598d61807cccda3cdd00000a/discuss#5f1dc6e16ddabc00243af17e)~~ (retired), Copy of [Black Square](https://codeforces.com/problemset/problem/828/B) problem from Codeforces
- - ~~[Caesar's Legions](https://www.codewars.com/kata/598c00487beaca86ba000047)~~ (retired)
-   - Copy of [Caesar's Legions](https://codeforces.com/problemset/problem/118/D) problem from Codeforces
-   - Still in beta
-   - contains very vague credits note, probably not very useful
- - ~~[Restoration of permutation](https://www.codewars.com/kata/598827ae6b92e7d58f000001)~~ (retired)
-   - Copy of [Restoration of permutation](https://codeforces.com/problemset/problem/67/B) problem from Codeforces
-   - Still in beta
-   - contains very vague credits note, probably not very useful
  - ~~[Jackie's Game](https://www.codewars.com/kata/59a727dad0a5fff37f0000cd)~~ (unpublished)
    - Copy of [Godsend](https://codeforces.com/problemset/problem/841/B) problem from Codeforces
