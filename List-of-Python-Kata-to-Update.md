@@ -262,7 +262,6 @@ This section lists kata that failed to update to Python 3.8 automatically. Some 
 1. [To BrainFuck Transpiler](https://www.codewars.com/kata/59f9cad032b8b91e12000035/python)
 1. [Type Transpiler](https://www.codewars.com/kata/59a6949d398b5d6aec000007/python)
 1. [Unpack](https://www.codewars.com/kata/56ee74e7fd6a2c3c7800037e/python)
-1. [What is my name score? #1](https://www.codewars.com/kata/576a29ab726f4bba4b000bb1/python)
 1. [Wind component calculation](https://www.codewars.com/kata/542c1a6b25808b0e2600017c/python)
 1. [Word a10n (abbreviation)](https://www.codewars.com/kata/5375f921003bf62192000746/python)
 1. [Word Wrap](https://www.codewars.com/kata/55fd8b5e61d47237810000d9/python)
@@ -333,7 +332,6 @@ This section lists kata using `Test` instead of `test` which prevents the update
 1. [Scraping: Codewars Top 500 Users](https://www.codewars.com/kata/581c06b95cfa838603000435/python)
 1. [Split non spaced string to words](https://www.codewars.com/kata/5a5015a7145c467bd50000a5/python)
 1. [Stock enough coffee to live out the month](https://www.codewars.com/kata/58aefc667e638ab8110000ec/python)
-1. [What is my name score? #1](https://www.codewars.com/kata/576a29ab726f4bba4b000bb1/python)
 
 
 ## Test Framework
@@ -3518,7 +3516,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Well efficiency calculator](https://www.codewars.com/kata/5649b9f069dacef88400005e/python)
 1. [What adds up](https://www.codewars.com/kata/53cce49fdf221844de0004bd/python)
 1. [What day is it?](https://www.codewars.com/kata/5666bd1011beb6f768000073/python)
-1. [What is my name score? #1](https://www.codewars.com/kata/576a29ab726f4bba4b000bb1/python)
 1. [What time is it?](https://www.codewars.com/kata/57729a09914da60e17000329/python)
 1. [What Would They Have in Common?](https://www.codewars.com/kata/58e8561f06db4d4cc600008c/python)
 1. [What's a Perfect Power  anyway?](https://www.codewars.com/kata/54d4c8b08776e4ad92000835/python)
