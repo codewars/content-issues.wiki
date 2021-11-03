@@ -30,7 +30,6 @@ This section lists kata that failed to update to Python 3.8 automatically. Some 
 1. [Author Disambiguation: a name is a Name!](https://www.codewars.com/kata/580a8f039a90a3654b000032/python)
 1. [Bad Apples](https://www.codewars.com/kata/59766edb9bfe7cd5b000006e/python)
 1. [Bad Exception Handling](https://www.codewars.com/kata/5950eec3a100d72be100003f/python)
-1. [Base64 Encoding](https://www.codewars.com/kata/5270f22f862516c686000161/python)
 1. [Battleship field validator II](https://www.codewarso.com/kata/571ec81d7e8954ce1400014f/python)
 1. [Best Stock Profit in Single Sale](https://www.codewars.com/kata/58f174ed7e9b1f32b40000ec/python)
 1. [Biggest Sum](https://www.codewars.com/kata/5741df13077bdf57af00109c/python)
@@ -273,7 +272,6 @@ This section lists kata using `Test` instead of `test` which prevents the update
 
 #### Submission test failed after replacing `Test`
 
-1. [Base64 Encoding](https://www.codewars.com/kata/5270f22f862516c686000161/python)
 1. [Best Stock Profit in Single Sale](https://www.codewars.com/kata/58f174ed7e9b1f32b40000ec/python)
 1. [Bus mastering - Who is the most prioritary? ](https://www.codewars.com/kata/5a0366f12b651dbfa300000c/python)
 1. [Climbing the Leaderboard](https://www.codewars.com/kata/5b19f34c7664aacf020000ec/python)
@@ -572,7 +570,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Base 75](https://www.codewars.com/kata/5f3b7f8568cd2b001f95e7ef/python)
 1. [Base Conversion](https://www.codewars.com/kata/526a569ca578d7e6e300034e/python)
 1. [Base Reduction](https://www.codewars.com/kata/5840e31f770be1636e0000d3/python)
-1. [Base64 Encoding](https://www.codewars.com/kata/5270f22f862516c686000161/python)
 1. [Base64 Numeric Translator](https://www.codewars.com/kata/5632e12703e2037fa7000061/python)
 1. [BasE91 encoding & decoding](https://www.codewars.com/kata/58a57c6bcebc069d7e0001fe/python)
 1. [Bases Everywhere](https://www.codewars.com/kata/5f47e79e18330d001a195b55/python)
