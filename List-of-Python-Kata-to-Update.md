@@ -39,7 +39,6 @@ This section lists kata that failed to update to Python 3.8 automatically. Some 
 1. [Braces status](https://www.codewars.com/kata/58983deb128a54b530000be6/python)
 1. [Breadcrumb Generator](https://www.codewars.com/kata/563fbac924106b8bf7000046/python)
 1. [Building  an Adaboost model with Sklearn (Introductory Machine Learning)](https://www.codewars.com/kata/5a21bd361f7f7098e800000c/python)
-1. [Bus mastering - Who is the most prioritary? ](https://www.codewars.com/kata/5a0366f12b651dbfa300000c/python)
 1. [By 3, or not by 3?  That is the question . . .](https://www.codewars.com/kata/59f7fc109f0e86d705000043/python)
 1. [By the Power Set of Castle Grayskull](https://www.codewars.com/kata/53d3173cf4eb7605c10001a8/python)
 1. [Calculator](https://www.codewars.com/kata/5235c913397cbf2508000048/python)
@@ -48,7 +47,6 @@ This section lists kata that failed to update to Python 3.8 automatically. Some 
 1. [Checkout Line Pricing](https://www.codewars.com/kata/57c8d7f8484cf9c1550000ff/python)
 1. [Chuck Norris VII - True or False? (Beginner)](https://www.codewars.com/kata/570669d8cb7293a2d1001473/python)
 1. [Classic Hello World](https://www.codewars.com/kata/57036f007fd72e3b77000023/python)
-1. [Climbing the Leaderboard](https://www.codewars.com/kata/5b19f34c7664aacf020000ec/python)
 1. [Clone Graph](https://www.codewars.com/kata/5c9a6e225ae9822e70abc7c1/python)
 1. [Compose Two Lambdas!](https://www.codewars.com/kata/5e8dd24b06bad5001652e238/python)
 1. [Compute a convex hull](https://www.codewars.com/kata/5657d8bdafec0a27c800000f/python)
@@ -271,8 +269,6 @@ This section lists kata using `Test` instead of `test` which prevents the update
 
 #### Submission test failed after replacing `Test`
 
-1. [Bus mastering - Who is the most prioritary? ](https://www.codewars.com/kata/5a0366f12b651dbfa300000c/python)
-1. [Climbing the Leaderboard](https://www.codewars.com/kata/5b19f34c7664aacf020000ec/python)
 1. [Constrained GCD](https://www.codewars.com/kata/59f61aada01431e8c200008d/python)
 1. [Crack the PIN](https://www.codewars.com/kata/5efae11e2d12df00331f91a6/python)
 1. [Data mining #1](https://www.codewars.com/kata/58f89357d13bab79dc000208/python)
@@ -669,7 +665,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Building Spheres](https://www.codewars.com/kata/55c1d030da313ed05100005d/python)
 1. [Built-in Product Function](https://www.codewars.com/kata/577af69f7a3dbdbfd90000ac/python)
 1. [Bulk up!](https://www.codewars.com/kata/5863f1c8b359c4dd4e000001/python)
-1. [Bus mastering - Who is the most prioritary? ](https://www.codewars.com/kata/5a0366f12b651dbfa300000c/python)
 1. [Button sequences](https://www.codewars.com/kata/5bec507e1ab6db71110001fc/python)
 1. [Buying a car](https://www.codewars.com/kata/554a44516729e4d80b000012/python)
 1. [By the Power Set of Castle Grayskull](https://www.codewars.com/kata/53d3173cf4eb7605c10001a8/python)
@@ -801,7 +796,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Classy Extentions](https://www.codewars.com/kata/55a14aa4817efe41c20000bc/python)
 1. [Clay Pigeon Shooting](https://www.codewars.com/kata/57fa9bc99610ce206f000330/python)
 1. [Climb Time - Can you send it? ](https://www.codewars.com/kata/59580a14838112d91f000174/python)
-1. [Climbing the Leaderboard](https://www.codewars.com/kata/5b19f34c7664aacf020000ec/python)
 1. [Clock Hands](https://www.codewars.com/kata/54605ca35bff82c575000d86/python)
 1. [Clock in Mirror](https://www.codewars.com/kata/56548dad6dae7b8756000037/python)
 1. [Clock Patience](https://www.codewars.com/kata/58e8f020fd89eaa1cf0000c2/python)
