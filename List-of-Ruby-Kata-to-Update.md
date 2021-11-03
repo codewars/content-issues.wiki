@@ -222,7 +222,7 @@ These are grouped by the translator unless the translator only did one.
 1. [Fibonacci, Tribonacci and friends](https://www.codewars.com/kata/556e0fccc392c527f20000c5/ruby)
 1. [Figurate Numbers #1 - Pentagonal Number](https://www.codewars.com/kata/55ab9eee6badbdaf72000075/ruby)
 1. [Figurate Numbers #2 - Pronic Number](https://www.codewars.com/kata/55b1e5c4cbe09e46b3000034/ruby)
-1. [Filter the number](https://www.codewars.com/kata/55b051fac50a3292a9000025/ruby)
+1. ~[Filter the number](https://www.codewars.com/kata/55b051fac50a3292a9000025/ruby)~
 1. [Find Factors Down to Limit](https://www.codewars.com/kata/58f6024e1e26ec376900004f/ruby)
 1. [Find The  Minimum Number Divisible by Integers of an Array I](https://www.codewars.com/kata/56f245a7e40b70f0e3000130/ruby)
 1. [Find The Duplicated Number in a Consecutive Unsorted List - Tougher Version](https://www.codewars.com/kata/558f0553803bc3c4720000af/ruby)
