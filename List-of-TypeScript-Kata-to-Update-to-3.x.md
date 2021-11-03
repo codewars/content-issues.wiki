@@ -6,13 +6,13 @@ After running a script to automatically update existing kata, we found that most
 
 ## How to Enable 3.3/3.8
 
-To enable `3.3`/`3.8`, the errors need to be fixed by editing kata. See [Privileges](https://github.com/Codewars/codewars.com/wiki/Privileges) for what you need to be able to edit kata.
+To enable `3.3`/`3.8`, the errors need to be fixed by editing kata. See [Privileges](https://github.com/Codewars/codewars.com/wiki/Privileges) for what you need to be able to edit kata. If there's a `/// <reference` comment, remove them as well.
 For most errors, solutions shouldn't be invalidated if it's written properly.
 
 If a kata uses preloaded code, it needs to be imported explicitly (`import { foo } from "./preloaded"`) to enable `3.3`. This might invalidate solutions depending on the usage.
 
 Also, consider fixing unidiomatic TypeScript:
-- Using static methods in unnecessary class instead of simple function.
+- **Using static methods in unnecessary class instead of simple function.**
 - Extending prototypes of builtins
 
 ## List of Kata
