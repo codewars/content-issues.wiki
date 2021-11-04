@@ -9,9 +9,6 @@ Some topics are very popular, so it can be difficult to tell if some problem is 
 
 ## List of kata
 
-### CodeForces
-
- - [Artificial Rain](https://www.codewars.com/kata/5c1bb3d8e514df60b1000242) | [Petya and Countryside](https://codeforces.com/problemset/problem/66/B)
 
 ### HackerRank
 
@@ -21,10 +18,7 @@ Some topics are very popular, so it can be difficult to tell if some problem is 
    - Possibly a copy from SPOJ: https://www.spoj.com/problems/STRONGN/
    - "Strong numbers" seem to be somewhat popular topic of coding problems, but presence of **STRONGN** tag suggests it was heavily inspired (to say the least) by SPOJ platform.
    - I could not find any information on licensing of SPOJ problems.
-   
-### LightOJ
- - [Fantabulous birthday](https://www.codewars.com/kata/5be83eb488c754f304000185) | 
-   - Copy of [Fibsieve`s Fantabulous Birthday](http://lightoj.com/volume_showproblem.php?problem=1008) from **Light OJ** but it's not possible to view it without registration.
+
 
 
 ## Issues
@@ -34,6 +28,7 @@ Some lists were moved to Issues board to help with tracking:
 - https://github.com/codewars/content-issues/issues/42
 - https://github.com/codewars/content-issues/issues/43
 - https://github.com/codewars/content-issues/issues/44
+- https://github.com/codewars/content-issues/issues/46
 
 ## Licensing information of exploited sites
 
