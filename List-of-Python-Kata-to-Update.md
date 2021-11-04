@@ -2306,7 +2306,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Pitches and Notes](https://www.codewars.com/kata/5a0599908ba914a6cf000138/python)
 1. [Pizza Comparison](https://www.codewars.com/kata/5e2456b1c4d2810023bb14e2/python)
 1. [Pizza Payments](https://www.codewars.com/kata/5b043e3886d0752685000009/python)
-1. [Pizza pieces](https://www.codewars.com/kata/5551dc71101b2cf599000023/python)
 1. [Plants and Zombies](https://www.codewars.com/kata/5a5db0f580eba84589000979/python)
 1. [Player Contact Manager](https://www.codewars.com/kata/5b203de891c7469b520000b4/python)
 1. [Playing on a chessboard](https://www.codewars.com/kata/55ab4f980f2d576c070000f4/python)
