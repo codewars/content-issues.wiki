@@ -105,7 +105,6 @@ This section lists kata that failed to update to Python 3.8 automatically. Some 
 1. [Get recursion limit](https://www.codewars.com/kata/5a1e1b69697598459d000057/python)
 1. [Get the square of a number without ** or * or pow()](https://www.codewars.com/kata/58a8807c5336a3f613000157/python)
 1. [getting started #let's piay](https://www.codewars.com/kata/57c0484849324c4174000b18/python)
-1. [Golf [Code Golf]](https://www.codewars.com/kata/5e91c0f2b89d48002eee828b/python)
 1. [Guess the float #1](https://www.codewars.com/kata/59c0fb3d8bcb77ed460000bc/python)
 1. [Guess Who?](https://www.codewars.com/kata/58b2c5de4cf8b90723000051/python)
 1. [Hackermann](https://www.codewars.com/kata/5bb3a707945bd500450001cb/python)
