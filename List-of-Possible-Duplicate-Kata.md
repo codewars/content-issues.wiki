@@ -438,7 +438,7 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] [Look and say sequence generator](https://www.codewars.com/kata/592421cb7312c23a990000cf)
 - [ ] [Conway's Look and Say - Generalized](https://www.codewars.com/kata/530045e3c7c0f4d3420001af)
 - [ ] [Print count and numbers](https://www.codewars.com/kata/559af787b4b8eac78b000022)
-- [ ] :small_orange_diamond: [Look and Say. How was it?](https://www.codewars.com/kata/56e3781c93c3d9fec600011d)
+- [ ]  [Look and Say. How was it?](https://www.codewars.com/kata/56e3781c93c3d9fec600011d)
 
 ## lychrel number**
 - [ ] https://www.codewars.com/kata/58d4634b14286c0302000593 (JS only, 7kyu, small input)
@@ -484,6 +484,15 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] [Simple Fun #78: Build Palindrome](https://www.codewars.com/kata/58942f9175f2c78f4b000108)
 - [ ] [Palindrome Builder](https://www.codewars.com/kata/58efb6ef0849132bf000008f)
 - [ ] [Make a Palindrome](https://www.codewars.com/kata/53629117f81a7f9b9e000d1e/)
+
+## Palindrome verification
+- [ ] https://www.codewars.com/kata/57a5015d72292ddeb8000b31 (8kyu, 7 languages, case sensitive, input: string / integer, valid inputs)
+- [ ] https://www.codewars.com/kata/57a1fd2ce298a731b20006a4 (8kyu, many languages, case insensitive, input: string, valid inputs)
+- [ ] :small_orange_diamond: https://www.codewars.com/kata/5708e9dcc69b48047b000d22 (beta, JS only, same as above, should be retired)
+- [ ] https://www.codewars.com/kata/58ba6fece3614ba7c200017f (7kyu, 5 languages, part of the series, input: positive integer (valid), others (invalid) )
+- [ ] :small_orange_diamond: https://www.codewars.com/kata/58e314997c3b89c69a000002 (beta, clojure only, non-alphanumeric characters need to be removed, same as below)
+- [ ] :small_orange_diamond: https://www.codewars.com/kata/588b4ab855d1d9912e000027 (beta, python only, same as above)
+- [ ] https://www.codewars.com/kata/53046ceefe87e4905e00072a (6kyu, 3 languages, same as above two except `reverse` is disabled in all languages)
 
 ## Pascal Triangle
 
