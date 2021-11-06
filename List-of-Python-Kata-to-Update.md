@@ -220,7 +220,6 @@ This section lists kata that failed to update to Python 3.8 automatically. Some 
 1. [Square root without using library : math](https://www.codewars.com/kata/5979d27b630baf1509000064/python)
 1. [Square Roots: Approximation](https://www.codewars.com/kata/58475cce273e5560f40000fa/python)
 1. [Square Roots: Simplify/Desimplify](https://www.codewars.com/kata/5850e85c6e997bddd300005d/python)
-1. [Square sums](https://www.codewars.com/kata/5a667236145c462103000091/python)
 1. [Stock enough coffee to live out the month](https://www.codewars.com/kata/58aefc667e638ab8110000ec/python)
 1. [Stop the loop after n seconds](https://www.codewars.com/kata/5a147735ffe75f1c75000199/python)
 1. [String prefix and suffix](https://www.codewars.com/kata/5ce969ab07d4b7002dcaa7a1/python)
