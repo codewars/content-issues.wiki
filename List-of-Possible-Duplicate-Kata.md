@@ -143,8 +143,8 @@ _Suggestion: retire the beta (ruby only) version._
 
 - [ ] https://www.codewars.com/kata/count-words
   - 6 kyu(!); Python only; some words need to be excluded
-- [ ] https://www.codewars.com/kata/word-count
-  - JS only
+- [ ] https://www.codewars.com/kata/570cc83df616a85944001315
+  - JS only, 8kyu, non-space characters are considered words
 - [x] :small_red_triangle: https://www.codewars.com/kata/word-count-1
   - PHP, Ruby
 - [x] :small_red_triangle: https://www.codewars.com/kata/count-the-number-of-words-in-a-sentence
