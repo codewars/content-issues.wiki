@@ -260,7 +260,6 @@ This section lists kata using `Test` instead of `test` which prevents the update
 1. [Route Calculator](https://www.codewars.com/kata/581bc0629ad9ff9873000316/python)
 1. [String prefix and suffix](https://www.codewars.com/kata/5ce969ab07d4b7002dcaa7a1/python)
 1. [The Clockwise Spiral](https://www.codewars.com/kata/536a155256eb459b8700077e/python)
-1. [Type Transpiler](https://www.codewars.com/kata/59a6949d398b5d6aec000007/python)
 
 #### Sample test failed after replacing `Test`
 
