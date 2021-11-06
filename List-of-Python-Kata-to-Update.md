@@ -198,7 +198,6 @@ This section lists kata that failed to update to Python 3.8 automatically. Some 
 1. [SMS Shortener](https://www.codewars.com/kata/535a69fb36973f2aad000953/python)
 1. [Solve the Grid! Binary Toggling Puzzle](https://www.codewars.com/kata/5bfc9bf3b20606b065000052/python)
 1. [Sort a massive list of strings (hard)](https://www.codewars.com/kata/5820e17770ca28df760012d7/python)
-1. [Split non spaced string to words](https://www.codewars.com/kata/5a5015a7145c467bd50000a5/python)
 1. [Sqrt approximation](https://www.codewars.com/kata/52ecde1244751a799b00018a/python)
 1. [Square and Cubic Factors](https://www.codewars.com/kata/582b0d73c190130d550000c6/python)
 1. [Square root without using library : math](https://www.codewars.com/kata/5979d27b630baf1509000064/python)
@@ -251,7 +250,6 @@ This section lists kata using `Test` instead of `test` which prevents the update
 1. [Bad Exception Handling](https://www.codewars.com/kata/5950eec3a100d72be100003f/python)
 1. [Ludicrous Coloured Triangles](https://www.codewars.com/kata/5b84d6d6b2f82f34d00000d7/python)
 1. [Regular Expression for Binary Numbers Divisible by n](https://www.codewars.com/kata/5993c1d917bc97d05d000068/python)
-1. [Split non spaced string to words](https://www.codewars.com/kata/5a5015a7145c467bd50000a5/python)
 1. [Stock enough coffee to live out the month](https://www.codewars.com/kata/58aefc667e638ab8110000ec/python)
 
 
@@ -2904,7 +2902,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Spinning Rings](https://www.codewars.com/kata/59afff65f1c8274f270020f5/python)
 1. [Spinning Rings - Fidget Spinner Edition](https://www.codewars.com/kata/59b0b7cd2a00d219ab0000c5/python)
 1. [Split all even numbers to odd ones in different ways](https://www.codewars.com/kata/5883b79101b769456e000003/python)
-1. [Split non spaced string to words](https://www.codewars.com/kata/5a5015a7145c467bd50000a5/python)
 1. [Split string by multiple delimiters](https://www.codewars.com/kata/575690ee34a34efb37001796/python)
 1. [Split Strings](https://www.codewars.com/kata/515de9ae9dcfc28eb6000001/python)
 1. [Split The Bill](https://www.codewars.com/kata/5641275f07335295f10000d0/python)
