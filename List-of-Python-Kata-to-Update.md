@@ -229,7 +229,6 @@ This section lists kata that failed to update to Python 3.8 automatically. Some 
 1. [Thinkful - Object Drills: Puzzlebox](https://www.codewars.com/kata/587f0871f297a6df780000cd/python)
 1. [Tiny Three-Pass Compiler](https://www.codewars.com/kata/5265b0885fda8eac5900093b/python)
 1. [To BrainFuck Transpiler](https://www.codewars.com/kata/59f9cad032b8b91e12000035/python)
-1. [Type Transpiler](https://www.codewars.com/kata/59a6949d398b5d6aec000007/python)
 1. [Unpack](https://www.codewars.com/kata/56ee74e7fd6a2c3c7800037e/python)
 1. [Wind component calculation](https://www.codewars.com/kata/542c1a6b25808b0e2600017c/python)
 1. [Word Wrap](https://www.codewars.com/kata/55fd8b5e61d47237810000d9/python)
