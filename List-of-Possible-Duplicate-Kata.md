@@ -272,6 +272,11 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] https://www.codewars.com/kata/even-fibonacci-sum
 - [ ] https://www.codewars.com/kata/sumfibs
 
+## Find first non-repeated characters in the string
+- [ ] https://www.codewars.com/kata/586566b773bd9cbe2b000013 (6 languages, 7kyu, only lowercase letters, non-repeated characters is always found)
+- [ ] https://www.codewars.com/kata/570f6436b29c708a32000826 (3 languages, 7kyu, only lowercase letters, non-repeated characters are not guaranteed)
+- [ ] https://www.codewars.com/kata/52bc74d4ac05d0945d00054e (7 languages, 5kyu overranked, upper + lowercase letters, non-repeated characters are not guaranteed)
+
 ## Fizzbuzz
 
 - [ ] https://www.codewars.com/kata/fizz-buzz
@@ -451,6 +456,24 @@ Basically, they're all asking the same requirements.
 - [ ] https://www.codewars.com/kata/585a1f0945376c112a00019a (7kyu, same as above with output formatted)
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/58e65f3f2d653c8c5100003e (beta, clojure only, should be retired)
 
+## Reverse every word in a string
+- [ ] https://www.codewars.com/kata/5866ec8b2e8d9cec7e0000bb (4 languages, all star code challenge, 7kyu)
+- [ ] https://www.codewars.com/kata/reversing-words-in-a-string (7 languages, 8kyu)
+- [ ] https://www.codewars.com/kata/reverse-letters-in-sentence (6 languages, 7kyu, leading and trailing spaces involved)
+- [ ] https://www.codewars.com/kata/5259b20d6021e9e14c0010d4  (many languages, 7kyu, high completion, multiple spaces as separator involved)
+
+## Reverse string or array
+- [ ] https://www.codewars.com/kata/5413759479ba273f8100003d (7kyu, 6 languages, input: array, built-in: disabled)
+- [ ] https://www.codewars.com/kata/58e2f8d9f443daa190000031 (8kyu, clojure only, built-in disabled, should be retired due to same as above)
+- [ ] https://www.codewars.com/kata/57e0206335e198f82b00001d (7kyu, JS and python, input: string, reverse everything except last character)
+- [ ] https://www.codewars.com/kata/52b74e0936d582d9210005ff (7kyu, CS && JS, input: string, same as below)
+- [ ] https://www.codewars.com/kata/5168bb5dfe9a00b126000018 (8kyu, high completion, many languages, same as above except without prototyping)
+- [ ] https://www.codewars.com/kata/53da6d8d112bd1a0dc00008b (8kyu, 6 languages, input: array, same as below)
+- [ ] https://www.codewars.com/kata/57a04da9e298a7ee43000111 (7kyu, 5 languages, input: array, same as above)
+- [ ] https://www.codewars.com/kata/57a883cfbb9944a97c000088 (8kyu, recursion must be used, 3 languages only, input: array)
+- [ ] https://www.codewars.com/kata/557a2c136b19113912000010 (7kyu, 3 languages, input of any type, only reverse string and number only)
+- [ ] https://www.codewars.com/kata/58b8c94b7df3f116eb00005b (7kyu, 14 languages, non-alphabetic characters should be removed)
+
 ## Rot-13:
 
 - [ ] https://www.codewars.com/kata/rot13
@@ -458,6 +481,12 @@ Basically, they're all asking the same requirements.
 - [x]  ~~https://www.codewars.com/kata/rot13-2~~
 - [x] :small_red_triangle: https://www.codewars.com/kata/hail-caesar
 - [x] :small_red_triangle: https://www.codewars.com/kata/caesars-cypher-2
+
+## Rotate number to maximum
+- [ ] https://www.codewars.com/kata/579fa665bb9944f9340005d2 (7kyu, 4 languages, accept string and int as input)
+- [ ] https://www.codewars.com/kata/563700da1ac8be8f1e0000dc (7kyu, 6 languages, int and invalid argument as input)
+- [ ] https://www.codewars.com/kata/5a4ea304b3bfa89a9900008e (7kyu, many languages, highest completion, int as input only)
+- [ ] https://www.codewars.com/kata/58069e4cf3c13ef3a6000168 (7kyu, 5 languages, should not use string to do conversion but not tested in python and ruby)
 
 ## Sieve
 
@@ -586,10 +615,18 @@ _Suggestions:_
 - [ ] [Vector class](https://www.codewars.com/kata/526dad7f8c0eb5c4640000a4)
 - [ ] [Program a Calculator #2 - 3D Vectors](https://www.codewars.com/kata/58ee4962dc4f81d6f400001c)
 
-## Vowel count
+## Vowel / consonant count
 - [ ] [Vowel Count](https://www.codewars.com/kata/54ff3102c1bad923760001f3) (7kyu, high completion, lots of language, in good shape)
 - [ ] [Count vowels](https://www.codewars.com/kata/57a1dd9fcf1fa5d0d100005f) (7kyu, 3 languages, same as above, some issues, should be retired)
+- [ ] [count vowels in a string](https://www.codewars.com/kata/55b105503da095817e0000b6) (7kyu, Python && Ruby only, check for invalid input)
 - [ ] [Count consonants](https://www.codewars.com/kata/564e7fc20f0b53eb02000106) (7kyu, 7 languages, same as above except for consonants)
+- [ ] :small_orange_diamond: [Count vowels](https://www.codewars.com/kata/589e281035999ca36a0001ff) (Shell only, beta, should be retired)
+
+## Vowel remover / converter
+- [ ] https://www.codewars.com/kata/58640340b3a675d9a70000b9 (7kyu, 4 languages, same as below)
+- [ ] https://www.codewars.com/kata/vowel-remover (8kyu, 5 languages, same as above)
+- [ ] https://www.codewars.com/kata/597754ba62f8a19c98000030 (7kyu, JS and python only, convert vowel to specific character)
+- [ ] https://www.codewars.com/kata/580751a40b5a777a200000a1 (7kyu, 4 languages, convert vowels to "1", non-vowels to "0")
 
 ## Read the time
 - [ ] [What time is it?](https://www.codewars.com/kata/596218bb6878a33ca20000aa) (6kyu, Java and JS only, AM && PM involved but can be discarded)
