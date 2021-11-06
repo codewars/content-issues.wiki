@@ -2139,7 +2139,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Number Format](https://www.codewars.com/kata/565c4e1303a0a006d7000127/python)
 1. [Number of Digit d in m-based Number Converted to Base n](https://www.codewars.com/kata/57c18a16c82ce75f4b000020/python)
 1. [Number of Divisions](https://www.codewars.com/kata/5913152be0b295cf99000001/python)
-1. [Number of integer partitions](https://www.codewars.com/kata/546d5028ddbcbd4b8d001254/python)
 1. [Number of measurements to spot the counterfeit coin](https://www.codewars.com/kata/59530d2401d6039f8600001f/python)
 1. [Number Of Occurrences](https://www.codewars.com/kata/52829c5fe08baf7edc00122b/python)
 1. [Number of ones in binary](https://www.codewars.com/kata/57bc75378dcd975327000301/python)
