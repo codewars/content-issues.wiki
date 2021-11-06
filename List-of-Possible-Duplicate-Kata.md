@@ -28,6 +28,10 @@ Information like "this has X but not Y", what makes this different, etc will be 
 
 ---
 
+## acronym
+- [ ] https://www.codewars.com/kata/557efeb04effce569d000022 (4 languages, 7kyu, check for invalid input)
+- [ ] https://www.codewars.com/kata/57a60bad72292d3e93000a5a (4 languages, 7kyu, valid input, no random tests)
+
 ## Arithmetic Expression Parser
 
 - [ ] https://www.codewars.com/kata/arithmetic-expressions-evaluator
@@ -163,6 +167,10 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] https://www.codewars.com/kata/5865918c6b569962950002a1 (more languages, 8kyu)
 - [ ] https://www.codewars.com/kata/577ad961ae2807182f000c29 (5 languages, 7kyu)
 
+## count ones in binary
+- [ ] https://www.codewars.com/kata/5519e930cd82ff8a9a000216 (4 languages, 7kyu, tons of issues)
+- [ ] https://www.codewars.com/kata/526571aae218b8ee490006f4 (many languages, high completion, overranked at 6kyu)
+
 ## Count Words
 
 - [ ] https://www.codewars.com/kata/count-words
@@ -173,6 +181,10 @@ _Suggestion: retire the beta (ruby only) version._
   - PHP, Ruby
 - [x] :small_red_triangle: https://www.codewars.com/kata/count-the-number-of-words-in-a-sentence
   - JS, Python
+
+## counting number of power sets
+- [ ] https://www.codewars.com/kata/54381f0b6f032f933c000108 (9 languages, higher completion, 7kyu, accounts for empty array)
+- [ ] https://www.codewars.com/kata/584703d76f6cf6ffc6000275 (Over ranked at 6kyu, 5 languages, doesn’t account for empty array)
 
 ## Create power set
 - [ ] https://www.codewars.com/kata/53d3173cf4eb7605c10001a8/python (overranked at 5kyu, 5 languages)
@@ -277,6 +289,10 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] https://www.codewars.com/kata/570f6436b29c708a32000826 (3 languages, 7kyu, only lowercase letters, non-repeated characters are not guaranteed)
 - [ ] https://www.codewars.com/kata/52bc74d4ac05d0945d00054e (7 languages, 5kyu overranked, upper + lowercase letters, non-repeated characters are not guaranteed)
 
+## find next perfect square
+- [ ] https://www.codewars.com/kata/56269eb78ad2e4ced1000013 (7kyu, high completion, many languages, non-square number returns -1)
+- [ ] https://www.codewars.com/kata/599f403119afacf9f1000051 (7kyu, 5 languages, invalid input returns 0)
+
 ## Fizzbuzz
 
 - [ ] https://www.codewars.com/kata/fizz-buzz
@@ -308,6 +324,14 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] https://www.codewars.com/kata/5500d54c2ebe0a8e8a0003fd (7kyu, many language, high completion)
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/58646b6439c5ab22fb0000e0 (JS only, beta, should be retired)
 
+## Generate array of integers of certain length
+- [ ] https://www.codewars.com/kata/56f69d9f9400f508fb000ba7 (many languages, high completion, 8kyu, ascending order)
+- [ ] https://www.codewars.com/kata/571d42206414b103dc0006a1 (8kyu, same as above except final value is n – 1 and starts from 0)
+- [ ] https://www.codewars.com/kata/5a00e05cc374cb34d100000d (many languages, high completion, 8kyu, descending order)
+- [ ] https://www.codewars.com/kata/5841f4fb673ea2a2ae000111 (5 languages, 7kyu, from 0 to n, ascending order)
+- [ ] https://www.codewars.com/kata/5841f680c5c9b092950001ae (7kyu, same as above except it starts from m instead of 0)
+- [ ] https://www.codewars.com/kata/55eca815d0d20962e1000106 (8kyu, same as above except there’s a step value)
+
 ## Goldbach Conjecture
 
 - [ ] https://www.codewars.com/kata/goldbachs-conjecture-1
@@ -315,8 +339,12 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] https://www.codewars.com/kata/goldbachs-conjecture
 
 ## Group consecutive numbers
-- [ ] https://www.codewars.com/kata/559ecfd712d412121000001d/csharp
-- [ ] https://www.codewars.com/kata/57d83dfc950d842dcb00005b/javascript
+- [ ] https://www.codewars.com/kata/559ecfd712d412121000001d
+- [ ] https://www.codewars.com/kata/57d83dfc950d842dcb00005b
+
+## Hanoi record (math)
+- [ ] https://www.codewars.com/kata/534eb5ad704a49dcfa000ba6 (Overranked at 6kyu, many languages)
+- [ ] https://www.codewars.com/kata/5899f1df27926b7d000000eb (7kyu, 6 languages)
 
 ## Happy Numbers
 
@@ -402,6 +430,13 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] https://www.codewars.com/kata/52e1476c8147a7547a000811 (5kyu, 4 languages, high completion)
 - [ ] https://www.codewars.com/kata/56a921fa8c5167d8e7000053 (7kyu, 3 languages)
 Basically, they're all asking the same requirements.
+
+## pig latin
+- [ ] https://www.codewars.com/kata/58702c0ca44cfc50dc000245 (3 languages, 7kyu, same as below)
+- [ ] https://www.codewars.com/kata/5864e2c473bd9c67b70002ba (3 languages, 7kyu, same as above)
+- [ ] https://www.codewars.com/kata/558878ab7591c911a4000007 (7 languages, 6kyu, more requirements, met quality standards)
+- [ ] https://www.codewars.com/kata/520b9d2ad5c005041100000f (many languages, high completion, over-ranked at 5kyu, easy requirements except punctuations must be ignored)
+- [ ] https://www.codewars.com/kata/533c46b140aafec05b000d31 (JS only, 5kyu, more requirements, original casing must be preserved)
 
 ## Primality Check
 
