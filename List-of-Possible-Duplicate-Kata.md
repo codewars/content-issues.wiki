@@ -92,6 +92,21 @@ related: [Idea: Deduplicate "evaluate math expression" katas. #1563](https://git
 
 _Suggestion: retire the beta (ruby only) version._
 
+## BFS Path finding
+
+- [ ] https://www.codewars.com/kata/5765870e190b1472ec0022a2
+- [ ] https://www.codewars.com/kata/56bb9b7838dd34d7d8001b3c
+- [ ] https://www.codewars.com/kata/5877027d885d4f6144000404
+- [ ] https://www.codewars.com/kata/57658bfa28ed87ecfa00058a
+- [ ] https://www.codewars.com/kata/549ee8b47111a81214000941
+- [ ] https://www.codewars.com/kata/5573f28798d3a46a4900007a
+- [ ] https://www.codewars.com/kata/52bd4ee7182a1f82720001e3
+- [ ] https://www.codewars.com/kata/5abeaf0fee5c575ff20000e4
+- [ ] https://www.codewars.com/kata/576986639772456f6f00030c
+- [ ] https://www.codewars.com/kata/58f4cc4e43251b1be6000082
+- [ ] https://www.codewars.com/kata/59669eba1b229e32a300001a
+- [ ] https://www.codewars.com/kata/605721e922624800435689e8
+
 ## Big Integer: Sum
 
 - [ ] https://www.codewars.com/kata/sum-strings-as-numbers
@@ -309,6 +324,14 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] https://www.codewars.com/kata/multiples
   - Python only; "cleverly" uses "BangBoom" instead of "FizzBuzz"
 
+## Flatten an object
+
+- [ ] :small_orange_diamond: [Parsing JSON leaves](https://www.codewars.com/kata/59b065ba8173abcf92000135)
+- [ ] :small_orange_diamond: [Flatten Object](https://www.codewars.com/kata/5824daf7c4d7f388600002a3)
+- [ ] :small_orange_diamond: [Flatten A Nested Dictionary That Contains Lists](https://www.codewars.com/kata/5cde541f52ed7f000c0aa9a0)
+- [ ] [Flatten a Nested Map](https://www.codewars.com/kata/52859abdf8fc1b12e0000141)
+- [x] :small_red_triangle: [Flatten nested map with generators](https://www.codewars.com/kata/5645f5c18ef0b11a84000066)
+
 ## Format array into comma separated sentence
 
 - [ ] https://www.codewars.com/kata/565c88c862901d1ad9000074/ (Ruby only, 7kyu, input: array of string)
@@ -342,6 +365,11 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] https://www.codewars.com/kata/559ecfd712d412121000001d
 - [ ] https://www.codewars.com/kata/57d83dfc950d842dcb00005b
 
+## Hamming distance
+- [ ] https://www.codewars.com/kata/5410c0e6a0e736cf5b000e69 (Over-ranked at 6kyu, 7languages, some languages don’t have random tests)
+- [ ] https://www.codewars.com/kata/5624e574ec6034c3a20000e6 (7kyu, 7 languages, input: binaries of same length)
+- [ ] https://www.codewars.com/kata/58a6af7e8c08b1e9c40001c1 (6kyu, 4 languages, input: integer)
+
 ## Hanoi record (math)
 - [ ] https://www.codewars.com/kata/534eb5ad704a49dcfa000ba6 (Overranked at 6kyu, many languages)
 - [ ] https://www.codewars.com/kata/5899f1df27926b7d000000eb (7kyu, 6 languages)
@@ -359,6 +387,17 @@ _Suggestion: retire the beta (ruby only) version._
   - draft
 - [x] :small_red_triangle: https://www.codewars.com/kata/happy-numbers-1
   - draft
+
+## Haversine distance
+
+- [ ] [The Captain's Distance Request](https://www.codewars.com/kata/524ada2bdc2121b521000353)
+   - JS + CoffeeScript
+   - rank seems to be appropriate
+   - a bit more complex input format makes the problem slightly more challenging
+- [ ] [Save Mark Watney- The Martian!](https://www.codewars.com/kata/57fcadd2334ad3bbbc00023c)
+   - JS + TS
+   - overranked
+   - simpler input  format
 
 ## HTML markups 
 - [ ] https://www.codewars.com/kata/56bcaedfcf6b7f2125001118 (8kyu, 5 languages, in good shape)
@@ -390,6 +429,21 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] https://www.codewars.com/kata/5e9df3a0a758c80033cefca1 (6kyu, JS & Python, good shape)
 - [ ] https://www.codewars.com/kata/5900f47f9a1d60510c00009f (5kyu, JS only, slightly overranked, lots of issues)
 
+## Look-and-say sequence
+
+- [ ] [The Look and Say sequence](https://www.codewars.com/kata/5263c5d011f4233c9d000561)
+- [ ] [Look and say numbers](https://www.codewars.com/kata/53ea07c9247bc3fcaa00084d)
+- [ ] :small_red_triangle: [Look-and-say numbers](https://www.codewars.com/kata/53efa66adcb09cd1cd00003e)
+- [ ] [Simple Fun #299: Look And Say And Sum](https://www.codewars.com/kata/5922828c80a27c049c000078)
+- [ ] [Look and say sequence generator](https://www.codewars.com/kata/592421cb7312c23a990000cf)
+- [ ] [Conway's Look and Say - Generalized](https://www.codewars.com/kata/530045e3c7c0f4d3420001af)
+- [ ] [Print count and numbers](https://www.codewars.com/kata/559af787b4b8eac78b000022)
+- [ ] :small_orange_diamond: [Look and Say. How was it?](https://www.codewars.com/kata/56e3781c93c3d9fec600011d)
+
+## lychrel number**
+- [ ] https://www.codewars.com/kata/58d4634b14286c0302000593 (JS only, 7kyu, small input)
+- [ ] https://www.codewars.com/kata/55e079b1e00f75e1cd00013b (JS only, 6kyu, greater input with up to 261 iteration)
+
 ## Maximum Subarray Sum
 
 - [ ] https://www.codewars.com/kata/54521e9ec8e60bc4de000d6c
@@ -399,6 +453,14 @@ _Suggestion: retire the beta (ruby only) version._
 ## Median
 - [ ] https://www.codewars.com/kata/5864eb8039c5ab9cd400005c (7kyu, 6 languages, one issue)
 - [ ] https://www.codewars.com/kata/582609930626631a9600003e (7kyu, 6 languages)
+
+## Minimum Coin Change
+
+- [ ] [Simple Fun #165: Withdraw](https://www.codewars.com/kata/58afce23b0e8046a960000eb)
+- [ ] [Calculator: Coin Combination](https://www.codewars.com/kata/564d0490e96393fc5c000029)
+- [ ] [Counting Change Combinations](https://www.codewars.com/kata/541af676b589989aed0009e7)
+- [ ] [Minimum Number of Coins](https://www.codewars.com/kata/557f138eb472f5caa7000062)
+- [ ] [Minimum dollar bill's count](https://www.codewars.com/kata/58e4d3530e1018e155000058)
 
 ## Multiplication table
 - [ ] https://www.codewars.com/kata/5432fd1c913a65b28f000342 (three languages, lesser completion)
@@ -416,6 +478,12 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] https://www.codewars.com/kata/54530f75699b53e558002076
 - [ ] https://www.codewars.com/kata/548113c7d68e97048a00026a
  - The second is a duplicate badly designed (provides an array with typos), available only in Ruby. The first is older, available in Ruby and several others. No reason to keep the second one. 
+
+## Palindrome builder
+
+- [ ] [Simple Fun #78: Build Palindrome](https://www.codewars.com/kata/58942f9175f2c78f4b000108)
+- [ ] [Palindrome Builder](https://www.codewars.com/kata/58efb6ef0849132bf000008f)
+- [ ] [Make a Palindrome](https://www.codewars.com/kata/53629117f81a7f9b9e000d1e/)
 
 ## Pascal Triangle
 
@@ -485,6 +553,11 @@ Basically, they're all asking the same requirements.
 - [ ] https://www.codewars.com/kata/589d36bbb6c071f7c20000f7
  - Exactly same katas, except that one expects true when the other expects false (and reciprocally).
 
+## Read the time
+- [ ] [What time is it?](https://www.codewars.com/kata/596218bb6878a33ca20000aa) (6kyu, Java and JS only, AM && PM involved but can be discarded)
+- [ ] [Read the time](https://www.codewars.com/kata/5c2b4182ac111c05cf388858) (6kyu, 7 languages, time in 24 hour format, Differ from above only on use of hyphen)
+- [ ] [Speaking clock](https://www.codewars.com/kata/speaking-clock/python) (6kyu, Java && Python only, result should be rounded to the next full 5 minutes)
+
 ## Repeating strings
 - [ ] https://www.codewars.com/kata/57a0e5c372292dd76d000d7e (8kyu, many languages, high completion)
 - [ ] https://www.codewars.com/kata/585a1a227cb58d8d740001c3 (7kyu, same as above)
@@ -533,21 +606,6 @@ Basically, they're all asking the same requirements.
 - [ ] https://www.codewars.com/kata/59a3f82749ae65de2c000050 (6kyu, 2 languages, only check for a specific word)
 - [ ] https://www.codewars.com/kata/59daf400beec9780a9000045 (6kyu, 6 languages, check for random word)
 
-## BFS Path finding
-
-- [ ] https://www.codewars.com/kata/5765870e190b1472ec0022a2
-- [ ] https://www.codewars.com/kata/56bb9b7838dd34d7d8001b3c
-- [ ] https://www.codewars.com/kata/5877027d885d4f6144000404
-- [ ] https://www.codewars.com/kata/57658bfa28ed87ecfa00058a
-- [ ] https://www.codewars.com/kata/549ee8b47111a81214000941
-- [ ] https://www.codewars.com/kata/5573f28798d3a46a4900007a
-- [ ] https://www.codewars.com/kata/52bd4ee7182a1f82720001e3
-- [ ] https://www.codewars.com/kata/5abeaf0fee5c575ff20000e4
-- [ ] https://www.codewars.com/kata/576986639772456f6f00030c
-- [ ] https://www.codewars.com/kata/58f4cc4e43251b1be6000082
-- [ ] https://www.codewars.com/kata/59669eba1b229e32a300001a
-- [ ] https://www.codewars.com/kata/605721e922624800435689e8
-
 ## Sudoku Board Validation
 
 - [ ] https://www.codewars.com/kata/did-i-finish-my-sudoku
@@ -591,49 +649,6 @@ _Suggestions:_
     * the "hard one" is too close to the 2 kyus, but has homogeneous versions
     * the "not hard" is further so more interesting as a companion for the 2 kyus, but as more languages that aren't consistent with each other and have generally not the random tests.
 
-## Haversine distance
-
-- [ ] [The Captain's Distance Request](https://www.codewars.com/kata/524ada2bdc2121b521000353)
-   - JS + CoffeeScript
-   - rank seems to be appropriate
-   - a bit more complex input format makes the problem slightly more challenging
-- [ ] [Save Mark Watney- The Martian!](https://www.codewars.com/kata/57fcadd2334ad3bbbc00023c)
-   - JS + TS
-   - overranked
-   - simpler input  format
-## Look-and-say sequence
-
-- [ ] [The Look and Say sequence](https://www.codewars.com/kata/5263c5d011f4233c9d000561)
-- [ ] [Look and say numbers](https://www.codewars.com/kata/53ea07c9247bc3fcaa00084d)
-- [ ] :small_red_triangle: [Look-and-say numbers](https://www.codewars.com/kata/53efa66adcb09cd1cd00003e)
-- [ ] [Simple Fun #299: Look And Say And Sum](https://www.codewars.com/kata/5922828c80a27c049c000078)
-- [ ] [Look and say sequence generator](https://www.codewars.com/kata/592421cb7312c23a990000cf)
-- [ ] [Conway's Look and Say - Generalized](https://www.codewars.com/kata/530045e3c7c0f4d3420001af)
-- [ ] [Print count and numbers](https://www.codewars.com/kata/559af787b4b8eac78b000022)
-- [ ] :small_orange_diamond: [Look and Say. How was it?](https://www.codewars.com/kata/56e3781c93c3d9fec600011d)
-
-## Flatten an object
-
-- [ ] :small_orange_diamond: [Parsing JSON leaves](https://www.codewars.com/kata/59b065ba8173abcf92000135)
-- [ ] :small_orange_diamond: [Flatten Object](https://www.codewars.com/kata/5824daf7c4d7f388600002a3)
-- [ ] :small_orange_diamond: [Flatten A Nested Dictionary That Contains Lists](https://www.codewars.com/kata/5cde541f52ed7f000c0aa9a0)
-- [ ] [Flatten a Nested Map](https://www.codewars.com/kata/52859abdf8fc1b12e0000141)
-- [x] :small_red_triangle: [Flatten nested map with generators](https://www.codewars.com/kata/5645f5c18ef0b11a84000066)
-
-## Palindrome builder
-
-- [ ] [Simple Fun #78: Build Palindrome](https://www.codewars.com/kata/58942f9175f2c78f4b000108)
-- [ ] [Palindrome Builder](https://www.codewars.com/kata/58efb6ef0849132bf000008f)
-- [ ] [Make a Palindrome](https://www.codewars.com/kata/53629117f81a7f9b9e000d1e/)
-
-## Minimum Coin Change
-
-- [ ] [Simple Fun #165: Withdraw](https://www.codewars.com/kata/58afce23b0e8046a960000eb)
-- [ ] [Calculator: Coin Combination](https://www.codewars.com/kata/564d0490e96393fc5c000029)
-- [ ] [Counting Change Combinations](https://www.codewars.com/kata/541af676b589989aed0009e7)
-- [ ] [Minimum Number of Coins](https://www.codewars.com/kata/557f138eb472f5caa7000062)
-- [ ] [Minimum dollar bill's count](https://www.codewars.com/kata/58e4d3530e1018e155000058)
-
 ## Trim string
 - [ ] [Trimming a string](https://www.codewars.com/kata/563fb342f47611dae800003c/)
 - [ ] [Truncate a string!](https://www.codewars.com/kata/57af26297f75b57d1f000225)
@@ -662,11 +677,6 @@ _Suggestions:_
 - [ ] https://www.codewars.com/kata/vowel-remover (8kyu, 5 languages, same as above)
 - [ ] https://www.codewars.com/kata/597754ba62f8a19c98000030 (7kyu, JS and python only, convert vowel to specific character)
 - [ ] https://www.codewars.com/kata/580751a40b5a777a200000a1 (7kyu, 4 languages, convert vowels to "1", non-vowels to "0")
-
-## Read the time
-- [ ] [What time is it?](https://www.codewars.com/kata/596218bb6878a33ca20000aa) (6kyu, Java and JS only, AM && PM involved but can be discarded)
-- [ ] [Read the time](https://www.codewars.com/kata/5c2b4182ac111c05cf388858) (6kyu, 7 languages, time in 24 hour format, Differ from above only on use of hyphen)
-- [ ] [Speaking clock](https://www.codewars.com/kata/speaking-clock/python) (6kyu, Java && Python only, result should be rounded to the next full 5 minutes)
 
 ## Other
 - [ ] https://www.codewars.com/kata/summarize-ranges
