@@ -16,7 +16,6 @@ This section lists kata that failed to update to Python 3.8 automatically. Some 
 1. [#5 Matrices: Sort The Matrix](https://www.codewars.com/kata/590363d57e16c9b3c0000014/python)
 1. [2D Cellular Automata [Code Golf]](https://www.codewars.com/kata/5e8886a24475de0032695b9e/python)
 1. [3-Sum](https://www.codewars.com/kata/58d00437c43d203207000028/python)
-1. [7×7 Skyscrapers](https://www.codewars.com/kata/5917a2205ffc30ec3a0000a8/python)
 1. [8 Squares Puzzle](https://www.codewars.com/kata/5589f9148b759e52fd0000f5/python)
 1. [80's Kids #3: Punky Brewster's Socks](https://www.codewars.com/kata/5662292ee7e2da24e900012f/python)
 1. [A functional deck of cards....](https://www.codewars.com/kata/535742c7e727388cdc000297/python)
