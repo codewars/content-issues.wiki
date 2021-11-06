@@ -112,6 +112,11 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] https://www.codewars.com/kata/59915e75f8222dc4d10000df
 - [ ] https://www.codewars.com/kata/582c39d63fd1cc62790002a7
 
+## camelcase
+- [ ] https://www.codewars.com/kata/5b1956a7803388baae00003a(6kyu, 5 languages, separator is dash, numbers involved)
+- [ ] https://www.codewars.com/kata/break-camelcase (6kyu, many languages, high completion, empty space as separator)
+- [ ] https://www.codewars.com/kata/split-camelcase (7kyu, JS only, same as above)
+
 ## Case swapping
 - [ ] https://www.codewars.com/kata/5590961e6620c0825000008f (letters and digits as inputs)
 - [ ] https://www.codewars.com/kata/56efc695740d30f963000557 (Only letters as inputs, inconsistency between languages [classes, prototypes...])
@@ -130,6 +135,13 @@ _Suggestion: retire the beta (ruby only) version._
 - [x] :small_orange_diamond: ~~https://www.codewars.com/kata/caesar-cipher~~
 - [x] :small_red_triangle: https://www.codewars.com/kata/casear-cypher
 
+## checkerboard / chessboard
+- [ ] https://www.codewars.com/kata/53dc08fa8a0c93229400023b (6kyu, 4 languages, Several issues, output: string)
+- [ ] https://www.codewars.com/kata/57785441311a24465e000025 (7kyu, 2 languages, output: array of arrays)
+- [ ] https://www.codewars.com/kata/5650f1a6075b3284120000c0 (6kyu, 5 languages, several issues, output: strings, tests for invalid input)
+- [ ] https://www.codewars.com/kata/581c894633b9fe465d0000a6 (7kyu, JS only, output: string)
+- [ ] https://www.codewars.com/kata/5749b82229d16cbc320015fe (7kyu, python only, output: string)
+
 ## Church Numerals
 
 - [ ] https://www.codewars.com/kata/church-numbers-1
@@ -138,6 +150,18 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] https://www.codewars.com/kata/church-numbers
 - [ ] https://www.codewars.com/kata/church-numbers-add-multiply-exponents
 - [ ] https://www.codewars.com/kata/church-numbers-find-the-predecessor-and-subtract
+
+## count characters in string
+- [ ] https://www.codewars.com/kata/59e19a747905df23cb000024 (6kyu, 4 languages, output string)
+- [ ] https://www.codewars.com/kata/5808ff71c7cfa1c6aa00006d (6kyu, 4 languages, output dict, same as below)
+- [ ] https://www.codewars.com/kata/52efefcbcdf57161d4000091 (6kyu, many languages, output dict, high completion)
+- [ ] https://www.codewars.com/kata/53e895e28f9e66a56900011a (6kyu, 6 languages, output: nested array, modification on input required)
+- [ ] https://www.codewars.com/kata/528a6312f51e7ae494000aea (7kyu, Coffeescript only, low quality, output dict)
+- [ ] :small_orange_diamond: https://www.codewars.com/kata/585cd11a0a7b90c529000ceb  (JS only, beta, output dict, should be retired)
+
+## count occurrence of a character in string
+- [ ] https://www.codewars.com/kata/5865918c6b569962950002a1 (more languages, 8kyu)
+- [ ] https://www.codewars.com/kata/577ad961ae2807182f000c29 (5 languages, 7kyu)
 
 ## Count Words
 
@@ -270,6 +294,14 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] https://www.codewars.com/kata/540d08313b653278c3000b11 (Coffeescript only, 6kyu, input: array of string)
 - [ ] https://www.codewars.com/kata/51689e27fe9a00b126000004/discuss (7 languages, 6kyu, input: array of string)
 - [ ] https://www.codewars.com/kata/53368a47e38700bd8300030d (4 languages, most completion, 6kyu, input: array of hash / dict)
+
+## GCD of array of numbers
+- [ ] https://www.codewars.com/kata/5849169a6512c5964000016e (over-ranked at 6kyu, 4 languages)
+- [ ] https://www.codewars.com/kata/5933af2db328fbc731000010 (7kyu, 4 languages)
+
+## GCD of two numbers
+- [ ] https://www.codewars.com/kata/5500d54c2ebe0a8e8a0003fd (7kyu, many language, high completion)
+- [ ] :small_orange_diamond: https://www.codewars.com/kata/58646b6439c5ab22fb0000e0 (JS only, beta, should be retired)
 
 ## Goldbach Conjecture
 
@@ -413,6 +445,12 @@ Basically, they're all asking the same requirements.
 - [ ] https://www.codewars.com/kata/589d36bbb6c071f7c20000f7
  - Exactly same katas, except that one expects true when the other expects false (and reciprocally).
 
+## Repeating strings
+- [ ] https://www.codewars.com/kata/57a0e5c372292dd76d000d7e (8kyu, many languages, high completion)
+- [ ] https://www.codewars.com/kata/585a1a227cb58d8d740001c3 (7kyu, same as above)
+- [ ] https://www.codewars.com/kata/585a1f0945376c112a00019a (7kyu, same as above with output formatted)
+- [ ] :small_orange_diamond: https://www.codewars.com/kata/58e65f3f2d653c8c5100003e (beta, clojure only, should be retired)
+
 ## Rot-13:
 
 - [ ] https://www.codewars.com/kata/rot13
@@ -426,6 +464,10 @@ Basically, they're all asking the same requirements.
 - [ ] https://www.codewars.com/kata/master-your-primes-sieve-with-memoization
 - [ ] https://www.codewars.com/kata/sieve-of-eratosthenes
 - [x] :small_red_triangle: https://www.codewars.com/kata/sieve-of-eratosthenes-1
+
+## String contains another substring
+- [ ] https://www.codewars.com/kata/59a3f82749ae65de2c000050 (6kyu, 2 languages, only check for a specific word)
+- [ ] https://www.codewars.com/kata/59daf400beec9780a9000045 (6kyu, 6 languages, check for random word)
 
 ## BFS Path finding
 
