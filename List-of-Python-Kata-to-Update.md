@@ -252,7 +252,6 @@ This section lists kata that failed to update to Python 3.8 automatically. Some 
 1. [Wind component calculation](https://www.codewars.com/kata/542c1a6b25808b0e2600017c/python)
 1. [Word a10n (abbreviation)](https://www.codewars.com/kata/5375f921003bf62192000746/python)
 1. [Word Wrap](https://www.codewars.com/kata/55fd8b5e61d47237810000d9/python)
-1. [Wordify an integer](https://www.codewars.com/kata/553a2461098c64ae53000041/python)
 1. [Write your own pseudorandom number generator!](https://www.codewars.com/kata/5872a121056584c25400011d/python)
 1. [XOR string reduction](https://www.codewars.com/kata/5ad6e5bdb0e8d46b4500201a/python)
 
@@ -296,7 +295,6 @@ This section lists kata using `Test` instead of `test` which prevents the update
 1. [Title Case](https://www.codewars.com/kata/5202ef17a402dd033c000009/python)
 1. [Type Transpiler](https://www.codewars.com/kata/59a6949d398b5d6aec000007/python)
 1. [Word a10n (abbreviation)](https://www.codewars.com/kata/5375f921003bf62192000746/python)
-1. [Wordify an integer](https://www.codewars.com/kata/553a2461098c64ae53000041/python)
 
 #### Sample test failed after replacing `Test`
 
@@ -3470,7 +3468,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [What's in a name?](https://www.codewars.com/kata/59daf400beec9780a9000045/python)
 1. [What's the Password?](https://www.codewars.com/kata/60061e524c5c7a0022bdf4ad/python)
 1. [What's the pattern?](https://www.codewars.com/kata/596185fe9c3097a345000a18/python)
-1. ~[What's Your Poison?](https://www.codewars.com/kata/58c47a95e4eb57a5b9000094/python)~
 1. [Wheel of Fortune](https://www.codewars.com/kata/55191f78cd82ff246f000784/python)
 1. [When greatest is less than smallest](https://www.codewars.com/kata/55f2a1c2cb3c95af75000045/python)
 1. [When Sigma1 Function Has Equals Values For an Integer and Its Reversed One](https://www.codewars.com/kata/5619dbc22e69620e5a000010/python)
@@ -3499,8 +3496,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Word Search Grid](https://www.codewars.com/kata/58bcdf9a7288983803000042/python)
 1. [Word Spiral](https://www.codewars.com/kata/583726b8aa6717a718000002/python)
 1. [Word Wrap](https://www.codewars.com/kata/55fd8b5e61d47237810000d9/python)
-1. [Wordify an integer](https://www.codewars.com/kata/553a2461098c64ae53000041/python)
-1. ~[Words to Hex](https://www.codewars.com/kata/596e91b48c92ceff0c00001f/python)~
 1. [WordSquare](https://www.codewars.com/kata/578e07d590f2bb8d3300001d/python)
 1. [Working with arithmetic progressions](https://www.codewars.com/kata/5649b84bf237f5efa5000077/python)
 1. [Working With Coloured Numbers](https://www.codewars.com/kata/57f891255cae44b2e10000c5/python)
