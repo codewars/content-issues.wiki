@@ -485,6 +485,11 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] [Palindrome Builder](https://www.codewars.com/kata/58efb6ef0849132bf000008f)
 - [ ] [Make a Palindrome](https://www.codewars.com/kata/53629117f81a7f9b9e000d1e/)
 
+## Palindrome rearrangement
+- [ ] https://www.codewars.com/kata/58ae6ae22c3aaafc58000079 (6kyu, 4 languages, input: lowercase strings, valid inputs, same as below)
+- [ ] https://www.codewars.com/kata/5893fa478a8a23ef82000031 (7kyu, 4 languages, same as above)
+- [ ] https://www.codewars.com/kata/58e26b5d92d04c7a4f00020a (6kyu, 3 languages, part of the series, input: positive integer (valid), others (invalid) )
+
 ## Palindrome verification
 - [ ] https://www.codewars.com/kata/57a5015d72292ddeb8000b31 (8kyu, 7 languages, case sensitive, input: string / integer, valid inputs)
 - [ ] https://www.codewars.com/kata/57a1fd2ce298a731b20006a4 (8kyu, many languages, case insensitive, input: string, valid inputs)
