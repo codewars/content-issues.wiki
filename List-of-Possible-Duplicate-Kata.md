@@ -316,8 +316,8 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] https://www.codewars.com/kata/582609930626631a9600003e (7kyu, 6 languages)
 
 ## Number of values required before value overflow
-- [ ] https://www.codewars.com/kata/5d49c93d089c6e000ff8428c
-- [ ] https://www.codewars.com/kata/5a84d485742ba347b90006b7
+- [ ] https://www.codewars.com/kata/5d49c93d089c6e000ff8428c (7kyu, 16 languages, arrays are sorted in descending order)
+- [ ] https://www.codewars.com/kata/5a84d485742ba347b90006b7 (7kyu, 4 languages, arrays are not sorted)
 
 ## NATO Phonetic Alphabet
 - [ ] https://www.codewars.com/kata/54530f75699b53e558002076
@@ -512,11 +512,9 @@ _Suggestions:_
 - [ ] [Program a Calculator #2 - 3D Vectors](https://www.codewars.com/kata/58ee4962dc4f81d6f400001c)
 
 ## Vowel count
-- [ ] [Vowel Count](https://www.codewars.com/kata/54ff3102c1bad923760001f3)
-- [ ] [Count vowels](https://www.codewars.com/kata/57a1dd9fcf1fa5d0d100005f)
- - Same katas
-- [ ] [Count consonants](https://www.codewars.com/kata/564e7fc20f0b53eb02000106)
- - very similar
+- [ ] [Vowel Count](https://www.codewars.com/kata/54ff3102c1bad923760001f3) (7kyu, high completion, lots of language, in good shape)
+- [ ] [Count vowels](https://www.codewars.com/kata/57a1dd9fcf1fa5d0d100005f) (7kyu, 3 languages, same as above, some issues, should be retired)
+- [ ] [Count consonants](https://www.codewars.com/kata/564e7fc20f0b53eb02000106) (7kyu, 7 languages, same as above except for consonants)
 
 ## Read the time
 - [ ] [What time is it?](https://www.codewars.com/kata/596218bb6878a33ca20000aa)
