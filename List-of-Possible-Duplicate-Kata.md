@@ -161,6 +161,19 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] https://www.codewars.com/kata/data-types-a-la-carte-fork
   - Forked because it was impossible to fix the original at the time
 
+## Determine if two strings are isomorphic of each other
+
+- [ ] https://www.codewars.com/kata/59dbab4d7997cb350000007f (6kyu, 4 languages, focusing on each character)
+- [ ] https://www.codewars.com/kata/562846dd1f77ab7c00000033 (6kyu, 4 languages, focusing on word patterns instead of each character)
+- [ ] https://www.codewars.com/kata/58870742c815166a960000af (6kyu, 5 languages, focusing on each character, require effort to find the correct algorithm)
+
+## Evaluate profix notation
+
+- [ ] https://www.codewars.com/kata/52f78966747862fc9a0009ae (more languages, more completion)
+- [ ] https://www.codewars.com/kata/577e9095d648a15b800000d4 (three languages, same as above)
+- [x] :small_orange_diamond: https://www.codewars.com/kata/55760e83a48ee2d221000020 (beta, 4 languages, same as above, should be retired)
+- [ ] https://www.codewars.com/kata/5e5b7f55c2e8ae0016f42339 (4 languages, operators in front of operands)
+
 ## Exponent comparison
 - [ ] https://www.codewars.com/kata/5b1cce03777ab73442000134 (less languages, no issues)
 - [ ] https://www.codewars.com/kata/compare-powers (more languages, counts for tie condition, several issues)
@@ -251,6 +264,13 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] https://www.codewars.com/kata/multiples
   - Python only; "cleverly" uses "BangBoom" instead of "FizzBuzz"
 
+## Format array into comma separated sentence
+
+- [ ] https://www.codewars.com/kata/565c88c862901d1ad9000074/ (Ruby only, 7kyu, input: array of string)
+- [ ] https://www.codewars.com/kata/540d08313b653278c3000b11 (Coffeescript only, 6kyu, input: array of string)
+- [ ] https://www.codewars.com/kata/51689e27fe9a00b126000004/discuss (7 languages, 6kyu, input: array of string)
+- [ ] https://www.codewars.com/kata/53368a47e38700bd8300030d (4 languages, most completion, 6kyu, input: array of hash / dict)
+
 ## Goldbach Conjecture
 
 - [ ] https://www.codewars.com/kata/goldbachs-conjecture-1
@@ -303,17 +323,25 @@ _Suggestion: retire the beta (ruby only) version._
 
 ## Left-to-right mathematical operation
 - [ ] https://www.codewars.com/kata/5e9df3a0a758c80033cefca1 (6kyu, JS & Python, good shape)
-- [ ] https://www.codewars.com/kata/5900f47f9a1d60510c00009f/discuss/javascript (5kyu, JS only, slightly overranked, lots of issues)
+- [ ] https://www.codewars.com/kata/5900f47f9a1d60510c00009f (5kyu, JS only, slightly overranked, lots of issues)
 
 ## Maximum Subarray Sum
 
 - [ ] https://www.codewars.com/kata/54521e9ec8e60bc4de000d6c
 - [ ] https://www.codewars.com/kata/52f4261c95d6bff39a003096
-- [ ] https://www.codewars.com/kata/56001790ac99763af400008c/
+- [ ] https://www.codewars.com/kata/56001790ac99763af400008c
 
 ## Median
-- [ ] https://www.codewars.com/kata/5864eb8039c5ab9cd400005c/ (7kyu, 6 languages, one issue)
+- [ ] https://www.codewars.com/kata/5864eb8039c5ab9cd400005c (7kyu, 6 languages, one issue)
 - [ ] https://www.codewars.com/kata/582609930626631a9600003e (7kyu, 6 languages)
+
+## Multiplication table
+- [ ] https://www.codewars.com/kata/5432fd1c913a65b28f000342 (three languages, lesser completion)
+- [ ] https://www.codewars.com/kata/534d2f5b5371ecf8d2000a08 (more languages, more completion)
+
+## Number of inversion
+- [ ] https://www.codewars.com/kata/537529f42993de0e0b00181f (more languages, 6kyu)
+- [ ] https://www.codewars.com/kata/5728a1bc0838ffea270018b2 (python only, 7kyu)
 
 ## Number of values required before value overflow
 - [ ] https://www.codewars.com/kata/5d49c93d089c6e000ff8428c (7kyu, 16 languages, arrays are sorted in descending order)
@@ -505,6 +533,11 @@ _Suggestions:_
 - [ ] [Truncate a string!](https://www.codewars.com/kata/57af26297f75b57d1f000225)
   - Differ only on details, when string must be trimmed to 0.
 
+## valid braces
+- [ ] https://www.codewars.com/kata/5277c8a221e209d3f6000b56 (6kyu, high completion, many languages, input only consist of “()[]{}”)
+- [ ] https://www.codewars.com/kata/54b80308488cb6cd31000161 (6kyu, 6 languages, same as above)
+- [ ] https://www.codewars.com/kata/52774a314c2333f0a7000688 (Over-ranked at 5kyu, many languages, input only consists of “()”)
+
 ## Vector class
 
 - [ ] [Vector Class](https://www.codewars.com/kata/532a69ee484b0e27120000b6)
@@ -517,9 +550,9 @@ _Suggestions:_
 - [ ] [Count consonants](https://www.codewars.com/kata/564e7fc20f0b53eb02000106) (7kyu, 7 languages, same as above except for consonants)
 
 ## Read the time
-- [ ] [What time is it?](https://www.codewars.com/kata/596218bb6878a33ca20000aa)
-- [ ] [Read the time](https://www.codewars.com/kata/5c2b4182ac111c05cf388858)
- - Differ only on use of hyphen.
+- [ ] [What time is it?](https://www.codewars.com/kata/596218bb6878a33ca20000aa) (6kyu, Java and JS only, AM && PM involved but can be discarded)
+- [ ] [Read the time](https://www.codewars.com/kata/5c2b4182ac111c05cf388858) (6kyu, 7 languages, time in 24 hour format, Differ from above only on use of hyphen)
+- [ ] [Speaking clock](https://www.codewars.com/kata/speaking-clock/python) (6kyu, Java && Python only, result should be rounded to the next full 5 minutes)
 
 ## Other
 - [ ] https://www.codewars.com/kata/summarize-ranges
