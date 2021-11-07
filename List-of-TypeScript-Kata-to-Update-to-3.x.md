@@ -20,7 +20,6 @@ Also, consider fixing unidiomatic TypeScript:
 The following kata needs to be updated. Any help will be appreciated.
 
 1. [Crazy Arrays](https://www.codewars.com/kata/5d433acd863362001d310749/typescript)
-1. [DevOps New Kids On The Block VS Homie The  Clown](https://www.codewars.com/kata/58b497914c5d0af407000049/typescript)
 1. [Digital cypher](https://www.codewars.com/kata/592e830e043b99888600002d/typescript)
 1. [Digital cypher vol 2](https://www.codewars.com/kata/592edfda5be407b9640000b2/typescript)
 1. [Do you know how to make Query String?](https://www.codewars.com/kata/595249fc10b69f4f7a000003/typescript)
