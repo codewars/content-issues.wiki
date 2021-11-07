@@ -100,7 +100,6 @@ These are grouped by the translator unless the translator only did one.
 1. [Berserk rater: CG Vs. Clang](https://www.codewars.com/kata/57fa3a33e8c829780a0001d2/ruby)
 1. [Between Extremes](https://www.codewars.com/kata/56d19b2ac05aed1a20000430/ruby)
 1. [Binary Calculator](https://www.codewars.com/kata/546ba103f0cf8f7982000df4/ruby)
-1. ~[Binary Pyramid 101](https://www.codewars.com/kata/5596700a386158e3aa000011/ruby)~
 1. [Binary operations #1](https://www.codewars.com/kata/560e80734267381a270000a2/ruby)
 1. [Birthday I - Cake](https://www.codewars.com/kata/5805ed25c2799821cb000005/ruby)
 1. [Birthday II - Presents](https://www.codewars.com/kata/5805f0663f1f9c49be00011f/ruby)
@@ -1344,7 +1343,6 @@ These are grouped by the translator unless the translator only did one.
 
 ### NaMe613
 
-1. [Bin to Hex and back](https://www.codewars.com/kata/55d1b0782aa1152115000037/ruby)
 1. [Binary sXORe](https://www.codewars.com/kata/56d3e702fc231fdf72001779/ruby)
 1. [Binary scORe](https://www.codewars.com/kata/56cafdabc8cfcc3ad4000a2b/ruby)
 1. [Building blocks](https://www.codewars.com/kata/55b75fcf67e558d3750000a3/ruby)
