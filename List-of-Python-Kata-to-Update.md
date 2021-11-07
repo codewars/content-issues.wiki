@@ -139,7 +139,6 @@ This section lists kata that failed to update to Python 3.8 automatically. Some 
 1. [One Line Task: Pyramid of Spheres](https://www.codewars.com/kata/5b74532131ef05150d000109/python)
 1. [One Line Task: Squirrel And Tree](https://www.codewars.com/kata/59016379ee5456d8cc00000f/python)
 1. [Ordering Beers in Poland](https://www.codewars.com/kata/54f4e56e00ecc43c6d000220/python)
-1. [Parentheses are loud !](https://www.codewars.com/kata/5b6711e86d0db7519a000112/python)
 1. [Password Maker](https://www.codewars.com/kata/5b3d5ad43da310743c000056/python)
 1. [Polynomial from Points](https://www.codewars.com/kata/5cacf1bd1c76fe00256b8983/python)
 1. [Posix command](https://www.codewars.com/kata/5a6986abe626c5d3e9000063/python)
