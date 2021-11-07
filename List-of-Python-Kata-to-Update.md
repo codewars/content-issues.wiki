@@ -214,8 +214,6 @@ This section lists kata that failed to update to Python 3.8 automatically. Some 
 1. [Unpack](https://www.codewars.com/kata/56ee74e7fd6a2c3c7800037e/python)
 1. [Wind component calculation](https://www.codewars.com/kata/542c1a6b25808b0e2600017c/python)
 1. [Word Wrap](https://www.codewars.com/kata/55fd8b5e61d47237810000d9/python)
-1. [Write your own pseudorandom number generator!](https://www.codewars.com/kata/5872a121056584c25400011d/python)
-1. [XOR string reduction](https://www.codewars.com/kata/5ad6e5bdb0e8d46b4500201a/python)
 
 ### Using `Test`
 
@@ -3391,10 +3389,8 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Would you believe... Talk like Siegfried](https://www.codewars.com/kata/57fd6c4fa5372ead1f0004aa/python)
 1. [Write Number in Expanded Form](https://www.codewars.com/kata/5842df8ccbd22792a4000245/python)
 1. [Write Number in Expanded Form - Part 2](https://www.codewars.com/kata/58cda88814e65627c5000045/python)
-1. [Write your own pseudorandom number generator!](https://www.codewars.com/kata/5872a121056584c25400011d/python)
 1. [Wrong palindrome](https://www.codewars.com/kata/5dc559de25911600137d021a/python)
 1. [X marks the spot!](https://www.codewars.com/kata/55cc20eb943f1d8b11000045/python)
-1. [XOR string reduction](https://www.codewars.com/kata/5ad6e5bdb0e8d46b4500201a/python)
 1. [Year 2117: How many light-years?](https://www.codewars.com/kata/588960bb7b276bb0a0000a06/python)
 1. [Yes No Yes No](https://www.codewars.com/kata/573c84bf0addf9568d001299/python)
 1. [Yet another Collatz kata](https://www.codewars.com/kata/5fbfa1f738c33e00082025e0/python)
