@@ -34,7 +34,6 @@ The following kata needs to be updated. Any help will be appreciated.
 1. [Fibo akin](https://www.codewars.com/kata/5772382d509c65de7e000982/typescript)
 1. [File Path Operations](https://www.codewars.com/kata/5844e0890d3bedc5c5000e54/typescript)
 1. [First Variation on Caesar Cipher](https://www.codewars.com/kata/5508249a98b3234f420000fb/typescript)
-1. [Framed Reflection](https://www.codewars.com/kata/581331293788bc1702001fa6/typescript)
 1. [Functions of Integers on Cartesian Plane](https://www.codewars.com/kata/559e3224324a2b6e66000046/typescript)
 1. [GA-DE-RY-PO-LU-KI cypher](https://www.codewars.com/kata/592a6ad46d6c5a62b600003f/typescript)
 1. [Gap in Primes](https://www.codewars.com/kata/561e9c843a2ef5a40c0000a4/typescript)
