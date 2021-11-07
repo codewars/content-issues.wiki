@@ -25,7 +25,6 @@ The following kata needs to be updated. Any help will be appreciated.
 1. [Do you know how to make Query String?](https://www.codewars.com/kata/595249fc10b69f4f7a000003/typescript)
 1. [Ease the StockBroker](https://www.codewars.com/kata/54de3257f565801d96001200/typescript)
 1. [Easy Cyclist's Training](https://www.codewars.com/kata/5879f95892074d769f000272/typescript)
-1. [Equalize the array!](https://www.codewars.com/kata/580a1a4af195dbc9ed00006c/typescript)
 1. [Euler's method for a first-order ODE](https://www.codewars.com/kata/56347fcfd086de8f11000014/typescript)
 1. [Evens and Odds](https://www.codewars.com/kata/583ade15666df5a64e000058/typescript)
 1. [Exclusive "or" (xor) Logical Operator](https://www.codewars.com/kata/56fa3c5ce4d45d2a52001b3c/typescript)
