@@ -8,8 +8,6 @@
 This section lists kata that failed to update to Python 3.8 automatically. Some overlaps with the next section about the use of `Test`.
 
 1. [ RPG Simulator - Defeat the Demon Lord! [Part 2]](https://www.codewars.com/kata/5ea806698dbd1a001af955f3/python)
-1. [[ Code Golf ] Remove duplicated nodes](https://www.codewars.com/kata/5c237d7c1ea8b34b32000244/python)
-1. [[Code Golf] blue ball counter](https://www.codewars.com/kata/5e68b3c5a2e8070029f87280/python)
 1. [@memoize](https://www.codewars.com/kata/59ffef8246d8434b0700001d/python)
 1. [@wraps](https://www.codewars.com/kata/5a010ee3ba2a14f4940001df/python)
 1. [#5 Matrices: Sort The Matrix](https://www.codewars.com/kata/590363d57e16c9b3c0000014/python)
@@ -254,7 +252,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. ["I said: Count them", not "Produce them"- The Instructor has spoken.](https://www.codewars.com/kata/5b6381bc51f0b3974800004c/python)
 1. [(L33T + Grεεκ) Case](https://www.codewars.com/kata/556025c8710009fc2d000011/python)
 1. [(m, k)-Perfect Number](https://www.codewars.com/kata/5597ca93d5b5b37db8000066/python)
-1. [[Code Golf] blue ball counter](https://www.codewars.com/kata/5e68b3c5a2e8070029f87280/python)
 1. [[Code War] The Weapon Factory: Assembly Line](https://www.codewars.com/kata/5bfa7ba46cbbc6bebf000139/python)
 1. [[Geometry A-1.1] Modify point location detector to handle zero-length vectors and precision errors [DRY]](https://www.codewars.com/kata/5550f37131caf073b8000025/python)
 1. [[Geometry A-1]  Locate point - to the right, to the left or on the vector?](https://www.codewars.com/kata/554c8a93e466e794fe000001/python)
