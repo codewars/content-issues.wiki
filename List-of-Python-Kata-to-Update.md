@@ -31,7 +31,6 @@ This section lists kata that failed to update to Python 3.8 automatically. Some 
 1. [Bad Exception Handling](https://www.codewars.com/kata/5950eec3a100d72be100003f/python)
 1. [Battleship field validator II](https://www.codewarso.com/kata/571ec81d7e8954ce1400014f/python)
 1. [Biggest Sum](https://www.codewars.com/kata/5741df13077bdf57af00109c/python)
-1. [Bin to Hex and back](https://www.codewars.com/kata/55d1b0782aa1152115000037/python)
 1. [Binary Tree to Ordered List](https://www.codewars.com/kata/54cec50f975ca6388a000b36/python)
 1. [Black Box](https://www.codewars.com/kata/5ecd32641dbe7e0033da139e/python)
 1. [Bleichenbacher '06 RSA Exploit](https://www.codewars.com/kata/57a7b2b67cb1f30e1d000162/python)
