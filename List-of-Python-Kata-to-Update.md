@@ -24,7 +24,7 @@ This section lists kata that failed to update to Python 3.8 automatically. Some 
 1. [Author Disambiguation: a name is a Name!](https://www.codewars.com/kata/580a8f039a90a3654b000032/python)
 1. [Bad Apples](https://www.codewars.com/kata/59766edb9bfe7cd5b000006e/python)
 1. [Bad Exception Handling](https://www.codewars.com/kata/5950eec3a100d72be100003f/python)
-1. [Battleship field validator II](https://www.codewarso.com/kata/571ec81d7e8954ce1400014f/python)
+1. [Battleship field validator II](https://www.codewars.com/kata/571ec81d7e8954ce1400014f/python)
 1. [Biggest Sum](https://www.codewars.com/kata/5741df13077bdf57af00109c/python)
 1. [Binary Tree to Ordered List](https://www.codewars.com/kata/54cec50f975ca6388a000b36/python)
 1. [Black Box](https://www.codewars.com/kata/5ecd32641dbe7e0033da139e/python)
