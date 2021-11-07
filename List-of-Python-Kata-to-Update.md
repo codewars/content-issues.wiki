@@ -178,7 +178,6 @@ This section lists kata that failed to update to Python 3.8 automatically. Some 
 1. [Researcher impact (h-index)](https://www.codewars.com/kata/5cc1cfd9f621f500149152bd/python)
 1. [Retirement Planning as a Service](https://www.codewars.com/kata/5a6a4f2d7852c65b09001b54/python)
 1. [Return the closest number multiple of 10](https://www.codewars.com/kata/58249d08b81f70a2fc0001a4/python)
-1. [Reversing Euclid's GCD. Parameters out of results](https://www.codewars.com/kata/58cd7f6914e656400100005a/python)
 1. [riemann sums I (left side rule)](https://www.codewars.com/kata/5562ab5d6dca8009f7000050/python)
 1. [Rigged Dice](https://www.codewars.com/kata/573acc8cffc3d13f61000533/python)
 1. [RPG Simulator - Defeat the Demon Lord! [Part 1]](https://www.codewars.com/kata/5e95b6e90663180028f2329d/python)
@@ -237,7 +236,6 @@ This section lists kata using `Test` instead of `test` which prevents the update
 1. [Happy traveller [#2]](https://www.codewars.com/kata/586e2bc03f3675a4e70000e1/python)
 1. [Instant Runoff Voting](https://www.codewars.com/kata/52996b5c99fdcb5f20000004/python)
 1. [Retirement Planning as a Service](https://www.codewars.com/kata/5a6a4f2d7852c65b09001b54/python)
-1. [Reversing Euclid's GCD. Parameters out of results](https://www.codewars.com/kata/58cd7f6914e656400100005a/python)
 1. [String prefix and suffix](https://www.codewars.com/kata/5ce969ab07d4b7002dcaa7a1/python)
 
 #### Sample test failed after replacing `Test`
@@ -2429,7 +2427,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [reverseIt](https://www.codewars.com/kata/557a2c136b19113912000010/python)
 1. [Reverser](https://www.codewars.com/kata/58069e4cf3c13ef3a6000168/python)
 1. [Reversi row rudiments](https://www.codewars.com/kata/55aa92a66f9adfb2da00009a/python)
-1. [Reversing Euclid's GCD. Parameters out of results](https://www.codewars.com/kata/58cd7f6914e656400100005a/python)
 1. [Reversing Fun](https://www.codewars.com/kata/566efcfbf521a3cfd2000056/python)
 1. [RGB Colour changer](https://www.codewars.com/kata/5cc5894c44a32d00134b6a02/python)
 1. [RGB To Hex Conversion](https://www.codewars.com/kata/513e08acc600c94f01000001/python)
