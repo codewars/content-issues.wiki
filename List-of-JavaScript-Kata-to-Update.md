@@ -271,7 +271,6 @@ Since Node 10.x, we've been using Mocha instead of the custom test framework. Th
 1. [Big Vocabulary](https://www.codewars.com/kata/596bef9a7a3d0058f5000066/javascript)
 1. [Bill Gates' Percentage Calculator](https://www.codewars.com/kata/5861d2266d36a54f820000e6/javascript)
 1. [Bin to Decimal](https://www.codewars.com/kata/57a5c31ce298a7e6b7000334/javascript)
-1. [Bin to Hex and back](https://www.codewars.com/kata/55d1b0782aa1152115000037/javascript)
 1. [Binary Genetic Algorithms](https://www.codewars.com/kata/526f35b9c103314662000007/javascript)
 1. [Binary scORe](https://www.codewars.com/kata/56cafdabc8cfcc3ad4000a2b/javascript)
 1. [Binary string](https://www.codewars.com/kata/52654ea8e218b83553000666/javascript)
