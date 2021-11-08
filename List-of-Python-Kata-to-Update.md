@@ -724,7 +724,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Count inversions](https://www.codewars.com/kata/5728a1bc0838ffea270018b2/python)
 1. [Count letters in string](https://www.codewars.com/kata/5808ff71c7cfa1c6aa00006d/python)
 1. [Count ones in a segment](https://www.codewars.com/kata/596d34df24a04ee1e3000a25/python)
-1. [Count rectangles](https://www.codewars.com/kata/5dfa9bdbecd9c2000e07efca/python)
 1. [Count Rectangles](https://www.codewars.com/kata/5de010920f33c3002d3af628/python)
 1. [Count Repeats](https://www.codewars.com/kata/598ee7b6ec6cb90dd6000061/python)
 1. [Count the Characters](https://www.codewars.com/kata/577ad961ae2807182f000c29/python)
