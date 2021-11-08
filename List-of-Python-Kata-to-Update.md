@@ -75,8 +75,6 @@ This section lists kata that failed to update to Python 3.8 automatically.
 1. [Lexicographic Permutations](https://www.codewars.com/kata/55baa55cf332e67eb000000a/python)
 1. [Linear Equation Solver](https://www.codewars.com/kata/56d6d927c9ae3f115b0008dd/python)
 1. [Linear equations N x M, complete solution space,  fraction representation](https://www.codewars.com/kata/56464cf3f982b2e10d000015/python)
-1. [Linked Lists - Front Back Split](https://www.codewars.com/kata/55e1d2ba1a3229674d000037/python)
-1. [Linked Lists - Move Node In-place](https://www.codewars.com/kata/55e1ecd8758018ba6b000001/python)
 1. [Linked Lists - Remove Duplicates](https://www.codewars.com/kata/55d9f257d60c5fd98d00001b/python)
 1. [Linked Lists - Shuffle Merge](https://www.codewars.com/kata/55e5253dcd20f821c400008e/python)
 1. [Linked Lists - Sorted Merge](https://www.codewars.com/kata/55e5d31bf7ca1e44980000a7/python)
