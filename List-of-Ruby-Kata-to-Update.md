@@ -620,7 +620,7 @@ These are grouped by the translator unless the translator only did one.
 1. [Total increasing or decreasing numbers up to a power of 10](https://www.codewars.com/kata/55b195a69a6cc409ba000053/ruby)
 1. ~[Tower of Hanoi](https://www.codewars.com/kata/5899f1df27926b7d000000eb/ruby)~
 1. [Training JS #22: Unlock new skills--Arrow function,spread operator and deconstruction](https://www.codewars.com/kata/572ab0cfa3af384df7000ff8/ruby)
-1. [Training JS #7: if..else and ternary operator](https://www.codewars.com/kata/57202aefe8d6c514300001fd/ruby)
+1. ~[Training JS #7: if..else and ternary operator](https://www.codewars.com/kata/57202aefe8d6c514300001fd/ruby)~
 1. [Tram Capacity](https://www.codewars.com/kata/5b190aa7803388ec97000054/ruby)
 1. [Transform To Prime](https://www.codewars.com/kata/5a946d9fba1bb5135100007c/ruby)
 1. [Transpose of a Matrix](https://www.codewars.com/kata/559656796d8fb52e17000003/ruby)
