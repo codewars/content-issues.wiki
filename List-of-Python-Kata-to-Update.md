@@ -57,7 +57,6 @@ This section lists kata that failed to update to Python 3.8 automatically.
 1. [Integer Solutions For the Equation of an ellipse.(Brute Force Algorithm)](https://www.codewars.com/kata/5b308a5fd74b5be87c0000aa/python)
 1. [Keep the Order](https://www.codewars.com/kata/582aafca2d44a4a4560000e7/python)
 1. [Linear Equation Solver](https://www.codewars.com/kata/56d6d927c9ae3f115b0008dd/python)
-1. [Linear equations N x M, complete solution space,  fraction representation](https://www.codewars.com/kata/56464cf3f982b2e10d000015/python)
 1. [Linked Lists - Remove Duplicates](https://www.codewars.com/kata/55d9f257d60c5fd98d00001b/python)
 1. [Linked Lists - Shuffle Merge](https://www.codewars.com/kata/55e5253dcd20f821c400008e/python)
 1. [Linked Lists - Sorted Merge](https://www.codewars.com/kata/55e5d31bf7ca1e44980000a7/python)
