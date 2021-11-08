@@ -88,7 +88,6 @@ This section lists kata that failed to update to Python 3.8 automatically.
 1. [Matrix Exponentiation](https://www.codewars.com/kata/5791bdba3467db61ff000040/python)
 1. [Merge Intervals](https://www.codewars.com/kata/5f177baa0910a700323463b3/python)
 1. [Multi Line Task: Hello World (Easy one)](https://www.codewars.com/kata/5e41c408b72541002eda0982/python)
-1. [Multiply Two Numbers Without Integers](https://www.codewars.com/kata/55429103e302cfd97500004e/python)
 1. [Mysterious Letters](https://www.codewars.com/kata/5bfaa549aef7125ef2000004/python)
 1. [Naming Files](https://www.codewars.com/kata/5829994cd04efd4373000468/python)
 1. [No yelling!](https://www.codewars.com/kata/587a75dbcaf9670c32000292/python)
