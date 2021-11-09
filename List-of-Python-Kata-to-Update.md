@@ -78,8 +78,6 @@ This section lists kata that failed to update to Python 3.8 automatically.
 1. [Product of Largest Pair](https://www.codewars.com/kata/5784c89be5553370e000061b/python)
 1. [Puzzle Fighter](https://www.codewars.com/kata/5a3cbf29ee1aae06160000c9/python)
 1. [Random Integers](https://www.codewars.com/kata/580f1a22df91279f09000273/python)
-1. [Regex for a decimal number divisible by 4](https://www.codewars.com/kata/5bf6bd7a3efceeda4700011f/python)
-1. [Regex for Gregorian date validation](https://www.codewars.com/kata/5ab23a9c1cec39668c000055/python)
 1. [Regex to Match Significant Figures](https://www.codewars.com/kata/5c690911ff00de3c284d41d9/python)
 1. [Regular Expression for Binary Numbers Divisible by n](https://www.codewars.com/kata/5993c1d917bc97d05d000068/python)
 1. [Retirement Planning as a Service](https://www.codewars.com/kata/5a6a4f2d7852c65b09001b54/python)
