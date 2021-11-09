@@ -52,7 +52,6 @@ This section lists kata that failed to update to Python 3.8 automatically.
 1. [Mysterious Letters](https://www.codewars.com/kata/5bfaa549aef7125ef2000004/python)
 1. [Naming Files](https://www.codewars.com/kata/5829994cd04efd4373000468/python)
 1. [No yelling!](https://www.codewars.com/kata/587a75dbcaf9670c32000292/python)
-1. [Numbers With a Certain Amount of Permutable Powers ](https://www.codewars.com/kata/5646226a784d9e4301000039/python)
 1. [One Line Task: Circle Intersection](https://www.codewars.com/kata/5908242330e4f567e90000a3/python)
 1. [One Line Task: Diamond Creator Pro](https://www.codewars.com/kata/5ad86a0fcc0f9614e1000091/python)
 1. [One line task: Is the King in check ?](https://www.codewars.com/kata/5e320fe3358578001e04ad55/python)
