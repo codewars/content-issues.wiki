@@ -74,7 +74,6 @@ This section lists kata that failed to update to Python 3.8 automatically.
 1. [Square and Cubic Factors](https://www.codewars.com/kata/582b0d73c190130d550000c6/python)
 1. [Square Roots: Approximation](https://www.codewars.com/kata/58475cce273e5560f40000fa/python)
 1. [Stop the loop after n seconds](https://www.codewars.com/kata/5a147735ffe75f1c75000199/python)
-1. [String searching with wildcard](https://www.codewars.com/kata/546c7f89bed2e12fb300056f/python)
 1. [Terrible Exception Handling](https://www.codewars.com/kata/5b277a1e9212cb27f10000bd/python)
 1. [The Doppelganger Enigma](https://www.codewars.com/kata/5da558c930187300114d874e/python)
 1. [The Hunger Games - Foxes and Chickens (Poison)](https://www.codewars.com/kata/5916c21917db4a0ad800002d/python)
