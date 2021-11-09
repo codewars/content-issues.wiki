@@ -799,7 +799,6 @@ Since Node 10.x, we've been using Mocha instead of the custom test framework. Th
 1. [Extending JavaScript Objects: Simple Math Methods](https://www.codewars.com/kata/581534b8d5fae4428e00001e/javascript)
 1. [Extra Perfect Numbers (Special Numbers Series  #7)](https://www.codewars.com/kata/5a662a02e626c54e87000123/javascript)
 1. [extract file name](https://www.codewars.com/kata/597770e98b4b340e5b000071/javascript)
-1. [Extract the domain name from a URL](https://www.codewars.com/kata/514a024011ea4fb54200004b/javascript)
 1. [Extract the IDs from the data set](https://www.codewars.com/kata/5158bfce931c51b69b000001/javascript)
 1. [Fabergè Easter Eggs crush test](https://www.codewars.com/kata/54cb771c9b30e8b5250011d4/javascript)
 1. [Fac Recursion (Pest control  - find the bugs and fix them)](https://www.codewars.com/kata/57fa92b25c9910e7bc0001df/javascript)
