@@ -67,7 +67,6 @@ This section lists kata that failed to update to Python 3.8 automatically.
 1. [One Line Task: Circle Intersection](https://www.codewars.com/kata/5908242330e4f567e90000a3/python)
 1. [One Line Task: Diamond Creator Pro](https://www.codewars.com/kata/5ad86a0fcc0f9614e1000091/python)
 1. [One line task: Is the King in check ?](https://www.codewars.com/kata/5e320fe3358578001e04ad55/python)
-1. [One Line Task: Palindrome String](https://www.codewars.com/kata/58b57f984f353b3dc9000030/python)
 1. [One Line Task: Pyramid of Spheres](https://www.codewars.com/kata/5b74532131ef05150d000109/python)
 1. [Password Maker](https://www.codewars.com/kata/5b3d5ad43da310743c000056/python)
 1. [Polynomial from Points](https://www.codewars.com/kata/5cacf1bd1c76fe00256b8983/python)
