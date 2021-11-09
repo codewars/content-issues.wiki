@@ -13,7 +13,6 @@ This section lists kata that failed to update to Python 3.8 automatically.
 1. [A Knight's Tour](https://www.codewars.com/kata/5664740e6072d2eebe00001b/python)
 1. [Alphametics Solver](https://www.codewars.com/kata/5b5fe164b88263ad3d00250b/python)
 1. [Assorted Rectangular Pieces Puzzle](https://www.codewars.com/kata/5a8f42da5084d7dca2000255/python)
-1. [Author Disambiguation: a name is a Name!](https://www.codewars.com/kata/580a8f039a90a3654b000032/python)
 1. [Bad Apples](https://www.codewars.com/kata/59766edb9bfe7cd5b000006e/python)
 1. [Bad Exception Handling](https://www.codewars.com/kata/5950eec3a100d72be100003f/python)
 1. [Battleship field validator II](https://www.codewars.com/kata/571ec81d7e8954ce1400014f/python)
