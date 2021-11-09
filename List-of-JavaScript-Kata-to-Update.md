@@ -1,6 +1,6 @@
 This page lists JavaScript kata still stuck in Node 8.x. It's not grouped in any way at the moment.
 
-Any help is appreciated, but I'm still looking for ways to automate common fixes. [jscodeshift](https://github.com/facebook/jscodeshift) can be used to transform the code (see [example](https://astexplorer.net/#/gist/f043782cdfa46b7a00683f44cf51638e/20bdb95e15f2a60ea87858a4c43a99c4bcfe235c)). If you come up with a codemod, please create a similar demo on AST explorer and let me know on https://github.com/codewars/runner/issues/119. That issue also includes some background information.
+Any help is appreciated, but I'm still looking for ways to automate common fixes. [jscodeshift](https://github.com/facebook/jscodeshift) can be used to transform the code (see [example](https://astexplorer.net/#/gist/f043782cdfa46b7a00683f44cf51638e/355d401123b0c5f4902565b02e854d1f014b258f)). If you come up with a codemod, please create a similar demo on AST explorer and let me know on https://github.com/codewars/runner/issues/119. That issue also includes some background information.
 
 Since Node 10.x, we've been using Mocha instead of the custom test framework. There are some required changes related to this.
 
