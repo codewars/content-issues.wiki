@@ -20,7 +20,6 @@ This section lists kata that failed to update to Python 3.8 automatically.
 1. [Bleichenbacher '06 RSA Exploit](https://www.codewars.com/kata/57a7b2b67cb1f30e1d000162/python)
 1. [Braces status](https://www.codewars.com/kata/58983deb128a54b530000be6/python)
 1. [Building  an Adaboost model with Sklearn (Introductory Machine Learning)](https://www.codewars.com/kata/5a21bd361f7f7098e800000c/python)
-1. [Clone Graph](https://www.codewars.com/kata/5c9a6e225ae9822e70abc7c1/python)
 1. [Computer problem series #7: Indentation mix](https://www.codewars.com/kata/5db017dd3affec001f3775b1/python)
 1. [Constrained GCD](https://www.codewars.com/kata/59f61aada01431e8c200008d/python)
 1. [Crack the PIN](https://www.codewars.com/kata/5efae11e2d12df00331f91a6/python)
