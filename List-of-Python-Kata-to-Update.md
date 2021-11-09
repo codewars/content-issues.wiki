@@ -30,7 +30,6 @@ This section lists kata that failed to update to Python 3.8 automatically.
 1. [Family Relations](https://www.codewars.com/kata/5eaf798e739e39001218a2f4/python)
 1. [Find the files then read them](https://www.codewars.com/kata/5a552ef7e6be3855270000bd/python)
 1. [Find the name of the lucky variable](https://www.codewars.com/kata/5a47d5ddd8e145ff6200004e/python)
-1. [Find the radius of the disk](https://www.codewars.com/kata/5ce31250baf1e700149e1368/python)
 1. [First order  Chebyshev polynomials](https://www.codewars.com/kata/58a2ff40e7841f82b600010a/python)
 1. [First thing first.](https://www.codewars.com/kata/5b64334ab1788374fb0000c8/python)
 1. [Flou--Play game Series #9](https://www.codewars.com/kata/5a93754d0025e98fde000048/python)
