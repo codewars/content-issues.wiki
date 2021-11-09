@@ -29,7 +29,6 @@ This section lists kata that failed to update to Python 3.8 automatically.
 1. [Data mining #1](https://www.codewars.com/kata/58f89357d13bab79dc000208/python)
 1. [Data mining #2](https://www.codewars.com/kata/591748b3f014a2593d0000d9/python)
 1. [Disguised sequences (II)](https://www.codewars.com/kata/56fe17fcc25bf3e19a000292/python)
-1. [Exception Handling (with restrictions)](https://www.codewars.com/kata/586fa9ddc66d18e2e10000ce/python)
 1. [Family Relations](https://www.codewars.com/kata/5eaf798e739e39001218a2f4/python)
 1. [Find the files then read them](https://www.codewars.com/kata/5a552ef7e6be3855270000bd/python)
 1. [Find the name of the lucky variable](https://www.codewars.com/kata/5a47d5ddd8e145ff6200004e/python)
