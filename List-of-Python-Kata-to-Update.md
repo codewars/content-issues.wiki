@@ -35,7 +35,6 @@ This section lists kata that failed to update to Python 3.8 automatically.
 1. [Decode the Morse code, advanced](https://www.codewars.com/kata/54b72c16cd7f5154e9000457/python)
 1. [Disguised sequences (II)](https://www.codewars.com/kata/56fe17fcc25bf3e19a000292/python)
 1. [Exception Handling (with restrictions)](https://www.codewars.com/kata/586fa9ddc66d18e2e10000ce/python)
-1. [Extract data from REST Api](https://www.codewars.com/kata/5ee6013ba465620010305e1e/python)
 1. [Family Relations](https://www.codewars.com/kata/5eaf798e739e39001218a2f4/python)
 1. [Find the files then read them](https://www.codewars.com/kata/5a552ef7e6be3855270000bd/python)
 1. [Find the name of the lucky variable](https://www.codewars.com/kata/5a47d5ddd8e145ff6200004e/python)
