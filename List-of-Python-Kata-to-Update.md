@@ -22,7 +22,6 @@ This section lists kata that failed to update to Python 3.8 automatically.
 1. [Building  an Adaboost model with Sklearn (Introductory Machine Learning)](https://www.codewars.com/kata/5a21bd361f7f7098e800000c/python)
 1. [Computer problem series #7: Indentation mix](https://www.codewars.com/kata/5db017dd3affec001f3775b1/python)
 1. [Constrained GCD](https://www.codewars.com/kata/59f61aada01431e8c200008d/python)
-1. [Crack the PIN](https://www.codewars.com/kata/5efae11e2d12df00331f91a6/python)
 1. [Cryptic Cave: Episode 1](https://www.codewars.com/kata/5a5c5a1ab3bfa8728d00008d/python)
 1. [Data mining #1](https://www.codewars.com/kata/58f89357d13bab79dc000208/python)
 1. [Data mining #2](https://www.codewars.com/kata/591748b3f014a2593d0000d9/python)
