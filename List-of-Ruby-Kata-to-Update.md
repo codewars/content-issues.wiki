@@ -475,7 +475,7 @@ These are grouped by the translator unless the translator only did one.
 1. [Send in the Clones](https://www.codewars.com/kata/58ddffda929dfc2cae0000a5/ruby)
 1. [Sequence classifier](https://www.codewars.com/kata/5921c0bc6b8f072e840000c0/ruby)
 1. [Sequence to 1](https://www.codewars.com/kata/5a05fe8a06d5b6208e00010b/ruby)
-1. [SevenAte9](https://www.codewars.com/kata/559f44187fa851efad000087/ruby)
+1. ~[SevenAte9](https://www.codewars.com/kata/559f44187fa851efad000087/ruby)~
 1. [Sharpen up](https://www.codewars.com/kata/563ba37e1f518cf5d2000032/ruby)
 1. [Shop Inventory Manager](https://www.codewars.com/kata/55d1d06def244b18c100007c/ruby)
 1. [Showing X to Y of Z Products.](https://www.codewars.com/kata/545cff101288c1d2da0006fb/ruby)
