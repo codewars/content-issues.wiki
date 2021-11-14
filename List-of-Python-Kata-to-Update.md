@@ -24,7 +24,6 @@ This section lists kata that failed to update to Python 3.8 automatically.
 1. [Gerrymander Solver](https://www.codewars.com/kata/5a70285ab17101627a000024/python)
 1. [Guess the float #1](https://www.codewars.com/kata/59c0fb3d8bcb77ed460000bc/python)
 1. [I hate business trips](https://www.codewars.com/kata/5e9c8a54ae2b040018f68dd9/python)
-1. [I said the word WOULD instead of  WOULDN'T](https://www.codewars.com/kata/5b4e9d82beb865d4150000b1/python)
 1. [Implement Classes by using Functions](https://www.codewars.com/kata/59a6f0d3589d2a112700000e/python)
 1. [Insane Permutation Promenade (from AoC 2017 Day 16)](https://www.codewars.com/kata/5a45edc4d39ec5632000003f/python)
 1. [Linear Equation Solver](https://www.codewars.com/kata/56d6d927c9ae3f115b0008dd/python)
