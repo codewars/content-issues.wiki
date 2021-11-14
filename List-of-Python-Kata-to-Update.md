@@ -27,7 +27,6 @@ This section lists kata that failed to update to Python 3.8 automatically.
 1. [Insane Permutation Promenade (from AoC 2017 Day 16)](https://www.codewars.com/kata/5a45edc4d39ec5632000003f/python)
 1. [Linear Equation Solver](https://www.codewars.com/kata/56d6d927c9ae3f115b0008dd/python)
 1. [Ludicrous Coloured Triangles](https://www.codewars.com/kata/5b84d6d6b2f82f34d00000d7/python)
-1. [Markings to White Triangles and How to Find Them](https://www.codewars.com/kata/592dcbfedc403be22f00018f/python)
 1. [Mastermind](https://www.codewars.com/kata/58a848258a6909dd35000003/python)
 1. [Math expression [HARD][CODE-GOLF]](https://www.codewars.com/kata/5b05a8dd91cc5739df0000aa/python)
 1. [One Line Task: Circle Intersection](https://www.codewars.com/kata/5908242330e4f567e90000a3/python)
