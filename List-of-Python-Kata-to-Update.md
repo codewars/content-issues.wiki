@@ -9,7 +9,6 @@ This section lists kata that failed to update to Python 3.8 automatically.
 
 1. [ RPG Simulator - Defeat the Demon Lord! [Part 2]](https://www.codewars.com/kata/5ea806698dbd1a001af955f3/python)
 1. [2D Cellular Automata [Code Golf]](https://www.codewars.com/kata/5e8886a24475de0032695b9e/python)
-1. [Alphametics Solver](https://www.codewars.com/kata/5b5fe164b88263ad3d00250b/python)
 1. [Assorted Rectangular Pieces Puzzle](https://www.codewars.com/kata/5a8f42da5084d7dca2000255/python)
 1. [Bad Exception Handling](https://www.codewars.com/kata/5950eec3a100d72be100003f/python)
 1. [Building  an Adaboost model with Sklearn (Introductory Machine Learning)](https://www.codewars.com/kata/5a21bd361f7f7098e800000c/python)
