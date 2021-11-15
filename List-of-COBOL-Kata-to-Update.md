@@ -7,7 +7,7 @@ The following kata should be updated to the [new test framework](https://github.
 1. [Even or Odd](https://www.codewars.com/kata/53da3dbb4a5168369a0000fe/cobol)
 1. [Expressions Matter](https://www.codewars.com/kata/5ae62fcf252e66d44d00008e/cobol)
 1. [Find last Fibonacci digit [hardcore version]](https://www.codewars.com/kata/56b7771481290cc283000f28/cobol)
-1. [Find the Remainder](https://www.codewars.com/kata/524f5125ad9c12894e00003f/cobol)
+1. [Find the Remainder](https://www.codewars.com/kata/524f5125ad9c12894e00003f/cobol) (akar-0 working on it)
 1. [Function 1 - hello world](https://www.codewars.com/kata/523b4ff7adca849afe000035/cobol)
 1. [Function 2 - squaring an argument](https://www.codewars.com/kata/523b623152af8a30c6000027/cobol)
 1. [Function 3 - multiplying two numbers](https://www.codewars.com/kata/523b66342d0c301ae400003b/cobol)
