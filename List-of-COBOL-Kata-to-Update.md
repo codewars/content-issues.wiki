@@ -22,7 +22,6 @@ The following kata should be updated to the [new test framework](https://github.
 1. [Let's learn COBOL [Fix my noob mess]](https://www.codewars.com/kata/6159b2ad19b85f0027bfe964/cobol)
 1. [Let's learn COBOL [Fix my noob mess] # 2](https://www.codewars.com/kata/61619bff52747c000dd2b159/cobol)
 1. [Millennium bug fix (COBOL)](https://www.codewars.com/kata/61618efa52747c000dd1347c/cobol)
-1. [Opposites Attract](https://www.codewars.com/kata/555086d53eac039a2a000083/cobol) (awaiting approval)
 1. [Paginating a huge book](https://www.codewars.com/kata/55905b7597175ffc1a00005a/cobol)
 1. [Pizza pieces](https://www.codewars.com/kata/5551dc71101b2cf599000023/cobol)
 1. [Return Negative](https://www.codewars.com/kata/55685cd7ad70877c23000102/cobol) (awaiting approval, followed by akar-0)
@@ -35,3 +34,8 @@ The following kata should be updated to the [new test framework](https://github.
 1. [Volume of a Cuboid](https://www.codewars.com/kata/58261acb22be6e2ed800003a/cobol)
 1. [What's the real floor?](https://www.codewars.com/kata/574b3b1599d8f897470018f6/cobol)
 1. [You Can't Code Under Pressure #1](https://www.codewars.com/kata/53ee5429ba190077850011d4/cobol)
+
+Beta
+
+1. [Convert Alphabetic to Numeric](https://www.codewars.com/kata/6125faad9d999f0026852519)
+1. [Mountains of Hoiyama](https://www.codewars.com/kata/617bfa617cdd1f001a5cadc9)
