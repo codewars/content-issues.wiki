@@ -18,7 +18,6 @@ This section lists kata that failed to update to Python 3.8 automatically.
 1. [Data mining #2](https://www.codewars.com/kata/591748b3f014a2593d0000d9/python)
 1. [Disguised sequences (II)](https://www.codewars.com/kata/56fe17fcc25bf3e19a000292/python)
 1. [First order  Chebyshev polynomials](https://www.codewars.com/kata/58a2ff40e7841f82b600010a/python)
-1. [First thing first.](https://www.codewars.com/kata/5b64334ab1788374fb0000c8/python)
 1. [Flou--Play game Series #9](https://www.codewars.com/kata/5a93754d0025e98fde000048/python)
 1. [Gerrymander Solver](https://www.codewars.com/kata/5a70285ab17101627a000024/python)
 1. [Guess the float #1](https://www.codewars.com/kata/59c0fb3d8bcb77ed460000bc/python)
