@@ -23,7 +23,7 @@ The following kata should be updated to the [new test framework](https://github.
 1. [Let's learn COBOL [Fix my noob mess] # 2](https://www.codewars.com/kata/61619bff52747c000dd2b159/cobol)
 1. [Millennium bug fix (COBOL)](https://www.codewars.com/kata/61618efa52747c000dd1347c/cobol)
 1. [Opposite number](https://www.codewars.com/kata/56dec885c54a926dcd001095/cobol)
-1. [Opposites Attract](https://www.codewars.com/kata/555086d53eac039a2a000083/cobol)
+1. [Opposites Attract](https://www.codewars.com/kata/555086d53eac039a2a000083/cobol) (akar-0 working on it)
 1. [Paginating a huge book](https://www.codewars.com/kata/55905b7597175ffc1a00005a/cobol)
 1. [Pizza pieces](https://www.codewars.com/kata/5551dc71101b2cf599000023/cobol)
 1. [Return Negative](https://www.codewars.com/kata/55685cd7ad70877c23000102/cobol) (awaiting approval, followed by akar-0)
