@@ -181,6 +181,7 @@ _Suggestion: retire the beta (ruby only) version._
 ## count occurrence of a character in string
 - [ ] https://www.codewars.com/kata/5865918c6b569962950002a1 (more languages, 8kyu)
 - [ ] https://www.codewars.com/kata/577ad961ae2807182f000c29 (5 languages, 7kyu)
+- [ ] https://www.codewars.com/kata/584466950d3bedb9b300001f (7 languages, 7kyu)
 
 ## count ones in binary
 - [ ] https://www.codewars.com/kata/5519e930cd82ff8a9a000216 (4 languages, 7kyu, tons of issues)
