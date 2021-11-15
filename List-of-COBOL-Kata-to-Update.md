@@ -16,7 +16,7 @@ The following kata should be updated to the [new test framework](https://github.
 1. [Grasshopper - Terminal game move function](https://www.codewars.com/kata/563a631f7cbbc236cf0000c2/cobol)
 1. [Grasshopper - Variable Assignment Debug](https://www.codewars.com/kata/5612e743cab69fec6d000077/cobol)
 1. [Hanoi record](https://www.codewars.com/kata/534eb5ad704a49dcfa000ba6/cobol)
-1. [Is a number prime?](https://www.codewars.com/kata/5262119038c0985a5b00029f/cobol)
+1. [Is a number prime?](https://www.codewars.com/kata/5262119038c0985a5b00029f/cobol) (akar-0 working on it)
 1. [Is n divisible by x and y?](https://www.codewars.com/kata/5545f109004975ea66000086/cobol)
 1. [Josephus Survivor](https://www.codewars.com/kata/555624b601231dc7a400017a/cobol)
 1. [Let's learn COBOL [Fix my noob mess]](https://www.codewars.com/kata/6159b2ad19b85f0027bfe964/cobol)
