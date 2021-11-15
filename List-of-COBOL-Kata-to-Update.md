@@ -3,7 +3,7 @@ The following kata should be updated to the [new test framework](https://github.
 1. [Area or Perimeter](https://www.codewars.com/kata/5ab6538b379d20ad880000ab/cobol)
 1. [Beginner Series #2 Clock](https://www.codewars.com/kata/55f9bca8ecaa9eac7100004a/cobol)
 1. [Beginner Series #4 Cockroach](https://www.codewars.com/kata/55fab1ffda3e2e44f00000c6/cobol)
-1. [Count a Spiral](https://www.codewars.com/kata/61559bc4ead5b1004f1aba83/cobol)
+1. [Count a Spiral](https://www.codewars.com/kata/61559bc4ead5b1004f1aba83/cobol) (pending by dfhwze)
 1. [Even or Odd](https://www.codewars.com/kata/53da3dbb4a5168369a0000fe/cobol)
 1. [Expressions Matter](https://www.codewars.com/kata/5ae62fcf252e66d44d00008e/cobol)
 1. [Find last Fibonacci digit [hardcore version]](https://www.codewars.com/kata/56b7771481290cc283000f28/cobol)
