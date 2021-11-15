@@ -27,7 +27,7 @@ The following kata should be updated to the [new test framework](https://github.
 1. [Opposites Attract](https://www.codewars.com/kata/555086d53eac039a2a000083/cobol)
 1. [Paginating a huge book](https://www.codewars.com/kata/55905b7597175ffc1a00005a/cobol)
 1. [Pizza pieces](https://www.codewars.com/kata/5551dc71101b2cf599000023/cobol)
-1. [Return Negative](https://www.codewars.com/kata/55685cd7ad70877c23000102/cobol)
+1. [Return Negative](https://www.codewars.com/kata/55685cd7ad70877c23000102/cobol) (awaiting approval, followed by akar-0)
 1. [Sequences and Series](https://www.codewars.com/kata/5254bd1357d59fbbe90001ec/cobol)
 1. [Simple multiplication](https://www.codewars.com/kata/583710ccaa6717322c000105/cobol)
 1. [Squares in a Rectangle](https://www.codewars.com/kata/5a62da60d39ec5d947000093/cobol)
