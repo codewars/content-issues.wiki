@@ -3,7 +3,7 @@ The following kata should be updated to the [new test framework](https://github.
 1. [Area or Perimeter](https://www.codewars.com/kata/5ab6538b379d20ad880000ab/cobol)
 1. [Beginner Series #2 Clock](https://www.codewars.com/kata/55f9bca8ecaa9eac7100004a/cobol)
 1. [Beginner Series #4 Cockroach](https://www.codewars.com/kata/55fab1ffda3e2e44f00000c6/cobol)
-1. [Find last Fibonacci digit [hardcore version]](https://www.codewars.com/kata/56b7771481290cc283000f28/cobol)
+1. [Find last Fibonacci digit [hardcore version]](https://www.codewars.com/kata/56b7771481290cc283000f28/cobol) (akar-0 working on it)
 1. [Gauß needs help! (Sums of a lot of numbers).](https://www.codewars.com/kata/54df2067ecaa226eca000229/cobol)
 1. [Get Nth Even Number](https://www.codewars.com/kata/5933a1f8552bc2750a0000ed/cobol)
 1. [Is a number prime?](https://www.codewars.com/kata/5262119038c0985a5b00029f/cobol) (akar-0 working on it)
