@@ -7,7 +7,6 @@ The following kata should be updated to the [new test framework](https://github.
 1. [Function 3 - multiplying two numbers](https://www.codewars.com/kata/523b66342d0c301ae400003b/cobol)
 1. [Gauß needs help! (Sums of a lot of numbers).](https://www.codewars.com/kata/54df2067ecaa226eca000229/cobol)
 1. [Get Nth Even Number](https://www.codewars.com/kata/5933a1f8552bc2750a0000ed/cobol)
-1. [Grasshopper - Basic Function Fixer](https://www.codewars.com/kata/56200d610758762fb0000002/cobol)
 1. [Grasshopper - Variable Assignment Debug](https://www.codewars.com/kata/5612e743cab69fec6d000077/cobol)
 1. [Is a number prime?](https://www.codewars.com/kata/5262119038c0985a5b00029f/cobol) (akar-0 working on it)
 1. [Is n divisible by x and y?](https://www.codewars.com/kata/5545f109004975ea66000086/cobol)
