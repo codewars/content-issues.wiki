@@ -19,7 +19,3 @@ The following kata should be updated to the [new test framework](https://github.
 1. [Volume of a Cuboid](https://www.codewars.com/kata/58261acb22be6e2ed800003a/cobol)
 1. [What's the real floor?](https://www.codewars.com/kata/574b3b1599d8f897470018f6/cobol)
 1. [You Can't Code Under Pressure #1](https://www.codewars.com/kata/53ee5429ba190077850011d4/cobol) (awaiting approval)
-
-Beta
-
-1. [Mountains of Hoiyama](https://www.codewars.com/kata/617bfa617cdd1f001a5cadc9) (awaiting approval - dfhwze)
