@@ -12,7 +12,6 @@ The following kata should be updated to the [new test framework](https://github.
 1. [Let's learn COBOL [Fix my noob mess]](https://www.codewars.com/kata/6159b2ad19b85f0027bfe964/cobol)
 1. [Let's learn COBOL [Fix my noob mess] # 2](https://www.codewars.com/kata/61619bff52747c000dd2b159/cobol)
 1. [Millennium bug fix (COBOL)](https://www.codewars.com/kata/61618efa52747c000dd1347c/cobol)
-1. [Return Negative](https://www.codewars.com/kata/55685cd7ad70877c23000102/cobol) (awaiting approval, followed by akar-0)
 1. [Simple multiplication](https://www.codewars.com/kata/583710ccaa6717322c000105/cobol)
 1. [Squares in a Rectangle](https://www.codewars.com/kata/5a62da60d39ec5d947000093/cobol)
 1. [Sum of odd numbers](https://www.codewars.com/kata/55fd2d567d94ac3bc9000064/cobol)
