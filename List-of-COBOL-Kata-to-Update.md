@@ -28,4 +28,4 @@ The following kata should be updated to the [new test framework](https://github.
 Beta
 
 1. [Convert Alphabetic to Numeric](https://www.codewars.com/kata/6125faad9d999f0026852519)
-1. [Mountains of Hoiyama](https://www.codewars.com/kata/617bfa617cdd1f001a5cadc9) (dfhwze pending)
+1. [Mountains of Hoiyama](https://www.codewars.com/kata/617bfa617cdd1f001a5cadc9) (awaiting approval - dfhwze)
