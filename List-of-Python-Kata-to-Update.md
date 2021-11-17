@@ -40,7 +40,6 @@ This section lists kata that failed to update to Python 3.8 automatically.
 1. [The Poisoned Bottle](https://www.codewars.com/kata/5e4558914a29200032b63aaf/python)
 1. [The treasure in the Toroid [Code Golf]](https://www.codewars.com/kata/5e5d1e4dd8e2eb002dd73649/python)
 1. [To BrainFuck Transpiler](https://www.codewars.com/kata/59f9cad032b8b91e12000035/python)
-1. [Wind component calculation](https://www.codewars.com/kata/542c1a6b25808b0e2600017c/python)
 1. [Word Wrap](https://www.codewars.com/kata/55fd8b5e61d47237810000d9/python)
 
 
@@ -3111,7 +3110,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Who won the election?](https://www.codewars.com/kata/554910d77a3582bbe300009c/python)
 1. [Will it balance?](https://www.codewars.com/kata/5a8328fefd57777fa3000072/python)
 1. [Wilson primes](https://www.codewars.com/kata/55dc4520094bbaf50e0000cb/python)
-1. [Wind component calculation](https://www.codewars.com/kata/542c1a6b25808b0e2600017c/python)
 1. [Word Challenges at School](https://www.codewars.com/kata/580be55ca671827cfd000043/python)
 1. [Word Mesh](https://www.codewars.com/kata/5c1ae703ba76f438530000a2/python)
 1. [Word Patterns](https://www.codewars.com/kata/562846dd1f77ab7c00000033/python)
