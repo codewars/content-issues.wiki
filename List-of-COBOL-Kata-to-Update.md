@@ -14,4 +14,3 @@ The following kata should be updated to the [new test framework](https://github.
 1. [Third Angle of a Triangle](https://www.codewars.com/kata/5a023c426975981341000014/cobol)
 1. [Twice as old](https://www.codewars.com/kata/5b853229cfde412a470000d0/cobol)
 1. [Volume of a Cuboid](https://www.codewars.com/kata/58261acb22be6e2ed800003a/cobol)
-1. [What's the real floor?](https://www.codewars.com/kata/574b3b1599d8f897470018f6/cobol) (B1ts working on it)
