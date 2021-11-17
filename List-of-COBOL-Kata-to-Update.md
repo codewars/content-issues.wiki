@@ -1,6 +1,5 @@
 The following kata should be updated to the [new test framework](https://github.com/codewars/cobol-test).
 
-1. [Beginner Series #4 Cockroach](https://www.codewars.com/kata/55fab1ffda3e2e44f00000c6/cobol)
 1. [Find last Fibonacci digit [hardcore version]](https://www.codewars.com/kata/56b7771481290cc283000f28/cobol) (awaiting approval)
 1. [Gauß needs help! (Sums of a lot of numbers).](https://www.codewars.com/kata/54df2067ecaa226eca000229/cobol)
 1. [Get Nth Even Number](https://www.codewars.com/kata/5933a1f8552bc2750a0000ed/cobol) (monadius)
