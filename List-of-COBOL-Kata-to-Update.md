@@ -10,7 +10,7 @@ The following kata should be updated to the [new test framework](https://github.
 1. [Let's learn COBOL [Fix my noob mess]](https://www.codewars.com/kata/6159b2ad19b85f0027bfe964/cobol)
 1. [Let's learn COBOL [Fix my noob mess] # 2](https://www.codewars.com/kata/61619bff52747c000dd2b159/cobol)
 1. [Millennium bug fix (COBOL)](https://www.codewars.com/kata/61618efa52747c000dd1347c/cobol)
-1. [Simple multiplication](https://www.codewars.com/kata/583710ccaa6717322c000105/cobol) (dfhwze pending)
+1. [Simple multiplication](https://www.codewars.com/kata/583710ccaa6717322c000105/cobol) (awaiting approval dfhwze)
 1. [Sum of odd numbers](https://www.codewars.com/kata/55fd2d567d94ac3bc9000064/cobol)
 1. [Third Angle of a Triangle](https://www.codewars.com/kata/5a023c426975981341000014/cobol)
 1. [Twice as old](https://www.codewars.com/kata/5b853229cfde412a470000d0/cobol)
