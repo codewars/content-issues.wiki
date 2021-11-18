@@ -10,4 +10,4 @@ The following kata should be updated to the [new test framework](https://github.
 1. [Sum of odd numbers](https://www.codewars.com/kata/55fd2d567d94ac3bc9000064/cobol)
 1. [Third Angle of a Triangle](https://www.codewars.com/kata/5a023c426975981341000014/cobol)
 1. [Twice as old](https://www.codewars.com/kata/5b853229cfde412a470000d0/cobol)
-1. [Volume of a Cuboid](https://www.codewars.com/kata/58261acb22be6e2ed800003a/cobol)
+1. [Volume of a Cuboid](https://www.codewars.com/kata/58261acb22be6e2ed800003a/cobol) (monadius)
