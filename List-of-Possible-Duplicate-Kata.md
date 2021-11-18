@@ -346,6 +346,7 @@ _Suggestion: retire the beta (ruby only) version._
 
 ## GCD of two numbers
 - [ ] https://www.codewars.com/kata/5500d54c2ebe0a8e8a0003fd (7kyu, many language, high completion)
+- [ ] https://www.codewars.com/kata/579e3476cf1fa55592000045 ("Find the GCF of Two Numbers", same task, 7 kyu, 6 languages all included in the previous one, 1,146 completions)
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/58646b6439c5ab22fb0000e0 (JS only, beta, should be retired)
 
 ## Generate array of integers of certain length
