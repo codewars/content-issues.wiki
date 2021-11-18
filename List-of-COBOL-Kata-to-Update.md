@@ -6,4 +6,4 @@ The following kata should be updated to the [new test framework](https://github.
 1. [Let's learn COBOL [Fix my noob mess]](https://www.codewars.com/kata/6159b2ad19b85f0027bfe964/cobol)
 1. [Let's learn COBOL [Fix my noob mess] # 2](https://www.codewars.com/kata/61619bff52747c000dd2b159/cobol)
 1. [Millennium bug fix (COBOL)](https://www.codewars.com/kata/61618efa52747c000dd1347c/cobol)
-1. [Sum of odd numbers](https://www.codewars.com/kata/55fd2d567d94ac3bc9000064/cobol) (awaiting approval)
+1. [Sum of odd numbers](https://www.codewars.com/kata/55fd2d567d94ac3bc9000064/cobol) (awaiting approval from author)
