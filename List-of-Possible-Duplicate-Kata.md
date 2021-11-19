@@ -472,6 +472,11 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] https://www.codewars.com/kata/537529f42993de0e0b00181f (more languages, 6kyu)
 - [ ] https://www.codewars.com/kata/5728a1bc0838ffea270018b2 (python only, 7kyu)
 
+## Number of partitions of an integer
+- [ ] [Explosive Sum](https://www.codewars.com/kata/52ec24228a515e620b0005e) (4kyu, Python, JS, Ruby, Haskell, C++, 4,511 completions)
+- [ ] [Number of integer partitions](https://www.codewars.com/kata/546d5028ddbcbd4b8d001254) (4kyu Python, COBOL, Go, Rust, 889 completions)
+ - Same kata, with different range of inputs (max is 100 for the second one, higher in the first one, but depends on the language)
+
 ## Number of values required before value overflow
 - [ ] https://www.codewars.com/kata/5d49c93d089c6e000ff8428c (7kyu, 16 languages, arrays are sorted in descending order)
 - [ ] https://www.codewars.com/kata/5a84d485742ba347b90006b7 (7kyu, 4 languages, arrays are not sorted)
