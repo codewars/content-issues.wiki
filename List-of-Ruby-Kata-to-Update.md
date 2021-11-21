@@ -330,7 +330,6 @@ These are grouped by the translator unless the translator only did one.
 1. [Maximum Gap (Array Series #4)](https://www.codewars.com/kata/5a7893ef0025e9eb50000013/ruby)
 1. [Maximum Multiple](https://www.codewars.com/kata/5aba780a6a176b029800041c/ruby)
 1. [Maximum Triplet Sum (Array Series #7) ](https://www.codewars.com/kata/5aa1bcda373c2eb596000112/ruby)
-1. [Median fun fun](https://www.codewars.com/kata/582609930626631a9600003e/ruby)
 1. [Method For Counting Total Occurence Of Specific Digits](https://www.codewars.com/kata/56311e4fdd811616810000ce/ruby)
 1. [Metric Units - 1](https://www.codewars.com/kata/5264f5685fda8ed370000265/ruby)
 1. [Mid-Endian numbers](https://www.codewars.com/kata/5b3e3ca99c9a75a62400016d/ruby)
