@@ -1471,7 +1471,6 @@ Since Node 10.x, we've been using Mocha instead of the custom test framework. Th
 1. [Multiples of 3 and 5 redux](https://www.codewars.com/kata/54bb6ee72c4715684d0008f9/javascript)
 1. [Multiplication - Generators #2](https://www.codewars.com/kata/5637ead70013386e30000027/javascript)
 1. [Multiplication sequence - part 1](https://www.codewars.com/kata/5544cf192162f146400000cf/javascript)
-1. [Multiplication Tables](https://www.codewars.com/kata/5432fd1c913a65b28f000342/javascript)
 1. [Multiplicative Persistence... What's special about 277777788888899?](https://www.codewars.com/kata/5c942f40bc4575001a3ea7ec/javascript)
 1. [Multiply a very large number](https://www.codewars.com/kata/56983c83247662b3fb00005c/javascript)
 1. [Multiply characters](https://www.codewars.com/kata/52e9aa89b5acdd26d3000127/javascript)
