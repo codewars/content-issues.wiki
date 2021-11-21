@@ -73,7 +73,6 @@ The following kata needs to be updated. Any help will be appreciated.
 1. [Magnet particules in boxes](https://www.codewars.com/kata/56c04261c3fcf33f2d000534/typescript)
 1. [Matrix Determinant](https://www.codewars.com/kata/52a382ee44408cea2500074c/typescript)
 1. [Maximum Length Difference](https://www.codewars.com/kata/5663f5305102699bad000056/typescript)
-1. [Median fun fun](https://www.codewars.com/kata/582609930626631a9600003e/typescript)
 1. [Mexican Wave](https://www.codewars.com/kata/58f5c63f1e26ecda7e000029/typescript)
 1. [Min Factor Distance](https://www.codewars.com/kata/59b8614a5227dd64dc000008/typescript)
 1. [Mirror object - tcejbo rorriM](https://www.codewars.com/kata/586305e8916e244b66001a93/typescript)
