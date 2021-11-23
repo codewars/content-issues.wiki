@@ -2604,7 +2604,6 @@ Since Node 10.x, we've been using Mocha instead of the custom test framework. Th
 1. [WinH's Kata #2 - JavaScript Array-Parser](https://www.codewars.com/kata/56aa3fc68f9a4aae7f000005/javascript)
 1. [Word Challenges at School](https://www.codewars.com/kata/580be55ca671827cfd000043/javascript)
 1. [Word Finder](https://www.codewars.com/kata/525d8c20915a399b5600087b/javascript)
-1. [Word Mesh](https://www.codewars.com/kata/5c1ae703ba76f438530000a2/javascript)
 1. [Word Patterns](https://www.codewars.com/kata/562846dd1f77ab7c00000033/javascript)
 1. [Word Segmentation: MaxMatch](https://www.codewars.com/kata/5be350bcce5afad8020000d6/javascript)
 1. [Wordify an integer](https://www.codewars.com/kata/553a2461098c64ae53000041/javascript)
