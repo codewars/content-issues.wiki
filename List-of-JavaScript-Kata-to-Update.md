@@ -969,7 +969,6 @@ Since Node 10.x, we've been using Mocha instead of the custom test framework. Th
 1. [Generate user links](https://www.codewars.com/kata/57037ed25a7263ac35000c80/javascript)
 1. [Generating Generators - Generators #3](https://www.codewars.com/kata/56390ac2815fb1222a000070/javascript)
 1. [Generic Ball Clock](https://www.codewars.com/kata/58030766db07c5c8f6000977/javascript)
-1. [Generic numeric template formatter](https://www.codewars.com/kata/59901fb5917839fe41000029/javascript)
 1. [Genetic Algorithm Series - #1 Generate](https://www.codewars.com/kata/567d609f1c16d7369c000008/javascript)
 1. [Genetic Algorithm Series - #3 Crossover](https://www.codewars.com/kata/567d71b93f8a50f461000019/javascript)
 1. [Geohashing](https://www.codewars.com/kata/58ca7afc92ce34dfa50001fa/javascript)
