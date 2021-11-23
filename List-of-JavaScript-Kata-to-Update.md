@@ -1374,7 +1374,6 @@ Since Node 10.x, we've been using Mocha instead of the custom test framework. Th
 1. [Marching armies](https://www.codewars.com/kata/53495826babe0e851a000dbd/javascript)
 1. [Markings to White Triangles and How to Find Them](https://www.codewars.com/kata/592dcbfedc403be22f00018f/javascript)
 1. [Masquerade Waiting Line](https://www.codewars.com/kata/5357edc90d9c5df39a0013bc/javascript)
-1. [Master of Files ](https://www.codewars.com/kata/574bd867d277832448000adf/javascript)
 1. [Master your primes: sieve with memoization](https://www.codewars.com/kata/58603c898989d15e9e000475/javascript)
 1. [Mastermind Hint Pegs](https://www.codewars.com/kata/54f0d905d49112f3a300055a/javascript)
 1. [Math expression [HARD][CODE-GOLF]](https://www.codewars.com/kata/5b05a8dd91cc5739df0000aa/javascript)
