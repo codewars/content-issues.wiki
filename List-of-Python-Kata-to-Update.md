@@ -1442,7 +1442,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Knapsack problem - the max value with the lists of elements](https://www.codewars.com/kata/5c2256acb26767ff56000047/python)
 1. [Knight or Knave (From the Motion Picture: The Labyrinth)](https://www.codewars.com/kata/574881a216ac9be096001ade/python)
 1. [Knight vs King](https://www.codewars.com/kata/564e1d90c41a8423230000bc/python)
-1. [Kontti Language](https://www.codewars.com/kata/570e1271e5c9a0cf2f000d11/python)
 1. [Kooka-Counter](https://www.codewars.com/kata/58e8cad9fd89ea0c6c000258/python)
 1. [Krazy King Blackjack](https://www.codewars.com/kata/57bb798756449dea77000020/python)
 1. [Lagrange polynomial](https://www.codewars.com/kata/5e3d26697a978d000ff52671/python)
