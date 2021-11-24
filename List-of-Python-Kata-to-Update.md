@@ -2669,7 +2669,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Stock enough coffee to live out the month](https://www.codewars.com/kata/58aefc667e638ab8110000ec/python)
 1. [Stolen police records](https://www.codewars.com/kata/5a5bef7a5c770d08cd0032fa/python)
 1. [Stone bridge primes](https://www.codewars.com/kata/5a1502db46d84395ab00008a/python)
-1. [Stop gninnipS My sdroW!](https://www.codewars.com/kata/5264d2b162488dc400000001/python)
 1. [Stop the loop after n seconds](https://www.codewars.com/kata/5a147735ffe75f1c75000199/python)
 1. [Strange roman numbers](https://www.codewars.com/kata/5b983dcd660b1227d00002c9/python)
 1. [Streaky Patterns in Coin Flips](https://www.codewars.com/kata/5c1ac4f002c59c725900003f/python)
