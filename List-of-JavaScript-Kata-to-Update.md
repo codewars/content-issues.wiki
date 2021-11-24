@@ -1257,7 +1257,6 @@ Since Node 10.x, we've been using Mocha instead of the custom test framework. Th
 1. [Kids and candies](https://www.codewars.com/kata/56cca888a9d0f25985000036/javascript)
 1. [KISS - Keep It Simple Stupid](https://www.codewars.com/kata/57eeb8cc5f79f6465a0015c1/javascript)
 1. [Knapsack Part 1 - The Greedy Solution](https://www.codewars.com/kata/53ffbba24e9e1408ee0008fd/javascript)
-1. [Kontti Language](https://www.codewars.com/kata/570e1271e5c9a0cf2f000d11/javascript)
 1. [Kushim the Accountant: Extract $ values from text](https://www.codewars.com/kata/58b20418e39e2ad9ae000150/javascript)
 1. [L1: Bartender, drinks!](https://www.codewars.com/kata/568dc014440f03b13900001d/javascript)
 1. [Land perimeter](https://www.codewars.com/kata/5839c48f0cf94640a20001d3/javascript)
