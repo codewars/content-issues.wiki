@@ -815,7 +815,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Drying Potatoes](https://www.codewars.com/kata/58ce8725c835848ad6000007/python)
 1. [Duck Duck Goose](https://www.codewars.com/kata/582e0e592029ea10530009ce/python)
 1. [Dumbphone Keypads](https://www.codewars.com/kata/5680e56f4797a55076000044/python)
-1. [Duplicate Encoder](https://www.codewars.com/kata/54b42f9314d9229fd6000d9c/python)
 1. [Duplicate sandwich](https://www.codewars.com/kata/5f8a15c06dbd530016be0c19/python)
 1. [Dynamic Class Creation](https://www.codewars.com/kata/57fab8a32b531416560005a5/python)
 1. [Dynamic Connectivity](https://www.codewars.com/kata/58936eb3d160ee775d000018/python)
