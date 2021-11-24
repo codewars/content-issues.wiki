@@ -1685,7 +1685,6 @@ Since Node 10.x, we've been using Mocha instead of the custom test framework. Th
 1. [Permutations - Generators #4](https://www.codewars.com/kata/563964c78edaeba02f000025/javascript)
 1. [Permutations Of An Array And Associated Values](https://www.codewars.com/kata/562c5ea7b5fe27d303000054/javascript)
 1. [Permute a Palindrome](https://www.codewars.com/kata/58ae6ae22c3aaafc58000079/javascript)
-1. [Persistent Bugger.](https://www.codewars.com/kata/55bf01e5a717a0d57e0000ec/javascript)
 1. [Personalising Spammy Marketing Emails](https://www.codewars.com/kata/57e402969cb1193746000744/javascript)
 1. [Personalized brand list](https://www.codewars.com/kata/57cb12aa40e3020bb4001d2e/javascript)
 1. [Pete, the baker](https://www.codewars.com/kata/525c65e51bf619685c000059/javascript)
