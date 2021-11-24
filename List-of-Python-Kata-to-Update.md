@@ -654,7 +654,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Create a frame!](https://www.codewars.com/kata/5672f4e3404d0609ec00000a/python)
 1. [Create Four Letter Birding Codes from Bird Names](https://www.codewars.com/kata/5a580064e6be38fd34000147/python)
 1. [Create palindrome](https://www.codewars.com/kata/5b7bd90ef643c4df7400015d/python)
-1. [Create Phone Number](https://www.codewars.com/kata/525f50e3b73515a6db000b83/python)
 1. [Creating a Bitset, Part 1](https://www.codewars.com/kata/594c6ad5d909ca19e200002f/python)
 1. [Creating a string for an array of objects from a set of words](https://www.codewars.com/kata/5877786688976801ad000100/python)
 1. [Credit Card Checker](https://www.codewars.com/kata/56d55dcdc87df58c81000605/python)
