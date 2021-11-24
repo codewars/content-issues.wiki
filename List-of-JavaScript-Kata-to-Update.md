@@ -709,7 +709,6 @@ Since Node 10.x, we've been using Mocha instead of the custom test framework. Th
 1. [Dumb News: The Truth About CW Leaderboard !](https://www.codewars.com/kata/57e45ce6a20449368f000092/javascript)
 1. [Dummy Epoch - find the gap](https://www.codewars.com/kata/5c6b3da6a6aee243b980ad74/javascript)
 1. [Duplicate Arguments](https://www.codewars.com/kata/520d9c27e9940532eb00018e/javascript)
-1. [Duplicate Encoder](https://www.codewars.com/kata/54b42f9314d9229fd6000d9c/javascript)
 1. [Duplicates. Duplicates Everywhere.](https://www.codewars.com/kata/5e8dd197c122f6001a8637ca/javascript)
 1. [Easy Cyclist's Training](https://www.codewars.com/kata/5879f95892074d769f000272/javascript)
 1. [Easy Diagonal](https://www.codewars.com/kata/559b8e46fa060b2c6a0000bf/javascript)
