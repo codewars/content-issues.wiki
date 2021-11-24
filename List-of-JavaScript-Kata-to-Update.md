@@ -1661,7 +1661,6 @@ Since Node 10.x, we've been using Mocha instead of the custom test framework. Th
 1. [Partition On](https://www.codewars.com/kata/525a037c82bf42b9f800029b/javascript)
 1. [Parts of a list](https://www.codewars.com/kata/56f3a1e899b386da78000732/javascript)
 1. [Password Check - Binary to String](https://www.codewars.com/kata/5a731b36e19d14400f000c19/javascript)
-1. [Password generator](https://www.codewars.com/kata/58ade2233c9736b01d0000b3/javascript)
 1. [Path Finder #2: shortest path](https://www.codewars.com/kata/57658bfa28ed87ecfa00058a/javascript)
 1. [Path Finder #3: the Alpinist](https://www.codewars.com/kata/576986639772456f6f00030c/javascript)
 1. [Path Finder #4: where are you?](https://www.codewars.com/kata/5a0573c446d8435b8e00009f/javascript)
