@@ -2739,7 +2739,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Sum of certain products II](https://www.codewars.com/kata/5715455ae1bf81a64a001671/python)
 1. [Sum of dices](https://www.codewars.com/kata/58ff61d2d6b38ee5270000bc/python)
 1. [Sum of differences between products and LCMs](https://www.codewars.com/kata/56e56756404bb1c950000992/python)
-1. [Sum of Digits / Digital Root](https://www.codewars.com/kata/541c8630095125aba6000c00/python)
 1. [Sum of factorials with letters](https://www.codewars.com/kata/6000883ce39ca6002648e7f2/python)
 1. [Sum of integer combinations](https://www.codewars.com/kata/59f3178e3640cef6d90000d5/python)
 1. [Sum of integers in string](https://www.codewars.com/kata/598f76a44f613e0e0b000026/python)
