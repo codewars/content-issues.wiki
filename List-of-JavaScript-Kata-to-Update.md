@@ -574,7 +574,6 @@ Since Node 10.x, we've been using Mocha instead of the custom test framework. Th
 1. [Create an Evaluator Function Creator](https://www.codewars.com/kata/5e0daf7673aa2c002ab57cd8/javascript)
 1. [Create Four Letter Birding Codes from Bird Names](https://www.codewars.com/kata/5a580064e6be38fd34000147/javascript)
 1. [Create palindrome](https://www.codewars.com/kata/5b7bd90ef643c4df7400015d/javascript)
-1. [Create Phone Number](https://www.codewars.com/kata/525f50e3b73515a6db000b83/javascript)
 1. [Create the base - Dungeon crawler #1](https://www.codewars.com/kata/55f74a7433feba03680000c5/javascript)
 1. [Create Your Own "Promise.all()"](https://www.codewars.com/kata/580e6adffbf2be2e870005c0/javascript)
 1. [Creating Elements with React](https://www.codewars.com/kata/55aac03755b0264947000138/javascript)
