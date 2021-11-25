@@ -188,7 +188,6 @@ Since Node 10.x, we've been using Mocha instead of the custom test framework. Th
 1. [Arrays are Objects](https://www.codewars.com/kata/552fc8d81b59b6b4820000a4/javascript)
 1. [Arrays of cats and dogs](https://www.codewars.com/kata/5a5f48f2880385daac00006c/javascript)
 1. [Arrays of Lists of Sets ](https://www.codewars.com/kata/5a296b571f7f70b0b3000100/javascript)
-1. [Arrays Similar](https://www.codewars.com/kata/51e704f2d8dbace389000279/javascript)
 1. [Article archive and social likes](https://www.codewars.com/kata/5658475ce6919d17e5000017/javascript)
 1. [Ascii Art Generator](https://www.codewars.com/kata/59276216356e51478900005b/javascript)
 1. [ASCII Games: Dance Dance Evolution I](https://www.codewars.com/kata/58f58dc3663082a4ba000033/javascript)
