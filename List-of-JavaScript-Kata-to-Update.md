@@ -879,7 +879,6 @@ Since Node 10.x, we've been using Mocha instead of the custom test framework. Th
 1. [Find the roots of a Quadratic Equation - Easy Version](https://www.codewars.com/kata/58077d541dd451e0d80008dd/javascript)
 1. [Find the smallest](https://www.codewars.com/kata/573992c724fc289553000e95/javascript)
 1. [Find the sum of the roots of a quadratic equation](https://www.codewars.com/kata/57d448c6ba30875437000138/javascript)
-1. [Find the unique number](https://www.codewars.com/kata/55f81f9aa51f9b72a200002f/javascript)
 1. [Find the unique string](https://www.codewars.com/kata/585d8c8a28bc7403ea0000c3/javascript)
 1. [Find the vowels](https://www.codewars.com/kata/5680781b6b7c2be860000036/javascript)
 1. [Find the Word Pair!](https://www.codewars.com/kata/5aaae0f5fd8c069e8c00016e/javascript)
