@@ -2724,7 +2724,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Sum consecutives](https://www.codewars.com/kata/55eeddff3f64c954c2000059/python)
 1. [Sum Even Fibonacci Numbers](https://www.codewars.com/kata/5926624c9b424d10390000bf/python)
 1. [Sum it continuously](https://www.codewars.com/kata/59b44d00bf10a439dd00006f/python)
-1. [Sum of a Geometric Sequence](https://www.codewars.com/kata/589872ad402b3b2cef00058f/python)
 1. [Sum of a nested list](https://www.codewars.com/kata/5a15a4db06d5b6d33c000018/python)
 1. [Sum of a Sequence [Hard-Core Version]](https://www.codewars.com/kata/587a88a208236efe8500008b/python)
 1. [Sum of all  arguments.](https://www.codewars.com/kata/55e31d3b802da5225b0000ff/python)
