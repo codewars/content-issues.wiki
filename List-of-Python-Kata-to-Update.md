@@ -364,7 +364,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Bug Squish!](https://www.codewars.com/kata/5a21f943c5e284d4340000cb/python)
 1. [Build a pile of Cubes](https://www.codewars.com/kata/5592e3bd57b64d00f3000047/python)
 1. [Build a Trie](https://www.codewars.com/kata/5b65c47cbedf7b69ab00066e/python)
-1. [Build Tower](https://www.codewars.com/kata/576757b1df89ecf5bd00073b/python)
 1. [Build Tower Advanced](https://www.codewars.com/kata/57675f3dedc6f728ee000256/python)
 1. [Building  an Adaboost model with Sklearn (Introductory Machine Learning)](https://www.codewars.com/kata/5a21bd361f7f7098e800000c/python)
 1. [Building a Sequence Cocatenating Digits with a Given Order.](https://www.codewars.com/kata/5717924a1c2734e78f000430/python)
