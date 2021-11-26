@@ -710,7 +710,7 @@ _Suggestions:_
 - [ ] https://www.codewars.com/kata/unofficial-fcc-challenge-basic-algorithm-scripting-reverse-a-string
   - available only in Clojure; duplicate of https://www.codewars.com/kata/reversed-strings
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/narcissistic-numbers-1
-  - duplicate to (at least) https://www.codewars.com/kata/narcissistic-numbers
+  - duplicate to (at least) https://www.codewars.com/kata/narcissistic-numbers and https://www.codewars.com/kata/5287e858c6b5a9678200083c
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/switch
   - JS, Ruby; low quality
 - [x] :small_red_triangle: https://www.codewars.com/kata/hello-world
