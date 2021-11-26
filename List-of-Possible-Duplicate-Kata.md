@@ -219,6 +219,11 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] https://www.codewars.com/kata/562846dd1f77ab7c00000033 (6kyu, 4 languages, focusing on word patterns instead of each character)
 - [ ] https://www.codewars.com/kata/58870742c815166a960000af (6kyu, 5 languages, focusing on each character, require effort to find the correct algorithm)
 
+## Doors in the school - Strange principal
+- [ ] https://www.codewars.com/kata/57c15d314677bb2bd4000017 (6 kyu, 5 languages)
+- [ ] https://www.codewars.com/kata/55fc061cc4f485a39900001f (7 kyu, 6 languages)
+ - Same katas.
+
 ## Is n divisible by x and y? / Can we divide it? 
 - [ ] https://www.codewars.com/kata/5545f109004975ea66000086 (8 kyu, 43 languages, 59,189 completions)
 - [ ] https://www.codewars.com/kata/5a2b703dc5e2845c0900005a (8 kyu, 13 languages, 25,124 completions)
