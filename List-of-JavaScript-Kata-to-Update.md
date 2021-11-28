@@ -803,7 +803,6 @@ Since Node 10.x, we've been using Mocha instead of the custom test framework. Th
 1. [Fibonacci on roids](https://www.codewars.com/kata/596144f0ada6db581200004f/javascript)
 1. [Fibonacci, Tribonacci and friends](https://www.codewars.com/kata/556e0fccc392c527f20000c5/javascript)
 1. [Fifa 17 Launch](https://www.codewars.com/kata/57ed6361e77282ee9300019f/javascript)
-1. [Figurate Numbers #2 - Pronic Number](https://www.codewars.com/kata/55b1e5c4cbe09e46b3000034/javascript)
 1. [Figure Out the Notes](https://www.codewars.com/kata/5602e85d255e3240c2000024/javascript)
 1. [File Finder](https://www.codewars.com/kata/59de9e6a28fcedb892000142/javascript)
 1. [File Size Trouble!](https://www.codewars.com/kata/5a15d44fffe75f2eeb000144/javascript)
