@@ -25,7 +25,6 @@ This section lists kata that failed to update to Python 3.8 automatically.
 1. [Linear Equation Solver](https://www.codewars.com/kata/56d6d927c9ae3f115b0008dd/python)
 1. [Ludicrous Coloured Triangles](https://www.codewars.com/kata/5b84d6d6b2f82f34d00000d7/python)
 1. [Math expression [HARD][CODE-GOLF]](https://www.codewars.com/kata/5b05a8dd91cc5739df0000aa/python)
-1. [One Line Task: Circle Intersection](https://www.codewars.com/kata/5908242330e4f567e90000a3/python)
 1. [Polynomial from Points](https://www.codewars.com/kata/5cacf1bd1c76fe00256b8983/python)
 1. [Regex to Match Significant Figures](https://www.codewars.com/kata/5c690911ff00de3c284d41d9/python)
 1. [Regular Expression for Binary Numbers Divisible by n](https://www.codewars.com/kata/5993c1d917bc97d05d000068/python)
