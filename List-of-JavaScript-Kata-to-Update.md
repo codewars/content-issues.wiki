@@ -2263,7 +2263,6 @@ Since Node 10.x, we've been using Mocha instead of the custom test framework. Th
 1. [Tabs to spaces](https://www.codewars.com/kata/5779474882d7d0a10f000005/javascript)
 1. [Tail Call Optimization](https://www.codewars.com/kata/59e1ee463d09a75a4400003b/javascript)
 1. [Take a Number And Sum  Its Digits Raised To The Consecutive Powers And ....¡Eureka!!](https://www.codewars.com/kata/5626b561280a42ecc50000d1/javascript)
-1. [Take a picture !](https://www.codewars.com/kata/56c9f47b0844d85f81000fc2/javascript)
 1. [Take an Arrow to the knee, Functionally](https://www.codewars.com/kata/559f3123e66a7204f000009f/javascript)
 1. [Take It or Leave It Interview Strategy](https://www.codewars.com/kata/5390ae7acd51b62a040009fc/javascript)
 1. [Take the Derivative](https://www.codewars.com/kata/5963c18ecb97be020b0000a2/javascript)
