@@ -212,7 +212,6 @@ These are grouped by the translator unless the translator only did one.
 1. [Fibonacci on roids](https://www.codewars.com/kata/596144f0ada6db581200004f/ruby)
 1. [Fibonacci, Tribonacci and friends](https://www.codewars.com/kata/556e0fccc392c527f20000c5/ruby)
 1. [Figurate Numbers #1 - Pentagonal Number](https://www.codewars.com/kata/55ab9eee6badbdaf72000075/ruby)
-1. ~[Filter the number](https://www.codewars.com/kata/55b051fac50a3292a9000025/ruby)~
 1. [Find Factors Down to Limit](https://www.codewars.com/kata/58f6024e1e26ec376900004f/ruby)
 1. [Find The  Minimum Number Divisible by Integers of an Array I](https://www.codewars.com/kata/56f245a7e40b70f0e3000130/ruby)
 1. [Find The Duplicated Number in a Consecutive Unsorted List - Tougher Version](https://www.codewars.com/kata/558f0553803bc3c4720000af/ruby)
@@ -238,7 +237,6 @@ These are grouped by the translator unless the translator only did one.
 1. [Finish Guess the Number Game](https://www.codewars.com/kata/568018a64f35f0c613000054/ruby)
 1. [Fix the Bugs (Syntax) - My First Kata](https://www.codewars.com/kata/56aed32a154d33a1f3000018/ruby)
 1. [Fix your code before the garden dies! ](https://www.codewars.com/kata/57158fb92ad763bb180004e7/ruby)
-1. ~[Freudian translator ](https://www.codewars.com/kata/5713bc89c82eff33c60009f7/ruby)~
 1. [Fruit string calculator](https://www.codewars.com/kata/57b9fc5b8f5813384a000aa3/ruby)
 1. [Fuel economy converter (mpg  <-> L/100 km)](https://www.codewars.com/kata/558aa460dcfb4a94c40001d7/ruby)
 1. [Fuel usage reporting](https://www.codewars.com/kata/55cb8b5ddd6a67fef7000070/ruby)
@@ -1185,7 +1183,7 @@ These are grouped by the translator unless the translator only did one.
 1. [N-Dimensional Vector Magnitude](https://www.codewars.com/kata/5806c2f897dba05dd900004c/ruby)
 1. [Non Decomposable Primes as Sums of Perfect Squares](https://www.codewars.com/kata/561c34b31dbb1b11640000de/ruby)
 1. [Odd-Even String Sort](https://www.codewars.com/kata/580755730b5a77650500010c/ruby)
-1. [Padovan numbers](https://www.codewars.com/kata/5803ee0ed5438edcc9000087/ruby)
+1. ~[Padovan numbers](https://www.codewars.com/kata/5803ee0ed5438edcc9000087/ruby)~
 1. [Pandigital Powers](https://www.codewars.com/kata/572a0fd8984419070e000491/ruby)
 1. [Possible Triangles Formed with Available Iron Rods](https://www.codewars.com/kata/57fed94368d4775c320000c2/ruby)
 1. [Prime Sextuplets](https://www.codewars.com/kata/57bf7fae3b3164dcac000352/ruby)
