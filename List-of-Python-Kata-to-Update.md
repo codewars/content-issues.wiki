@@ -1821,7 +1821,7 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Odd-Even String Sort](https://www.codewars.com/kata/580755730b5a77650500010c/python)
 1. [Odd-heavy Array](https://www.codewars.com/kata/59c7e477dcc40500f50005c7/python)
 1. [Odd-squares traversal](https://www.codewars.com/kata/5e8e8ab706bad500165575b9/python)
-1. [Odd/Even number of divisors](https://www.codewars.com/kata/55830eec3e6b6c44ff000040/python)
+1. ~[Odd/Even number of divisors](https://www.codewars.com/kata/55830eec3e6b6c44ff000040/python)~
 1. [Odder than the rest](https://www.codewars.com/kata/5d6ee508aa004c0019723c1c/python)
 1. [Odder than the rest - 2](https://www.codewars.com/kata/5d72704499ee62001a7068c7/python)
 1. [Odds-Index](https://www.codewars.com/kata/5a941f4e1a60f6e8a70025fe/python)
