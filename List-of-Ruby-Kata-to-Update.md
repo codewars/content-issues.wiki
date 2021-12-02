@@ -570,7 +570,7 @@ These are grouped by the translator unless the translator only did one.
 1. [Temperature analysis I](https://www.codewars.com/kata/588e0f11b7b4a5b373000041/ruby)
 1. [Testing the Porges hypothesis](https://www.codewars.com/kata/5adf3cd70774db8e8c000007/ruby)
 1. [Text align justify](https://www.codewars.com/kata/537e18b6147aa838f600001b/ruby)
-1. [The Book of Mormon](https://www.codewars.com/kata/58373ba351e3b615de0001c3/ruby)
+1. ~[The Book of Mormon](https://www.codewars.com/kata/58373ba351e3b615de0001c3/ruby)~
 1. [The Coins of Ter | Round to the Next N](https://www.codewars.com/kata/55d38b959f9c33f3fb00007d/ruby)
 1. [The Ladies of ENIAC](https://www.codewars.com/kata/56d31aaefd3a52902a000d66/ruby)
 1. [The Lazy Startup Office](https://www.codewars.com/kata/578fdcfc75ffd1112c0001a1/ruby)
