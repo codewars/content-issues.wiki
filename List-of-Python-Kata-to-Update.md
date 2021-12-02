@@ -1084,7 +1084,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Free pizza](https://www.codewars.com/kata/595910299197d929a10005ae/python)
 1. [Frequency Analysis With Buckets](https://www.codewars.com/kata/5ac95cb05624bac42e000005/python)
 1. [Friday the 13th Part 1](https://www.codewars.com/kata/5925acf31a9825d616000e74/python)
-1. ~[Friends](https://www.codewars.com/kata/5ad29cd95e8240dd85000b54/python)~
 1. [Friends with Mangoes](https://www.codewars.com/kata/5e0a089cd77216002314bfb6/python)
 1. [Frogificator](https://www.codewars.com/kata/59f6d96d27402f9329000081/python)
 1. [From-To-Step Sequence Generator](https://www.codewars.com/kata/56459c0df289d97bd7000083/python)
@@ -1857,7 +1856,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Packet Delivery -- Enforcing Constraints](https://www.codewars.com/kata/587e1ef6f1a2534bbe0001ef/python)
 1. [packing rectangles](https://www.codewars.com/kata/5eee6c930514550026cefe9e/python)
 1. [Packing your backpack](https://www.codewars.com/kata/5a51717fa7ca4d133f001fdf/python)
-1. ~[Padovan numbers](https://www.codewars.com/kata/5803ee0ed5438edcc9000087/python)~
 1. [PaginationHelper](https://www.codewars.com/kata/515bb423de843ea99400000a/python)
 1. [Pair of gloves](https://www.codewars.com/kata/58235a167a8cb37e1a0000db/python)
 1. [Pair Zeros](https://www.codewars.com/kata/54e2213f13d73eb9de0006d2/python)
