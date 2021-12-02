@@ -2354,7 +2354,7 @@ These are grouped by the translator unless the translator only did one.
 1. [NATO Phonetic Alphabet Ruby](https://www.codewars.com/kata/548113c7d68e97048a00026a/ruby)
 1. [Triangular matrices.](https://www.codewars.com/kata/551602850cc0afa0a60000e6/ruby)
 1. [Triangle number check](https://www.codewars.com/kata/557e8a141ca1f4caa70000a6/ruby)
-1. [Odd/Even number of divisors](https://www.codewars.com/kata/55830eec3e6b6c44ff000040/ruby)
+1. ~[Odd/Even number of divisors](https://www.codewars.com/kata/55830eec3e6b6c44ff000040/ruby)~
 1. [Enigeliisohe too Eniigeeliiisoohee Toroanisoliatooro](https://www.codewars.com/kata/55a5d97d81a010881800004a/ruby)
 1. [Crack the Encrypted Email](https://www.codewars.com/kata/55ff2ca7d49961915600000e/ruby)
 1. [Next level string padding](https://www.codewars.com/kata/56f3ca069821793533000a3a/ruby)
