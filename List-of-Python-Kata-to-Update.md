@@ -1857,7 +1857,7 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Packet Delivery -- Enforcing Constraints](https://www.codewars.com/kata/587e1ef6f1a2534bbe0001ef/python)
 1. [packing rectangles](https://www.codewars.com/kata/5eee6c930514550026cefe9e/python)
 1. [Packing your backpack](https://www.codewars.com/kata/5a51717fa7ca4d133f001fdf/python)
-1. [Padovan numbers](https://www.codewars.com/kata/5803ee0ed5438edcc9000087/python)
+1. ~[Padovan numbers](https://www.codewars.com/kata/5803ee0ed5438edcc9000087/python)~
 1. [PaginationHelper](https://www.codewars.com/kata/515bb423de843ea99400000a/python)
 1. [Pair of gloves](https://www.codewars.com/kata/58235a167a8cb37e1a0000db/python)
 1. [Pair Zeros](https://www.codewars.com/kata/54e2213f13d73eb9de0006d2/python)
