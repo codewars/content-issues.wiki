@@ -1353,7 +1353,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Invalid Input - Error Handling #1](https://www.codewars.com/kata/55e6125ad777b540d9000042/python)
 1. [Invalid Login - Bug Fixing #11](https://www.codewars.com/kata/55e4c52ad58df7509c00007e/python)
 1. [Invert The Triangle](https://www.codewars.com/kata/5a224a15ee1aaef6e100005a/python)
-1. [Invert values](https://www.codewars.com/kata/5899dc03bc95b1bf1b0000ad/python)
 1. [IPv4 Parser](https://www.codewars.com/kata/556d120c7c58dacb9100008b/python)
 1. [IPv4 to int32](https://www.codewars.com/kata/52ea928a1ef5cfec800003ee/python)
 1. [IPv4 Validator](https://www.codewars.com/kata/57193694938fcdfe3a001dd7/python)
