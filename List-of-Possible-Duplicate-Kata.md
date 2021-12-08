@@ -686,9 +686,9 @@ _Suggestions:_
   - Differ only on details, when string must be trimmed to 0.
 
 ## valid braces
-- [ ] https://www.codewars.com/kata/5277c8a221e209d3f6000b56 (6kyu, high completion, many languages, input only consist of “()[]{}”)
-- [ ] https://www.codewars.com/kata/54b80308488cb6cd31000161 (6kyu, 6 languages, same as above)
-- [ ] https://www.codewars.com/kata/52774a314c2333f0a7000688 (Over-ranked at 5kyu, many languages, input only consists of “()”)
+- [ ] [Valid Braces](https://www.codewars.com/kata/5277c8a221e209d3f6000b56) (6kyu, high completion, many languages, input only consist of “()[]{}”)
+- [ ] [Checking Groups](https://www.codewars.com/kata/54b80308488cb6cd31000161) (6kyu, 6 languages, same as above)
+- [ ] [Valid Parentheses](https://www.codewars.com/kata/52774a314c2333f0a7000688) (Over-ranked at 5kyu, many languages, input only consists of “()”)
 
 ## Vector class
 
