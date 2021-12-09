@@ -1840,7 +1840,6 @@ Since Node 10.x, we've been using Mocha instead of the custom test framework. Th
 1. [Remove Zeros](https://www.codewars.com/kata/52aae14aa7fd03d57400058f/javascript)
 1. [ReOrdering](https://www.codewars.com/kata/5785cd91a1b8d5c06e000007/javascript)
 1. [repeatIt](https://www.codewars.com/kata/557af9418895e44de7000053/javascript)
-1. [Replace letters](https://www.codewars.com/kata/5a4331b18f27f2b31f000085/javascript)
 1. [Replace Noun Phrases with Pronouns](https://www.codewars.com/kata/5c466083a4db1e0f49ddcb30/javascript)
 1. [Replace values with strings](https://www.codewars.com/kata/58dc46b8fffa53a79e00009d/javascript)
 1. [Replacement cipher](https://www.codewars.com/kata/560bdb1bf670e3c2720000c2/javascript)
