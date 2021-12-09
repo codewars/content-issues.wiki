@@ -474,6 +474,11 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] [Minimum Number of Coins](https://www.codewars.com/kata/557f138eb472f5caa7000062)
 - [ ] [Minimum dollar bill's count](https://www.codewars.com/kata/58e4d3530e1018e155000058)
 
+## Morse Decoder
+
+- [ ] [Decode Morse](https://www.codewars.com/kata/54b0306c56f22d0bf9000ffb)
+- [ ] [Decode the Morse code](https://www.codewars.com/kata/54b724efac3d5402db00065e)
+
 ## Multiplication table
 - [ ] https://www.codewars.com/kata/5432fd1c913a65b28f000342 (three languages, lesser completion)
 - [ ] https://www.codewars.com/kata/534d2f5b5371ecf8d2000a08 (more languages, more completion)
