@@ -1472,7 +1472,6 @@ Since Node 10.x, we've been using Mocha instead of the custom test framework. Th
 1. [multiply(value, times)](https://www.codewars.com/kata/54a305521817ec2f1b001512/javascript)
 1. [Mutate My Strings](https://www.codewars.com/kata/59bc0059bf10a498a6000025/javascript)
 1. [Mutual Recursion](https://www.codewars.com/kata/53a1eac7e0afd3ad3300008b/javascript)
-1. [My Aunt Sally](https://www.codewars.com/kata/5a15ffaa32b8b9271d000057/javascript)
 1. [myjinxin katas #001 : Rotate, Remove, Rerurn](https://www.codewars.com/kata/57dab71714e53f4bc9000310/javascript)
 1. [myjinxin katas #002 : Hotel room number](https://www.codewars.com/kata/57dde8f7f6df9b27cd001324/javascript)
 1. [myjinxin katas #003 : Crossword puzzle](https://www.codewars.com/kata/57e0954f7db0a256710009f5/javascript)
