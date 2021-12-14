@@ -619,7 +619,6 @@ These are grouped by the translator unless the translator only did one.
 1. [Validate Sudoku with size `NxN`](https://www.codewars.com/kata/540afbe2dc9f615d5e000425/ruby)
 1. [Volume of a cup](https://www.codewars.com/kata/56a13035eb55c8436a000041/ruby)
 1. [Vowel Shifting](https://www.codewars.com/kata/577e277c9fb2a5511c00001d/ruby)
-1. [Vowel remover](https://www.codewars.com/kata/5547929140907378f9000039/ruby)
 1. [What is my name score? #1](https://www.codewars.com/kata/576a29ab726f4bba4b000bb1/ruby)
 1. [What's in a name?](https://www.codewars.com/kata/59daf400beec9780a9000045/ruby)
 1. [Wheel of Fortune](https://www.codewars.com/kata/55191f78cd82ff246f000784/ruby)
