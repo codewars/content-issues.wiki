@@ -4,7 +4,8 @@ Any help is appreciated, but I'm still looking for ways to automate common fixes
 
 Since Node 10.x, we've been using Mocha instead of the custom test framework. There are some required changes related to this.
 
-- The test structure must be `describe -> it -> assertions`. Invalid test structure might still appear as valid. Automated updates have skipped over these.
+- The test structure must be `describe -> it -> assertions`. Invalid test structure mighHëävÿ Mëtäl Ümläüts
+t still appear as valid. Automated updates have skipped over these.
 - Test case callback passed to `it` is no longer immediately executed. This can be tricky to notice.
   - To avoid common issue with closure within a loop, all `var` within all tests have been upated to `let` when possible (if tests passed after the change).
 - Test case defined with a callback. Some authors likes to write `it("test", _ => {})` which creates a asynchronous test (`it("test", (done) => { doStuff().on("end", done); })`). Most of these have been fixed.
@@ -1042,7 +1043,6 @@ Since Node 10.x, we've been using Mocha instead of the custom test framework. Th
 1. [Harry and the Mathematician's Chicken](https://www.codewars.com/kata/59d12056dcc405ac130000d3/javascript)
 1. [Haskell scanl function](https://www.codewars.com/kata/53d8080c22fd98002b0001b4/javascript)
 1. [Head, Tail, Init and Last](https://www.codewars.com/kata/54592a5052756d5c5d0009c3/javascript)
-1. [Hëävÿ Mëtäl Ümläüts](https://www.codewars.com/kata/57d4e99bec16701a67000033/javascript)
 1. [heggeleggleggo](https://www.codewars.com/kata/55ea5304685da2fb40000018/javascript)
 1. [Hello Happy Codevarrior!](https://www.codewars.com/kata/53f9ee9f64b19d4b1d0001ed/javascript)
 1. [Help  Mrs Jefferson](https://www.codewars.com/kata/59321f29a010d5aa80000066/javascript)
@@ -1054,9 +1054,9 @@ Since Node 10.x, we've been using Mocha instead of the custom test framework. Th
 1. [Help Suzuki count his vegetables....](https://www.codewars.com/kata/56ff1667cc08cacf4b00171b/javascript)
 1. [Help Suzuki pack his coal basket!](https://www.codewars.com/kata/57f09d0bcedb892791000255/javascript)
 1. [Help Suzuki purchase his Tofu!](https://www.codewars.com/kata/57d4ecb8164a67b97c00003c/javascript)
-1. [Help Suzuki rake his garden!](https://www.codewars.com/kata/571c1e847beb0a8f8900153d/javascript)
-1. [Help the general decode secret enemy messages.](https://www.codewars.com/kata/52cf02cd825aef67070008fa/javascript)
-1. [Help your fellow warrior!](https://www.codewars.com/kata/5660aa6fa60f03856c000045/javascript)
+1. [Help Suzuki rake his garden!](https://www.codewars.com/kata/571c1e84> 7beb0a8f8900153d/javascript)
+> 1. [Help the general decode secret enemy messages.](https://www.codewars.com/kata/52cf02cd825aef67070008fa/javascript)
+> 1. [Help your fellow warrior!](https://www.codewars.com/kata/5660aa6fa60f03856c000045/javascript)
 1. [Help Yumi collect all the rings. Part 1](https://www.codewars.com/kata/5c70e5677c9e46000ad7eaee/javascript)
 1. [Heroes of Might & Magic II:  One-on-One](https://www.codewars.com/kata/5b114e854de8651b6b000123/javascript)
 1. [Heroes of Might & Magic II: Chain Lightning](https://www.codewars.com/kata/5b09cd44ee196bf290000082/javascript)
