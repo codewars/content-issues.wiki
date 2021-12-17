@@ -1273,7 +1273,6 @@ t still appear as valid. Automated updates have skipped over these.
 1. [Laxative Shot Roulette ](https://www.codewars.com/kata/5b02ae6aa2afd8f1b4001ba4/javascript)
 1. [Lazy Chain](https://www.codewars.com/kata/583353eab189a5b860000049/javascript)
 1. [Lazy evaluation](https://www.codewars.com/kata/53c2502d1dfa43f6420001e6/javascript)
-1. [Lazy Repeater](https://www.codewars.com/kata/51fc3beb41ecc97ee20000c3/javascript)
 1. [League Champions](https://www.codewars.com/kata/5c54b825fbce9c000122a280/javascript)
 1. [Left$   and   Right$](https://www.codewars.com/kata/53f211b159c3fcec3d000efa/javascript)
 1. [Length of words](https://www.codewars.com/kata/58dfcb8c010a94e4f700004d/javascript)
