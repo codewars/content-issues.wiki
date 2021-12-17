@@ -1452,7 +1452,6 @@ t still appear as valid. Automated updates have skipped over these.
 1. [Multi Line Task: GCD Function](https://www.codewars.com/kata/59354ece32fb82522f000002/javascript)
 1. [Multi Line Task++: Hello World](https://www.codewars.com/kata/5935558a32fb828aad001213/javascript)
 1. [Multi Line Task∞: Hello World](https://www.codewars.com/kata/59a421985eb5d4bb41000031/javascript)
-1. [Multidimensional array](https://www.codewars.com/kata/5a34e2eab6cfd7fcbc000008/javascript)
 1. [Multiple implications](https://www.codewars.com/kata/58f671ee5522a9c33800009b/javascript)
 1. [Multiple of  index](https://www.codewars.com/kata/5a34b80155519e1a00000009/javascript)
 1. [Multiple remainder of the division](https://www.codewars.com/kata/5a2f83daee1aae4f1c00007e/javascript)
