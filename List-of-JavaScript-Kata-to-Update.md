@@ -1617,7 +1617,6 @@ t still appear as valid. Automated updates have skipped over these.
 1. [One Line Wonder: Sum All Even Fibonacci Numbers](https://www.codewars.com/kata/596d2447c4a959794d000007/javascript)
 1. [One Line: Even Check](https://www.codewars.com/kata/59bcde54590b86479e000d71/javascript)
 1. [One Line: Even Odd Converter](https://www.codewars.com/kata/59bde415e82e31b811001a04/javascript)
-1. [ONE ONe One one](https://www.codewars.com/kata/588ac50727eb94c87700001f/javascript)
 1. [One Variable Second Degree Equation Solver ](https://www.codewars.com/kata/560ae2027dc9033b5e0000c2/javascript)
 1. [Ones' Complement](https://www.codewars.com/kata/59b11f57f322e5da45000254/javascript)
 1. [Onion array](https://www.codewars.com/kata/59b2883c5e2308b54d000013/javascript)
