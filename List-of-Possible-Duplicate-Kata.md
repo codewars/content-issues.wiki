@@ -465,10 +465,6 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] https://www.codewars.com/kata/52f4261c95d6bff39a003096
 - [ ] https://www.codewars.com/kata/56001790ac99763af400008c
 
-## Median
-- [ ] https://www.codewars.com/kata/5864eb8039c5ab9cd400005c (7kyu, 6 languages, one issue)
-- [ ] https://www.codewars.com/kata/582609930626631a9600003e (7kyu, 6 languages)
-
 ## Minimum Coin Change
 
 - [ ] [Simple Fun #165: Withdraw](https://www.codewars.com/kata/58afce23b0e8046a960000eb)
@@ -481,14 +477,6 @@ _Suggestion: retire the beta (ruby only) version._
 
 - [ ] [Decode Morse](https://www.codewars.com/kata/54b0306c56f22d0bf9000ffb)
 - [ ] [Decode the Morse code](https://www.codewars.com/kata/54b724efac3d5402db00065e)
-
-## Multiplication table
-- [ ] https://www.codewars.com/kata/5432fd1c913a65b28f000342 (three languages, lesser completion)
-- [ ] https://www.codewars.com/kata/534d2f5b5371ecf8d2000a08 (more languages, more completion)
-
-## Number of inversion
-- [ ] https://www.codewars.com/kata/537529f42993de0e0b00181f (more languages, 6kyu)
-- [ ] https://www.codewars.com/kata/5728a1bc0838ffea270018b2 (python only, 7kyu)
 
 ## Number of partitions of an integer
 - [ ] [Explosive Sum](https://www.codewars.com/kata/52ec24228a515e620b0005e) (4kyu, Python, JS, Ruby, Haskell, C++, 4,511 completions)
