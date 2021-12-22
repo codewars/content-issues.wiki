@@ -146,6 +146,8 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] https://www.codewars.com/kata/caeser-encryption
 - [ ] https://www.codewars.com/kata/dbftbs-djqifs
 - [ ] https://www.codewars.com/kata/caesar-cipher-helper
+- [ ] https://www.codewars.com/kata/57b2020eb69bfcbf64000375 (move 1 position to right)
+- [ ] https://www.codewars.com/kata/565b9d6f8139573819000056 (flip a-z --> z-a)
 - [x] :small_orange_diamond: ~~https://www.codewars.com/kata/caesar-cipher-1~~
 - [x] :small_orange_diamond: ~~https://www.codewars.com/kata/unofficial-fcc-challenge-basic-algorithm-scripting-caesars-cipher~~
 - [x] :small_orange_diamond: ~~https://www.codewars.com/kata/cryptography-caesar-cipher~~
