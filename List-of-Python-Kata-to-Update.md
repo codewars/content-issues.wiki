@@ -786,7 +786,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Dota 2 Bots - Pudge's Meat Hook](https://www.codewars.com/kata/5a0511b8697598c8c9000069/python)
 1. [Double Char](https://www.codewars.com/kata/56b1f01c247c01db92000076/python)
 1. [Double Even Magic Square](https://www.codewars.com/kata/570e0a6ce5c9a0a8c4000bbb/python)
-1. [Double Every Other](https://www.codewars.com/kata/5809c661f15835266900010a/python)
 1. [Double Trouble](https://www.codewars.com/kata/57f7796697d62fc93d0001b8/python)
 1. [Doubly Linked List](https://www.codewars.com/kata/58901ac726bd581274000096/python)
 1. [Down Arrow With Numbers](https://www.codewars.com/kata/5645b24e802c6326f7000049/python)
