@@ -2588,7 +2588,6 @@ t still appear as valid. Automated updates have skipped over these.
 1. [Word Patterns](https://www.codewars.com/kata/562846dd1f77ab7c00000033/javascript)
 1. [Word Segmentation: MaxMatch](https://www.codewars.com/kata/5be350bcce5afad8020000d6/javascript)
 1. [Wordify an integer](https://www.codewars.com/kata/553a2461098c64ae53000041/javascript)
-1. [Words to Hex](https://www.codewars.com/kata/596e91b48c92ceff0c00001f/javascript)
 1. [Wordsearch](https://www.codewars.com/kata/5545f847bd94d050be00011d/javascript)
 1. [WordSquare](https://www.codewars.com/kata/578e07d590f2bb8d3300001d/javascript)
 1. [Working from Home - Lunchtime Beer](https://www.codewars.com/kata/58120969784095e1c8000090/javascript)
