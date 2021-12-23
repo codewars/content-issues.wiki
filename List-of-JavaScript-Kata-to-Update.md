@@ -11,6 +11,16 @@ t still appear as valid. Automated updates have skipped over these.
 - Test case defined with a callback. Some authors likes to write `it("test", _ => {})` which creates a asynchronous test (`it("test", (done) => { doStuff().on("end", done); })`). Most of these have been fixed.
 - Old assertions are still available in Node 10. It's also available in Node 12 with `const Test = require("@codewars/test-compat");`. Updating to Chai assertions can be done later with codemod, so it can be skipped.
 
+Use the new "Fork" feature to update kata:
+
+![](https://user-images.githubusercontent.com/639336/145141942-4808f278-e911-4e50-9960-4a864219a3e5.png)
+
+You don't need to open an issue/suggestion and wait to edit. Forking a kata in a language is similar to forking an approved translation, but better because
+- all languages can be forked, including those added directly in Kata Editor and the original language
+- it's never outdated because it forks from the kata
+
+You should see "Fork" when viewing a kata with the language you've completed in selected. Click that to open a translation editor with the current version filled in. The proposed changes can be merged or rejected after publishing, just like translations.
+
 ## List of Node 8.x Kata
 
 1. [ Calculate Fibonacci  return count of digit occurrences](https://www.codewars.com/kata/5779f894ec8832493f00002d/javascript)
@@ -1054,9 +1064,9 @@ t still appear as valid. Automated updates have skipped over these.
 1. [Help Suzuki count his vegetables....](https://www.codewars.com/kata/56ff1667cc08cacf4b00171b/javascript)
 1. [Help Suzuki pack his coal basket!](https://www.codewars.com/kata/57f09d0bcedb892791000255/javascript)
 1. [Help Suzuki purchase his Tofu!](https://www.codewars.com/kata/57d4ecb8164a67b97c00003c/javascript)
-1. [Help Suzuki rake his garden!](https://www.codewars.com/kata/571c1e84> 7beb0a8f8900153d/javascript)
-> 1. [Help the general decode secret enemy messages.](https://www.codewars.com/kata/52cf02cd825aef67070008fa/javascript)
-> 1. [Help your fellow warrior!](https://www.codewars.com/kata/5660aa6fa60f03856c000045/javascript)
+1. [Help Suzuki rake his garden!](https://www.codewars.com/kata/571c1e847beb0a8f8900153d/javascript)
+1. [Help the general decode secret enemy messages.](https://www.codewars.com/kata/52cf02cd825aef67070008fa/javascript)
+1. [Help your fellow warrior!](https://www.codewars.com/kata/5660aa6fa60f03856c000045/javascript)
 1. [Help Yumi collect all the rings. Part 1](https://www.codewars.com/kata/5c70e5677c9e46000ad7eaee/javascript)
 1. [Heroes of Might & Magic II:  One-on-One](https://www.codewars.com/kata/5b114e854de8651b6b000123/javascript)
 1. [Heroes of Might & Magic II: Chain Lightning](https://www.codewars.com/kata/5b09cd44ee196bf290000082/javascript)
