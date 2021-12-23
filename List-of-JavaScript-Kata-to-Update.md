@@ -2317,7 +2317,6 @@ t still appear as valid. Automated updates have skipped over these.
 1. [The observed PIN](https://www.codewars.com/kata/5263c6999e0f40dee200059d/javascript)
 1. [The Office I - Outed](https://www.codewars.com/kata/57ecf6efc7fe13eb070000e1/javascript)
 1. [The Office II - Boredom Score](https://www.codewars.com/kata/57ed4cef7b45ef8774000014/javascript)
-1. [The Office V - Find a Chair ](https://www.codewars.com/kata/57f6051c3ff02f3b7300008b/javascript)
 1. [The Office VII - Expression of Interest](https://www.codewars.com/kata/57fe54302ad2dc1c8e00081e/javascript)
 1. [The old switcheroo](https://www.codewars.com/kata/55d410c492e6ed767000004f/javascript)
 1. [The old switcheroo 2](https://www.codewars.com/kata/55d6a0e4ededb894be000005/javascript)
