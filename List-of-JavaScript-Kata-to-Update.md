@@ -2292,7 +2292,6 @@ t still appear as valid. Automated updates have skipped over these.
 1. [The Deca Tree](https://www.codewars.com/kata/5acf710f46b4cb00810001e2/javascript)
 1. [The Desperate Rocket Scientist](https://www.codewars.com/kata/52a224d9e6d7a078200007b2/javascript)
 1. [The Enigma Machine - Part 1: The Plugboard](https://www.codewars.com/kata/5523b97ac8f5025c45000900/javascript)
-1. [The Fool's day](https://www.codewars.com/kata/59a3f82749ae65de2c000050/javascript)
 1. [The fusc function  -- Part 1](https://www.codewars.com/kata/570409d3d80ec699af001bf9/javascript)
 1. [The fusc function -- Part 2](https://www.codewars.com/kata/57040e445a726387a1001cf7/javascript)
 1. [The good old olden early years](https://www.codewars.com/kata/52de672aa5bde77f360003bf/javascript)
