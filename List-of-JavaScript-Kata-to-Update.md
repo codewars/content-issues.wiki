@@ -2182,7 +2182,6 @@ You should see "Fork" when viewing a kata with the language you've completed in 
 1. [String subpattern recognition I](https://www.codewars.com/kata/5a49f074b3bfa89b4c00002b/javascript)
 1. [String subpattern recognition II](https://www.codewars.com/kata/5a4a391ad8e145cdee0000c4/javascript)
 1. [String subpattern recognition III](https://www.codewars.com/kata/5a4a2973d8e14586c700000a/javascript)
-1. [String Suffixes](https://www.codewars.com/kata/559d34cb2e65e765b90000f0/javascript)
 1. [String Templates - Bug Fixing #5](https://www.codewars.com/kata/55c90cad4b0fe31a7200001f/javascript)
 1. [Strings to numbers](https://www.codewars.com/kata/5872d6eba44cfcd500000153/javascript)
 1. [Strings, strings, strings (Easy)](https://www.codewars.com/kata/56d6b921c9ae3fd926000601/javascript)
