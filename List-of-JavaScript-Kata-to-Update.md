@@ -484,7 +484,6 @@ You should see "Fork" when viewing a kata with the language you've completed in 
 1. [Colored Hexes!](https://www.codewars.com/kata/57e17750621bca9e6f00006f/javascript)
 1. [Colour Association](https://www.codewars.com/kata/56d6b7e43e8186c228000637/javascript)
 1. [Coloured Lattice Points Forming Coloured Triangles](https://www.codewars.com/kata/57cebf1472f98327760003cd/javascript)
-1. [Combinations](https://www.codewars.com/kata/57f65eec6730511aad00017f/javascript)
 1. [Combine objects](https://www.codewars.com/kata/56bd9e4b0d0b64eaf5000819/javascript)
 1. [Combining Records](https://www.codewars.com/kata/52e77537ba20f9d51f000486/javascript)
 1. [Common array elements](https://www.codewars.com/kata/5a6225e5d8e145b540000127/javascript)
