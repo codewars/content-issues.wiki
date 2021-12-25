@@ -494,6 +494,11 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] https://www.codewars.com/kata/548113c7d68e97048a00026a
  - The second is a duplicate badly designed (provides an array with typos), available only in Ruby. The first is older, available in Ruby and several others. No reason to keep the second one. 
 
+## One's complement
+- [ ] [Ones' Complement](https://www.codewars.com/kata/59b11f57f322e5da45000254) (1,066 completions, 5 languages)
+- [ ] [The Office III - Broken Photocopier](https://www.codewars.com/kata/57ed56657b45ef922300002b) (2,634 completions, 10 languages)
+ - Same kata (swap '1' and '0' in a binary string)
+
 ## Palindrome builder
 
 - [ ] [Simple Fun #78: Build Palindrome](https://www.codewars.com/kata/58942f9175f2c78f4b000108)
