@@ -677,6 +677,7 @@ _Suggestions:_
 - [ ] [Trimming a string](https://www.codewars.com/kata/563fb342f47611dae800003c/)
 - [ ] [Truncate a string!](https://www.codewars.com/kata/57af26297f75b57d1f000225)
   - Differ only on details, when string must be trimmed to 0.
+- [ ] https://www.codewars.com/kata/5208fc3cb613bc725f000142
 
 ## valid braces
 - [ ] [Valid Braces](https://www.codewars.com/kata/5277c8a221e209d3f6000b56) (6kyu, high completion, many languages, input only consist of “()[]{}”)
