@@ -582,11 +582,6 @@ Basically, they're all asking the same requirements.
 - [ ] https://www.codewars.com/kata/589d36bbb6c071f7c20000f7
  - Exactly same katas, except that one expects true when the other expects false (and reciprocally).
 
-## Read the time
-- [ ] [What time is it?](https://www.codewars.com/kata/596218bb6878a33ca20000aa) (6kyu, Java and JS only, AM && PM involved but can be discarded)
-- [ ] [Read the time](https://www.codewars.com/kata/5c2b4182ac111c05cf388858) (6kyu, 7 languages, time in 24 hour format, Differ from above only on use of hyphen)
-- [ ] [Speaking clock](https://www.codewars.com/kata/speaking-clock/python) (6kyu, Java && Python only, result should be rounded to the next full 5 minutes)
-
 ## Repeating strings
 - [ ] https://www.codewars.com/kata/57a0e5c372292dd76d000d7e (8kyu, many languages, high completion)
 - [ ] https://www.codewars.com/kata/585a1a227cb58d8d740001c3 (7kyu, same as above)
