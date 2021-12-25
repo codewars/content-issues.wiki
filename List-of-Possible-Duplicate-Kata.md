@@ -148,6 +148,7 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] https://www.codewars.com/kata/caesar-cipher-helper
 - [ ] https://www.codewars.com/kata/57b2020eb69bfcbf64000375 (move 1 position to right)
 - [ ] https://www.codewars.com/kata/565b9d6f8139573819000056 (flip a-z --> z-a)
+- [ ] https://www.codewars.com/kata/571af500196bb01cc70014fa (same as above)
 - [ ] https://www.codewars.com/kata/57cf50a7eca2603de0000090 (move 10 position to right in a cycle)
 - [x] :small_orange_diamond: ~~https://www.codewars.com/kata/caesar-cipher-1~~
 - [x] :small_orange_diamond: ~~https://www.codewars.com/kata/unofficial-fcc-challenge-basic-algorithm-scripting-caesars-cipher~~
