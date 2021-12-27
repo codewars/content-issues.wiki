@@ -52,8 +52,6 @@ You may also want to clean up the description as well.
 1. [Graphics 02: Drawing Circles](https://www.codewars.com/kata/569e0814422bda6cc1000046)
 1. [Graphics 03: Drawing Ellipse, rotate by angle](https://www.codewars.com/kata/569e0890bbc41f0e3800004b)
 1. [Graphics 04: Complete Function Grapher (~15 Lines of Code?!)](https://www.codewars.com/kata/56bb0aa60e8b298832000bfa)
-1. [Graphics Series #1: barcode EAN-13 part1](https://www.codewars.com/kata/576260cc784ead319a00052d)
-1. [Graphics Series #2: barcode EAN-13 part2](https://www.codewars.com/kata/57636ce99aa148b6a3000d1c)
 1. [Graphics Series #3: Repair the LED display](https://www.codewars.com/kata/5763a557f716cad8fb00039d)
 1. [Guess Who?](https://www.codewars.com/kata/58b2c5de4cf8b90723000051)
 1. [Hamming(7,4) code - Message encoding](https://www.codewars.com/kata/551115c5ce486ce707000487)
