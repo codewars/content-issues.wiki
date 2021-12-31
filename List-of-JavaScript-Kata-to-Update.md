@@ -1024,7 +1024,6 @@ You should see "Fork" when viewing a kata with the language you've completed in 
 1. [Greatest Difference](https://www.codewars.com/kata/56b12e3ad2387de332000041/javascript)
 1. [Green Glass Roof- Puzzles #6](https://www.codewars.com/kata/564bf0d0121a3e4116000070/javascript)
 1. [Grocer Grouping](https://www.codewars.com/kata/593c0ebf8b90525a62000221/javascript)
-1. [Group in 10s](https://www.codewars.com/kata/5694d22eb15d78fe8d00003a/javascript)
 1. [Group Repeating Fractions](https://www.codewars.com/kata/5613475e4778aab4d600004f/javascript)
 1. [Gryffindor vs Slytherin Quidditch Game](https://www.codewars.com/kata/5840946ea3d4c78e90000068/javascript)
 1. [Guess the array](https://www.codewars.com/kata/59392ff00203d9686a0000c6/javascript)
