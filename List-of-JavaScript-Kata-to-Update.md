@@ -2401,7 +2401,6 @@ You should see "Fork" when viewing a kata with the language you've completed in 
 1. [Time Converter: hours, minutes, seconds and milliseconds](https://www.codewars.com/kata/56b8b0ae1d36bb86b2000eaa/javascript)
 1. [Time Degrees](https://www.codewars.com/kata/5782a87d9fb2a5e623000158/javascript)
 1. [Time formatting from input. Regex kata](https://www.codewars.com/kata/566a937082b863b20d000027/javascript)
-1. [Time Math](https://www.codewars.com/kata/5aceae374d9fd1266f0000f0/javascript)
 1. [Time Simulation](https://www.codewars.com/kata/5858326b994864753d0000d1/javascript)
 1. [Timers](https://www.codewars.com/kata/52dbc1d063175b09250001d2/javascript)
 1. [To BrainFuck Transpiler](https://www.codewars.com/kata/59f9cad032b8b91e12000035/javascript)
