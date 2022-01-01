@@ -1757,7 +1757,6 @@ You should see "Fork" when viewing a kata with the language you've completed in 
 1. [Product of consecutive Fib numbers](https://www.codewars.com/kata/5541f58a944b85ce6d00006a/javascript)
 1. [Product Of Maximums Of Array (Array Series #2) ](https://www.codewars.com/kata/5a63948acadebff56f000018/javascript)
 1. [Product of the main diagonal of a square matrix.](https://www.codewars.com/kata/551204b7509063d9ba000b45/javascript)
-1. [Product of two squares](https://www.codewars.com/kata/558298453b0435384e000101/javascript)
 1. [Product-Sum Numbers](https://www.codewars.com/kata/5b16bbd2c8c47ec58300016e/javascript)
 1. [Program a Calculator #1 - Points in 3D Space](https://www.codewars.com/kata/58e46873c45e9af88d00006a/javascript)
 1. [Program a Calculator #2 - 3D Vectors](https://www.codewars.com/kata/58ee4962dc4f81d6f400001c/javascript)
