@@ -21,7 +21,6 @@ Kata | Count | Bytes | Warnings
 ## `string` without `#include <string>` in Initial Solution
 
 1. [(L33T + Grεεκ) Case](https://www.codewars.com/kata/556025c8710009fc2d000011/cpp)
-1. [■□ Pattern □■ : Wave](https://www.codewars.com/kata/56e67d6166d442121800074c/cpp)
 1. [■□ Pattern □■ : Zoom](https://www.codewars.com/kata/56e6705b715e72fef0000647/cpp)
 1. [1-800-CODE-WAR](https://www.codewars.com/kata/5a3267b2ee1aaead3d000037/cpp)
 1. [101 Dalmatians - squash the bugs, not the dogs!](https://www.codewars.com/kata/56f6919a6b88de18ff000b36/cpp)
