@@ -1424,7 +1424,6 @@ You should see "Fork" when viewing a kata with the language you've completed in 
 1. [Missing Generator](https://www.codewars.com/kata/5837469aaa6717b7fc00107d/javascript)
 1. [Missing number in Unordered Arithmetic Progression](https://www.codewars.com/kata/568fca718404ad457c000033/javascript)
 1. [Mission: Hidden Message](https://www.codewars.com/kata/58d5f464ba74621747000068/javascript)
-1. [Mix Fruit Juice ](https://www.codewars.com/kata/5905871c00881d0e85000015/javascript)
 1. [Mixbonacci](https://www.codewars.com/kata/5811aef3acdf4dab5e000251/javascript)
 1. [mkdir -p](https://www.codewars.com/kata/53e248c9af0d91a45b000e71/javascript)
 1. [Mnemo Passwords : pwgen](https://www.codewars.com/kata/5364244c9c51d58a7700094e/javascript)
