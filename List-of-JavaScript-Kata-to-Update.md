@@ -1636,7 +1636,6 @@ You should see "Fork" when viewing a kata with the language you've completed in 
 1. [Pack the box.](https://www.codewars.com/kata/5840df348c7e72243100012a/javascript)
 1. [PaginationHelper](https://www.codewars.com/kata/515bb423de843ea99400000a/javascript)
 1. [Pair of gloves](https://www.codewars.com/kata/58235a167a8cb37e1a0000db/javascript)
-1. [Pair Zeros](https://www.codewars.com/kata/54e2213f13d73eb9de0006d2/javascript)
 1. [Palindrome](https://www.codewars.com/kata/58762a170afb9881da0001f5/javascript)
 1. [Palindrome for your Dome](https://www.codewars.com/kata/53046ceefe87e4905e00072a/javascript)
 1. [Palindrome integer composition](https://www.codewars.com/kata/599b1a4a3c5292b4cc0000d5/javascript)
