@@ -1848,7 +1848,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Packing your backpack](https://www.codewars.com/kata/5a51717fa7ca4d133f001fdf/python)
 1. [PaginationHelper](https://www.codewars.com/kata/515bb423de843ea99400000a/python)
 1. [Pair of gloves](https://www.codewars.com/kata/58235a167a8cb37e1a0000db/python)
-1. [Pair Zeros](https://www.codewars.com/kata/54e2213f13d73eb9de0006d2/python)
 1. [Pairing brackets](https://www.codewars.com/kata/5708e3f53f100874b60015ff/python)
 1. [Palindrome checker](https://www.codewars.com/kata/549ae731a051e877fc000a86/python)
 1. [Palindrome integer composition](https://www.codewars.com/kata/599b1a4a3c5292b4cc0000d5/python)
