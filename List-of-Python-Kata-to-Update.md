@@ -30,7 +30,6 @@ This section lists kata that failed to update to Python 3.8 automatically.
 1. [The Poisoned Bottle](https://www.codewars.com/kata/5e4558914a29200032b63aaf/python)
 1. [The treasure in the Toroid [Code Golf]](https://www.codewars.com/kata/5e5d1e4dd8e2eb002dd73649/python)
 1. [To BrainFuck Transpiler](https://www.codewars.com/kata/59f9cad032b8b91e12000035/python)
-1. [Word Wrap](https://www.codewars.com/kata/55fd8b5e61d47237810000d9/python)
 
 
 ## Test Framework
