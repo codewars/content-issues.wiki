@@ -521,7 +521,6 @@ You should see "Fork" when viewing a kata with the language you've completed in 
 1. [Connected blocks (second part)](https://www.codewars.com/kata/5a30f669f28b82342e00007c/javascript)
 1. [Consecutive Count](https://www.codewars.com/kata/59c3e819d751df54e9000098/javascript)
 1. [Consecutive k-Primes](https://www.codewars.com/kata/573182c405d14db0da00064e/javascript)
-1. [Consecutive letters](https://www.codewars.com/kata/5ce6728c939bf80029988b57/javascript)
 1. [Consecutive strings](https://www.codewars.com/kata/56a5d994ac971f1ac500003e/javascript)
 1. [Conservative Property Proxy](https://www.codewars.com/kata/53010107c7c0f45c4c000803/javascript)
 1. [Consonant value](https://www.codewars.com/kata/59c633e7dcc4053512000073/javascript)
