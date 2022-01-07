@@ -4,7 +4,7 @@ Any help is appreciated, but I'm still looking for ways to automate common fixes
 
 Since Node 10.x, we've been using Mocha instead of the custom test framework. There are some required changes related to this.
 
-- The test structure must be `describe -> it -> assertions`. Invalid test structure might still _appear_ as valid. Automated updates have skipped over those with invalid structure.
+- The test structure must be `describe -> it -> assertions` or `it -> assertions` (i.e., assertions must be inside `it`, and `it` cannot be nested). Grouping related tests with `describe` is preferred if there are many test cases. Note that tests with an invalid test structure might still _look_ valid in the output panel. Automated updates have skipped over those with invalid structure.
 - Test case callback passed to `it` is no longer immediately executed. This can be tricky to notice.
   - To avoid common issue with closure within a loop, all `var` within all tests have been upated to `let` when possible (if tests passed after the change).
 - Test case defined with a callback. Some authors likes to write `it("test", _ => {})` which creates a asynchronous test (`it("test", (done) => { doStuff().on("end", done); })`). Most of these have been fixed.
