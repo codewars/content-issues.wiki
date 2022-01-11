@@ -23,7 +23,6 @@ This section lists kata that failed to update to Python 3.8 automatically.
 1. [Polynomial from Points](https://www.codewars.com/kata/5cacf1bd1c76fe00256b8983/python)
 1. [Regex to Match Significant Figures](https://www.codewars.com/kata/5c690911ff00de3c284d41d9/python)
 1. [Retirement Planning as a Service](https://www.codewars.com/kata/5a6a4f2d7852c65b09001b54/python)
-1. [RPG Simulator - Defeat the Demon Lord! [Part 1]](https://www.codewars.com/kata/5e95b6e90663180028f2329d/python)
 1. [Solve the Grid! Binary Toggling Puzzle](https://www.codewars.com/kata/5bfc9bf3b20606b065000052/python)
 1. [Terrible Exception Handling](https://www.codewars.com/kata/5b277a1e9212cb27f10000bd/python)
 1. [The Doppelganger Enigma](https://www.codewars.com/kata/5da558c930187300114d874e/python)
