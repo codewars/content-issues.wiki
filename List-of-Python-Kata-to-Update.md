@@ -416,7 +416,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Cat Years, Dog Years (2)](https://www.codewars.com/kata/5a6d3bd238f80014a2000187/python)
 1. [Catalog](https://www.codewars.com/kata/59d9d8cb27ee005972000045/python)
 1. [Catching Car Mileage Numbers](https://www.codewars.com/kata/52c4dd683bfd3b434c000292/python)
-1. [Centre of attention](https://www.codewars.com/kata/58c8c723df10450b21000024/python)
 1. [Centroid I](https://www.codewars.com/kata/58811e9cfd05cb5aed0000a4/python)
 1. [Ch4113ng3](https://www.codewars.com/kata/59e9f404fc3c49ab24000112/python)
 1. [Chains and Chainrings](https://www.codewars.com/kata/572396e1ef9008275200070d/python)
