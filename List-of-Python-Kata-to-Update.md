@@ -425,7 +425,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Challenge Fun #20: Edge Detection](https://www.codewars.com/kata/58bfa40c43fadb4edb0000b5/python)
 1. [Challenge: True without return](https://www.codewars.com/kata/57e524847fbcc9300300004c/python)
 1. [Chameleon unity](https://www.codewars.com/kata/553ba31138239b9bc6000037/python)
-1. [Change it up](https://www.codewars.com/kata/58039f8efca342e4f0000023/python)
 1. [change words into numbers](https://www.codewars.com/kata/5c17b8c93351f6abff000002/python)
 1. [Changing letters](https://www.codewars.com/kata/5831c204a31721e2ae000294/python)
 1. [char_to_ascii](https://www.codewars.com/kata/55e9529cbdc3b29d8c000016/python)
