@@ -5,6 +5,5 @@ The following kata are not compatible with Lean v3.20.0 with mathlib `da66bb81bf
 1. [Generalised Pell x^2-37y^2=3](https://www.codewars.com/kata/5e9e1eb0a2b32800019a648a/lean)
 1. [If a^b + 1 is prime, then b is a power of two](https://www.codewars.com/kata/5eb80e21a4dc58001859cf5c/lean)
 1. [If N divides 2^N - 1, then N is zero or one](https://www.codewars.com/kata/5eb5f3c14f583200017a8134/lean)
-1. [Index 2 subgroup is normal](https://www.codewars.com/kata/5ea443f79decd50033ace790/lean)
 1. [Order-preserving bijection from rationals to non-zero rationals](https://www.codewars.com/kata/5e8f2337e8e292002f80a1ca/lean)
 1. [Squareful segments](https://www.codewars.com/kata/5eb4186d508d49000145c793/lean)
