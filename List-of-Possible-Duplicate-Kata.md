@@ -28,10 +28,6 @@ Information like "this has X but not Y", what makes this different, etc will be 
 
 ---
 
-## acronym
-- [ ] https://www.codewars.com/kata/557efeb04effce569d000022 (4 languages, 7kyu, check for invalid input)
-- [ ] https://www.codewars.com/kata/57a60bad72292d3e93000a5a (4 languages, 7kyu, valid input, no random tests)
-
 ## Arithmetic Expression Parser
 
 - [ ] https://www.codewars.com/kata/arithmetic-expressions-evaluator
@@ -131,16 +127,6 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] https://www.codewars.com/kata/59915e75f8222dc4d10000df
 - [ ] https://www.codewars.com/kata/582c39d63fd1cc62790002a7
 
-## camelcase
-- [ ] https://www.codewars.com/kata/5b1956a7803388baae00003a(6kyu, 5 languages, separator is dash, numbers involved)
-- [ ] https://www.codewars.com/kata/break-camelcase (6kyu, many languages, high completion, empty space as separator)
-- [ ] https://www.codewars.com/kata/split-camelcase (7kyu, JS only, same as above)
-
-## Case swapping
-- [ ] https://www.codewars.com/kata/5590961e6620c0825000008f (letters and digits as inputs)
-- [ ] https://www.codewars.com/kata/56efc695740d30f963000557 (Only letters as inputs, inconsistency between languages [classes, prototypes...])
-- [ ] https://www.codewars.com/kata/5803c0c6ab6c20a06f000026 (swap vowels' casing)
-
 ## Ceasar Cipher
 
 - [ ] https://www.codewars.com/kata/caeser-encryption
@@ -158,13 +144,6 @@ _Suggestion: retire the beta (ruby only) version._
 - [x] :small_orange_diamond: ~~https://www.codewars.com/kata/caesar-cipher~~
 - [x] :small_red_triangle: https://www.codewars.com/kata/casear-cypher
 
-## checkerboard / chessboard
-- [ ] https://www.codewars.com/kata/53dc08fa8a0c93229400023b (6kyu, 4 languages, Several issues, output: string)
-- [ ] https://www.codewars.com/kata/57785441311a24465e000025 (7kyu, 2 languages, output: array of arrays)
-- [ ] https://www.codewars.com/kata/5650f1a6075b3284120000c0 (6kyu, 5 languages, several issues, output: strings, tests for invalid input)
-- [ ] https://www.codewars.com/kata/581c894633b9fe465d0000a6 (7kyu, JS only, output: string)
-- [ ] https://www.codewars.com/kata/5749b82229d16cbc320015fe (7kyu, python only, output: string)
-
 ## Church Numerals
 
 - [ ] https://www.codewars.com/kata/church-numbers-1
@@ -173,38 +152,6 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] https://www.codewars.com/kata/church-numbers
 - [ ] https://www.codewars.com/kata/church-numbers-add-multiply-exponents
 - [ ] https://www.codewars.com/kata/church-numbers-find-the-predecessor-and-subtract
-
-## count characters in string
-- [ ] https://www.codewars.com/kata/59e19a747905df23cb000024 (6kyu, 4 languages, output string)
-- [ ] https://www.codewars.com/kata/5808ff71c7cfa1c6aa00006d (6kyu, 4 languages, output dict, same as below)
-- [ ] https://www.codewars.com/kata/52efefcbcdf57161d4000091 (6kyu, many languages, output dict, high completion)
-- [ ] https://www.codewars.com/kata/53e895e28f9e66a56900011a (6kyu, 6 languages, output: nested array, modification on input required)
-- [ ] https://www.codewars.com/kata/528a6312f51e7ae494000aea (7kyu, Coffeescript only, low quality, output dict)
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/585cd11a0a7b90c529000ceb  (JS only, beta, output dict, should be retired)
-
-## count occurrence of a character in string
-- [ ] https://www.codewars.com/kata/5865918c6b569962950002a1 (more languages, 8kyu)
-- [ ] https://www.codewars.com/kata/577ad961ae2807182f000c29 (5 languages, 7kyu)
-- [ ] https://www.codewars.com/kata/584466950d3bedb9b300001f (7 languages, 7kyu)
-
-## count ones in binary
-- [ ] https://www.codewars.com/kata/5519e930cd82ff8a9a000216 (4 languages, 7kyu, tons of issues)
-- [ ] https://www.codewars.com/kata/526571aae218b8ee490006f4 (many languages, high completion, overranked at 6kyu)
-
-## Count Words
-
-- [ ] https://www.codewars.com/kata/count-words
-  - 6 kyu(!); Python only; some words need to be excluded
-- [ ] https://www.codewars.com/kata/570cc83df616a85944001315
-  - JS only, 8kyu, non-space characters are considered words
-- [x] :small_red_triangle: https://www.codewars.com/kata/word-count-1
-  - PHP, Ruby
-- [x] :small_red_triangle: https://www.codewars.com/kata/count-the-number-of-words-in-a-sentence
-  - JS, Python
-
-## counting number of power sets
-- [ ] https://www.codewars.com/kata/54381f0b6f032f933c000108 (9 languages, higher completion, 7kyu, accounts for empty array)
-- [ ] https://www.codewars.com/kata/584703d76f6cf6ffc6000275 (Over ranked at 6kyu, 5 languages, doesn’t account for empty array)
 
 ## Create power set
 - [ ] https://www.codewars.com/kata/53d3173cf4eb7605c10001a8 (overranked at 5kyu, 5 languages)
@@ -217,17 +164,6 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] https://www.codewars.com/kata/data-types-a-la-carte-fork
   - Forked because it was impossible to fix the original at the time
 
-## Determine if two strings are isomorphic of each other
-
-- [ ] https://www.codewars.com/kata/59dbab4d7997cb350000007f (6kyu, 4 languages, focusing on each character)
-- [ ] https://www.codewars.com/kata/562846dd1f77ab7c00000033 (6kyu, 4 languages, focusing on word patterns instead of each character)
-- [ ] https://www.codewars.com/kata/58870742c815166a960000af (6kyu, 5 languages, focusing on each character, require effort to find the correct algorithm)
-
-## Doors in the school - Strange principal
-- [ ] https://www.codewars.com/kata/57c15d314677bb2bd4000017 (6 kyu, 5 languages)
-- [ ] https://www.codewars.com/kata/55fc061cc4f485a39900001f (7 kyu, 6 languages)
- - Same katas.
-
 ## Is n divisible by x and y? / Can we divide it? 
 - [ ] https://www.codewars.com/kata/5545f109004975ea66000086 (8 kyu, 43 languages, 59,189 completions)
 - [ ] https://www.codewars.com/kata/5a2b703dc5e2845c0900005a (8 kyu, 13 languages, 25,124 completions)
@@ -239,10 +175,6 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] https://www.codewars.com/kata/577e9095d648a15b800000d4 (three languages, same as above)
 - [x] :small_orange_diamond: https://www.codewars.com/kata/55760e83a48ee2d221000020 (beta, 4 languages, same as above, should be retired)
 - [ ] https://www.codewars.com/kata/5e5b7f55c2e8ae0016f42339 (4 languages, operators in front of operands)
-
-## Exponent comparison
-- [ ] https://www.codewars.com/kata/5b1cce03777ab73442000134 (less languages, no issues)
-- [ ] https://www.codewars.com/kata/compare-powers (more languages, counts for tie condition, several issues)
 
 ## Factorial
 
@@ -315,15 +247,6 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] https://www.codewars.com/kata/even-fibonacci-sum
 - [ ] https://www.codewars.com/kata/sumfibs
 
-## Find first non-repeated characters in the string
-- [ ] https://www.codewars.com/kata/586566b773bd9cbe2b000013 (6 languages, 7kyu, only lowercase letters, non-repeated characters is always found)
-- [ ] https://www.codewars.com/kata/570f6436b29c708a32000826 (3 languages, 7kyu, only lowercase letters, non-repeated characters are not guaranteed)
-- [ ] https://www.codewars.com/kata/52bc74d4ac05d0945d00054e (7 languages, 5kyu overranked, upper + lowercase letters, non-repeated characters are not guaranteed)
-
-## find next perfect square
-- [ ] https://www.codewars.com/kata/56269eb78ad2e4ced1000013 (7kyu, high completion, many languages, non-square number returns -1)
-- [ ] https://www.codewars.com/kata/599f403119afacf9f1000051 (7kyu, 5 languages, invalid input returns 0)
-
 ## Fizzbuzz
 
 - [ ] https://www.codewars.com/kata/fizz-buzz
@@ -348,30 +271,6 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] [Flatten a Nested Map](https://www.codewars.com/kata/52859abdf8fc1b12e0000141)
 - [x] :small_red_triangle: [Flatten nested map with generators](https://www.codewars.com/kata/5645f5c18ef0b11a84000066)
 
-## Format array into comma separated sentence
-
-- [ ] https://www.codewars.com/kata/565c88c862901d1ad9000074/ (Ruby only, 7kyu, input: array of string)
-- [ ] https://www.codewars.com/kata/540d08313b653278c3000b11 (Coffeescript only, 6kyu, input: array of string)
-- [ ] https://www.codewars.com/kata/51689e27fe9a00b126000004/discuss (7 languages, 6kyu, input: array of string)
-- [ ] https://www.codewars.com/kata/53368a47e38700bd8300030d (4 languages, most completion, 6kyu, input: array of hash / dict)
-
-## GCD of array of numbers
-- [ ] https://www.codewars.com/kata/5849169a6512c5964000016e (over-ranked at 6kyu, 4 languages)
-- [ ] https://www.codewars.com/kata/5933af2db328fbc731000010 (7kyu, 4 languages)
-
-## GCD of two numbers
-- [ ] https://www.codewars.com/kata/5500d54c2ebe0a8e8a0003fd (7kyu, many language, high completion)
-- [ ] https://www.codewars.com/kata/579e3476cf1fa55592000045 ("Find the GCF of Two Numbers", same task, 7 kyu, 6 languages all included in the previous one, 1,146 completions)
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/58646b6439c5ab22fb0000e0 (JS only, beta, should be retired)
-
-## Generate array of integers of certain length
-- [ ] https://www.codewars.com/kata/56f69d9f9400f508fb000ba7 (many languages, high completion, 8kyu, ascending order)
-- [ ] https://www.codewars.com/kata/571d42206414b103dc0006a1 (8kyu, same as above except final value is n – 1 and starts from 0)
-- [ ] https://www.codewars.com/kata/5a00e05cc374cb34d100000d (many languages, high completion, 8kyu, descending order)
-- [ ] https://www.codewars.com/kata/5841f4fb673ea2a2ae000111 (5 languages, 7kyu, from 0 to n, ascending order)
-- [ ] https://www.codewars.com/kata/5841f680c5c9b092950001ae (7kyu, same as above except it starts from m instead of 0)
-- [ ] https://www.codewars.com/kata/55eca815d0d20962e1000106 (8kyu, same as above except there’s a step value)
-
 ## Goldbach Conjecture
 
 - [ ] https://www.codewars.com/kata/goldbachs-conjecture-1
@@ -381,15 +280,6 @@ _Suggestion: retire the beta (ruby only) version._
 ## Group consecutive numbers
 - [ ] https://www.codewars.com/kata/559ecfd712d412121000001d
 - [ ] https://www.codewars.com/kata/57d83dfc950d842dcb00005b
-
-## Hamming distance
-- [ ] https://www.codewars.com/kata/5410c0e6a0e736cf5b000e69 (Over-ranked at 6kyu, 7languages, some languages don’t have random tests)
-- [ ] https://www.codewars.com/kata/5624e574ec6034c3a20000e6 (7kyu, 7 languages, input: binaries of same length)
-- [ ] https://www.codewars.com/kata/58a6af7e8c08b1e9c40001c1 (6kyu, 4 languages, input: integer)
-
-## Hanoi record (math)
-- [ ] https://www.codewars.com/kata/534eb5ad704a49dcfa000ba6 (Overranked at 6kyu, many languages)
-- [ ] https://www.codewars.com/kata/5899f1df27926b7d000000eb (7kyu, 6 languages)
 
 ## Happy Numbers
 
@@ -415,10 +305,6 @@ _Suggestion: retire the beta (ruby only) version._
    - JS + TS
    - overranked
    - simpler input  format
-
-## HTML markups 
-- [ ] https://www.codewars.com/kata/56bcaedfcf6b7f2125001118 (8kyu, 5 languages, in good shape)
-- [ ] https://www.codewars.com/kata/52c7c425f80c299ac60003df (6kyu, only in JS, many issues, should be retired)
 
 ## Integer Factorization
 
@@ -457,10 +343,6 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] [Print count and numbers](https://www.codewars.com/kata/559af787b4b8eac78b000022)
 - [ ]  [Look and Say. How was it?](https://www.codewars.com/kata/56e3781c93c3d9fec600011d)
 
-## lychrel number**
-- [ ] https://www.codewars.com/kata/58d4634b14286c0302000593 (JS only, 7kyu, small input)
-- [ ] https://www.codewars.com/kata/55e079b1e00f75e1cd00013b (JS only, 6kyu, greater input with up to 261 iteration)
-
 ## Maximum Subarray Sum
 
 - [ ] https://www.codewars.com/kata/54521e9ec8e60bc4de000d6c
@@ -485,10 +367,6 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] [Number of integer partitions](https://www.codewars.com/kata/546d5028ddbcbd4b8d001254) (4kyu Python, COBOL, Go, Rust, 889 completions)
  - Same kata, with different range of inputs (max is 100 for the second one, higher in the first one, but depends on the language)
 
-## Number of values required before value overflow
-- [ ] https://www.codewars.com/kata/5d49c93d089c6e000ff8428c (7kyu, 16 languages, arrays are sorted in descending order)
-- [ ] https://www.codewars.com/kata/5a84d485742ba347b90006b7 (7kyu, 4 languages, arrays are not sorted)
-
 ## NATO Phonetic Alphabet
 - [ ] https://www.codewars.com/kata/54530f75699b53e558002076
 - [ ] https://www.codewars.com/kata/548113c7d68e97048a00026a
@@ -505,20 +383,6 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] [Palindrome Builder](https://www.codewars.com/kata/58efb6ef0849132bf000008f)
 - [ ] [Make a Palindrome](https://www.codewars.com/kata/53629117f81a7f9b9e000d1e/)
 
-## Palindrome rearrangement
-- [ ] https://www.codewars.com/kata/58ae6ae22c3aaafc58000079 (6kyu, 4 languages, input: lowercase strings, valid inputs, same as below)
-- [ ] https://www.codewars.com/kata/5893fa478a8a23ef82000031 (7kyu, 4 languages, same as above)
-- [ ] https://www.codewars.com/kata/58e26b5d92d04c7a4f00020a (6kyu, 3 languages, part of the series, input: positive integer (valid), others (invalid) )
-
-## Palindrome verification
-- [ ] https://www.codewars.com/kata/57a5015d72292ddeb8000b31 (8kyu, 7 languages, case sensitive, input: string / integer, valid inputs)
-- [ ] https://www.codewars.com/kata/57a1fd2ce298a731b20006a4 (8kyu, many languages, case insensitive, input: string, valid inputs)
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/5708e9dcc69b48047b000d22 (beta, JS only, same as above, should be retired)
-- [ ] https://www.codewars.com/kata/58ba6fece3614ba7c200017f (7kyu, 5 languages, part of the series, input: positive integer (valid), others (invalid) )
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/58e314997c3b89c69a000002 (beta, clojure only, non-alphanumeric characters need to be removed, same as below)
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/588b4ab855d1d9912e000027 (beta, python only, same as above)
-- [ ] https://www.codewars.com/kata/53046ceefe87e4905e00072a (6kyu, 3 languages, same as above two except `reverse` is disabled in all languages)
-
 ## Pascal Triangle
 
 - [ ] https://www.codewars.com/kata/pascals-triangle-number-2
@@ -526,19 +390,6 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] https://www.codewars.com/kata/simple-fun-number-214-pascal-matrix
 - [ ] https://www.codewars.com/kata/pascals-triangle
 - [x] :small_red_triangle: https://www.codewars.com/kata/pascals-triangle-2
-
-## Password Validation
-- [ ] https://www.codewars.com/kata/59c01248bf10a47bd1000046 (6kyu, 2 languages)
-- [ ] https://www.codewars.com/kata/52e1476c8147a7547a000811 (5kyu, 4 languages, high completion)
-- [ ] https://www.codewars.com/kata/56a921fa8c5167d8e7000053 (7kyu, 3 languages)
-Basically, they're all asking the same requirements.
-
-## pig latin
-- [ ] https://www.codewars.com/kata/58702c0ca44cfc50dc000245 (3 languages, 7kyu, same as below)
-- [ ] https://www.codewars.com/kata/5864e2c473bd9c67b70002ba (3 languages, 7kyu, same as above)
-- [ ] https://www.codewars.com/kata/558878ab7591c911a4000007 (7 languages, 6kyu, more requirements, met quality standards)
-- [ ] https://www.codewars.com/kata/520b9d2ad5c005041100000f (many languages, high completion, over-ranked at 5kyu, easy requirements except punctuations must be ignored)
-- [ ] https://www.codewars.com/kata/533c46b140aafec05b000d31 (JS only, 5kyu, more requirements, original casing must be preserved)
 
 ## Primality Check
 
@@ -593,24 +444,6 @@ Basically, they're all asking the same requirements.
 - [ ] https://www.codewars.com/kata/585a1f0945376c112a00019a (7kyu, same as above with output formatted)
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/58e65f3f2d653c8c5100003e (beta, clojure only, should be retired)
 
-## Reverse every word in a string
-- [ ] https://www.codewars.com/kata/5866ec8b2e8d9cec7e0000bb (4 languages, all star code challenge, 7kyu)
-- [ ] https://www.codewars.com/kata/reversing-words-in-a-string (7 languages, 8kyu)
-- [ ] https://www.codewars.com/kata/reverse-letters-in-sentence (6 languages, 7kyu, leading and trailing spaces involved)
-- [ ] https://www.codewars.com/kata/5259b20d6021e9e14c0010d4  (many languages, 7kyu, high completion, multiple spaces as separator involved)
-
-## Reverse string or array
-- [ ] https://www.codewars.com/kata/5413759479ba273f8100003d (7kyu, 6 languages, input: array, built-in: disabled)
-- [ ] https://www.codewars.com/kata/58e2f8d9f443daa190000031 (8kyu, clojure only, built-in disabled, should be retired due to same as above)
-- [ ] https://www.codewars.com/kata/57e0206335e198f82b00001d (7kyu, JS and python, input: string, reverse everything except last character)
-- [ ] https://www.codewars.com/kata/52b74e0936d582d9210005ff (7kyu, CS && JS, input: string, same as below)
-- [ ] https://www.codewars.com/kata/5168bb5dfe9a00b126000018 (8kyu, high completion, many languages, same as above except without prototyping)
-- [ ] https://www.codewars.com/kata/53da6d8d112bd1a0dc00008b (8kyu, 6 languages, input: array, same as below)
-- [ ] https://www.codewars.com/kata/57a04da9e298a7ee43000111 (7kyu, 5 languages, input: array, same as above)
-- [ ] https://www.codewars.com/kata/57a883cfbb9944a97c000088 (8kyu, recursion must be used, 3 languages only, input: array)
-- [ ] https://www.codewars.com/kata/557a2c136b19113912000010 (7kyu, 3 languages, input of any type, only reverse string and number only)
-- [ ] https://www.codewars.com/kata/58b8c94b7df3f116eb00005b (7kyu, 14 languages, non-alphabetic characters should be removed)
-
 ## Rot-13:
 
 - [ ] https://www.codewars.com/kata/rot13
@@ -619,21 +452,11 @@ Basically, they're all asking the same requirements.
 - [x] :small_red_triangle: https://www.codewars.com/kata/hail-caesar
 - [x] :small_red_triangle: https://www.codewars.com/kata/caesars-cypher-2
 
-## Rotate number to maximum
-- [ ] https://www.codewars.com/kata/579fa665bb9944f9340005d2 (7kyu, 4 languages, accept string and int as input)
-- [ ] https://www.codewars.com/kata/563700da1ac8be8f1e0000dc (7kyu, 6 languages, int and invalid argument as input)
-- [ ] https://www.codewars.com/kata/5a4ea304b3bfa89a9900008e (7kyu, many languages, highest completion, int as input only)
-- [ ] https://www.codewars.com/kata/58069e4cf3c13ef3a6000168 (7kyu, 5 languages, should not use string to do conversion but not tested in python and ruby)
-
 ## Sieve
 
 - [ ] https://www.codewars.com/kata/master-your-primes-sieve-with-memoization
 - [ ] https://www.codewars.com/kata/sieve-of-eratosthenes
 - [x] :small_red_triangle: https://www.codewars.com/kata/sieve-of-eratosthenes-1
-
-## String contains another substring
-- [ ] https://www.codewars.com/kata/59a3f82749ae65de2c000050 (6kyu, 2 languages, only check for a specific word)
-- [ ] https://www.codewars.com/kata/59daf400beec9780a9000045 (6kyu, 6 languages, check for random word)
 
 ## Sudoku Board Validation
 
@@ -684,29 +507,11 @@ _Suggestions:_
   - Differ only on details, when string must be trimmed to 0.
 - [ ] https://www.codewars.com/kata/5208fc3cb613bc725f000142
 
-## valid braces
-- [ ] [Valid Braces](https://www.codewars.com/kata/5277c8a221e209d3f6000b56) (6kyu, high completion, many languages, input only consist of “()[]{}”)
-- [ ] [Checking Groups](https://www.codewars.com/kata/54b80308488cb6cd31000161) (6kyu, 6 languages, same as above)
-- [ ] [Valid Parentheses](https://www.codewars.com/kata/52774a314c2333f0a7000688) (Over-ranked at 5kyu, many languages, input only consists of “()”)
-
 ## Vector class
 
 - [ ] [Vector Class](https://www.codewars.com/kata/532a69ee484b0e27120000b6)
 - [ ] [Vector class](https://www.codewars.com/kata/526dad7f8c0eb5c4640000a4)
 - [ ] [Program a Calculator #2 - 3D Vectors](https://www.codewars.com/kata/58ee4962dc4f81d6f400001c)
-
-## Vowel / consonant count
-- [ ] [Vowel Count](https://www.codewars.com/kata/54ff3102c1bad923760001f3) (7kyu, high completion, lots of language, in good shape)
-- [ ] [Count vowels](https://www.codewars.com/kata/57a1dd9fcf1fa5d0d100005f) (7kyu, 3 languages, same as above, some issues, should be retired)
-- [ ] [count vowels in a string](https://www.codewars.com/kata/55b105503da095817e0000b6) (7kyu, Python && Ruby only, check for invalid input)
-- [ ] [Count consonants](https://www.codewars.com/kata/564e7fc20f0b53eb02000106) (7kyu, 7 languages, same as above except for consonants)
-- [ ] :small_orange_diamond: [Count vowels](https://www.codewars.com/kata/589e281035999ca36a0001ff) (Shell only, beta, should be retired)
-
-## Vowel remover / converter
-- [ ] https://www.codewars.com/kata/58640340b3a675d9a70000b9 (7kyu, 4 languages, same as below)
-- [ ] https://www.codewars.com/kata/vowel-remover (8kyu, 5 languages, same as above)
-- [ ] https://www.codewars.com/kata/597754ba62f8a19c98000030 (7kyu, JS and python only, convert vowel to specific character)
-- [ ] https://www.codewars.com/kata/580751a40b5a777a200000a1 (7kyu, 4 languages, convert vowels to "1", non-vowels to "0")
 
 ## Other
 - [ ] https://www.codewars.com/kata/summarize-ranges
