@@ -247,6 +247,11 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] https://www.codewars.com/kata/even-fibonacci-sum
 - [ ] https://www.codewars.com/kata/sumfibs
 
+## Find the unique number
+
+- [ ] https://www.codewars.com/kata/57f609022f4d534f05000024
+- [ ] https://www.codewars.com/kata/585d7d5adb20cf33cb000235
+
 ## Fizzbuzz
 
 - [ ] https://www.codewars.com/kata/fizz-buzz
