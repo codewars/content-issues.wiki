@@ -809,7 +809,6 @@ You should see "Fork" when viewing a kata with the language you've completed in 
 1. [Find out the longest string chain](https://www.codewars.com/kata/56f0c9134d1e060fd8001f64/javascript)
 1. [Find out whether the shape is a cube](https://www.codewars.com/kata/58d248c7012397a81800005c/javascript)
 1. [Find sum of top-left to bottom-right diagonals](https://www.codewars.com/kata/5497a3c181dd7291ce000700/javascript)
-1. [Find The  Minimum Number Divisible by Integers of an Array I](https://www.codewars.com/kata/56f245a7e40b70f0e3000130/javascript)
 1. [Find the area of the rectangle!](https://www.codewars.com/kata/580a0347430590220e000091/javascript)
 1. [Find the calculation type](https://www.codewars.com/kata/5aca48db188ab3558e0030fa/javascript)
 1. [Find the Capitals](https://www.codewars.com/kata/53573877d5493b4d6e00050c/javascript)
