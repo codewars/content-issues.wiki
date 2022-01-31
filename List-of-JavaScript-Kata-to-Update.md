@@ -1146,7 +1146,6 @@ You should see "Fork" when viewing a kata with the language you've completed in 
 1. [isReallyNaN](https://www.codewars.com/kata/56c24c58e0c0f741d4001aef/javascript)
 1. [It's Full of Stars](https://www.codewars.com/kata/56c5f95027be2cbe660017a7/javascript)
 1. [Iterative Rotation Cipher](https://www.codewars.com/kata/5a3357ae8058425bde002674/javascript)
-1. [Iterator Basics](https://www.codewars.com/kata/55aeee88ecebc5c9230000a0/javascript)
 1. [Japanese Romaji-to-Hiragana Converter](https://www.codewars.com/kata/5be0c8601b109ad2450000a5/javascript)
 1. [Java format Unicode encoder/decoder](https://www.codewars.com/kata/58e2c062542a419083000033/javascript)
 1. [JavaScript class-like objects](https://www.codewars.com/kata/513e1e47c600c93cef000001/javascript)
