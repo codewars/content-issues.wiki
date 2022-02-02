@@ -232,7 +232,6 @@ You should see "Fork" when viewing a kata with the language you've completed in 
 1. [Basic JS - Building a calculator](https://www.codewars.com/kata/529f2d1c403a58f660000656/javascript)
 1. [Basic markdown to HTML](https://www.codewars.com/kata/5793cdce39f33a70160000f5/javascript)
 1. [Basic neural networks - Machine Learning #2](https://www.codewars.com/kata/576af5056a3efe4b130020bd/javascript)
-1. [Basic Training: Add item to an Array](https://www.codewars.com/kata/511f0fe64ae8683297000001/javascript)
 1. [Basics - Generators #1](https://www.codewars.com/kata/5636840bd87777688b00006c/javascript)
 1. [Basics 04: Rotate Matrix](https://www.codewars.com/kata/56b5dd1702a30326ce000b02/javascript)
 1. [Basket of Fruits](https://www.codewars.com/kata/59eca716da62db9152001bac/javascript)
