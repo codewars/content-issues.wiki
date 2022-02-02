@@ -198,7 +198,6 @@ You should see "Fork" when viewing a kata with the language you've completed in 
 1. [ASCII Games: Flood Fill (Player)](https://www.codewars.com/kata/58f573a0f6110e46a4000001/javascript)
 1. [ASCII Games: Warning: Ice!](https://www.codewars.com/kata/58f4cc4e43251b1be6000082/javascript)
 1. [ASCII hex converter](https://www.codewars.com/kata/52fea6fd158f0576b8000089/javascript)
-1. [ASCII letters from Number](https://www.codewars.com/kata/589ebcb9926baae92e000001/javascript)
 1. [ASCII Shift Encryption/Decryption](https://www.codewars.com/kata/56e9ac87c3e7d512bc001363/javascript)
 1. [Assembler interpreter (part II)](https://www.codewars.com/kata/58e61f3d8ff24f774400002c/javascript)
 1. [Assignment #3](https://www.codewars.com/kata/57241cafef90082e270012d8/javascript)
