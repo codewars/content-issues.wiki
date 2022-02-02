@@ -1496,7 +1496,6 @@ You should see "Fork" when viewing a kata with the language you've completed in 
 1. [Numbers and its Reversal Having Same Prime Factors.](https://www.codewars.com/kata/55ea170313b76622b3000014/javascript)
 1. [Numbers in different systems ](https://www.codewars.com/kata/588bb1195eb601f5d400001f/javascript)
 1. [Numbers in strings](https://www.codewars.com/kata/59dd2c38f703c4ae5e000014/javascript)
-1. [Numbers of Letters of Numbers](https://www.codewars.com/kata/599febdc3f64cd21d8000117/javascript)
 1. [Numbers that are a power  of their  sum of  digits](https://www.codewars.com/kata/55f4e56315a375c1ed000159/javascript)
 1. [Numbers Which Sum of Powers of Its Digits Is The Same Number](https://www.codewars.com/kata/560a4962c0cc5c2a16000068/javascript)
 1. [Numbers' Plus Pattern](https://www.codewars.com/kata/563cb92e0996a4ac0b000042/javascript)
