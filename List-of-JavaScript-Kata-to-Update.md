@@ -936,7 +936,6 @@ You should see "Fork" when viewing a kata with the language you've completed in 
 1. [Get array elements with specified keys](https://www.codewars.com/kata/586a3270c66d18ad810001d4/javascript)
 1. [get ascii value of character](https://www.codewars.com/kata/55acfc59c3c23d230f00006d/javascript)
 1. [get character from ASCII Value](https://www.codewars.com/kata/55ad04714f0b468e8200001c/javascript)
-1. [Get key/value pairs as arrays](https://www.codewars.com/kata/515dfd2f1db09667a0000003/javascript)
 1. [Get Password from grid](https://www.codewars.com/kata/58f6e7e455d7597dcc000045/javascript)
 1. [Get root property name](https://www.codewars.com/kata/598638d7f3a2c489b2000030/javascript)
 1. [Get Smallest Common Factor](https://www.codewars.com/kata/5933af2db328fbc731000010/javascript)
