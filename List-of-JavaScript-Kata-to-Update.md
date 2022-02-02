@@ -1500,7 +1500,6 @@ You should see "Fork" when viewing a kata with the language you've completed in 
 1. [Numbers Which Sum of Powers of Its Digits Is The Same Number](https://www.codewars.com/kata/560a4962c0cc5c2a16000068/javascript)
 1. [Numbers' Plus Pattern](https://www.codewars.com/kata/563cb92e0996a4ac0b000042/javascript)
 1. [Numerical Palindrome #1](https://www.codewars.com/kata/58ba6fece3614ba7c200017f/javascript)
-1. [Numerical Palindrome #1.5](https://www.codewars.com/kata/58e09234ca6895c7b300008c/javascript)
 1. [Numerical Palindrome #2 ](https://www.codewars.com/kata/58de819eb76cf778fe00005c/javascript)
 1. [Numerical Palindrome #3 ](https://www.codewars.com/kata/58df62fe95923f7a7f0000cc/javascript)
 1. [Numerical Palindrome #3.5](https://www.codewars.com/kata/58e2708f9bd67fee17000080/javascript)
