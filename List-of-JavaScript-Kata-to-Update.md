@@ -1725,7 +1725,6 @@ You should see "Fork" when viewing a kata with the language you've completed in 
 1. [Regex Match Generator: Alternation](https://www.codewars.com/kata/573b79da301a2d48060001f7/javascript)
 1. [Regexp Basics - is it IPv4 address?](https://www.codewars.com/kata/567fe8b50c201947bc000056/javascript)
 1. [Regexp basics - parsing mana cost](https://www.codewars.com/kata/5686004a2c7fade6b500002d/javascript)
-1. [RegExp for validation string](https://www.codewars.com/kata/58f1419b03388b4d45000081/javascript)
 1. [RegExp Fun #1 - When I miss few days of gym](https://www.codewars.com/kata/5720a81309e1f9b232001c5b/javascript)
 1. [Regular Expression for Binary Numbers Divisible by n](https://www.codewars.com/kata/5993c1d917bc97d05d000068/javascript)
 1. [Reimplement Multiplication Part 1](https://www.codewars.com/kata/563cc8c1a3895d7d30000049/javascript)
