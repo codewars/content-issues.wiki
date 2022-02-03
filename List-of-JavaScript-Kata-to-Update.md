@@ -1734,7 +1734,6 @@ You should see "Fork" when viewing a kata with the language you've completed in 
 1. [Remove duplication ](https://www.codewars.com/kata/5904d222e1bfd3354e000026/javascript)
 1. [Remove even-count symbol occurrences](https://www.codewars.com/kata/5b90efce7b579dbbdf0002ba/javascript)
 1. [Remove First and Last Character Part Two](https://www.codewars.com/kata/570597e258b58f6edc00230d/javascript)
-1. [Remove HTML tags using regexp](https://www.codewars.com/kata/58488e89cc8feac6cb000941/javascript)
 1. [Remove method in Arrays](https://www.codewars.com/kata/565d76490397dcf0e700001e/javascript)
 1. [Remove the extra lowercase  'a' characters](https://www.codewars.com/kata/597f3434ba9e2f8efa000090/javascript)
 1. [Remove Zeros](https://www.codewars.com/kata/52aae14aa7fd03d57400058f/javascript)
