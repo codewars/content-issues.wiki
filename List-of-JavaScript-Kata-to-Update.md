@@ -448,7 +448,6 @@ You should see "Fork" when viewing a kata with the language you've completed in 
 1. [Coding Meetup #10 - Higher-Order Functions Series - Create usernames](https://www.codewars.com/kata/582a53ed261c2af9d200018c/javascript)
 1. [Coding Meetup #15 - Higher-Order Functions Series - Find the odd names](https://www.codewars.com/kata/583a8bde28019d615a000035/javascript)
 1. [Coding with Squared Strings](https://www.codewars.com/kata/56fcc393c5957c666900024d/javascript)
-1. [Collapse spaces and url encode (no regex or trim)](https://www.codewars.com/kata/57f6a6050812b4198d0001a5/javascript)
 1. [Collatz](https://www.codewars.com/kata/5286b2e162056fd0cb000c20/javascript)
 1. [Collatz Conjecture (Recursive)](https://www.codewars.com/kata/57b93d3b8f58135e84000092/javascript)
 1. [Collatz Conjecture Length](https://www.codewars.com/kata/54fb963d3fe32351f2000102/javascript)
