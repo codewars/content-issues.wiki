@@ -877,7 +877,6 @@ You should see "Fork" when viewing a kata with the language you've completed in 
 1. [For UFC Fans (Total Beginners): Conor McGregor vs George Saint Pierre](https://www.codewars.com/kata/582dafb611d576b745000b74/javascript)
 1. [Format data value](https://www.codewars.com/kata/5a329fc9b6cfd7e8320000c9/javascript)
 1. [Format Text](https://www.codewars.com/kata/559c7b6e3c38b1d1b900006f/javascript)
-1. [Format words into a sentence](https://www.codewars.com/kata/51689e27fe9a00b126000004/javascript)
 1. [Forming a Magic Square](https://www.codewars.com/kata/5bccff463d36b0f6a8001a21/javascript)
 1. [Four Pass Transport](https://www.codewars.com/kata/5aaa1aa8fd577723a3000049/javascript)
 1. [Foxes and rabbits](https://www.codewars.com/kata/5839dcc70cf946c93d000002/javascript)
