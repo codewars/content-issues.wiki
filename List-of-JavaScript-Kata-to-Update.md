@@ -1125,7 +1125,6 @@ You should see "Fork" when viewing a kata with the language you've completed in 
 1. [Irreducible Sum of Rationals](https://www.codewars.com/kata/5517fcb0236c8826940003c9/javascript)
 1. [Is a Prime?](https://www.codewars.com/kata/56a194c4bd5032751e000029/javascript)
 1. [Is Divisible By 6 Mk II](https://www.codewars.com/kata/5a1a8b7ec374cbea92000086/javascript)
-1. [Is every value in the array an array?](https://www.codewars.com/kata/582c81d982a0a65424000201/javascript)
 1. [Is Integer Array?](https://www.codewars.com/kata/52a112d9488f506ae7000b95/javascript)
 1. [Is It In?](https://www.codewars.com/kata/5811fd2ed960019fb2000a2d/javascript)
 1. [Is n divisible by (...)?](https://www.codewars.com/kata/558ee8415872565824000007/javascript)
