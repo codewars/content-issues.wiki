@@ -181,6 +181,13 @@ _Suggestion: retire the beta (ruby only) version._
 - [x] :small_orange_diamond: https://www.codewars.com/kata/55760e83a48ee2d221000020 (beta, 4 languages, same as above, should be retired)
 - [ ] https://www.codewars.com/kata/5e5b7f55c2e8ae0016f42339 (4 languages, operators in front of operands)
 
+
+## Euler's Totient Function
+- [ ] https://www.codewars.com/kata/55b7bb74a0256d4467000070
+- [ ] https://www.codewars.com/kata/53c9157c689f841d16000c03
+- [ ] https://www.codewars.com/kata/5908033e30e4f546bc00003d 
+
+
 ## Factorial
 
 - [ ] https://www.codewars.com/kata/recursion-number-1-factorial
