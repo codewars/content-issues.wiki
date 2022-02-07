@@ -153,6 +153,11 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] https://www.codewars.com/kata/church-numbers-add-multiply-exponents
 - [ ] https://www.codewars.com/kata/church-numbers-find-the-predecessor-and-subtract
 
+## Coprimes
+- [ ] https://www.codewars.com/kata/59e0dbb72a7acc3610000017
+- [ ] https://www.codewars.com/kata/56b0f5f84de0afafce00004e
+
+
 ## Create power set
 - [ ] https://www.codewars.com/kata/53d3173cf4eb7605c10001a8 (overranked at 5kyu, 5 languages)
 - [ ] https://www.codewars.com/kata/5a0127028ba91430e80000a8 (6kyu, JS only, should be kept)
