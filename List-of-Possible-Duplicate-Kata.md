@@ -118,7 +118,7 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] https://www.codewars.com/kata/large-factorials
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/exponentiation-of-numbers
 
-## Brainfuck generators
+## Brainfuck generators (dedicated issue: [#84](https://github.com/codewars/content-issues/issues/84))
 - [ ] https://www.codewars.com/kata/579e646353ba33cce2000093
 - [ ] https://www.codewars.com/kata/585ddf096d36a5a143000178
  - Same katas, but in different languages - should be merged (?).
