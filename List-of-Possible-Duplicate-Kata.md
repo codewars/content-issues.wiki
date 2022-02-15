@@ -379,6 +379,12 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] [Decode Morse](https://www.codewars.com/kata/54b0306c56f22d0bf9000ffb)
 - [ ] [Decode the Morse code](https://www.codewars.com/kata/54b724efac3d5402db00065e)
 
+
+## New in JS re-invention
+- [ ] [new with apply](https://www.codewars.com/kata/new-with-apply) - opinionated ( and in my opinion wrong about it )
+- [ ] [Replicate `new`](https://www.codewars.com/kata/replicate-new) - may not fully enforce restrictions but is by far the best of the three
+- [ ] [How new Works](https://www.codewars.com/kata/how-new-works) - missing some functionality of new
+
 ## Number of partitions of an integer
 - [ ] [Explosive Sum](https://www.codewars.com/kata/52ec24228a515e620b0005e) (4kyu, Python, JS, Ruby, Haskell, C++, 4,511 completions)
 - [ ] [Number of integer partitions](https://www.codewars.com/kata/546d5028ddbcbd4b8d001254) (4kyu Python, COBOL, Go, Rust, 889 completions)
