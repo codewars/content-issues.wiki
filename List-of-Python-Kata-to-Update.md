@@ -11,7 +11,6 @@ This section lists kata that failed to update to Python 3.8 automatically.
 1. [Assorted Rectangular Pieces Puzzle](https://www.codewars.com/kata/5a8f42da5084d7dca2000255/python)
 1. [Bad Exception Handling](https://www.codewars.com/kata/5950eec3a100d72be100003f/python)
 1. [Cryptic Cave: Episode 1](https://www.codewars.com/kata/5a5c5a1ab3bfa8728d00008d/python)
-1. [Data mining #1](https://www.codewars.com/kata/58f89357d13bab79dc000208/python)
 1. [Data mining #2](https://www.codewars.com/kata/591748b3f014a2593d0000d9/python)
 1. [Flou--Play game Series #9](https://www.codewars.com/kata/5a93754d0025e98fde000048/python)
 1. [Gerrymander Solver](https://www.codewars.com/kata/5a70285ab17101627a000024/python)
