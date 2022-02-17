@@ -16,7 +16,6 @@ This section lists kata that failed to update to Python 3.8 automatically.
 1. [Math expression [HARD][CODE-GOLF]](https://www.codewars.com/kata/5b05a8dd91cc5739df0000aa/python)
 1. [Polynomial from Points](https://www.codewars.com/kata/5cacf1bd1c76fe00256b8983/python)
 1. [Retirement Planning as a Service](https://www.codewars.com/kata/5a6a4f2d7852c65b09001b54/python)
-1. [Solve the Grid! Binary Toggling Puzzle](https://www.codewars.com/kata/5bfc9bf3b20606b065000052/python)
 1. [The Doppelganger Enigma](https://www.codewars.com/kata/5da558c930187300114d874e/python)
 1. [The Poisoned Bottle](https://www.codewars.com/kata/5e4558914a29200032b63aaf/python)
 1. [The treasure in the Toroid [Code Golf]](https://www.codewars.com/kata/5e5d1e4dd8e2eb002dd73649/python)
