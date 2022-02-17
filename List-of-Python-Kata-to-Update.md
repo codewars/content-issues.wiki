@@ -12,7 +12,6 @@ This section lists kata that failed to update to Python 3.8 automatically.
 1. [Cryptic Cave: Episode 1](https://www.codewars.com/kata/5a5c5a1ab3bfa8728d00008d/python)
 1. [Flou--Play game Series #9](https://www.codewars.com/kata/5a93754d0025e98fde000048/python)
 1. [Gerrymander Solver](https://www.codewars.com/kata/5a70285ab17101627a000024/python)
-1. [Guess the float #1](https://www.codewars.com/kata/59c0fb3d8bcb77ed460000bc/python)
 1. [Insane Permutation Promenade (from AoC 2017 Day 16)](https://www.codewars.com/kata/5a45edc4d39ec5632000003f/python)
 1. [Math expression [HARD][CODE-GOLF]](https://www.codewars.com/kata/5b05a8dd91cc5739df0000aa/python)
 1. [Polynomial from Points](https://www.codewars.com/kata/5cacf1bd1c76fe00256b8983/python)
