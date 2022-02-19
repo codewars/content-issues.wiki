@@ -34,8 +34,6 @@ The following kata are not compatible with Lean v3.39.1 with mathlib `fb41da978`
 1. [Prove that this sequence contains only integers](https://www.codewars.com/kata/5e90debc151f6b002b405672/lean)
 1. [Pullbacks and pushouts](https://www.codewars.com/kata/5e94241850beae003435e5a2/lean)
 1. [Pushouts and epimorphisms](https://www.codewars.com/kata/5e93287b911cba000f877aed/lean)
-1. [Real Chebyshev](https://www.codewars.com/kata/5d2bd8e414a6ef001a0421d2/lean)
-1. [Real Fibonacci](https://www.codewars.com/kata/5d2b89d4b90c0a001f4a6456/lean)
 1. [Resolving the Goldbach conjecture! (Part 1)](https://www.codewars.com/kata/5eb718d0e7c54e001a6e03b8/lean)
 1. [Runtime analysis: Euclidean algorithm](https://www.codewars.com/kata/5eb80c83eccaf80032feae69/lean)
 1. [Show that a unital commutative ring cannot have exactly 5 units.](https://www.codewars.com/kata/5e8c4b4a968b34002d4b6534/lean)
