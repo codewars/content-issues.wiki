@@ -2081,7 +2081,6 @@ You should see "Fork" when viewing a kata with the language you've completed in 
 1. [Sum of digits](https://www.codewars.com/kata/59cf805aaeb28438fe00001c/javascript)
 1. [Sum of integer combinations](https://www.codewars.com/kata/59f3178e3640cef6d90000d5/javascript)
 1. [Sum of integers in string](https://www.codewars.com/kata/598f76a44f613e0e0b000026/javascript)
-1. [Sum of Multiples](https://www.codewars.com/kata/57241e0f440cd279b5000829/javascript)
 1. [Sum of numerous arguments](https://www.codewars.com/kata/55c5b03f8c28da9a51000045/javascript)
 1. [Sum of prime-indexed elements](https://www.codewars.com/kata/59f38b033640ce9fc700015b/javascript)
 1. [Sum Only Numbers](https://www.codewars.com/kata/5aecf05745e36b3788000557/javascript)
