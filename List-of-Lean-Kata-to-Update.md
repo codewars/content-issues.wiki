@@ -1,9 +1,6 @@
 The following kata are not compatible with Lean v3.39.1 with mathlib `fb41da978`:
 
-1. [(5^5^5^5^5-1)/(5^5^(5^5^5-1)-1) isn't prime](https://www.codewars.com/kata/5e987757eb3b570001edb6cd/lean)
 1. [0.999... = 1? Prove it!](https://www.codewars.com/kata/5ea4167a676dc90033f0b5f3/lean)
-1. [A sum of consecutive odd primes is extra composite](https://www.codewars.com/kata/5eb0c7163c435d002f65666e/lean)
-1. [a^2=b^3+11](https://www.codewars.com/kata/5e97af00b13ab700244eaae9/lean)
 1. [An undesirable property of the category of rings](https://www.codewars.com/kata/5ebd8f0b31c2d8003287ef2e/lean)
 1. [Diagonal subgroup](https://www.codewars.com/kata/5eb806b4e7c54e00246f70e1/lean)
 1. [Dual Order Also Well Order implies Finite](https://www.codewars.com/kata/5f4d3305e0be5a0001b40a79/lean)
