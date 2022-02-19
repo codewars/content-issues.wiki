@@ -19,7 +19,6 @@ The following kata are not compatible with Lean v3.39.1 with mathlib `fb41da978`
 1. [If N divides 2^N - 1, then N is zero or one](https://www.codewars.com/kata/5eb5f3c14f583200017a8134/lean)
 1. [Index 2 subgroup is normal](https://www.codewars.com/kata/5ea443f79decd50033ace790/lean)
 1. [Limit of a uniformly convergent sequence of functions](https://www.codewars.com/kata/5f016914f71133002d5cb159/lean)
-1. [Limit of the arithmetic mean](https://www.codewars.com/kata/5ea0f6ffe12c94001e82e4e0/lean)
 1. [Linear Feedback Shift Registers](https://www.codewars.com/kata/5edf9cb6d5f30e0034a4f76d/lean)
 1. [Linear projection](https://www.codewars.com/kata/5eb3c5999ee8630001e9e616/lean)
 1. [Mathematical Analysis - Continuous function about an open interval](https://www.codewars.com/kata/5e9e9f39c58d260016b53116/lean)
