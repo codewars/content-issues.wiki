@@ -30,7 +30,6 @@ The following kata are not compatible with Lean v3.39.1 with mathlib `fb41da978`
 1. [Power Towers in a group](https://www.codewars.com/kata/5f4abc204c2cc40010499f90/lean)
 1. [Powerset monad (Part 1)](https://www.codewars.com/kata/5ebd59422398390033476bc0/lean)
 1. [Powerset monad (Part 2)](https://www.codewars.com/kata/5ebdab4b287b83000117f99e/lean)
-1. [Program Verification #2: Fibonacci numbers](https://www.codewars.com/kata/5c8b3e55b9d1190016bd3cca/lean)
 1. [Program Verification #4: Exponentiation by squaring](https://www.codewars.com/kata/5c8b4799133e6c0009c7b096/lean)
 1. [Program Verification #6: Fast Fibonacci numbers](https://www.codewars.com/kata/5d1eae23c193ae0025b5d50b/lean)
 1. [Program verification: the modulus function](https://www.codewars.com/kata/6096b89297c91e0007e561e1/lean)
@@ -50,5 +49,4 @@ The following kata are not compatible with Lean v3.39.1 with mathlib `fb41da978`
 1. [Times Three, Plus Five](https://www.codewars.com/kata/5e59626530e9d00028bbe569/lean)
 1. [Two definitions of Fibonacci words](https://www.codewars.com/kata/5eaad37e96b2c400205f9905/lean)
 1. [Unconventional group axioms](https://www.codewars.com/kata/5ee6d9611c8ca1000178f11d/lean)
-1. [Verified leftpad (Theorem prover showdown #1)](https://www.codewars.com/kata/5eec40dfe5d13e0001234d01/lean)
 1. [x³ is monotone](https://www.codewars.com/kata/61d8483f51b4d4002bc9fcd2/lean)
