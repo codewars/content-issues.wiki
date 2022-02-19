@@ -2,8 +2,6 @@ The following kata are not compatible with Lean v3.39.1 with mathlib `fb41da978`
 
 1. [An undesirable property of the category of rings](https://www.codewars.com/kata/5ebd8f0b31c2d8003287ef2e/lean)
 1. [Dual Order Also Well Order implies Finite](https://www.codewars.com/kata/5f4d3305e0be5a0001b40a79/lean)
-1. [Find the number of bits and the bits with proof](https://www.codewars.com/kata/5e8b9787c2eb9f0029aa73a0/lean)
-1. [Finite group action](https://www.codewars.com/kata/5e92b1ab0a365a0029b25911/lean)
 1. [Generalised Pell x^2-37y^2=3](https://www.codewars.com/kata/5e9e1eb0a2b32800019a648a/lean)
 1. [Group Is Not Union Of Two Proper Subgroups](https://www.codewars.com/kata/5ea8056e449f540001a2dab2/lean)
 1. [If a^b + 1 is prime, then a is even](https://www.codewars.com/kata/5ebba64d6d3d0c003305db14/lean)
