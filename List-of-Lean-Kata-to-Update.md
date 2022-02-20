@@ -4,7 +4,6 @@ The following kata are not compatible with Lean v3.39.1 with mathlib `fb41da978`
 1. [Dual Order Also Well Order implies Finite](https://www.codewars.com/kata/5f4d3305e0be5a0001b40a79/lean)
 1. [Generalised Pell x^2-37y^2=3](https://www.codewars.com/kata/5e9e1eb0a2b32800019a648a/lean)
 1. [Group Is Not Union Of Two Proper Subgroups](https://www.codewars.com/kata/5ea8056e449f540001a2dab2/lean)
-1. [Linear Feedback Shift Registers](https://www.codewars.com/kata/5edf9cb6d5f30e0034a4f76d/lean)
 1. [Order-preserving bijection from rationals to non-zero rationals](https://www.codewars.com/kata/5e8f2337e8e292002f80a1ca/lean)
 1. [Powerset monad (Part 1)](https://www.codewars.com/kata/5ebd59422398390033476bc0/lean)
 1. [Powerset monad (Part 2)](https://www.codewars.com/kata/5ebdab4b287b83000117f99e/lean)
