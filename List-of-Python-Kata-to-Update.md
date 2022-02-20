@@ -2263,7 +2263,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Simple beads count](https://www.codewars.com/kata/58712dfa5c538b6fc7000569/python)
 1. [Simple Capitalization](https://www.codewars.com/kata/594348dcd188157248000045/python)
 1. [Simple card game](https://www.codewars.com/kata/53417de006654f4171000587/python)
-1. [Simple cluster analysis](https://www.codewars.com/kata/5a99d851fd5777f746000066/python)
 1. [Simple consecutive pairs](https://www.codewars.com/kata/5a3e1319b6486ac96f000049/python)
 1. [Simple CSS selector comparison](https://www.codewars.com/kata/5379fdfad08fab63c6000a63/python)
 1. [Simple decrypt algo](https://www.codewars.com/kata/58693136b98de0e4910001ab/python)
