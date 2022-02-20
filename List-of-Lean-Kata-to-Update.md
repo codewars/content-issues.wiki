@@ -12,7 +12,6 @@ The following kata are not compatible with Lean v3.39.1 with mathlib `fb41da978`
 1. [Prove that this sequence contains only integers](https://www.codewars.com/kata/5e90debc151f6b002b405672/lean)
 1. [Pullbacks and pushouts](https://www.codewars.com/kata/5e94241850beae003435e5a2/lean)
 1. [Pushouts and epimorphisms](https://www.codewars.com/kata/5e93287b911cba000f877aed/lean)
-1. [Resolving the Goldbach conjecture! (Part 1)](https://www.codewars.com/kata/5eb718d0e7c54e001a6e03b8/lean)
 1. [Runtime analysis: Euclidean algorithm](https://www.codewars.com/kata/5eb80c83eccaf80032feae69/lean)
 1. [Show that a unital commutative ring cannot have exactly 5 units.](https://www.codewars.com/kata/5e8c4b4a968b34002d4b6534/lean)
 1. [Squared triangular numbers](https://www.codewars.com/kata/5d64d9c0a5aad20001b2d9f8/lean)
@@ -20,5 +19,4 @@ The following kata are not compatible with Lean v3.39.1 with mathlib `fb41da978`
 1. [Sum of Multiples of 3 or 5 Below A Given Number](https://www.codewars.com/kata/5e8dccdb8a011a0028a3f5f8/lean)
 1. [Teaching the simplifier about divisibility by three](https://www.codewars.com/kata/5ebeaec6cbb9c5000fd82c41/lean)
 1. [Times Three, Plus Five](https://www.codewars.com/kata/5e59626530e9d00028bbe569/lean)
-1. [Two definitions of Fibonacci words](https://www.codewars.com/kata/5eaad37e96b2c400205f9905/lean)
 1. [Unconventional group axioms](https://www.codewars.com/kata/5ee6d9611c8ca1000178f11d/lean)
