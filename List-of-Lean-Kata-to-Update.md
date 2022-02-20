@@ -7,8 +7,6 @@ The following kata are not compatible with Lean v3.39.1 with mathlib `fb41da978`
 1. [Order-preserving bijection from rationals to non-zero rationals](https://www.codewars.com/kata/5e8f2337e8e292002f80a1ca/lean)
 1. [Powerset monad (Part 1)](https://www.codewars.com/kata/5ebd59422398390033476bc0/lean)
 1. [Powerset monad (Part 2)](https://www.codewars.com/kata/5ebdab4b287b83000117f99e/lean)
-1. [Prove that the sum of a nilpotent element and a unit is a unit](https://www.codewars.com/kata/5eb52b7336f17a00010a3d2a/lean)
-1. [Prove that this sequence contains only integers](https://www.codewars.com/kata/5e90debc151f6b002b405672/lean)
 1. [Pullbacks and pushouts](https://www.codewars.com/kata/5e94241850beae003435e5a2/lean)
 1. [Pushouts and epimorphisms](https://www.codewars.com/kata/5e93287b911cba000f877aed/lean)
 1. [Runtime analysis: Euclidean algorithm](https://www.codewars.com/kata/5eb80c83eccaf80032feae69/lean)
