@@ -7,7 +7,6 @@
 
 This section lists kata that failed to update to Python 3.8 automatically.
 
-1. [ RPG Simulator - Defeat the Demon Lord! [Part 2]](https://www.codewars.com/kata/5ea806698dbd1a001af955f3/python)
 1. [Assorted Rectangular Pieces Puzzle](https://www.codewars.com/kata/5a8f42da5084d7dca2000255/python)
 1. [Flou--Play game Series #9](https://www.codewars.com/kata/5a93754d0025e98fde000048/python)
 1. [Insane Permutation Promenade (from AoC 2017 Day 16)](https://www.codewars.com/kata/5a45edc4d39ec5632000003f/python)
