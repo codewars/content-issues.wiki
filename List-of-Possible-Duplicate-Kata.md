@@ -541,6 +541,10 @@ _Suggestions:_
 - [ ] [Adding useful functional functionality to JavaScript arrays](https://www.codewars.com/kata/52195c9bb576caf14200007f)
 - [ ] [Sum The Array](https://www.codewars.com/kata/56bdf9d50d0b6433df001074)
 
+## BrainFuck Sort the input
+- [ ] https://www.codewars.com/kata/582cb38ecd8583b168000114
+- [ ] https://www.codewars.com/kata/596f90c2f468ae8daa00002f
+
 ## Other
 - [ ] https://www.codewars.com/kata/summarize-ranges
   - 3 languages only; duplicate of https://www.codewars.com/kata/range-extraction
