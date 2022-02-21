@@ -10,7 +10,4 @@ The following kata are not compatible with Lean v3.39.1 with mathlib `fb41da978`
 1. [Pullbacks and pushouts](https://www.codewars.com/kata/5e94241850beae003435e5a2/lean)
 1. [Pushouts and epimorphisms](https://www.codewars.com/kata/5e93287b911cba000f877aed/lean)
 1. [Show that a unital commutative ring cannot have exactly 5 units.](https://www.codewars.com/kata/5e8c4b4a968b34002d4b6534/lean)
-1. [Sum of Multiples of 3 or 5 Below A Given Number](https://www.codewars.com/kata/5e8dccdb8a011a0028a3f5f8/lean)
-1. [Teaching the simplifier about divisibility by three](https://www.codewars.com/kata/5ebeaec6cbb9c5000fd82c41/lean)
 1. [Times Three, Plus Five](https://www.codewars.com/kata/5e59626530e9d00028bbe569/lean)
-1. [Unconventional group axioms](https://www.codewars.com/kata/5ee6d9611c8ca1000178f11d/lean)
