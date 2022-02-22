@@ -7,5 +7,4 @@ The following kata are not compatible with Lean v3.39.1 with mathlib `fb41da978`
 1. [Powerset monad (Part 2)](https://www.codewars.com/kata/5ebdab4b287b83000117f99e/lean)
 1. [Pullbacks and pushouts](https://www.codewars.com/kata/5e94241850beae003435e5a2/lean)
 1. [Pushouts and epimorphisms](https://www.codewars.com/kata/5e93287b911cba000f877aed/lean)
-1. [Show that a unital commutative ring cannot have exactly 5 units.](https://www.codewars.com/kata/5e8c4b4a968b34002d4b6534/lean)
 1. [Times Three, Plus Five](https://www.codewars.com/kata/5e59626530e9d00028bbe569/lean)
