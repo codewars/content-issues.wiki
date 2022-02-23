@@ -8,7 +8,6 @@
 This section lists kata that failed to update to Python 3.8 automatically.
 
 1. [Assorted Rectangular Pieces Puzzle](https://www.codewars.com/kata/5a8f42da5084d7dca2000255/python)
-1. [Flou--Play game Series #9](https://www.codewars.com/kata/5a93754d0025e98fde000048/python)
 1. [Insane Permutation Promenade (from AoC 2017 Day 16)](https://www.codewars.com/kata/5a45edc4d39ec5632000003f/python)
 1. [Math expression [HARD][CODE-GOLF]](https://www.codewars.com/kata/5b05a8dd91cc5739df0000aa/python)
 1. [Polynomial from Points](https://www.codewars.com/kata/5cacf1bd1c76fe00256b8983/python)
