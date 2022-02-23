@@ -400,6 +400,11 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] [The Office III - Broken Photocopier](https://www.codewars.com/kata/57ed56657b45ef922300002b) (2,634 completions, 10 languages)
  - Same kata (swap '1' and '0' in a binary string)
 
+## Pairs of integers
+- [ ] [Pairs of integers from 0 to n](https://www.codewars.com/kata/588e27b7d1140d31cb000060) (7 kyu, ~1550 completions, 7 languages)
+- [ ] [Pairs of integers from m to n](https://www.codewars.com/kata/588e2a1ad1140d31cb00008c) (7 kyu, ~1800 completions, 5 languages)
+ - The only difference doesn't make a substantial change in any language
+
 ## Palindrome builder
 
 - [ ] [Simple Fun #78: Build Palindrome](https://www.codewars.com/kata/58942f9175f2c78f4b000108)
