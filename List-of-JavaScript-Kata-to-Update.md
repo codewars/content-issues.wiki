@@ -2337,7 +2337,6 @@ You should see "Fork" when viewing a kata with the language you've completed in 
 1. [Training Random Testcases #2: Palindrome string](https://www.codewars.com/kata/579964fc4be912cdf70002b4/javascript)
 1. [Tram Capacity](https://www.codewars.com/kata/5b190aa7803388ec97000054/javascript)
 1. [Transform To Prime](https://www.codewars.com/kata/5a946d9fba1bb5135100007c/javascript)
-1. [Transformation iteration](https://www.codewars.com/kata/5872d59caa042821100001f8/javascript)
 1. [Transforming Maze Solver](https://www.codewars.com/kata/5b86a6d7a4dcc13cd900000b/javascript)
 1. [Translate DNA  in 6 frames](https://www.codewars.com/kata/5708ef48fe2d018413000776/javascript)
 1. [Transpose of a Matrix](https://www.codewars.com/kata/559656796d8fb52e17000003/javascript)
