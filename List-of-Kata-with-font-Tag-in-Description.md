@@ -61,7 +61,6 @@ You may also want to clean up the description as well.
 1. [Mastermind](https://www.codewars.com/kata/58a848258a6909dd35000003)
 1. [myjinxin katas #004 : Soldier's queue training(easy version)](https://www.codewars.com/kata/57e23d378a8b8de758000b41)
 1. [not So Easy: Count characters 2](https://www.codewars.com/kata/57fdcc3898f76d74730006d6)
-1. [not So Easy: Create a page index of an article](https://www.codewars.com/kata/57ec8487c7fe1316ac000b05)
 1. [not So Easy: Replace character according to shape](https://www.codewars.com/kata/57f44ed37b70985e01000094)
 1. [Num & Block -- Play game Series #13](https://www.codewars.com/kata/5ba1bb14fe9a891b780000d2)
 1. [Number Maze -- Play game Series #12](https://www.codewars.com/kata/5b9232629cc49d5a680003d9)
