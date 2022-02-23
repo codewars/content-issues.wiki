@@ -27,7 +27,6 @@ You may also want to clean up the description as well.
 1. [Bulk up!](https://www.codewars.com/kata/5863f1c8b359c4dd4e000001)
 1. [Closest friends](https://www.codewars.com/kata/58791aa554a6783827000221)
 1. [Code Adventurer Guild: HongKong](https://www.codewars.com/kata/5939f09c193f71b5fc0000fa)
-1. [Coding 3min : Excel Puzzle #3](https://www.codewars.com/kata/571dc01dd3a1d22ecc0001ad)
 1. [Crazy programmer 01: find  SuperMan](https://www.codewars.com/kata/56d3c1eb3323a88d0a000305)
 1. [Crazy programmer 03: Must  praise](https://www.codewars.com/kata/56d52f9901936c8d55000224)
 1. [Creating a new LINQ operator: SelectConsecutive](https://www.codewars.com/kata/59e4b634f703c4c95c000097)
