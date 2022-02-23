@@ -33,7 +33,6 @@ You may also want to clean up the description as well.
 1. [Cross the Bridges](https://www.codewars.com/kata/5b89e7ce5ed7d48a220000b5)
 1. [Diophantine Equation Solver](https://www.codewars.com/kata/57e32bb7ec7d241045000661)
 1. [Distributing Candies Fairly Pro](https://www.codewars.com/kata/5bb0f5392ce5333b56000301)
-1. [DOS era #2: Attrib](https://www.codewars.com/kata/57503baa87f0bf184c0012e6)
 1. [Double Even Magic Square](https://www.codewars.com/kata/570e0a6ce5c9a0a8c4000bbb)
 1. [Easy, but Crazy Calculator](https://www.codewars.com/kata/56b71974bd06e679a800090b)
 1. [Exponentiation of numbers](https://www.codewars.com/kata/559952c44a84b86457000017)
