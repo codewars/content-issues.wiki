@@ -56,8 +56,6 @@ You may also want to clean up the description as well.
 1. [Horse racing(田忌赛马)](https://www.codewars.com/kata/56eb717c2caf7923bf001bf5)
 1. [Hungry Hippos](https://www.codewars.com/kata/590300eb378a9282ba000095)
 1. [I guess this is a 6kyu kata #3: Trim the Christmas tree](https://www.codewars.com/kata/57d16cb5264276c59c000176)
-1. [I guess this is a 6kyu kata #5: Whac-A-Mole](https://www.codewars.com/kata/57d250e55dc38e288c000081)
-1. [I guess this is a 6kyu kata #9: Squeeze two strings](https://www.codewars.com/kata/57d7935d1a6282fa28000041)
 1. [It is written in the stars](https://www.codewars.com/kata/5888a57cbf87c25c840000c6)
 1. [Kids and candies](https://www.codewars.com/kata/56cca888a9d0f25985000036)
 1. [Linear equations N x M, complete solution space,  fraction representation](https://www.codewars.com/kata/56464cf3f982b2e10d000015)
