@@ -3,4 +3,3 @@ The following kata are not compatible with Lean v3.39.1 with mathlib `fb41da978`
 1. [Dual Order Also Well Order implies Finite](https://www.codewars.com/kata/5f4d3305e0be5a0001b40a79/lean)
 1. [Powerset monad (Part 1)](https://www.codewars.com/kata/5ebd59422398390033476bc0/lean)
 1. [Powerset monad (Part 2)](https://www.codewars.com/kata/5ebdab4b287b83000117f99e/lean)
-1. [Pullbacks and pushouts](https://www.codewars.com/kata/5e94241850beae003435e5a2/lean)
