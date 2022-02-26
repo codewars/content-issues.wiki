@@ -1884,7 +1884,6 @@ You should see "Fork" when viewing a kata with the language you've completed in 
 1. [Shortest code: Virus in Apple](https://www.codewars.com/kata/56ffd817140fcc0c3900099b/javascript)
 1. [Shortest Knight Path](https://www.codewars.com/kata/549ee8b47111a81214000941/javascript)
 1. [Shortest steps to a number](https://www.codewars.com/kata/5cd4aec6abc7260028dcd942/javascript)
-1. [Showing X to Y of Z Products.](https://www.codewars.com/kata/545cff101288c1d2da0006fb/javascript)
 1. [Shrink the maze!](https://www.codewars.com/kata/59bbbb7c6236541ecd0000e4/javascript)
 1. [SillyCASE](https://www.codewars.com/kata/552ab0a4db0236ff1a00017a/javascript)
 1. [Simple  division](https://www.codewars.com/kata/59ec2d112332430ce9000005/javascript)
