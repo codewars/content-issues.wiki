@@ -264,6 +264,12 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] https://www.codewars.com/kata/57f609022f4d534f05000024
 - [ ] https://www.codewars.com/kata/585d7d5adb20cf33cb000235
 
+## Fix string case
+
+- [ ] https://www.codewars.com/kata/5b180e9fedaa564a7000009a Fix string case
+- [ ] https://www.codewars.com/kata/59126cd3379de6ca5f00019c Simple Fun #262: Case Unification
+  - Very similar 7 kyu katas (convert the string input to the most represented case in its characters), differ only on details, the first one is by far the most completed and translated, (14,857 vs 663 completions, 20 vs 3 languages), probably the best option is to keep the first
+
 ## Fizzbuzz
 
 - [ ] https://www.codewars.com/kata/fizz-buzz
