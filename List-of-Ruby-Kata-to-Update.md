@@ -712,7 +712,6 @@ These are grouped by the translator unless the translator only did one.
 1. [Longest alphabetical substring](https://www.codewars.com/kata/5a7f58c00025e917f30000f1/ruby)
 1. [Loose Change](https://www.codewars.com/kata/5571f712ddf00b54420000ee/ruby)
 1. [Lucas-Lehmer Test for Mersenne Primes](https://www.codewars.com/kata/5416fac7932c1dcc4f0006b4/ruby)
-1. [Make the Deadfish swim](https://www.codewars.com/kata/51e0007c1f9378fa810002a9/ruby)
 1. [Merge in 2048](https://www.codewars.com/kata/55e1990978c60e5052000011/ruby)
 1. [Message Validator](https://www.codewars.com/kata/5fc7d2d2682ff3000e1a3fbc/ruby)
 1. [Message from Aliens](https://www.codewars.com/kata/598980a41e55117d93000015/ruby)
