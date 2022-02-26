@@ -451,7 +451,6 @@ These are grouped by the translator unless the translator only did one.
 1. [Reversed sequence ](https://www.codewars.com/kata/5a00e05cc374cb34d100000d/ruby)
 1. [Rigged Dice](https://www.codewars.com/kata/573acc8cffc3d13f61000533/ruby)
 1. [Rotation Cipher Cracker](https://www.codewars.com/kata/54729e48e1d2a369e00000d3/ruby)
-1. [Rule 30](https://www.codewars.com/kata/5581e52ac76ffdea700000c1/ruby)
 1. [RuplesJS #3: String EachChar](https://www.codewars.com/kata/56808724e7784d220c00003f/ruby)
 1. [SCHEDULE YOUR DA(RRA)Y](https://www.codewars.com/kata/581de9a5b7bad5d369000150/ruby)
 1. [Saint Petersburg Paradox Model](https://www.codewars.com/kata/5b830cce4a6acaddf90000b8/ruby)
