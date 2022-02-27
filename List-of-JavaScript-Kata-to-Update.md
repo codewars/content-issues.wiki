@@ -1824,7 +1824,6 @@ You should see "Fork" when viewing a kata with the language you've completed in 
 1. [Selective Array Reversing](https://www.codewars.com/kata/58f6000bc0ec6451960000fd/javascript)
 1. [Selective fear of numbers](https://www.codewars.com/kata/55b1fd84a24ad00b32000075/javascript)
 1. [self_converge](https://www.codewars.com/kata/54ab259e15613ce0c8001bab/javascript)
-1. [Self-Descriptive Numbers](https://www.codewars.com/kata/56a628758f8d06b59800000f/javascript)
 1. [Semi-Optional](https://www.codewars.com/kata/521cd52e790405a74800032c/javascript)
 1. [Sentence Calculator](https://www.codewars.com/kata/5970fce80ed776b94000008b/javascript)
 1. [Sentences with Functions](https://www.codewars.com/kata/52567c56cb6ac86b56000516/javascript)
