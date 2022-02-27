@@ -2215,7 +2215,6 @@ You should see "Fork" when viewing a kata with the language you've completed in 
 1. [The ugly truth about reduce](https://www.codewars.com/kata/54c29efd6fd290c8140017d7/javascript)
 1. [The ugly truth about reduce (ii)](https://www.codewars.com/kata/54c8df9c331458279e00145e/javascript)
 1. [The ugly truth about reduce (iii)](https://www.codewars.com/kata/54c2d10ffb7da04f04000bca/javascript)
-1. [The unknown but known variables: Addition](https://www.codewars.com/kata/5716955a794d3013d00013f9/javascript)
 1. [The Walker](https://www.codewars.com/kata/5b40b666dfb4291ad9000049/javascript)
 1. [The wheat/rice and chessboard problem](https://www.codewars.com/kata/5b0d67c1cb35dfa10b0022c7/javascript)
 1. [There are two kinds of people](https://www.codewars.com/kata/59686005664610557c0000d6/javascript)
