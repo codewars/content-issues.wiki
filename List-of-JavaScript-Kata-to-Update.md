@@ -1984,7 +1984,6 @@ You should see "Fork" when viewing a kata with the language you've completed in 
 1. [Sort the Gift Code](https://www.codewars.com/kata/52aeb2f3ad0e952f560005d3/javascript)
 1. [Sort the Vowels!](https://www.codewars.com/kata/59e49b2afc3c494d5d00002a/javascript)
 1. [Sorted list](https://www.codewars.com/kata/53138a5dbb244a40680000a3/javascript)
-1. [Sorted Union](https://www.codewars.com/kata/5729c30961cecadc4f001878/javascript)
 1. [Sorting Arrays by the Amount of Perfect Squares that Each Element May Generate](https://www.codewars.com/kata/582fdcc039f654905400001e/javascript)
 1. [Sorting by bits](https://www.codewars.com/kata/59fa8e2646d8433ee200003f/javascript)
 1. [Sorting the Rabbit Hole](https://www.codewars.com/kata/563301d00656afb8a600009d/javascript)
