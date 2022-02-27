@@ -1611,7 +1611,6 @@ You should see "Fork" when viewing a kata with the language you've completed in 
 1. [Playing with Sets : Equal or Not ?](https://www.codewars.com/kata/588502f87987a27f690001f7/javascript)
 1. [Playing with Sets : Intersection](https://www.codewars.com/kata/5884d46015a70f6cd7000035/javascript)
 1. [Playing with Sets : Sup/Sub](https://www.codewars.com/kata/5885424265fc9c38100017ef/javascript)
-1. [Playing with Sets : Symmetric difference](https://www.codewars.com/kata/5884f4727987a2a561000147/javascript)
 1. [Playing with types](https://www.codewars.com/kata/543e308b23ccbda148001526/javascript)
 1. [Plenty of Fish in the Pond](https://www.codewars.com/kata/5904be220881cb68be00007d/javascript)
 1. [Plus - minus - plus - plus - ... - Count](https://www.codewars.com/kata/5bbb8887484fcd36fb0020ca/javascript)
