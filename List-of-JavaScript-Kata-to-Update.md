@@ -1431,7 +1431,6 @@ You should see "Fork" when viewing a kata with the language you've completed in 
 1. [Needles in a haystack](https://www.codewars.com/kata/5540e75396737c4cea000092/javascript)
 1. [Negation of a Value](https://www.codewars.com/kata/58f6f87a55d759439b000073/javascript)
 1. [Nesting Structure Comparison](https://www.codewars.com/kata/520446778469526ec0000001/javascript)
-1. [New £5 notes collectors!](https://www.codewars.com/kata/58029cc9af749f80e3001e34/javascript)
 1. [new Deck() of Cards](https://www.codewars.com/kata/534a924d0d03add9ce000ba2/javascript)
 1. [new IntStorage(byteLength, ints).read(from, count);](https://www.codewars.com/kata/538daad88ca4a39acb000705/javascript)
 1. [new IntStorage(byteLength).write(value, length)](https://www.codewars.com/kata/538c3ee31779e363e700053a/javascript)
