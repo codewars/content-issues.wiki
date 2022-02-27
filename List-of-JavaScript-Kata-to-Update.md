@@ -1803,7 +1803,6 @@ You should see "Fork" when viewing a kata with the language you've completed in 
 1. [Schrödinger's Boolean](https://www.codewars.com/kata/5a5f9f80f5dc3f942b002309/javascript)
 1. [Scooby Doo Puzzle](https://www.codewars.com/kata/58693bbfd7da144164000d05/javascript)
 1. [Scrambled Numbers Sorting](https://www.codewars.com/kata/58efb11b5b77b37ced000001/javascript)
-1. [Scramblies](https://www.codewars.com/kata/55c04b4cc56a697bb0000048/javascript)
 1. [Scraping: Codewars Top 500 Users](https://www.codewars.com/kata/581c06b95cfa838603000435/javascript)
 1. [Screen Locking Patterns](https://www.codewars.com/kata/585894545a8a07255e0002f1/javascript)
 1. [Scrolling Text](https://www.codewars.com/kata/5a995c2aba1bb57f660001fd/javascript)
