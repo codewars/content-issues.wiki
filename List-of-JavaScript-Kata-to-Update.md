@@ -2183,7 +2183,6 @@ You should see "Fork" when viewing a kata with the language you've completed in 
 1. [The longest bracket substring in the string](https://www.codewars.com/kata/584c3e45710dca21be000088/javascript)
 1. [The map and the keys](https://www.codewars.com/kata/55d2eb4e13e1c3d1b90000a3/javascript)
 1. [The maximum sum value of ranges -- Ultimate version](https://www.codewars.com/kata/583d6cf7c23341eee900025b/javascript)
-1. [The mean of two means](https://www.codewars.com/kata/583df40bf30065fa9900010c/javascript)
 1. [The money in the bank](https://www.codewars.com/kata/579a1f73c38ec2df3f000178/javascript)
 1. [The most asked question on CodeWars](https://www.codewars.com/kata/5935ecef7705f9614500002d/javascript)
 1. [The Most Repeated Letter. ](https://www.codewars.com/kata/588bc0c1ee6bd08b3a0000ac/javascript)
