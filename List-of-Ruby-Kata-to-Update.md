@@ -296,7 +296,6 @@ These are grouped by the translator unless the translator only did one.
 1. [Jumping  Number (Special Numbers Series  #4)](https://www.codewars.com/kata/5a54e796b3bfa8932c0000ed/ruby)
 1. [Knight vs King](https://www.codewars.com/kata/564e1d90c41a8423230000bc/ruby)
 1. [Kontti Language](https://www.codewars.com/kata/570e1271e5c9a0cf2f000d11/ruby)
-1. [Kooka-Counter](https://www.codewars.com/kata/58e8cad9fd89ea0c6c000258/ruby)
 1. [LOTTO 6 aus 49 - 6 of 49](https://www.codewars.com/kata/57a98e8172292d977b000079/ruby)
 1. [Largest Numeric Palindrome](https://www.codewars.com/kata/556f4a5baa4ea7afa1000046/ruby)
 1. [Last digit of a large number](https://www.codewars.com/kata/5511b2f550906349a70004e1/ruby)
