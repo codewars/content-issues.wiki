@@ -415,7 +415,6 @@ You should see "Fork" when viewing a kata with the language you've completed in 
 1. [Code Adventurer Guild: BeiJing](https://www.codewars.com/kata/5938a6a57b952e5b0d000005/javascript)
 1. [Code Adventurer Guild: HongKong](https://www.codewars.com/kata/5939f09c193f71b5fc0000fa/javascript)
 1. [Code-ilocks. This exercise is JUST RIGHT!](https://www.codewars.com/kata/58063f6c6d88be7cc200006b/javascript)
-1. [Codewars Leaderboard Climber](https://www.codewars.com/kata/57d28215264276ea010002cf/javascript)
 1. [Codewars style ranking system](https://www.codewars.com/kata/51fda2d95d6efda45e00004e/javascript)
 1. [Coding 3min : A*B=C](https://www.codewars.com/kata/5714803d2817ffce17000a35/javascript)
 1. [Coding 3min : Are they symmetrical?](https://www.codewars.com/kata/5705cc3161944b10fd0004ba/javascript)
