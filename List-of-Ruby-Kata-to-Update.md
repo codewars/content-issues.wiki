@@ -985,7 +985,6 @@ These are grouped by the translator unless the translator only did one.
 1. [Simple Fun #158: Not So Random](https://www.codewars.com/kata/58ad2e9c0e3c08126000003f/ruby)
 1. [Simple Fun #161: Replace Dashes As One](https://www.codewars.com/kata/58af9f7320a9ecedb30000f1/ruby)
 1. [Simple Fun #162: Pair Wise](https://www.codewars.com/kata/58afa8185eb02ea2a7000094/ruby)
-1. [Simple Fun #166: Best Match](https://www.codewars.com/kata/58b38256e51f1c2af0000081/ruby)
 1. [Simple Fun #167: Spreadsheet](https://www.codewars.com/kata/58b38f24c723bf6b660000d8/ruby)
 1. [Simple Fun #169: Press Button](https://www.codewars.com/kata/58b3bb9347117f4aa7000096/ruby)
 1. [Simple Fun #16: Apple Boxes](https://www.codewars.com/kata/58846b46f4456a8919000025/ruby)
