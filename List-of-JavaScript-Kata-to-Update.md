@@ -777,7 +777,6 @@ You should see "Fork" when viewing a kata with the language you've completed in 
 1. [Find  Cracker.](https://www.codewars.com/kata/59f70440bee845599c000085/javascript)
 1. [Find a Bunch of Common Elements of Two Lists in a Certain Range](https://www.codewars.com/kata/58161c5ac7e37d17fc00002f/javascript)
 1. [Find a Very Special Set Of Numbers In a Certain Range](https://www.codewars.com/kata/569df0bc5565b243d500002b/javascript)
-1. [Find Added ](https://www.codewars.com/kata/58de77a2c19f096a5a00013f/javascript)
 1. [Find All Array Values That Fall Within a Given Difference](https://www.codewars.com/kata/533f854e8fedc222fd000001/javascript)
 1. [Find all non-consecutive numbers](https://www.codewars.com/kata/58f8b35fda19c0c79400020f/javascript)
 1. [Find all occurrences of an element in an array](https://www.codewars.com/kata/59a9919107157a45220000e1/javascript)
