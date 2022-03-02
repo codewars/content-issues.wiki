@@ -372,6 +372,14 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] https://www.codewars.com/kata/52f4261c95d6bff39a003096
 - [ ] https://www.codewars.com/kata/56001790ac99763af400008c
 
+## Mean of an array
+
+- [ ] https://www.codewars.com/kata/55d277882e139d0b6000005d
+- [ ] https://www.codewars.com/kata/563e320cee5dddcf77000158
+- [ ] https://www.codewars.com/kata/57a2013acf1fa5bfc4000921
+
+  - The second one asks to round down the result
+
 ## Minimum Coin Change
 
 - [ ] [Simple Fun #165: Withdraw](https://www.codewars.com/kata/58afce23b0e8046a960000eb)
