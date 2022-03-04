@@ -1673,7 +1673,6 @@ These are grouped by the translator unless the translator only did one.
 ### ineiti
 
 1. [Add _ - accessors to Hash](https://www.codewars.com/kata/51f193ccbfb321860d00040d/ruby)
-1. [Game - Electrons around the cores](https://www.codewars.com/kata/52210226578afb73bd0000f1/ruby)
 1. [Get config values of hash](https://www.codewars.com/kata/52191f3c35f5ecba960003f3/ruby)
 1. [Phone my kids](https://www.codewars.com/kata/5200165c39ae4c612200027b/ruby)
 1. [Return substring instance count - 2](https://www.codewars.com/kata/52190daefe9c702a460003dd/ruby)
