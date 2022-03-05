@@ -460,7 +460,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Clay Pigeon Shooting](https://www.codewars.com/kata/57fa9bc99610ce206f000330/python)
 1. [Climb Time - Can you send it? ](https://www.codewars.com/kata/59580a14838112d91f000174/python)
 1. [Clock Hands](https://www.codewars.com/kata/54605ca35bff82c575000d86/python)
-1. [Clock in Mirror](https://www.codewars.com/kata/56548dad6dae7b8756000037/python)
 1. [Clock Patience](https://www.codewars.com/kata/58e8f020fd89eaa1cf0000c2/python)
 1. [Clocky Mc Clock-Face](https://www.codewars.com/kata/59752e1f064d1261cb0000ec/python)
 1. [Clone Graph](https://www.codewars.com/kata/5c9a6e225ae9822e70abc7c1/python)
