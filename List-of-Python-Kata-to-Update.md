@@ -3079,4 +3079,3 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Ziggurat Ride of Fortune](https://www.codewars.com/kata/5a8cacb2d5261f53ec0031f3/python)
 1. [Zombie Apocalypse: the Last Number Standing](https://www.codewars.com/kata/5d9b52214a336600216bbd0e/python)
 1. [Zonk game](https://www.codewars.com/kata/53837b8c94c170e55f000811/python)
-1. [Zozonacci](https://www.codewars.com/kata/5b7c80094a6aca207000004d/python)
