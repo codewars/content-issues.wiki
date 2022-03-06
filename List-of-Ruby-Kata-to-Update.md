@@ -1543,7 +1543,6 @@ These are grouped by the translator unless the translator only did one.
 
 1. [Average Array](https://www.codewars.com/kata/596f6385e7cd727fff0000d6/ruby)
 1. [Back to the Future?](https://www.codewars.com/kata/5964e8fcfc9cf7749000005e/ruby)
-1. [Battle of the characters (Medium)](https://www.codewars.com/kata/595e9f258b763bc2d2000032/ruby)
 1. [Challenge Fun #4: Maximum Sum](https://www.codewars.com/kata/589584c0f780ed726b0000c8/ruby)
 1. [Print a Rectangle Using Asterisks](https://www.codewars.com/kata/5937ae46377144bb2f000029/ruby)
 1. [Product of Array Items](https://www.codewars.com/kata/5901f361927288d961000013/ruby)
