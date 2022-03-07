@@ -480,6 +480,10 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] https://www.codewars.com/kata/589d36bbb6c071f7c20000f7
  - Exactly same katas, except that one expects true when the other expects false (and reciprocally).
 
+## Regex for a decimal number divisible by 4
+- [ ] [Mod4 Regex](https://www.codewars.com/kata/54746b7ab2bc2868a0000acf)
+- [ ] [Regex for a decimal number divisible by 4](https://www.codewars.com/kata/5bf6bd7a3efceeda4700011f)
+
 ## Repeating strings
 - [ ] https://www.codewars.com/kata/57a0e5c372292dd76d000d7e (8kyu, many languages, high completion)
 - [ ] https://www.codewars.com/kata/585a1a227cb58d8d740001c3 (7kyu, same as above)
