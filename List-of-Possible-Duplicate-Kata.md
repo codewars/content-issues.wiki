@@ -123,6 +123,10 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] https://www.codewars.com/kata/585ddf096d36a5a143000178
  - Same katas, but in different languages - should be merged (?).
 
+## BrainFuck Sort the input
+- [ ] https://www.codewars.com/kata/582cb38ecd8583b168000114
+- [ ] https://www.codewars.com/kata/596f90c2f468ae8daa00002f
+
 ## Brainfuck Quine
 - [ ] https://www.codewars.com/kata/59915e75f8222dc4d10000df
 - [ ] https://www.codewars.com/kata/582c39d63fd1cc62790002a7
@@ -186,6 +190,11 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] https://www.codewars.com/kata/55b7bb74a0256d4467000070
 - [ ] https://www.codewars.com/kata/53c9157c689f841d16000c03
 - [ ] https://www.codewars.com/kata/5908033e30e4f546bc00003d 
+
+
+## Extend prototype of Array
+- [ ] [Adding useful functional functionality to JavaScript arrays](https://www.codewars.com/kata/52195c9bb576caf14200007f)
+- [ ] [Sum The Array](https://www.codewars.com/kata/56bdf9d50d0b6433df001074)
 
 
 ## Factorial
@@ -559,14 +568,6 @@ _Suggestions:_
 - [ ] [Vector class](https://www.codewars.com/kata/526dad7f8c0eb5c4640000a4)
 - [ ] [Program a Calculator #2 - 3D Vectors](https://www.codewars.com/kata/58ee4962dc4f81d6f400001c)
 
-## Extend prototype of Array
-
-- [ ] [Adding useful functional functionality to JavaScript arrays](https://www.codewars.com/kata/52195c9bb576caf14200007f)
-- [ ] [Sum The Array](https://www.codewars.com/kata/56bdf9d50d0b6433df001074)
-
-## BrainFuck Sort the input
-- [ ] https://www.codewars.com/kata/582cb38ecd8583b168000114
-- [ ] https://www.codewars.com/kata/596f90c2f468ae8daa00002f
 
 ## Other
 - [ ] https://www.codewars.com/kata/summarize-ranges
