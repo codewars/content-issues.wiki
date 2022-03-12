@@ -200,7 +200,6 @@ You should see "Fork" when viewing a kata with the language you've completed in 
 1. [ASCII hex converter](https://www.codewars.com/kata/52fea6fd158f0576b8000089/javascript)
 1. [ASCII Shift Encryption/Decryption](https://www.codewars.com/kata/56e9ac87c3e7d512bc001363/javascript)
 1. [Assembler interpreter (part II)](https://www.codewars.com/kata/58e61f3d8ff24f774400002c/javascript)
-1. [Assignment #3](https://www.codewars.com/kata/57241cafef90082e270012d8/javascript)
 1. [Assorted Rectangular Pieces Puzzle](https://www.codewars.com/kata/5a8f42da5084d7dca2000255/javascript)
 1. [Atbash Cipher Helper](https://www.codewars.com/kata/52f2f5ecc807c0ab1a00001a/javascript)
 1. [ATM Heist](https://www.codewars.com/kata/5d8108a41e94580023bd6419/javascript)
