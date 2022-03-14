@@ -1295,7 +1295,6 @@ You should see "Fork" when viewing a kata with the language you've completed in 
 1. [Masquerade Waiting Line](https://www.codewars.com/kata/5357edc90d9c5df39a0013bc/javascript)
 1. [Master your primes: sieve with memoization](https://www.codewars.com/kata/58603c898989d15e9e000475/javascript)
 1. [Mastermind Hint Pegs](https://www.codewars.com/kata/54f0d905d49112f3a300055a/javascript)
-1. [Math expression [HARD][CODE-GOLF]](https://www.codewars.com/kata/5b05a8dd91cc5739df0000aa/javascript)
 1. [Math Issues](https://www.codewars.com/kata/5267faf57526ea542e0007fb/javascript)
 1. [Math Object Madness](https://www.codewars.com/kata/56bc0fc65bdaeb46d800084a/javascript)
 1. [Matrix creation](https://www.codewars.com/kata/5a34da5dee1aae516d00004a/javascript)
