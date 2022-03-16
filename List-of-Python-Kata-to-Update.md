@@ -2601,7 +2601,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Squarefree Part of a Number](https://www.codewars.com/kata/567cd7da4b9255b96b000022/python)
 1. [Squares in a Rectangle](https://www.codewars.com/kata/5a62da60d39ec5d947000093/python)
 1. [Squares sequence](https://www.codewars.com/kata/5546180ca783b6d2d5000062/python)
-1. [Srot the inner ctonnet in dsnnieedcg oredr](https://www.codewars.com/kata/5898b4b71d298e51b600014b/python)
 1. [Stack Arithmetic Machine](https://www.codewars.com/kata/54c1bf903f0696f04600068b/python)
 1. [Stacked Balls - 3D (square base)](https://www.codewars.com/kata/5bb493932ce53339dc0000c2/python)
 1. [Statistics for an Athletic Association](https://www.codewars.com/kata/55b3425df71c1201a800009c/python)
