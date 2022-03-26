@@ -499,6 +499,11 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] https://www.codewars.com/kata/585a1f0945376c112a00019a (7kyu, same as above with output formatted)
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/58e65f3f2d653c8c5100003e (beta, clojure only, should be retired)
 
+## reverse a linked list
+- [ ] [Linked Lists - Iterative Reverse](https://www.codewars.com/kata/55e72695870aae78c4000026)
+- [ ] [Linked Lists - Recursive Reverse](https://www.codewars.com/kata/55e725b930957a038a000042)
+  -  None of both katas enforces a method for reversing the list, so these are just duplicates. It's probably better to just merge them in a single generic kata
+ 
 ## Rot-13:
 
 - [ ] https://www.codewars.com/kata/rot13
