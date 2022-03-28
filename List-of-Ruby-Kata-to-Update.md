@@ -343,7 +343,6 @@ These are grouped by the translator unless the translator only did one.
 1. [Mutate My Strings](https://www.codewars.com/kata/59bc0059bf10a498a6000025/ruby)
 1. [Mythical Heads and Tails](https://www.codewars.com/kata/5751aa92f2dac7695d000fb0/ruby)
 1. [N smallest elements in original order](https://www.codewars.com/kata/5aec1ed7de4c7f3517000079/ruby)
-1. [NATO Phonetic Alphabet](https://www.codewars.com/kata/54530f75699b53e558002076/ruby)
 1. [Name Shuffler](https://www.codewars.com/kata/559ac78160f0be07c200005a/ruby)
 1. [Name on billboard](https://www.codewars.com/kata/570e8ec4127ad143660001fd/ruby)
 1. [Narcissistic Numbers ](https://www.codewars.com/kata/56b22765e1007b79f2000079/ruby)
