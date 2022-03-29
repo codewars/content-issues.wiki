@@ -1098,7 +1098,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Get Smallest Common Factor](https://www.codewars.com/kata/5933af2db328fbc731000010/python)
 1. [Get the Excel column title!](https://www.codewars.com/kata/56d082c24f60457198000e77/python)
 1. [Get the Middle Character](https://www.codewars.com/kata/56747fd5cb988479af000028/python)
-1. [Get the square of a number without ** or * or pow()](https://www.codewars.com/kata/58a8807c5336a3f613000157/python)
 1. [Get the Sum of Multiples of Triangular  Numbers ](https://www.codewars.com/kata/566afbfc8595f2e751000040/python)
 1. [GET TO THE CHOPPA!](https://www.codewars.com/kata/5573f28798d3a46a4900007a/python)
 1. [Get your steppin' on son](https://www.codewars.com/kata/55e00266d494ce5155000032/python)
