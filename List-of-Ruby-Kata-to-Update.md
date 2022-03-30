@@ -108,7 +108,6 @@ These are grouped by the translator unless the translator only did one.
 1. [Calculate mean and concatenate string](https://www.codewars.com/kata/56f7493f5d7c12d1690000b6/ruby)
 1. [Calculating Expected Utility](https://www.codewars.com/kata/5543e329a69dcb81b9000111/ruby)
 1. [Cambridge Word Scramble](https://www.codewars.com/kata/564e48ebaaad20181e000024/ruby)
-1. [Case swapping](https://www.codewars.com/kata/5590961e6620c0825000008f/ruby)
 1. [Cat and Mouse - Harder Version](https://www.codewars.com/kata/57ee2a1b7b45efcf700001bf/ruby)
 1. [Celebrity Baby Names](https://www.codewars.com/kata/577d5ce442a8d81e790002b2/ruby)
 1. [Change it up](https://www.codewars.com/kata/58039f8efca342e4f0000023/ruby)
