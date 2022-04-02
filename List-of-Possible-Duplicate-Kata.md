@@ -118,7 +118,7 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] https://www.codewars.com/kata/large-factorials
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/exponentiation-of-numbers
 
-## Brainfuck hello world 
+## Brainfuck hello world
 - [ ] https://www.codewars.com/kata/596f7d99f468ae8daa00000b
 - [ ] https://www.codewars.com/kata/582c2dffd82a1ff03000000a
 
