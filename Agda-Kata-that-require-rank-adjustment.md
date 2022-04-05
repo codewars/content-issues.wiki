@@ -3,6 +3,6 @@ See also: [Codewars/codewars.com#2030](https://github.com/codewars/codewars.com/
 N/A means that the Codewarrior has not solved the Kata yet and is therefore unable to suggest a suitable ranking.
 
 | Kata | Current Rank | @donaldsebleung | @ice1000 | @monadius | @Kacarott | Re-ranked? (Y/N) | Additional Notes |
-| --- | --- | --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- | --- | --- | --- |
 | [String formatting, type-safely](https://www.codewars.com/kata/5c7fe5c859036f142eccaabb/agda) | `2 kyu` | N/A | N/A | `4 kyu` ([ShreckYe](https://www.codewars.com/kata/5ca40e41bfaf24001980d07a/discuss#5fe64280e2a06e000d1cdb16): `2 kyu`) | N/A | N | |
 | [Modular operations on Finite data type](https://www.codewars.com/kata/5c8607124c6e850009ff5ef7) | `1 kyu` | N/A | N/A | `4 kyu` ([ShreckYe](https://www.codewars.com/kata/5ca40e41bfaf24001980d07a/discuss#5fe64280e2a06e000d1cdb16): `3 kyu`) | 4-5 kyu | N | |
