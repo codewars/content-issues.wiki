@@ -1123,7 +1123,6 @@ You should see "Fork" when viewing a kata with the language you've completed in 
 1. [Is Integer Array?](https://www.codewars.com/kata/52a112d9488f506ae7000b95/javascript)
 1. [Is It In?](https://www.codewars.com/kata/5811fd2ed960019fb2000a2d/javascript)
 1. [Is n divisible by (...)?](https://www.codewars.com/kata/558ee8415872565824000007/javascript)
-1. [Is the string uppercase?](https://www.codewars.com/kata/56cd44e1aa4ac7879200010b/javascript)
 1. [Is there a sequence re-occuring in the list](https://www.codewars.com/kata/5a7e6bd576c0e2f27d00237a/javascript)
 1. [Is there an arrow missing ?  (Relations - Part1: Reflexivity)](https://www.codewars.com/kata/583f4a7e522561aa5f000200/javascript)
 1. [Is this working?](https://www.codewars.com/kata/559f8d487fa8511c43000118/javascript)
