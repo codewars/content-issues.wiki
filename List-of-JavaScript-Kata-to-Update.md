@@ -499,7 +499,6 @@ You should see "Fork" when viewing a kata with the language you've completed in 
 1. [Contamination #1 -String-](https://www.codewars.com/kata/596fba44963025c878000039/javascript)
 1. [Control the Beast (controlled components in ReactJS)](https://www.codewars.com/kata/5a831574373c2e48cf00000d/javascript)
 1. [Convert a linked list to a string](https://www.codewars.com/kata/582c297e56373f0426000098/javascript)
-1. [Convert a Number to money!!](https://www.codewars.com/kata/54ad586282bc65b7ec000182/javascript)
 1. [Convert an array of strings to array of numbers](https://www.codewars.com/kata/5783d8f3202c0e486c001d23/javascript)
 1. [Convert Hash To An Array](https://www.codewars.com/kata/59557b2a6e595316ab000046/javascript)
 1. [Convert PascalCase string into snake_case](https://www.codewars.com/kata/529b418d533b76924600085d/javascript)
