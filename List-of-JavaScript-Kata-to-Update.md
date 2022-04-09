@@ -1336,7 +1336,6 @@ You should see "Fork" when viewing a kata with the language you've completed in 
 1. [Minimum Steps  (Array Series #6)](https://www.codewars.com/kata/5a91a7c5fd8c061367000002/javascript)
 1. [Minimum unfairness of a list/array](https://www.codewars.com/kata/577bcb5dd48e5180030004de/javascript)
 1. [Miracle Sort](https://www.codewars.com/kata/59b4cf87bf10a4cf59000060/javascript)
-1. [Mispelled word](https://www.codewars.com/kata/5892595f190ca40ad0000095/javascript)
 1. [Missing Alphabet](https://www.codewars.com/kata/5ad1e412cc2be1dbfb000016/javascript)
 1. [Missing Angle](https://www.codewars.com/kata/58417e9ab9c25c774500001f/javascript)
 1. [Missing Generator](https://www.codewars.com/kata/5837469aaa6717b7fc00107d/javascript)
