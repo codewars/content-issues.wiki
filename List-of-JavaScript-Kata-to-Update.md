@@ -1299,7 +1299,6 @@ You should see "Fork" when viewing a kata with the language you've completed in 
 1. [Matrix Multiplier](https://www.codewars.com/kata/573248f48e531896770001f9/javascript)
 1. [Matrix Rotation](https://www.codewars.com/kata/593e978a3bb47a8308000b8f/javascript)
 1. [Matrix Square Up,  B!](https://www.codewars.com/kata/5a972f30ba1bb5a2590000a0/javascript)
-1. [max diff - easy](https://www.codewars.com/kata/588a3c3ef0fbc9c8e1000095/javascript)
 1. [Max number of people and year in a specific place](https://www.codewars.com/kata/5c01c1525486bf12bd0001cd/javascript)
 1. [Max-min arrays](https://www.codewars.com/kata/5a090c4e697598d0b9000004/javascript)
 1. [Maxed Out](https://www.codewars.com/kata/584bf3b969ebc573ed00000f/javascript)
