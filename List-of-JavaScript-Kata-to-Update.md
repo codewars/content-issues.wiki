@@ -1827,7 +1827,6 @@ You should see "Fork" when viewing a kata with the language you've completed in 
 1. [Share prices](https://www.codewars.com/kata/5603a4dd3d96ef798f000068/javascript)
 1. [Sharpen up](https://www.codewars.com/kata/563ba37e1f518cf5d2000032/javascript)
 1. [Shop Inventory Manager](https://www.codewars.com/kata/55d1d06def244b18c100007c/javascript)
-1. [Shorten Me: Array Declaration II (undefined)](https://www.codewars.com/kata/5a54c56cb6be5311850014df/javascript)
 1. [Shorten Me: Array Declaration III (Fibonacci Last Digit)](https://www.codewars.com/kata/5a54ca2cd421cb55c7001308/javascript)
 1. [Shorten Me: Array Declaration IV (1-30)](https://www.codewars.com/kata/5a54cdeb6f46dec1e5000356/javascript)
 1. [Shorten Me: Array Declaration IX (Variable Types)](https://www.codewars.com/kata/5a54e3fbb6be5336a900238c/javascript)
