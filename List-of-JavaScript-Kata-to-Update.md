@@ -1838,7 +1838,6 @@ You should see "Fork" when viewing a kata with the language you've completed in 
 1. [Shorten Me: Array Declaration X (O-I-II)](https://www.codewars.com/kata/5a54e64fc93142abc6000e19/javascript)
 1. [Shorten Me: Array Declaration XI (Triangle)](https://www.codewars.com/kata/5a54eb6a5be9ddc2fe000003/javascript)
 1. [Shorten Me: Array Declaration XII (Constants)](https://www.codewars.com/kata/5a5651e8620d1d56de000168/javascript)
-1. [Shorten Me: Mad Mathematician's Algorithm V (Modulus)](https://www.codewars.com/kata/5a6944c580eba823100000ac/javascript)
 1. [Shorten Me: Mad Mathematician's Algorithm VI (Power)](https://www.codewars.com/kata/5a69c355d8e145757200008b/javascript)
 1. [shorter concat [reverse longer]](https://www.codewars.com/kata/54557d61126a00423b000a45/javascript)
 1. [Shortest Code : Are they symmetrical?](https://www.codewars.com/kata/5705b59f5eef1f04f1000f84/javascript)
