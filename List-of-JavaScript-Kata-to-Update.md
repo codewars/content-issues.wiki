@@ -831,7 +831,6 @@ You should see "Fork" when viewing a kata with the language you've completed in 
 1. [Find the position!](https://www.codewars.com/kata/5808e2006b65bff35500008f/javascript)
 1. [Find the smallest](https://www.codewars.com/kata/573992c724fc289553000e95/javascript)
 1. [Find the sum of the roots of a quadratic equation](https://www.codewars.com/kata/57d448c6ba30875437000138/javascript)
-1. [Find the vowels](https://www.codewars.com/kata/5680781b6b7c2be860000036/javascript)
 1. [Find the Word Pair!](https://www.codewars.com/kata/5aaae0f5fd8c069e8c00016e/javascript)
 1. [Find Transcription Factors](https://www.codewars.com/kata/5781265ee6e3d06fd30000fe/javascript)
 1. [Find twice of a number's value](https://www.codewars.com/kata/59357d303864834c1a000026/javascript)
