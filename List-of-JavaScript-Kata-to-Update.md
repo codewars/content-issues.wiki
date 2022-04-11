@@ -1656,7 +1656,6 @@ You should see "Fork" when viewing a kata with the language you've completed in 
 1. [Promises Made and Broken: The Misadventures of Bob the Highly Paid Consultant](https://www.codewars.com/kata/587593285448632b8d000143/javascript)
 1. [Proofreading task: find all duplicate words in a multilingual text](https://www.codewars.com/kata/5ac764f12f45ce2cf40000cd/javascript)
 1. [Protein Synthesis: From DNA to Polypeptide](https://www.codewars.com/kata/58df2d65808fbcdfc800004a/javascript)
-1. [Push a hash/an object into array](https://www.codewars.com/kata/527b3cd0492b6b15250060af/javascript)
 1. [Puzzle Fighter](https://www.codewars.com/kata/5a3cbf29ee1aae06160000c9/javascript)
 1. [Pythagorean Triplets](https://www.codewars.com/kata/59c32c609f0cbce0ea000073/javascript)
 1. [PythonSlice](https://www.codewars.com/kata/5a6c75c8fd5777274e000042/javascript)
