@@ -513,7 +513,6 @@ You should see "Fork" when viewing a kata with the language you've completed in 
 1. [Cost of Shopping](https://www.codewars.com/kata/584e4ef56cf17fc491000e0a/javascript)
 1. [Count all the sheep on farm in the heights of New Zealand](https://www.codewars.com/kata/58e0f0bf92d04ccf0a000010/javascript)
 1. [Count chains of ones in subsequences](https://www.codewars.com/kata/5b3ccd29a3cb7bd76500014f/javascript)
-1. [Count letters in string](https://www.codewars.com/kata/5808ff71c7cfa1c6aa00006d/javascript)
 1. [Count the Characters](https://www.codewars.com/kata/577ad961ae2807182f000c29/javascript)
 1. [Count the Combinations ](https://www.codewars.com/kata/58e67378fd2d897b8a000110/javascript)
 1. [Count the connected components](https://www.codewars.com/kata/55eaf138c1f4e9eef1000047/javascript)
