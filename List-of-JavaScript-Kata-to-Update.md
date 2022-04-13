@@ -1990,7 +1990,6 @@ You should see "Fork" when viewing a kata with the language you've completed in 
 1. [Squares sequence](https://www.codewars.com/kata/5546180ca783b6d2d5000062/javascript)
 1. [Stack Safe Recursion](https://www.codewars.com/kata/5b35e5a655329226b800008f/javascript)
 1. [Stargate SG-1: Cute and Fuzzy (Improved version)](https://www.codewars.com/kata/59669eba1b229e32a300001a/javascript)
-1. [Start with a Vowel](https://www.codewars.com/kata/5a02e9c19f8e2dbd50000167/javascript)
 1. [Statistics - Fundamentals](https://www.codewars.com/kata/56c31c6ec44a3ab033000eaf/javascript)
 1. [Statistics for an Athletic Association](https://www.codewars.com/kata/55b3425df71c1201a800009c/javascript)
 1. [Statistics in Kata 2: AND case - Ball bags](https://www.codewars.com/kata/576a527ea25aae70b7000c77/javascript)
