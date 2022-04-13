@@ -2366,7 +2366,6 @@ You should see "Fork" when viewing a kata with the language you've completed in 
 1. [Valid Curly Braces (Code Golf)](https://www.codewars.com/kata/5b64173e7dae89b7510000e5/javascript)
 1. [Valid GB number plate?](https://www.codewars.com/kata/5cb63bf98838540012780907/javascript)
 1. [Valid HK Phone Number](https://www.codewars.com/kata/56f54d45af5b1fec4b000cce/javascript)
-1. [validDate Regex](https://www.codewars.com/kata/548db0bd1df5bbf29b0000b7/javascript)
 1. [Vending Machine](https://www.codewars.com/kata/586e6d4cb98de09e3800014f/javascript)
 1. [Vertical symmetry on coordinate plane](https://www.codewars.com/kata/5bb4a6662d15ec6c64000157/javascript)
 1. [Visa application centre](https://www.codewars.com/kata/58544b74c029e204ec000059/javascript)
