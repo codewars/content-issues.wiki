@@ -1702,7 +1702,6 @@ You should see "Fork" when viewing a kata with the language you've completed in 
 1. [Reducing Fractions](https://www.codewars.com/kata/56955e567f69f4521b0000aa/javascript)
 1. [Reducing Problems - Bug Fixing #8](https://www.codewars.com/kata/55d2603d506a40e162000056/javascript)
 1. [Refactored Greeting](https://www.codewars.com/kata/5121303128ef4b495f000001/javascript)
-1. [regex  validation of 24 hours time.](https://www.codewars.com/kata/56a4a3d4043c316002000042/javascript)
 1. [Regular Expression for Binary Numbers Divisible by n](https://www.codewars.com/kata/5993c1d917bc97d05d000068/javascript)
 1. [Reimplement Multiplication Part 1](https://www.codewars.com/kata/563cc8c1a3895d7d30000049/javascript)
 1. [Relatively Prime Numbers](https://www.codewars.com/kata/56b0f5f84de0afafce00004e/javascript)
