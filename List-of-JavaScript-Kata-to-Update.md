@@ -1977,7 +1977,6 @@ You should see "Fork" when viewing a kata with the language you've completed in 
 1. [Spiral Matrix](https://www.codewars.com/kata/541b35fcb589989aca000da9/javascript)
 1. [Split an array](https://www.codewars.com/kata/550aea365951383698000727/javascript)
 1. [Split and then add both sides of an array together.](https://www.codewars.com/kata/5946a0a64a2c5b596500019a/javascript)
-1. [Split camelcase](https://www.codewars.com/kata/586c3070b98de0a57000012e/javascript)
 1. [Split In Parts](https://www.codewars.com/kata/5650ab06d11d675371000003/javascript)
 1. [Split string for Text-to-Speech API](https://www.codewars.com/kata/579bed0e72292d32c8000084/javascript)
 1. [Split The Bill](https://www.codewars.com/kata/5641275f07335295f10000d0/javascript)
