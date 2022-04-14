@@ -1721,7 +1721,6 @@ You should see "Fork" when viewing a kata with the language you've completed in 
 1. [Retrieve Ether Balance](https://www.codewars.com/kata/59b85549afcda2beb80000ab/javascript)
 1. [Return 2019 but without numbers or letters!](https://www.codewars.com/kata/5cb78aaeb43a51000109585a/javascript)
 1. [Return a sorted list of objects](https://www.codewars.com/kata/52705ed65de62b733f000064/javascript)
-1. [Return a string's even characters.](https://www.codewars.com/kata/566044325f8fddc1c000002c/javascript)
 1. [Return Specifics from an Object.](https://www.codewars.com/kata/5508b1d298b3238397000a56/javascript)
 1. [Return String of First Characters](https://www.codewars.com/kata/5639bdcef2f9b06ce800005b/javascript)
 1. [Return the first M multiples of N](https://www.codewars.com/kata/593c9175933500f33400003e/javascript)
