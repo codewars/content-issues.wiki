@@ -710,7 +710,6 @@ You should see "Fork" when viewing a kata with the language you've completed in 
 1. [Evens and Odds](https://www.codewars.com/kata/583ade15666df5a64e000058/javascript)
 1. [Every archer has its arrows](https://www.codewars.com/kata/559f89598c0d6c9b31000125/javascript)
 1. [Every Every - Shortest Code](https://www.codewars.com/kata/57cc9fd358a06b22a4000248/javascript)
-1. [Every nth array element. (Basic)](https://www.codewars.com/kata/5753b987aeb792508d0010e2/javascript)
 1. [Every possible sum of two digits](https://www.codewars.com/kata/5b4e474305f04bea11000148/javascript)
 1. [Everything Is Even](https://www.codewars.com/kata/59c0cdbd5fb133c82b00007d/javascript)
 1. [Evil Autocorrect Prank](https://www.codewars.com/kata/538ae2eb7a4ba8c99b000439/javascript)
