@@ -2385,7 +2385,6 @@ You should see "Fork" when viewing a kata with the language you've completed in 
 1. [Welcome to Economics! #1 Consumer Price Index](https://www.codewars.com/kata/5845a382a470750207000a4e/javascript)
 1. [Welcome to Economics! #2 Economic Surplus](https://www.codewars.com/kata/5846346bfb0883b109000045/javascript)
 1. [Well Done Multiplus](https://www.codewars.com/kata/56c5f2098046ec919a00063b/javascript)
-1. [What comes after? ](https://www.codewars.com/kata/590f5b4a7bbb3e246000007d/javascript)
 1. [What Happened To My Object?](https://www.codewars.com/kata/5b59a841beb865c9550000b8/javascript)
 1. [What happened to the vowels? ](https://www.codewars.com/kata/596e7c6960de9525c9000155/javascript)
 1. [What is love?](https://www.codewars.com/kata/588882cc8a595fd897000503/javascript)
