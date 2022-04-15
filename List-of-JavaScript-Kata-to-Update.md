@@ -1704,7 +1704,6 @@ You should see "Fork" when viewing a kata with the language you've completed in 
 1. [Remember](https://www.codewars.com/kata/55a243393fb3e87021000198/javascript)
 1. [Remove a Specific Element of an Array](https://www.codewars.com/kata/581bb3c1c221fb8e790001ef/javascript)
 1. [Remove All The Marked Elements of a List](https://www.codewars.com/kata/563089b9b7be03472d00002b/javascript)
-1. [Remove consecutive duplicate words](https://www.codewars.com/kata/5b39e91ee7a2c103300018b3/javascript)
 1. [Remove duplication ](https://www.codewars.com/kata/5904d222e1bfd3354e000026/javascript)
 1. [Remove even-count symbol occurrences](https://www.codewars.com/kata/5b90efce7b579dbbdf0002ba/javascript)
 1. [Remove First and Last Character Part Two](https://www.codewars.com/kata/570597e258b58f6edc00230d/javascript)
