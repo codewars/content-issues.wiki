@@ -8,6 +8,7 @@
 This section lists kata that failed to update to Python 3.8 automatically.
 
 1. [To BrainFuck Transpiler](https://www.codewars.com/kata/59f9cad032b8b91e12000035/python)
+2. [Mine Sweeper](https://www.codewars.com/kata/57ff9d3b8f7dda23130015fa) (has 3.8 enabled but it doesn't work)
 
 
 ## Test Framework
