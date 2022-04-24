@@ -23,7 +23,6 @@ The following kata failed to update to Java 17 automatically.
 1. [One-Semicolon Matrix Multiplication](https://www.codewars.com/kata/59e779513d09a7b1090000b1/java)
 1. [One-Semicolon Stream Zipping](https://www.codewars.com/kata/59ea2372772999e9fa001b25/java)
 1. [One-Semicolon Vector Dot Product](https://www.codewars.com/kata/59e63e53a95427051400007b/java)
-1. [Peano numbers](https://www.codewars.com/kata/5779b0f0ec883247b2000117/java)
 1. [Psychic](https://www.codewars.com/kata/54bd79a7956834e767001357/java)
 1. [Regular Expression for Binary Numbers Divisible by n](https://www.codewars.com/kata/5993c1d917bc97d05d000068/java)
 1. [Square sums](https://www.codewars.com/kata/5a667236145c462103000091/java)
