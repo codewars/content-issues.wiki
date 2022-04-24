@@ -27,7 +27,6 @@ The following kata failed to update to Java 17 automatically.
 1. [Psychic](https://www.codewars.com/kata/54bd79a7956834e767001357/java)
 1. [Regular Expression for Binary Numbers Divisible by n](https://www.codewars.com/kata/5993c1d917bc97d05d000068/java)
 1. [Square sums](https://www.codewars.com/kata/5a667236145c462103000091/java)
-1. [String ends with?](https://www.codewars.com/kata/51f2d1cafc9c0f745c00037d/java)
 1. [The Prediction](https://www.codewars.com/kata/52672d961283975bd70002b0/java)
 1. [Thread Bomb](https://www.codewars.com/kata/5d4ae6bfe4e39d00240bc0ac/java)
 1. [Throw without throwing](https://www.codewars.com/kata/5943db60800cebe12000003d/java)
