@@ -37,13 +37,8 @@ The following kata failed to update to Java 17 automatically.
 
 The following **was using** `/home/codewarrior/solution.txt` which no longer exists in Java 17 environment, but **passed** the tests. Double check these because the test case might be invalid. Try changing the solution path back to `/home/codewariror/solution.txt` and see if the test fails.
 
-1. [Array to ArrayList](https://www.codewars.com/kata/5dcc7067be0cc40001ec5336/java)
-1. [Be Concise I - The Ternary Operator](https://www.codewars.com/kata/56f3f6a82010832b02000f38/java)
 1. [calculate a ^ b % m](https://www.codewars.com/kata/595a49e1291e4f61b70000ad/java)
 1. [Calculator for expressions with fractions](https://www.codewars.com/kata/5a2b093f8f27f23a100000ae/java)
-1. [Concurrent task execution](https://www.codewars.com/kata/5b34ca5791c746079c000067/java)
-1. [Java Code Golf: Large Factorials](https://www.codewars.com/kata/5a5817c4b3bfa8a8c900005e/java)
-1. [Sum of Two Integers ](https://www.codewars.com/kata/5a9c35e9ba1bb5c54a0001ac/java)
 
 ### A note on reflection
 
