@@ -7,8 +7,7 @@
 
 This section lists kata that failed to update to Python 3.8 automatically.
 
-1. [To BrainFuck Transpiler](https://www.codewars.com/kata/59f9cad032b8b91e12000035/python)
-
+ALL DONE!
 
 ## Test Framework
 
@@ -2890,7 +2889,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Timer Decorator](https://www.codewars.com/kata/56f84d093b164c2e490013cb/python)
 1. [Tiny Three-Pass Compiler](https://www.codewars.com/kata/5265b0885fda8eac5900093b/python)
 1. [TIY-FizzBuzz](https://www.codewars.com/kata/5889177bf148eddd150002cc/python)
-1. [To BrainFuck Transpiler](https://www.codewars.com/kata/59f9cad032b8b91e12000035/python)
 1. [ToLeetSpeak](https://www.codewars.com/kata/57c1ab3949324c321600013f/python)
 1. [Tom's Allergies](https://www.codewars.com/kata/58be35e9e36224a33f000023/python)
 1. [Tombola - validation](https://www.codewars.com/kata/5898a751b2edc082f60005f4/python)
