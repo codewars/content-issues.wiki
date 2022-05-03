@@ -7,7 +7,6 @@
 
 This section lists kata that failed to update to Python 3.8 automatically, or was added after the update.
 
-1. [Simple Fun #217: Sort By Guide](https://www.codewars.com/kata/590148d79097384be600001e/python)
 1. [Where's my Elements at?](https://www.codewars.com/kata/5a0ec343c374cb6da0000006/python)
 
 ## Test Framework
