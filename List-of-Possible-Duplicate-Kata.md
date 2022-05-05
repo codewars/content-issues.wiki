@@ -578,6 +578,11 @@ _Suggestions:_
 - [ ] [Program a Calculator #2 - 3D Vectors](https://www.codewars.com/kata/58ee4962dc4f81d6f400001c)
 
 
+## Perimeter of areas in a grid
+
+- [ ] [Simple Fun #85: Polygon Perimeter](https://www.codewars.com/kata/58953a5a41c97914d7000070)
+- [ ] [Land perimeter](https://www.codewars.com/kata/5839c48f0cf94640a20001d3)
+
 ## Other
 - [ ] https://www.codewars.com/kata/summarize-ranges
   - 3 languages only; duplicate of https://www.codewars.com/kata/range-extraction
