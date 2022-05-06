@@ -24,5 +24,6 @@
 - [List of Racket Kata to Update](https://github.com/codewars/content-issues/wiki/List-of-Racket-Kata-to-Update)
 - [List of Ruby Kata to Update](https://github.com/codewars/content-issues/wiki/List-of-Ruby-Kata-to-Update)
 - [List of Rust Kata to Update](https://github.com/codewars/content-issues/wiki/List-of-Rust-Kata-to-Update)
+- [List of Scala Kata to Update](https://github.com/codewars/content-issues/wiki/List-of-Scala-Kata-to-Update)
 - [List of Swift Kata to Update](https://github.com/codewars/content-issues/wiki/List-of-Swift-Kata-to-Update)
 - [List of TypeScript Kata to Update to 3.x](https://github.com/Codewars/content-issues/wiki/List-of-TypeScript-Kata-to-Update-to-3.x)
