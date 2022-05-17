@@ -1,13 +1,50 @@
-- [Update to Python 3.8](#python-38) List of kata stuck in older Python version. Should be prioritized so we can get rid of the older version. Note that updating to decorator syntax is not required.
+- [Update to Python 3.10](#python-310) List of kata stuck in older Python version. Should be prioritized so we can get rid of the older version. Note that updating to decorator syntax is not required.
 - [Update to decorator syntax](#test-framework) List of kata not using the new decorator syntax.
 
 > NOTE: Simply remove the kata from the list after updating.
 
-## Python 3.8
+## Python 3.10
 
-This section lists kata that failed to update to Python 3.8 automatically, or was added after the update.
+This section lists kata that failed to update to Python 3.10 automatically, or was added after the update.
 
-All Done!
+1. [ Maximum  Possible Amount of Lattice Points That May Be Encountered By a Single Laser Beam.](https://www.codewars.com/kata/56ccc33b29aab18ca4001c64/python)
+1. ["Shoot But As I've Seen It In My Imagination"](https://www.codewars.com/kata/5b8ea6bbcc7c0335f80001a9/python)
+1. [All divisors of large numbers](https://www.codewars.com/kata/5bd5607c1c730fe99400000f/python)
+1. [Consecutive Digit Constraints](https://www.codewars.com/kata/5700f27ec15557962000058c/python)
+1. [Convert recurring decimal to fraction](https://www.codewars.com/kata/5c83c3cd776dec01b424a1d1/python)
+1. [Coprimes up to N](https://www.codewars.com/kata/59e0dbb72a7acc3610000017/python)
+1. [Create a one-liner  FTP client with the ftplib](https://www.codewars.com/kata/5b061462af15bebc57000024/python)
+1. [Expected Type Decorator](https://www.codewars.com/kata/56f411dc9821795fd90011d9/python)
+1. [Exponentials as fractions](https://www.codewars.com/kata/54f5f22a00ecc4184c000034/python)
+1. [Find Ends of Each Paths](https://www.codewars.com/kata/581418a8c190873d4d0002aa/python)
+1. [Friendly Pairs I](https://www.codewars.com/kata/59974515b4c40be3cc000263/python)
+1. [GCD Matrix](https://www.codewars.com/kata/58a30be22d5b6ca8d9000012/python)
+1. [Get recursion limit](https://www.codewars.com/kata/5a1e1b69697598459d000057/python)
+1. [Get the Sum of Multiples of Triangular  Numbers ](https://www.codewars.com/kata/566afbfc8595f2e751000040/python)
+1. [Good vs Evil](https://www.codewars.com/kata/52761ee4cffbc69732000738/python)
+1. [Integer Triangles  Having  One Angle The Double of Another One](https://www.codewars.com/kata/56411486f3486fd9a300001a/python)
+1. [Kids and candies](https://www.codewars.com/kata/56cca888a9d0f25985000036/python)
+1. [Matunga coins](https://www.codewars.com/kata/59799cb9429e83b7e500010c/python)
+1. [Mega Connect 4 ](https://www.codewars.com/kata/6250122a983b3500358fb671/python)
+1. [Multirange iterator](https://www.codewars.com/kata/56bc72f866a2ab1890000be0/python)
+1. [Newton's Method](https://www.codewars.com/kata/61939bc0d066690026006ca5/python)
+1. [NxN Connect X](https://www.codewars.com/kata/5b442a063da310049b000047/python)
+1. [Parametric to Rectangular Equation](https://www.codewars.com/kata/5b13530f828fab68820000c4/python)
+1. [Permutation-free Strings](https://www.codewars.com/kata/59b53be0bf10a4b39300001f/python)
+1. [Primitive Pythagorean Triples](https://www.codewars.com/kata/5622c008f0d21eb5ca000032/python)
+1. [Product of Largest Pair](https://www.codewars.com/kata/5784c89be5553370e000061b/python)
+1. [Reduce My Fraction](https://www.codewars.com/kata/576400f2f716ca816d001614/python)
+1. [Relatively Prime Numbers](https://www.codewars.com/kata/56b0f5f84de0afafce00004e/python)
+1. [Shortest Knight Path(Infinite Chessboard)](https://www.codewars.com/kata/62287e1766b26a0024b9e806/python)
+1. [Silent Import](https://www.codewars.com/kata/5bc5c064eba26ef6ed000158/python)
+1. [Simple  division](https://www.codewars.com/kata/59ec2d112332430ce9000005/python)
+1. [Simple fraction to mixed number converter](https://www.codewars.com/kata/556b85b433fb5e899200003f/python)
+1. [Subsequence Sums II](https://www.codewars.com/kata/61e2edfeaf28c2001b57af98/python)
+1. [The Messenger's Oracle](https://www.codewars.com/kata/5f142e6407e8e40010df5998/python)
+1. [Unpack](https://www.codewars.com/kata/56ee74e7fd6a2c3c7800037e/python)
+1. [When greatest is less than smallest](https://www.codewars.com/kata/55f2a1c2cb3c95af75000045/python)
+1. [Where is the flag?](https://www.codewars.com/kata/61ea23ebb07459202178b1d0/python)
+1. [Zombie Apocalypse: the Last Number Standing](https://www.codewars.com/kata/5d9b52214a336600216bbd0e/python)
 
 ## Test Framework
 
