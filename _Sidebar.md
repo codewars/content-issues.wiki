@@ -14,6 +14,7 @@
 - [List of Crystal Kata to Update](https://github.com/codewars/content-issues/wiki/List-of-Crystal-Kata-to-Update)
 - [List of C# Kata to Update](https://github.com/Codewars/content-issues/wiki/List-of-C-Sharp-Kata-to-Update)
 - [List of Dart Kata to Update](https://github.com/codewars/content-issues/wiki/List-of-Dart-Kata-to-Update)
+- [List of Go Kata to Update](https://github.com/codewars/content-issues/wiki/List-of-Go-Kata-to-Update)
 - [List of Haskell Kata to Update](https://github.com/Codewars/content-issues/wiki/List-of-Haskell-Kata-to-Update)
 - [List of Java Kata to Update](https://github.com/codewars/content-issues/wiki/List-of-Java-Kata-to-Update)
 - [List of JavaScript Kata to Update](https://github.com/codewars/content-issues/wiki/List-of-JavaScript-Kata-to-Update)
