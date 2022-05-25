@@ -507,6 +507,11 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] [Linked Lists - Iterative Reverse](https://www.codewars.com/kata/55e72695870aae78c4000026)
 - [ ] [Linked Lists - Recursive Reverse](https://www.codewars.com/kata/55e725b930957a038a000042)
   -  None of both katas enforces a method for reversing the list, so these are just duplicates. It's probably better to just merge them in a single generic kata
+
+## Roman Numerals
+- [ ] [Roman Numerals Encoder](https://www.codewars.com/kata/51b62bf6a9c58071c600001b) and [Roman Numerals Decoder](https://www.codewars.com/kata/51b6249c4612257ac0000005)
+- [ ] [Roman Numerals Helper](https://www.codewars.com/kata/51b66044bce5799a7f000003)
+The third one is just the first two put together
  
 ## Rot-13:
 
