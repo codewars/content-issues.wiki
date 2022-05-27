@@ -165,6 +165,10 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] https://www.codewars.com/kata/59e0dbb72a7acc3610000017
 - [ ] https://www.codewars.com/kata/56b0f5f84de0afafce00004e
 
+## Connect Four
+- [ ] https://www.codewars.com/kata/56882731514ec3ec3d000009
+- [ ] https://www.codewars.com/kata/586c0909c1923fdb89002031
+
 
 ## Create power set
 - [ ] https://www.codewars.com/kata/53d3173cf4eb7605c10001a8 (overranked at 5kyu, 5 languages)
