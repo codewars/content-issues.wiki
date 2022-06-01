@@ -559,17 +559,10 @@ The third one is just the first two put together
     - really bad implementations will be filtered out, but no more
 - [ ] https://www.codewars.com/kata/finish-this-mini-sudoku (4 kyus)
     - _LOTS_ of issues pending and the smallness of the grid doesn't give any advantage, imo (_B4B talking_)
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/easy-sudoku
 - [ ] https://www.codewars.com/kata/sudoku-solver-number-1 (6 kyus)
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/sudoku-solver-number-2
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/sudoku-solver-number-3
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/sudoku-solver-number-4
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/sudoku-solver-number-5
 
 _Suggestions:_
-- retire all the `sudoku-solver-number-N` ("duplicates of themselves", according to Voile)
 - retire the mini-sudoku one (too much issues and no interest about reducing the size)
-- retire the easy sudoku one (issues/straight duplicate of the "not hard" 3 kyus
 - Keep the 2 kyus
 - Keep one of the published 3 kyus, but here is the trick:
     * the "hard one" is too close to the 2 kyus, but has homogeneous versions
