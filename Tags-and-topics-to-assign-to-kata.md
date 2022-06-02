@@ -1,4 +1,4 @@
-Tag system is currently being redesigned, and here you can present your proposals of tags to assign to, or remove from, existing kata.
+The tag system is currently being redesigned, and here you can present your proposals of tags to assign to, or remove from, existing kata.
 
 ## Workflow:
 
