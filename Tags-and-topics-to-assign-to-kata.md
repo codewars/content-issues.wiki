@@ -19,4 +19,5 @@ The tag system is currently being redesigned, and here you can present your prop
  - [hobovsky - Assign tag "game solvers"](https://www.codewars.com/collections/assign-tag-game-solvers)
  - [Kacarott - Assign tag "game solvers"](https://www.codewars.com/collections/62987b1d504f03003dc74b89)
  - [Kacarott - Assign tag "big integers"](https://www.codewars.com/collections/62987a62870df1004b79c76c)
+ - [Kacarott - Assign tag "restricted"](https://www.codewars.com/collections/6298801e870df1001779c89d)
 
