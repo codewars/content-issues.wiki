@@ -5,6 +5,7 @@
 - [List of kata that are candidates to retirement](https://github.com/Codewars/content-issues/wiki/List-of-kata-that-are-candidates-to-retirement)
 - [List of Kata with font Tag in Description (possibly broken)](https://github.com/codewars/content-issues/wiki/List-of-Kata-with-font-Tag-in-Description)
 - [Potentially Plagiarized Kata](https://github.com/codewars/content-issues/wiki/Potentially-Plagiarized-Kata)
+- [Tags and topics to assign to kata](https://github.com/codewars/content-issues/wiki/Tags-and-topics-to-assign-to-a-kata)
 
 ### Lists of kata to update
 
