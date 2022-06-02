@@ -16,7 +16,6 @@ The tag system is currently being redesigned, and here you can present your prop
 
 ## Collections
 
- - [hobovsky - Assign tag "game solvers"](https://www.codewars.com/collections/assign-tag-game-solvers) - kata simulating and solving games/puzzles.
  - [hobovsky - Assign tag "ascii art"](https://www.codewars.com/collections/assign-tag-ascii-art) - kata about creating ASCII drawings and other specifically formatted strings. Please see collection description for some additional comments related to the existing `ASCII` tag.
  - [Kacarott - Assign tag "game solvers"](https://www.codewars.com/collections/62987b1d504f03003dc74b89) - kata simulating and solving games/puzzles.
  - [Kacarott - Assign tag "big integers"](https://www.codewars.com/collections/62987a62870df1004b79c76c) - kata manually implementing big integer operations
