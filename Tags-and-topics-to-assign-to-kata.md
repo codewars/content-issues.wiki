@@ -20,4 +20,5 @@ The tag system is currently being redesigned, and here you can present your prop
  - [Kacarott - Assign tag "game solvers"](https://www.codewars.com/collections/62987b1d504f03003dc74b89) - kata simulating and solving games/puzzles.
  - [Kacarott - Assign tag "big integers"](https://www.codewars.com/collections/62987a62870df1004b79c76c) - kata manually implementing big integer operations
  - [Kacarott - Assign tag "restricted"](https://www.codewars.com/collections/6298801e870df1001779c89d) - kata with restrictions (code golf, disallowed chars, formatting restrictions, etc).
+ - [ejini战神 - Assign tag "restricted"](https://www.codewars.com/collections/tag-proposal-restricted-additional-katas-not-tagged-as-such-yet) - kata with restrictions (code golf, disallowed specific types, formatting restrictions, disable certain built-ins / coding utilities etc).
 
