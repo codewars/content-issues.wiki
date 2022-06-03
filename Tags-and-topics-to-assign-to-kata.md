@@ -18,9 +18,7 @@ The tag system is currently being redesigned, and here you can present your prop
 
 #### Assign/Remove Tag
 
-- [Kacarott - Remove tag "monads"](https://www.codewars.com/collections/6299c0e5ac527e0013fdf63f)
-- [Kacarott - Add tag "compilers"](https://www.codewars.com/collections/6299c55d56e12c00176270bf)
-- [Kacarott - Remove tag "advanced language features"](https://www.codewars.com/collections/6299c9202d31900018b52673)
+-
 
 #### New Tag Proposal
 
@@ -37,3 +35,6 @@ The tag system is currently being redesigned, and here you can present your prop
 - [ejini战神 - Assign tag "ascii art"](https://www.codewars.com/collections/tag-proposal-ascii-art-additional-katas-not-tagged-as-such-yet) - kata about creating ASCII drawings and other specifically formatted strings.
   - didn't add to `Python Checkerboard`. not ascii art and it's bug fix kata
   - also removed `Basic Language Features`, `Language Features`, `Data Structures`, `Lists`, `ASCII` from these
+- [Kacarott - Remove tag "monads"](https://www.codewars.com/collections/6299c0e5ac527e0013fdf63f)
+- [Kacarott - Add tag "compilers"](https://www.codewars.com/collections/6299c55d56e12c00176270bf)
+- [Kacarott - Remove tag "advanced language features"](https://www.codewars.com/collections/6299c9202d31900018b52673)
