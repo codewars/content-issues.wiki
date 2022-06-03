@@ -18,7 +18,9 @@ The tag system is currently being redesigned, and here you can present your prop
 
 #### Assign/Remove Tag
 
--
+- [ejini战神 - remove tag "bugs"](https://www.codewars.com/collections/tag-removal-bugs) - Remove katas in which initial solution do not have a wrong coding setup. 
+  - This collection does not involve partial bug-fix katas (several languages have initial solution with function body provided only and no wrong initial code)
+  - Decision on unification of other languages into bug-fix form or get rid of the initial intent (bug-fix) is yet to be discussed!
 
 #### New Tag Proposal
 
