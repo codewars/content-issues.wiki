@@ -18,7 +18,7 @@ The tag system is currently being redesigned, and here you can present your prop
 
 #### Assign/Remove Tag
 
--
+- [Kacarott - Remove tag "monads"](https://www.codewars.com/collections/6299c0e5ac527e0013fdf63f)
 
 #### New Tag Proposal
 
