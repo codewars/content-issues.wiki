@@ -20,6 +20,7 @@ The tag system is currently being redesigned, and here you can present your prop
 
 - [Kacarott - Remove tag "monads"](https://www.codewars.com/collections/6299c0e5ac527e0013fdf63f)
 - [Kacarott - Add tag "compilers"](https://www.codewars.com/collections/6299c55d56e12c00176270bf)
+- [Kacarott - Remove tag "advanced language features"](https://www.codewars.com/collections/6299c9202d31900018b52673)
 
 #### New Tag Proposal
 
