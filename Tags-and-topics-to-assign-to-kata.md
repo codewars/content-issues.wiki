@@ -19,6 +19,9 @@ The tag system is currently being redesigned, and here you can present your prop
 #### New Tag
 
 - [ejini战神 - Assign tag "restricted"](https://www.codewars.com/collections/tag-proposal-restricted-additional-katas-not-tagged-as-such-yet) - kata with restrictions (code golf, disallowed specific types, formatting restrictions, disable certain built-ins / coding utilities etc).
+- [ejini战神 - Assign tag "ascii art"](https://www.codewars.com/collections/tag-proposal-ascii-art-additional-katas-not-tagged-as-such-yet) - kata about creating ASCII drawings and other specifically formatted strings. Please see collection description for some additional comments related to the existing `ASCII` tag.
+  - also removed `Basic Language Features`, `Language Features`, `Data Structures`, `Lists`, `ASCII` from these
+
 #### Handled
 
 - [hobovsky - Assign tag "ascii art"](https://www.codewars.com/collections/assign-tag-ascii-art) - kata about creating ASCII drawings and other specifically formatted strings. Please see collection description for some additional comments related to the existing `ASCII` tag.
