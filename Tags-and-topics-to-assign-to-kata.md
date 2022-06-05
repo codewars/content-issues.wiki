@@ -24,7 +24,7 @@ The tag system is currently being redesigned, and here you can present your prop
 
 #### New Tag Proposal
 
--
+- [Kacarott - new tag "tutorial"](https://www.codewars.com/collections/629c5e59fbe74e0057a124e4). For kata which aim to teach a new concept/technique/etc to solvers by either providing information in the description, or constructing the initial solution in a "assisted walkthrough" style.
 
 #### Handled
 
