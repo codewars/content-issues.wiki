@@ -24,7 +24,7 @@ The tag system is currently being redesigned, and here you can present your prop
 
 #### New Tag Proposal
 
-- [Kacarott - new tag "tutorial"](https://www.codewars.com/collections/629c5e59fbe74e0057a124e4). For kata which aim to teach a new concept/technique/etc to solvers by either providing information in the description, or constructing the initial solution in a "assisted walkthrough" style.
+-
 
 #### Handled
 
@@ -40,3 +40,4 @@ The tag system is currently being redesigned, and here you can present your prop
 - [Kacarott - Remove tag "monads"](https://www.codewars.com/collections/6299c0e5ac527e0013fdf63f)
 - [Kacarott - Add tag "compilers"](https://www.codewars.com/collections/6299c55d56e12c00176270bf)
 - [Kacarott - Remove tag "advanced language features"](https://www.codewars.com/collections/6299c9202d31900018b52673)
+- [Kacarott - new tag "tutorial"](https://www.codewars.com/collections/629c5e59fbe74e0057a124e4). For kata which aim to teach a new concept/technique/etc to solvers by either providing information in the description, or constructing the initial solution in a "assisted walkthrough" style.
