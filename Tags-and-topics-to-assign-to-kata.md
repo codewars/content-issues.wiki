@@ -18,9 +18,7 @@ The tag system is currently being redesigned, and here you can present your prop
 
 #### Assign/Remove Tag
 
-- [ejini战神 - remove tag "bugs"](https://www.codewars.com/collections/tag-removal-bugs) - Remove katas in which initial solution do not have a wrong coding setup. 
-  - This collection does not involve partial bug-fix katas (several languages have initial solution with function body provided only and no wrong initial code)
-  - Decision on unification of other languages into bug-fix form or get rid of the initial intent (bug-fix) is yet to be discussed!
+-
 
 #### New Tag Proposal
 
@@ -41,3 +39,6 @@ The tag system is currently being redesigned, and here you can present your prop
 - [Kacarott - Add tag "compilers"](https://www.codewars.com/collections/6299c55d56e12c00176270bf)
 - [Kacarott - Remove tag "advanced language features"](https://www.codewars.com/collections/6299c9202d31900018b52673)
 - [Kacarott - new tag "tutorial"](https://www.codewars.com/collections/629c5e59fbe74e0057a124e4). For kata which aim to teach a new concept/technique/etc to solvers by either providing information in the description, or constructing the initial solution in a "assisted walkthrough" style.
+- [ejini战神 - remove tag "bugs"](https://www.codewars.com/collections/tag-removal-bugs) - Remove katas in which initial solution do not have a wrong coding setup. 
+  - This collection does not involve partial bug-fix katas (several languages have initial solution with function body provided only and no wrong initial code)
+  - Decision on unification of other languages into bug-fix form or get rid of the initial intent (bug-fix) is yet to be discussed!
