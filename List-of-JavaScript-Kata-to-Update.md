@@ -66,7 +66,6 @@ You should see "Fork" when viewing a kata with the language you've completed in 
 1. [5command - Esoteric programming #1](https://www.codewars.com/kata/55653db7b0075fe1f000000a/javascript)
 1. [5x5 Tap Code](https://www.codewars.com/kata/56d877bd97c0e584b2000053/javascript)
 1. [7-segment converter](https://www.codewars.com/kata/52a7099f8a4d9604bb000472/javascript)
-1. [8 inch pizza equivalence](https://www.codewars.com/kata/599bb194b7a047b04d000077/javascript)
 1. [80's Kids #1: How Many Licks Does it Take?](https://www.codewars.com/kata/566091b73e119a073100003a/javascript)
 1. [80's Kids #10: Captain Planet](https://www.codewars.com/kata/568eeb1ce6f9e820c800000b/javascript)
 1. [80's Kids #2: Help ALF Find His Spaceship](https://www.codewars.com/kata/5660aa3d5e011dfd6e000063/javascript)
