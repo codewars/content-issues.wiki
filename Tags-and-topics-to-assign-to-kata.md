@@ -20,7 +20,7 @@ The tag system is currently being redesigned, and here you can present your prop
 
 - [ejini战神 - Remove tag "puzzles"](https://www.codewars.com/collections/tag-removal-puzzles) - Description already describes the task, hence not a puzzle, more to be added in future.
 - [ejini战神 - Remove tag "fundamentals"](https://www.codewars.com/collections/tag-removal-fundamentals) - Advanced concepts involved which are not considered beginner-friendly, more to be added in future!
-- [ejini战神 - Assign tag "restricted"](https://www.codewars.com/collections/tag-proposal-restricted-additional-katas-not-tagged-as-such-yet-done) - kata with restrictions (code golf, disallowed specific types, formatting restrictions, disable certain built-ins / coding utilities etc).
+- [ejini战神 - Assign tag "restricted"](https://www.codewars.com/collections/tag-proposal-restricted-additional-katas-not-tagged-as-such-yet-done) - kata with restrictions (code golf, disallowed specific types, formatting restrictions, disable certain built-ins / coding utilities etc). (Assign tags to last 7 entries)
 
 #### New Tag Proposal
 
