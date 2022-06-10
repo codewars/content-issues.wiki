@@ -18,8 +18,9 @@ The tag system is currently being redesigned, and here you can present your prop
 
 #### Assign/Remove Tag
 
--
-
+- [ejini战神 - Remove tag "puzzles"](https://www.codewars.com/collections/tag-removal-puzzles) - Description already describes the task, hence not a puzzle, more to be added in future.
+- [ejini战神 - Remove tag "fundamentals"](https://www.codewars.com/collections/tag-removal-fundamentals) - Advanced concepts involved which are not considered beginner-friendly, more to be added in future!
+- [ejini战神 - Assign tag "restricted"](https://www.codewars.com/collections/tag-proposal-restricted-additional-katas-not-tagged-as-such-yet-done) - kata with restrictions (code golf, disallowed specific types, formatting restrictions, disable certain built-ins / coding utilities etc).
 
 #### New Tag Proposal
 
@@ -32,7 +33,6 @@ The tag system is currently being redesigned, and here you can present your prop
 - [Kacarott - Assign tag "game solvers"](https://www.codewars.com/collections/62987b1d504f03003dc74b89) - kata simulating and solving games/puzzles.
 - [Kacarott - Assign tag "big integers"](https://www.codewars.com/collections/62987a62870df1004b79c76c) - kata manually implementing big integer operations
 - [Kacarott - Assign tag "restricted"](https://www.codewars.com/collections/6298801e870df1001779c89d) - kata with restrictions (code golf, disallowed chars, formatting restrictions, etc).
-- [ejini战神 - Assign tag "restricted"](https://www.codewars.com/collections/tag-proposal-restricted-additional-katas-not-tagged-as-such-yet-done) - kata with restrictions (code golf, disallowed specific types, formatting restrictions, disable certain built-ins / coding utilities etc).
 - [ejini战神 - Assign tag "ascii art"](https://www.codewars.com/collections/629a1f0b56e12c0017627d99) - kata about creating ASCII drawings and other specifically formatted strings.
   - didn't add to `Python Checkerboard`. not ascii art and it's bug fix kata
   - also removed `Basic Language Features`, `Language Features`, `Data Structures`, `Lists`, `ASCII` from these
