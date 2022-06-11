@@ -9,6 +9,7 @@
 
 ### Lists of kata to update
 
+- [List of Agda Kata to Update](https://github.com/codewars/content-issues/wiki/List-of-Agda-Kata-to-Update)
 - [List of C Kata to Update](https://github.com/codewars/content-issues/wiki/List-of-C-Kata-to-Update)
 - [List of C++ Kata to Update](https://github.com/codewars/content-issues/wiki/List-of-Cpp-Kata-to-Update)
 - [List of COBOL Kata to Update](https://github.com/codewars/content-issues/wiki/List-of-COBOL-Kata-to-Update)
