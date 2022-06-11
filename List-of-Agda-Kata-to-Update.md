@@ -26,7 +26,6 @@ Agda 2.6.2 was added, the following are not compatible:
 1. [Remember all the guardedness and termination, and let it sized](https://www.codewars.com/kata/5ce5b742035e19001425ec7c/agda)
 1. [Simply typed lambda calculus type checker](https://www.codewars.com/kata/5c8bc557802fcd5a53b3c75c/agda)
 1. [String formatting, type-safely](https://www.codewars.com/kata/5c7fe5c859036f142eccaabb/agda)
-1. [The End is Inevitable](https://www.codewars.com/kata/62528562983b3500648ff989/agda)
 1. [Two paths in the forest](https://www.codewars.com/kata/5c8ca6e0eca75e0001511bc6/agda)
 1. [Typeclass is garbage](https://www.codewars.com/kata/5c87e641a2fc6d2b42f4b610/agda)
 1. [Uneval your Agda expression](https://www.codewars.com/kata/5d172f6bc193ae00117c914c/agda)
