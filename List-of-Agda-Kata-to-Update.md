@@ -18,7 +18,6 @@ Agda 2.6.2 was added, the following are not compatible:
 1. [Maybe Injective](https://www.codewars.com/kata/5c8cf813eca75e00015121b0/agda)
 1. [Modular operations on Finite data type](https://www.codewars.com/kata/5c8607124c6e850009ff5ef7/agda)
 1. [Pattern in the mirror and bisimulation for real](https://www.codewars.com/kata/5c867173a2fc6d5263f4b4ea/agda)
-1. [Program Verification #1: The sum of an arithmetic progression](https://www.codewars.com/kata/5c8b332197eb04000887fd63/agda)
 1. [Program Verification #3: Tail-recursive sum](https://www.codewars.com/kata/5c8b4215a99b9c000d07d7b2/agda)
 1. [Program Verification #4: Exponentiation by squaring](https://www.codewars.com/kata/5c8b4799133e6c0009c7b096/agda)
 1. [Program Verification #7: Longest Common Subsequence](https://www.codewars.com/kata/5de035e4b0285b002248ff7c/agda)
