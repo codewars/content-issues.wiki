@@ -19,8 +19,6 @@ The tag system is currently being redesigned, and here you can present your prop
 #### Assign/Remove Tag
 
 - [ejini战神 - Remove tag "puzzles"](https://www.codewars.com/collections/tag-removal-puzzles) - Description already describes the task, hence not a puzzle, more to be added in future.
-- [ejini战神 - Remove tag "fundamentals"](https://www.codewars.com/collections/tag-removal-fundamentals) - Advanced concepts involved which are not considered beginner-friendly, more to be added in future!
-- [ejini战神 - Assign tag "restricted"](https://www.codewars.com/collections/tag-proposal-restricted-additional-katas-not-tagged-as-such-yet-done) - kata with restrictions (code golf, disallowed specific types, formatting restrictions, disable certain built-ins / coding utilities etc). (Assign tags to last 7 entries)
 
 #### New Tag Proposal
 
@@ -46,3 +44,5 @@ The tag system is currently being redesigned, and here you can present your prop
 - [ejini战神 - Assign tag "big integers"](https://www.codewars.com/collections/assign-tags-big-integers-additional-katas-not-tagged-as-such-yet) - kata manually implementing big integer operations
 - [ejini战神 - Assign tag "tutorial"](https://www.codewars.com/collections/assign-tag-tutorial-additional-katas-not-tagged-as-such-yet) - For kata which aim to teach a new concept/technique/etc。 to solvers by either providing information in the description, or constructing the initial solution in a "assisted walkthrough" style.
 - [ejini战神 - Remove tag "parsers"](https://www.codewars.com/collections/tag-removal-parsers) By definition, parsers can be a compiler or interpreter component that breaks data into smaller elements for easy translation into another language. A parser takes input in the form of a sequence of tokens, interactive commands, or program instructions and breaks them up into parts that can be used by other components in programming. Hence, all katas that do not fulfil such requirements clearly should be removed from the list.
+- [ejini战神 - Remove tag "fundamentals"](https://www.codewars.com/collections/tag-removal-fundamentals) - Advanced concepts involved which are not considered beginner-friendly, more to be added in future!
+- [ejini战神 - Assign tag "restricted"](https://www.codewars.com/collections/tag-proposal-restricted-additional-katas-not-tagged-as-such-yet-done) - kata with restrictions (code golf, disallowed specific types, formatting restrictions, disable certain built-ins / coding utilities etc). (Assign tags to last 7 entries)
