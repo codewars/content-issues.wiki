@@ -2,7 +2,7 @@ We have TypeScript kata stuck in 2.x that must be updated before adding a newer 
 
 ## Background
 
-Since TypeScript 3.x, we changed to use `--strict` and avoid concatenation with the optional preloaded code.
+Since TypeScript 3.x, we changed to use `--strict` and stopped concatenating with the optional preloaded code.
 
 After running a script to automatically update existing kata, we found that most of them are written like JavaScript (contains implicit `any` in reference solutions or test helpers). Also, many of them doesn't follow best practices (e.g., unnecessary class with static method is exported).
 
