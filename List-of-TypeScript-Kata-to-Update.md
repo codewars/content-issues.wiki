@@ -19,6 +19,8 @@ Also, consider fixing unidiomatic TypeScript:
 - **Using static methods in unnecessary class instead of simple function.**
 - Extending prototypes of builtins
 
+Don't worry about invalidating solutions.
+
 ## List of Kata
 
 The following kata must be updated. Any help will be appreciated.
