@@ -34,14 +34,9 @@ Don't worry about invalidating solutions.
 The following kata must be updated. Any help will be appreciated.
 
 1. [Crazy Arrays](https://www.codewars.com/kata/5d433acd863362001d310749/typescript)
-1. [Digital cypher](https://www.codewars.com/kata/592e830e043b99888600002d/typescript)
-1. [Digital cypher vol 2](https://www.codewars.com/kata/592edfda5be407b9640000b2/typescript)
-1. [Do you know how to make Query String?](https://www.codewars.com/kata/595249fc10b69f4f7a000003/typescript)
 1. [Ease the StockBroker](https://www.codewars.com/kata/54de3257f565801d96001200/typescript)
 1. [Easy Cyclist's Training](https://www.codewars.com/kata/5879f95892074d769f000272/typescript)
 1. [Euler's method for a first-order ODE](https://www.codewars.com/kata/56347fcfd086de8f11000014/typescript)
-1. [Evens and Odds](https://www.codewars.com/kata/583ade15666df5a64e000058/typescript)
-1. [Exclusive "or" (xor) Logical Operator](https://www.codewars.com/kata/56fa3c5ce4d45d2a52001b3c/typescript)
 1. [Factorial tail](https://www.codewars.com/kata/55c4eb777e07c13528000021/typescript)
 1. [Fibo akin](https://www.codewars.com/kata/5772382d509c65de7e000982/typescript)
 1. [File Path Operations](https://www.codewars.com/kata/5844e0890d3bedc5c5000e54/typescript)
