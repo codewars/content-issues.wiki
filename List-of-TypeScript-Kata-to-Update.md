@@ -49,7 +49,6 @@ The following kata must be updated. Any help will be appreciated.
 1. [Going to the cinema](https://www.codewars.com/kata/562f91ff6a8b77dfe900006e/typescript)
 1. [Going to zero or to infinity?](https://www.codewars.com/kata/55a29405bc7d2efaff00007c/typescript)
 1. [Growth of a Population](https://www.codewars.com/kata/563b662a59afc2b5120000c6/typescript)
-1. [Head, Tail, Init and Last](https://www.codewars.com/kata/54592a5052756d5c5d0009c3/typescript)
 1. [Hëävÿ Mëtäl Ümläüts](https://www.codewars.com/kata/57d4e99bec16701a67000033/typescript)
 1. [Help Kiyo きよ solve her problems LCM Fun!](https://www.codewars.com/kata/5872bb7faa04282110000124/typescript)
 1. [Help Suzuki complete his chores!](https://www.codewars.com/kata/584dc1b7766c2bb158000226/typescript)
