@@ -44,7 +44,6 @@ The following kata must be updated. Any help will be appreciated.
 1. [Functions of Integers on Cartesian Plane](https://www.codewars.com/kata/559e3224324a2b6e66000046/typescript)
 1. [GA-DE-RY-PO-LU-KI cypher](https://www.codewars.com/kata/592a6ad46d6c5a62b600003f/typescript)
 1. [Gap in Primes](https://www.codewars.com/kata/561e9c843a2ef5a40c0000a4/typescript)
-1. [Get the Middle Character](https://www.codewars.com/kata/56747fd5cb988479af000028/typescript)
 1. [Getting along with Integer Partitions](https://www.codewars.com/kata/55cf3b567fc0e02b0b00000b/typescript)
 1. [Going to the cinema](https://www.codewars.com/kata/562f91ff6a8b77dfe900006e/typescript)
 1. [Going to zero or to infinity?](https://www.codewars.com/kata/55a29405bc7d2efaff00007c/typescript)
