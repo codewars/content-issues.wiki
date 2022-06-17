@@ -1187,7 +1187,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Happy numbers to the n power](https://www.codewars.com/kata/578597a122542a7d24000018/python)
 1. [Happy traveller [#1]](https://www.codewars.com/kata/586d9a71aa0428466d00001c/python)
 1. [Hardcore anagram difference ](https://www.codewars.com/kata/5b1b48cc647c7e7c56000083/python)
-1. [Has the Largest Product Horizontal or Vertical Direction? Find it!!](https://www.codewars.com/kata/5b216555a454c8eaa2000019/python)
 1. [Head, Tail, Init and Last](https://www.codewars.com/kata/54592a5052756d5c5d0009c3/python)
 1. [Heads and Legs](https://www.codewars.com/kata/574c5075d27783851800169e/python)
 1. [Heartbeat Status Montor](https://www.codewars.com/kata/56e1818a2bb22432590013ec/python)
