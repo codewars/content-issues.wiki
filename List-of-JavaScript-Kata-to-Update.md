@@ -978,7 +978,6 @@ You should see "Fork" when viewing a kata with the language you've completed in 
 1. [Hard Time Bomb](https://www.codewars.com/kata/52532cc8e9ea83b89b000008/javascript)
 1. [Harry and the Mathematician's Chicken](https://www.codewars.com/kata/59d12056dcc405ac130000d3/javascript)
 1. [Haskell scanl function](https://www.codewars.com/kata/53d8080c22fd98002b0001b4/javascript)
-1. [Head, Tail, Init and Last](https://www.codewars.com/kata/54592a5052756d5c5d0009c3/javascript)
 1. [heggeleggleggo](https://www.codewars.com/kata/55ea5304685da2fb40000018/javascript)
 1. [Hello Happy Codevarrior!](https://www.codewars.com/kata/53f9ee9f64b19d4b1d0001ed/javascript)
 1. [Help  Mrs Jefferson](https://www.codewars.com/kata/59321f29a010d5aa80000066/javascript)
