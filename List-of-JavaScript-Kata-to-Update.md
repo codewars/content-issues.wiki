@@ -1973,7 +1973,6 @@ You should see "Fork" when viewing a kata with the language you've completed in 
 1. [Split In Parts](https://www.codewars.com/kata/5650ab06d11d675371000003/javascript)
 1. [Split string for Text-to-Speech API](https://www.codewars.com/kata/579bed0e72292d32c8000084/javascript)
 1. [Split The Bill](https://www.codewars.com/kata/5641275f07335295f10000d0/javascript)
-1. [sPoNgEbOb MeMe](https://www.codewars.com/kata/5982619d2671576e90000017/javascript)
 1. [Sports league table - help your local team!](https://www.codewars.com/kata/566fd169d39cf89e1e000044/javascript)
 1. [Spraying trees](https://www.codewars.com/kata/5981a139f5471fd1b2000071/javascript)
 1. [Spy Function](https://www.codewars.com/kata/5272be02d9a03e114b000877/javascript)
