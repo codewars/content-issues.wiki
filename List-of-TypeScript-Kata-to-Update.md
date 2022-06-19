@@ -39,7 +39,6 @@ The following kata must be updated. Any help will be appreciated.
 1. [Euler's method for a first-order ODE](https://www.codewars.com/kata/56347fcfd086de8f11000014/typescript)
 1. [Factorial tail](https://www.codewars.com/kata/55c4eb777e07c13528000021/typescript)
 1. [Fibo akin](https://www.codewars.com/kata/5772382d509c65de7e000982/typescript)
-1. [File Path Operations](https://www.codewars.com/kata/5844e0890d3bedc5c5000e54/typescript)
 1. [First Variation on Caesar Cipher](https://www.codewars.com/kata/5508249a98b3234f420000fb/typescript)
 1. [Functions of Integers on Cartesian Plane](https://www.codewars.com/kata/559e3224324a2b6e66000046/typescript)
 1. [Gap in Primes](https://www.codewars.com/kata/561e9c843a2ef5a40c0000a4/typescript)
