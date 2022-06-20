@@ -1227,7 +1227,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Hit Count](https://www.codewars.com/kata/57b6f850a6fdc76523001162/python)
 1. [Hofstadter Q](https://www.codewars.com/kata/5897cdc26551af891c000124/python)
 1. [Holiday VIII - Duty Free](https://www.codewars.com/kata/57e92e91b63b6cbac20001e5/python)
-1. [Hollow array](https://www.codewars.com/kata/59b72376460387017e000062/python)
 1. [Hollow Triangle](https://www.codewars.com/kata/57819b700a8eb2d6b00002ab/python)
 1. [Holy cats](https://www.codewars.com/kata/58ebfa6ef7cda1a3d4000048/python)
 1. [Homogenous arrays](https://www.codewars.com/kata/57ef016a7b45ef647a00002d/python)
