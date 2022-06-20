@@ -1012,7 +1012,6 @@ You should see "Fork" when viewing a kata with the language you've completed in 
 1. [Holiday IX - Transit Leg Massage](https://www.codewars.com/kata/57e9304597a059d1a2000a9c/javascript)
 1. [Holiday VI - Shark Pontoon](https://www.codewars.com/kata/57e921d8b36340f1fd000059/javascript)
 1. [Holiday X - Bintang Vests](https://www.codewars.com/kata/57e93e4a2aee4974d4000c2f/javascript)
-1. [Hollow array](https://www.codewars.com/kata/59b72376460387017e000062/javascript)
 1. [Hollow Triangle](https://www.codewars.com/kata/57819b700a8eb2d6b00002ab/javascript)
 1. [Homogenous arrays](https://www.codewars.com/kata/57ef016a7b45ef647a00002d/javascript)
 1. [Horror Top Trumps (card game)](https://www.codewars.com/kata/580fc02712b34df85f00022e/javascript)
