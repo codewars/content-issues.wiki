@@ -164,4 +164,3 @@ The following kata must be updated. Any help will be appreciated.
 1. [Weird prime generator](https://www.codewars.com/kata/562b384167350ac93b00010c/typescript)
 1. [What doesn't belong to these?](https://www.codewars.com/kata/583dee7395a0632356000a0f/typescript)
 1. [What's your running pace?](https://www.codewars.com/kata/578b8c0e84ac69a4d20004c8/typescript)
-1. [Which are  in?](https://www.codewars.com/kata/550554fd08b86f84fe000a58/typescript)
