@@ -54,7 +54,6 @@ The following kata must be updated. Any help will be appreciated.
 1. [Help your granny!](https://www.codewars.com/kata/5536a85b6ed4ee5a78000035/typescript)
 1. [Hero's root](https://www.codewars.com/kata/55efecb8680f47654c000095/typescript)
 1. [Hidden "Cubic" numbers](https://www.codewars.com/kata/55031bba8cba40ada90011c4/typescript)
-1. [Hollow array](https://www.codewars.com/kata/59b72376460387017e000062/typescript)
 1. [How Green Is My Valley?](https://www.codewars.com/kata/56e3cd1d93c3d940e50006a4/typescript)
 1. [How many stairs will Suzuki climb in 20 years?](https://www.codewars.com/kata/56fc55cd1f5a93d68a001d4e/typescript)
 1. [How Much?](https://www.codewars.com/kata/55b4d87a3766d9873a0000d4/typescript)
