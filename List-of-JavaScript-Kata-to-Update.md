@@ -998,7 +998,6 @@ You should see "Fork" when viewing a kata with the language you've completed in 
 1. [Hex class](https://www.codewars.com/kata/5483366098aa442def0009af/javascript)
 1. [Hex to base64](https://www.codewars.com/kata/5b360fcc9212cb0cf300001f/javascript)
 1. [Hex Word Sum](https://www.codewars.com/kata/5c46ea433dd41b19af1ca3b3/javascript)
-1. [Hidden "Cubic" numbers](https://www.codewars.com/kata/55031bba8cba40ada90011c4/javascript)
 1. [hidden key](https://www.codewars.com/kata/5701e26c86306aa45f001847/javascript)
 1. [Hide from the Sun](https://www.codewars.com/kata/55cc4912df1006e49c0000f4/javascript)
 1. [Hide password from jdbc url](https://www.codewars.com/kata/5a726f16373c2ee6c60000db/javascript)
