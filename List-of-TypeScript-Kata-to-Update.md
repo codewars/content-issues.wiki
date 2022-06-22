@@ -45,7 +45,6 @@ The following kata must be updated. Any help will be appreciated.
 1. [Growth of a Population](https://www.codewars.com/kata/563b662a59afc2b5120000c6/typescript)
 1. [Hëävÿ Mëtäl Ümläüts](https://www.codewars.com/kata/57d4e99bec16701a67000033/typescript)
 1. [Help Kiyo きよ solve her problems LCM Fun!](https://www.codewars.com/kata/5872bb7faa04282110000124/typescript)
-1. [Help Suzuki complete his chores!](https://www.codewars.com/kata/584dc1b7766c2bb158000226/typescript)
 1. [Help Suzuki count his vegetables....](https://www.codewars.com/kata/56ff1667cc08cacf4b00171b/typescript)
 1. [Help Suzuki rake his garden!](https://www.codewars.com/kata/571c1e847beb0a8f8900153d/typescript)
 1. [Help the bookseller !](https://www.codewars.com/kata/54dc6f5a224c26032800005c/typescript)
