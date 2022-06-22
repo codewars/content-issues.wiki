@@ -81,7 +81,6 @@ The following kata must be updated. Any help will be appreciated.
 1. [Number of Divisions](https://www.codewars.com/kata/5913152be0b295cf99000001/typescript)
 1. [Numbers with this digit inside](https://www.codewars.com/kata/57ad85bb7cb1f3ae7c000039/typescript)
 1. [Odd-Even String Sort](https://www.codewars.com/kata/580755730b5a77650500010c/typescript)
-1. [Pagination control - Showing page numbers](https://www.codewars.com/kata/57a7cb5f53ba3350c60000e7/typescript)
 1. [Parabolic Arc Length](https://www.codewars.com/kata/562e274ceca15ca6e70000d3/typescript)
 1. [Parts of a list](https://www.codewars.com/kata/56f3a1e899b386da78000732/typescript)
 1. [Perimeter of squares in a rectangle](https://www.codewars.com/kata/559a28007caad2ac4e000083/typescript)
