@@ -82,7 +82,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [4 By 4 Skyscrapers](https://www.codewars.com/kata/5671d975d81d6c1c87000022/python)
 1. [5x5 Nonogram Solver](https://www.codewars.com/kata/5a479247e6be385a41000064/python)
 1. [6 By 6 Skyscrapers](https://www.codewars.com/kata/5679d5a3f2272011d700000d/python)
-1. [8 inch pizza equivalence](https://www.codewars.com/kata/599bb194b7a047b04d000077/python)
 1. [8 Squares Puzzle](https://www.codewars.com/kata/5589f9148b759e52fd0000f5/python)
 1. [8 towers](https://www.codewars.com/kata/535bea76cdbf50281a00004c/python)
 1. [80's Kids #1: How Many Licks Does it Take?](https://www.codewars.com/kata/566091b73e119a073100003a/python)
