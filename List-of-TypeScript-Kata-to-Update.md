@@ -112,7 +112,6 @@ The following kata must be updated. Any help will be appreciated.
 1. [Replace every nth](https://www.codewars.com/kata/57fcaed83206fb15fd00027a/typescript)
 1. [Return the closest number multiple of 10](https://www.codewars.com/kata/58249d08b81f70a2fc0001a4/typescript)
 1. [Reverse or rotate?](https://www.codewars.com/kata/56b5afb4ed1f6d5fb0000991/typescript)
-1. [Roman Numerals Encoder](https://www.codewars.com/kata/51b62bf6a9c58071c600001b/typescript)
 1. [Rotate a square matrix like a vortex](https://www.codewars.com/kata/58d3cf477a4ea9bb2f000103/typescript)
 1. [Rotate for a Max](https://www.codewars.com/kata/56a4872cbb65f3a610000026/typescript)
 1. [Route Calculator](https://www.codewars.com/kata/581bc0629ad9ff9873000316/typescript)
