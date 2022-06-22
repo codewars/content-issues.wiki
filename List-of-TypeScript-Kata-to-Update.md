@@ -139,7 +139,6 @@ The following kata must be updated. Any help will be appreciated.
 1. [Street Fighter 2 - Character Selection - Part 2](https://www.codewars.com/kata/58583922c1d5b415b00000ff/typescript)
 1. [String Pyramid](https://www.codewars.com/kata/5797d1a9c38ec2de1f00017b/typescript)
 1. [String Templates - Bug Fixing #5](https://www.codewars.com/kata/55c90cad4b0fe31a7200001f/typescript)
-1. [Strings Mix](https://www.codewars.com/kata/5629db57620258aa9d000014/typescript)
 1. [Strong Number (Special Numbers Series #2)  ](https://www.codewars.com/kata/5a4d303f880385399b000001/typescript)
 1. [Sum by Factors](https://www.codewars.com/kata/54d496788776e49e6b00052f/typescript)
 1. [Tank Truck](https://www.codewars.com/kata/55f3da49e83ca1ddae0000ad/typescript)
