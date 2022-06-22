@@ -2140,7 +2140,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [RoboScript #4 - RS3 Patterns to the Rescue](https://www.codewars.com/kata/594b898169c1d644f900002e/python)
 1. [Rock Off!](https://www.codewars.com/kata/5b097da6c3323ac067000036/python)
 1. [Roman Numerals Decoder](https://www.codewars.com/kata/51b6249c4612257ac0000005/python)
-1. [Roman Numerals Encoder](https://www.codewars.com/kata/51b62bf6a9c58071c600001b/python)
 1. [Roman Numerals Helper](https://www.codewars.com/kata/51b66044bce5799a7f000003/python)
 1. [Roman numerals, Zeroes and Fractions](https://www.codewars.com/kata/55832eda1430b01275000059/python)
 1. [Rot13](https://www.codewars.com/kata/530e15517bc88ac656000716/python)
