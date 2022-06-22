@@ -2023,7 +2023,6 @@ You should see "Fork" when viewing a kata with the language you've completed in 
 1. [Subsequences](https://www.codewars.com/kata/5a0127028ba91430e80000a8/javascript)
 1. [Sum #2](https://www.codewars.com/kata/5873a8890565844b910001f8/javascript)
 1. [Sum and Rest the  Number with its Reversed and See What Happens](https://www.codewars.com/kata/5603a9585480c94bd5000073/javascript)
-1. [Sum by Factors](https://www.codewars.com/kata/54d496788776e49e6b00052f/javascript)
 1. [Sum decomposition](https://www.codewars.com/kata/57c983fdfa9fc5ebf70001ce/javascript)
 1. [Sum of (Two) Squares](https://www.codewars.com/kata/52217066578afbcc260002d0/javascript)
 1. [Sum of a Sequence [Hard-Core Version]](https://www.codewars.com/kata/587a88a208236efe8500008b/javascript)
