@@ -40,8 +40,6 @@ You may also want to clean up the description as well.
 1. [Find the integer sequences](https://www.codewars.com/kata/582aad136755daf91a000021)
 1. [First n Prime Numbers](https://www.codewars.com/kata/535bfa2ccdbf509be8000113)
 1. [Fruit Machine](https://www.codewars.com/kata/590adadea658017d90000039)
-1. [Full Metal Chemist #1: build me...](https://www.codewars.com/kata/5a27ca7ab6cfd70f9300007a)
-1. [Full Metal Chemist #2: parse me...](https://www.codewars.com/kata/5a529cced8e145207e000010)
 1. [Game of Thrones : Wildlings are coming!](https://www.codewars.com/kata/56d1e13be0b15062d5001148)
 1. [Graphics 01: Drawing Lines](https://www.codewars.com/kata/569e0778f3b6ef81b7000046)
 1. [Graphics 02: Drawing Circles](https://www.codewars.com/kata/569e0814422bda6cc1000046)
