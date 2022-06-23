@@ -1037,7 +1037,6 @@ You should see "Fork" when viewing a kata with the language you've completed in 
 1. [How Much Lines](https://www.codewars.com/kata/59e31e68a9f97d70a90009fc/javascript)
 1. [How much tax?](https://www.codewars.com/kata/596c95c2ec20a3cc87000797/javascript)
 1. [How much Wood?](https://www.codewars.com/kata/5b7eb90e402fb7a20f00009c/javascript)
-1. [How Much?](https://www.codewars.com/kata/55b4d87a3766d9873a0000d4/javascript)
 1. [How old will I be in 2099?](https://www.codewars.com/kata/5761a717780f8950ce001473/javascript)
 1. [HTML DOM: Part 1 - Tree](https://www.codewars.com/kata/5b3cd4e72f4b20e09600018b/javascript)
 1. [HTML DOM: Part 2 - Attributes](https://www.codewars.com/kata/5b3f207a6be5d8b2d20000b5/javascript)
