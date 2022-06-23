@@ -122,7 +122,6 @@ The following kata must be updated. Any help will be appreciated.
 1. [Simplify Compound Fractions](https://www.codewars.com/kata/534161c506654f1559000483/typescript)
 1. [Simpson's Rule - Approximate Integration](https://www.codewars.com/kata/565abd876ed46506d600000d/typescript)
 1. [Smoking Timmy](https://www.codewars.com/kata/5a0aae48ba2a14cfa600016d/typescript)
-1. [Some Egyptian fractions](https://www.codewars.com/kata/54f8693ea58bce689100065f/typescript)
 1. [Sort an array by value and index](https://www.codewars.com/kata/58e0cb3634a3027180000040/typescript)
 1. [Sort the columns of a csv-file](https://www.codewars.com/kata/57f7f71a7b992e699400013f/typescript)
 1. [Sorted? yes? no? how?](https://www.codewars.com/kata/580a4734d6df748060000045/typescript)
