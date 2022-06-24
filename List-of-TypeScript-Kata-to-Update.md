@@ -141,4 +141,3 @@ The following kata must be updated. Any help will be appreciated.
 1. [We are the Robots d[(0)(0)]b](https://www.codewars.com/kata/587ae98e2ab0ef32ef00004c/typescript)
 1. [Wealth equality, finally!](https://www.codewars.com/kata/5815f7e789063238b30001aa/typescript)
 1. [Weird prime generator](https://www.codewars.com/kata/562b384167350ac93b00010c/typescript)
-1. [What doesn't belong to these?](https://www.codewars.com/kata/583dee7395a0632356000a0f/typescript)
