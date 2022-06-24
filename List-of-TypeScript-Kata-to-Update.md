@@ -34,7 +34,6 @@ Don't worry about invalidating solutions.
 The following kata must be updated. Any help will be appreciated.
 
 1. [Crazy Arrays](https://www.codewars.com/kata/5d433acd863362001d310749/typescript)
-1. [Ease the StockBroker](https://www.codewars.com/kata/54de3257f565801d96001200/typescript)
 1. [Easy Cyclist's Training](https://www.codewars.com/kata/5879f95892074d769f000272/typescript)
 1. [Euler's method for a first-order ODE](https://www.codewars.com/kata/56347fcfd086de8f11000014/typescript)
 1. [Gap in Primes](https://www.codewars.com/kata/561e9c843a2ef5a40c0000a4/typescript)
