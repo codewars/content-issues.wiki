@@ -29,7 +29,6 @@ You should see "Fork" when viewing a kata with the language you've completed in 
 1. ["AURUM RECLUDIT CUNCTA"](https://www.codewars.com/kata/59bcd995bf10a4206d00004d/javascript)
 1. ["console.log" and the Lexical "this"](https://www.codewars.com/kata/56fa93d36883c783ec0001d1/javascript)
 1. ["string".forEachMatch(regex, callback, [context]);](https://www.codewars.com/kata/52a4545199b32d4074000176/javascript)
-1. ["this" is an other solution](https://www.codewars.com/kata/54834b3559e638b39d0009a2/javascript)
 1. ["TRaduttore".tr(  [  "u",  "tt" ] ,  "it"  )](https://www.codewars.com/kata/5428381e6f30af88b4000b09/javascript)
 1. [(Insane) N Warriors and a Lamp](https://www.codewars.com/kata/5a77f725b17101edd5000020/javascript)
 1. [(Ready for) Prime Time](https://www.codewars.com/kata/521ef596c106a935c0000519/javascript)
