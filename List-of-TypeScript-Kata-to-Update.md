@@ -130,6 +130,3 @@ The following kata must be updated. Any help will be appreciated.
 1. [Strong Number (Special Numbers Series #2)  ](https://www.codewars.com/kata/5a4d303f880385399b000001/typescript)
 1. [Tank Truck](https://www.codewars.com/kata/55f3da49e83ca1ddae0000ad/typescript)
 1. [The 12 Days of Christmas](https://www.codewars.com/kata/57dd3a06eb0537b899000a64/typescript)
-1. [The Book of Mormon](https://www.codewars.com/kata/58373ba351e3b615de0001c3/typescript)
-1. [The Coupon Code](https://www.codewars.com/kata/539de388a540db7fec000642/typescript)
-1. [The Rhinestone Cowboy  ~ Count the dollars in his boots!](https://www.codewars.com/kata/58a2a561f749ed763c00000b/typescript)
