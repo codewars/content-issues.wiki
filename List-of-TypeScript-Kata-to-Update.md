@@ -125,5 +125,3 @@ The following kata must be updated. Any help will be appreciated.
 1. [Steps in Primes](https://www.codewars.com/kata/5613d06cee1e7da6d5000055/typescript)
 1. [Street Fighter 2 - Character Selection](https://www.codewars.com/kata/5853213063adbd1b9b0000be/typescript)
 1. [Street Fighter 2 - Character Selection - Part 2](https://www.codewars.com/kata/58583922c1d5b415b00000ff/typescript)
-1. [String Pyramid](https://www.codewars.com/kata/5797d1a9c38ec2de1f00017b/typescript)
-1. [String Templates - Bug Fixing #5](https://www.codewars.com/kata/55c90cad4b0fe31a7200001f/typescript)
