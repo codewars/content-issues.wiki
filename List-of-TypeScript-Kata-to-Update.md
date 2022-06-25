@@ -133,5 +133,3 @@ The following kata must be updated. Any help will be appreciated.
 1. [The Book of Mormon](https://www.codewars.com/kata/58373ba351e3b615de0001c3/typescript)
 1. [The Coupon Code](https://www.codewars.com/kata/539de388a540db7fec000642/typescript)
 1. [The Rhinestone Cowboy  ~ Count the dollars in his boots!](https://www.codewars.com/kata/58a2a561f749ed763c00000b/typescript)
-1. [Tortoise racing](https://www.codewars.com/kata/55e2adece53b4cdcb900006c/typescript)
-1. [Truthy and Falsy](https://www.codewars.com/kata/595c2988d946a13298000157/typescript)
