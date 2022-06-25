@@ -137,4 +137,3 @@ The following kata must be updated. Any help will be appreciated.
 1. [Truthy and Falsy](https://www.codewars.com/kata/595c2988d946a13298000157/typescript)
 1. [We are the Robots d[(0)(0)]b](https://www.codewars.com/kata/587ae98e2ab0ef32ef00004c/typescript)
 1. [Wealth equality, finally!](https://www.codewars.com/kata/5815f7e789063238b30001aa/typescript)
-1. [Weird prime generator](https://www.codewars.com/kata/562b384167350ac93b00010c/typescript)
