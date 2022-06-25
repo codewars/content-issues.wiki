@@ -123,5 +123,4 @@ The following kata must be updated. Any help will be appreciated.
 1. [Statistics for an Athletic Association](https://www.codewars.com/kata/55b3425df71c1201a800009c/typescript)
 1. [Steps in k-primes](https://www.codewars.com/kata/5a48948e145c46820b00002f/typescript)
 1. [Steps in Primes](https://www.codewars.com/kata/5613d06cee1e7da6d5000055/typescript)
-1. [Street Fighter 2 - Character Selection](https://www.codewars.com/kata/5853213063adbd1b9b0000be/typescript)
 1. [Street Fighter 2 - Character Selection - Part 2](https://www.codewars.com/kata/58583922c1d5b415b00000ff/typescript)
