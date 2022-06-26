@@ -105,7 +105,6 @@ The following kata must be updated. Any help will be appreciated.
 1. [Reverse or rotate?](https://www.codewars.com/kata/56b5afb4ed1f6d5fb0000991/typescript)
 1. [Rotate a square matrix like a vortex](https://www.codewars.com/kata/58d3cf477a4ea9bb2f000103/typescript)
 1. [Rotate for a Max](https://www.codewars.com/kata/56a4872cbb65f3a610000026/typescript)
-1. [Route Calculator](https://www.codewars.com/kata/581bc0629ad9ff9873000316/typescript)
 1. [Salesman's Travel](https://www.codewars.com/kata/56af1a20509ce5b9b000001e/typescript)
 1. [Save Mark Watney- The Martian!](https://www.codewars.com/kata/57fcadd2334ad3bbbc00023c/typescript)
 1. [Scaling Squared Strings](https://www.codewars.com/kata/56ed20a2c4e5d69155000301/typescript)
