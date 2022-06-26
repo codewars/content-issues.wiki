@@ -119,8 +119,4 @@ The following kata must be updated. Any help will be appreciated.
 1. [Sorting on planet Twisted-3-7](https://www.codewars.com/kata/58068479c27998b11900056e/typescript)
 1. [Speed Control](https://www.codewars.com/kata/56484848ba95170a8000004d/typescript)
 1. [Split all even numbers to odd ones in different ways](https://www.codewars.com/kata/5883b79101b769456e000003/typescript)
-1. [Square into Squares. Protect trees!](https://www.codewars.com/kata/54eb33e5bc1a25440d000891/typescript)
-1. [Statistics for an Athletic Association](https://www.codewars.com/kata/55b3425df71c1201a800009c/typescript)
-1. [Steps in k-primes](https://www.codewars.com/kata/5a48948e145c46820b00002f/typescript)
-1. [Steps in Primes](https://www.codewars.com/kata/5613d06cee1e7da6d5000055/typescript)
 1. [Street Fighter 2 - Character Selection - Part 2](https://www.codewars.com/kata/58583922c1d5b415b00000ff/typescript)
