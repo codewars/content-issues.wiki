@@ -57,7 +57,6 @@ The following kata must be updated. Any help will be appreciated.
 1. [Jenny's secret message](https://www.codewars.com/kata/55225023e1be1ec8bc000390/typescript)
 1. [John and Ann sign up for Codewars](https://www.codewars.com/kata/57591ef494aba64d14000526/typescript)
 1. [k-Primes](https://www.codewars.com/kata/5726f813c8dcebf5ed000a6b/typescript)
-1. [Largest integer exponent](https://www.codewars.com/kata/59b139d69c56e8939700009d/typescript)
 1. [Looking for a benefactor](https://www.codewars.com/kata/569b5cec755dd3534d00000f/typescript)
 1. [Magnet particules in boxes](https://www.codewars.com/kata/56c04261c3fcf33f2d000534/typescript)
 1. [Maximum Length Difference](https://www.codewars.com/kata/5663f5305102699bad000056/typescript)
