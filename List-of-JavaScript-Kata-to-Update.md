@@ -1176,7 +1176,6 @@ You should see "Fork" when viewing a kata with the language you've completed in 
 1. [Larger Product or Sum](https://www.codewars.com/kata/5c4cb8fc3cf185147a5bdd02/javascript)
 1. [Largest Cross Sum](https://www.codewars.com/kata/59fc9e7ec374cbbb8a0000a7/javascript)
 1. [Largest Elements](https://www.codewars.com/kata/53d32bea2f2a21f666000256/javascript)
-1. [Largest integer exponent](https://www.codewars.com/kata/59b139d69c56e8939700009d/javascript)
 1. [Largest Palindromic Product](https://www.codewars.com/kata/5aca2aceb4f6352a4100004f/javascript)
 1. [Largest product in a series](https://www.codewars.com/kata/529872bdd0f550a06b00026e/javascript)
 1. [Largest product in a series](https://www.codewars.com/kata/587a3a2acaf967a8e000006f/javascript)
