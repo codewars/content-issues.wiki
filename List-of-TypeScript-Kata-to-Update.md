@@ -104,8 +104,5 @@ The following kata must be updated. Any help will be appreciated.
 1. [Salesman's Travel](https://www.codewars.com/kata/56af1a20509ce5b9b000001e/typescript)
 1. [Save Mark Watney- The Martian!](https://www.codewars.com/kata/57fcadd2334ad3bbbc00023c/typescript)
 1. [Scaling Squared Strings](https://www.codewars.com/kata/56ed20a2c4e5d69155000301/typescript)
-1. [Second Variation on Caesar Cipher](https://www.codewars.com/kata/55084d3898b323f0aa000546/typescript)
-1. [Simple beads count](https://www.codewars.com/kata/58712dfa5c538b6fc7000569/typescript)
-1. [Simplify Compound Fractions](https://www.codewars.com/kata/534161c506654f1559000483/typescript)
 1. [Simpson's Rule - Approximate Integration](https://www.codewars.com/kata/565abd876ed46506d600000d/typescript)
 1. [Street Fighter 2 - Character Selection - Part 2](https://www.codewars.com/kata/58583922c1d5b415b00000ff/typescript)
