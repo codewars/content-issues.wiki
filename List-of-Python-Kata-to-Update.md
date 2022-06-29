@@ -2581,7 +2581,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Spin the sentence](https://www.codewars.com/kata/5a3277005b2f00a11b0011c4/python)
 1. [Spinning Rings](https://www.codewars.com/kata/59afff65f1c8274f270020f5/python)
 1. [Spinning Rings - Fidget Spinner Edition](https://www.codewars.com/kata/59b0b7cd2a00d219ab0000c5/python)
-1. [Split all even numbers to odd ones in different ways](https://www.codewars.com/kata/5883b79101b769456e000003/python)
 1. [Split string by multiple delimiters](https://www.codewars.com/kata/575690ee34a34efb37001796/python)
 1. [Split Strings](https://www.codewars.com/kata/515de9ae9dcfc28eb6000001/python)
 1. [Split The Bill](https://www.codewars.com/kata/5641275f07335295f10000d0/python)
