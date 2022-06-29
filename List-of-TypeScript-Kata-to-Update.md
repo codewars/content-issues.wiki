@@ -112,5 +112,4 @@ The following kata must be updated. Any help will be appreciated.
 1. [Sort an array by value and index](https://www.codewars.com/kata/58e0cb3634a3027180000040/typescript)
 1. [Sort the columns of a csv-file](https://www.codewars.com/kata/57f7f71a7b992e699400013f/typescript)
 1. [Speed Control](https://www.codewars.com/kata/56484848ba95170a8000004d/typescript)
-1. [Split all even numbers to odd ones in different ways](https://www.codewars.com/kata/5883b79101b769456e000003/typescript)
 1. [Street Fighter 2 - Character Selection - Part 2](https://www.codewars.com/kata/58583922c1d5b415b00000ff/typescript)
