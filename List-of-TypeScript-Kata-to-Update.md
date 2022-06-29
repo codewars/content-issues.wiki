@@ -108,6 +108,4 @@ The following kata must be updated. Any help will be appreciated.
 1. [Simple beads count](https://www.codewars.com/kata/58712dfa5c538b6fc7000569/typescript)
 1. [Simplify Compound Fractions](https://www.codewars.com/kata/534161c506654f1559000483/typescript)
 1. [Simpson's Rule - Approximate Integration](https://www.codewars.com/kata/565abd876ed46506d600000d/typescript)
-1. [Sort the columns of a csv-file](https://www.codewars.com/kata/57f7f71a7b992e699400013f/typescript)
-1. [Speed Control](https://www.codewars.com/kata/56484848ba95170a8000004d/typescript)
 1. [Street Fighter 2 - Character Selection - Part 2](https://www.codewars.com/kata/58583922c1d5b415b00000ff/typescript)
