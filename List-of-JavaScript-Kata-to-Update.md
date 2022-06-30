@@ -1717,7 +1717,6 @@ You should see "Fork" when viewing a kata with the language you've completed in 
 1. [Reverse every other word in the string](https://www.codewars.com/kata/58d76854024c72c3e20000de/javascript)
 1. [Reverse Letters in Sentence ](https://www.codewars.com/kata/57ebdf944cde58f973000405/javascript)
 1. [Reverse Mode](https://www.codewars.com/kata/59ea5dcdb2c32c86e00000b7/javascript)
-1. [Reverse or rotate?](https://www.codewars.com/kata/56b5afb4ed1f6d5fb0000991/javascript)
 1. [Reversed Message](https://www.codewars.com/kata/5a0efbb7c374cb69970000cf/javascript)
 1. [reverseIt](https://www.codewars.com/kata/557a2c136b19113912000010/javascript)
 1. [Reverser](https://www.codewars.com/kata/58069e4cf3c13ef3a6000168/javascript)
