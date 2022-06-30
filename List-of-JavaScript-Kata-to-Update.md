@@ -1735,7 +1735,6 @@ You should see "Fork" when viewing a kata with the language you've completed in 
 1. [ROT13 variant cipher](https://www.codewars.com/kata/56fb3cde26cc99c2fd000009/javascript)
 1. [Rotate Array (JS)](https://www.codewars.com/kata/54f8b0c7a58bce9db6000dc4/javascript)
 1. [Rotate Corners](https://www.codewars.com/kata/5717fbf85122b8f757001b3f/javascript)
-1. [Rotate for a Max](https://www.codewars.com/kata/56a4872cbb65f3a610000026/javascript)
 1. [Rotate matrix counter -  clockwise N - times!](https://www.codewars.com/kata/5919f3bf6589022915000023/javascript)
 1. [Rotated string](https://www.codewars.com/kata/55467aaf72494e3bdc00007f/javascript)
 1. [Rotation Cipher Cracker](https://www.codewars.com/kata/54729e48e1d2a369e00000d3/javascript)
