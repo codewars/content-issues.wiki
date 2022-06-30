@@ -8,7 +8,6 @@ If you'd like to help writing a script to update them, see [codewars/runner#89](
 1. [A Rule of Divisibility by 13](https://www.codewars.com/kata/564057bc348c7200bd0000ff/scala)
 1. [A Rule of Divisibility by 7](https://www.codewars.com/kata/55e6f5e58f7817808e00002e/scala)
 1. [A Scandal in Bohemia](https://www.codewars.com/kata/5f2dcbbd1b69a9000f225940/scala)
-1. [A wolf in sheep's clothing](https://www.codewars.com/kata/5c8bfa44b9d1192e1ebd3d15/scala)
 1. [Address Book by State](https://www.codewars.com/kata/59d0ee709f0cbcf65400003b/scala)
 1. [All Inclusive?](https://www.codewars.com/kata/5700c9acc1555755be00027e/scala)
 1. [Alphabetical Addition](https://www.codewars.com/kata/5d50e3914861a500121e1958/scala)
