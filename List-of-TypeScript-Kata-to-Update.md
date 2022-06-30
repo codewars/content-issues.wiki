@@ -98,5 +98,4 @@ The following kata must be updated. Any help will be appreciated.
 1. [Regexp Basics - is it a digit?](https://www.codewars.com/kata/567bf4f7ee34510f69000032/typescript)
 1. [Replace every nth](https://www.codewars.com/kata/57fcaed83206fb15fd00027a/typescript)
 1. [Return the closest number multiple of 10](https://www.codewars.com/kata/58249d08b81f70a2fc0001a4/typescript)
-1. [Reverse or rotate?](https://www.codewars.com/kata/56b5afb4ed1f6d5fb0000991/typescript)
 1. [Street Fighter 2 - Character Selection - Part 2](https://www.codewars.com/kata/58583922c1d5b415b00000ff/typescript)
