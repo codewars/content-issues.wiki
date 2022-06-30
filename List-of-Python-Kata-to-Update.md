@@ -2118,7 +2118,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Reverse Inside Parentheses (Inside Parentheses)](https://www.codewars.com/kata/5e07b5c55654a900230f0229/python)
 1. [Reverse Letters in Sentence ](https://www.codewars.com/kata/57ebdf944cde58f973000405/python)
 1. [Reverse list](https://www.codewars.com/kata/57a04da9e298a7ee43000111/python)
-1. [Reverse or rotate?](https://www.codewars.com/kata/56b5afb4ed1f6d5fb0000991/python)
 1. [Reverse polish notation calculator](https://www.codewars.com/kata/52f78966747862fc9a0009ae/python)
 1. [Reverse Polish Notation solver (Easy)](https://www.codewars.com/kata/55760e83a48ee2d221000020/python)
 1. [Reverse the number](https://www.codewars.com/kata/56bc89f7cf6b7f14b9000db8/python)
