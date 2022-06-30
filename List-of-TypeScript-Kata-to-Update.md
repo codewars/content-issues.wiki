@@ -102,6 +102,4 @@ The following kata must be updated. Any help will be appreciated.
 1. [Rotate a square matrix like a vortex](https://www.codewars.com/kata/58d3cf477a4ea9bb2f000103/typescript)
 1. [Rotate for a Max](https://www.codewars.com/kata/56a4872cbb65f3a610000026/typescript)
 1. [Salesman's Travel](https://www.codewars.com/kata/56af1a20509ce5b9b000001e/typescript)
-1. [Save Mark Watney- The Martian!](https://www.codewars.com/kata/57fcadd2334ad3bbbc00023c/typescript)
-1. [Simpson's Rule - Approximate Integration](https://www.codewars.com/kata/565abd876ed46506d600000d/typescript)
 1. [Street Fighter 2 - Character Selection - Part 2](https://www.codewars.com/kata/58583922c1d5b415b00000ff/typescript)
