@@ -178,7 +178,6 @@ If you'd like to help writing a script to update them, see [codewars/runner#89](
 1. [Moves in squared strings (III)](https://www.codewars.com/kata/56dbeec613c2f63be4000be6/scala)
 1. [Moves in squared strings (IV)](https://www.codewars.com/kata/56dbf59b0a10feb08c000227/scala)
 1. [Multiplication table](https://www.codewars.com/kata/534d2f5b5371ecf8d2000a08/scala)
-1. [Multiply](https://www.codewars.com/kata/50654ddff44f800200000004/scala)
 1. [Mumbling](https://www.codewars.com/kata/5667e8f4e3f572a8f2000039/scala)
 1. [My head is at the wrong end!](https://www.codewars.com/kata/56f699cd9400f5b7d8000b55/scala)
 1. [N-Point Crossover](https://www.codewars.com/kata/57339a5226196a7f90001bcf/scala)
