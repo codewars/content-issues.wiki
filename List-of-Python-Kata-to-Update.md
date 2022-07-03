@@ -1874,7 +1874,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Perfect Number Verifier](https://www.codewars.com/kata/56a28c30d7eb6acef700004d/python)
 1. [Perfect squares,  perfect fun](https://www.codewars.com/kata/5705ca6a41e5be67720012c0/python)
 1. [Perimeter of a Rectangle](https://www.codewars.com/kata/58424c2e5692f50715000080/python)
-1. [Perimeter of squares in a rectangle](https://www.codewars.com/kata/559a28007caad2ac4e000083/python)
 1. [Perimeter Sum](https://www.codewars.com/kata/5e7ffb4336bb0a0032afbf68/python)
 1. [Permutation  position](https://www.codewars.com/kata/57630df805fea67b290009a3/python)
 1. [Permutation Average](https://www.codewars.com/kata/56b18992240660a97c00000a/python)
