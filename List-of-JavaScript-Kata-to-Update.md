@@ -1549,7 +1549,6 @@ You should see "Fork" when viewing a kata with the language you've completed in 
 1. [Pentabonacci](https://www.codewars.com/kata/55c9172ee4bb15af9000005d/javascript)
 1. [Percentage of amino acids](https://www.codewars.com/kata/59759761e30a19cfe1000024/javascript)
 1. [Perfect Square.](https://www.codewars.com/kata/584e93a70f60247eb8000132/javascript)
-1. [Perimeter of squares in a rectangle](https://www.codewars.com/kata/559a28007caad2ac4e000083/javascript)
 1. [Permutation  position](https://www.codewars.com/kata/57630df805fea67b290009a3/javascript)
 1. [Permutation Average](https://www.codewars.com/kata/56b18992240660a97c00000a/javascript)
 1. [Permutation by number](https://www.codewars.com/kata/581d1d669ae06274d5000074/javascript)
