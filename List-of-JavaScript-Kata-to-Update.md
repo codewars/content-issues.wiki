@@ -1981,7 +1981,6 @@ You should see "Fork" when viewing a kata with the language you've completed in 
 1. [Stop it, HTML!](https://www.codewars.com/kata/5a561ce6145c468f8b00005d/javascript)
 1. [Stop worrying!](https://www.codewars.com/kata/58555e3db45c01bada0001e0/javascript)
 1. [Strange roman numbers](https://www.codewars.com/kata/5b983dcd660b1227d00002c9/javascript)
-1. [Street Fighter 2 - Character Selection](https://www.codewars.com/kata/5853213063adbd1b9b0000be/javascript)
 1. [String  array duplicates](https://www.codewars.com/kata/59f08f89a5e129c543000069/javascript)
 1. [String  like [Char]](https://www.codewars.com/kata/53dab6cece5f44b8ee00035d/javascript)
 1. [String basics](https://www.codewars.com/kata/56326c13e63f90538d00004e/javascript)
