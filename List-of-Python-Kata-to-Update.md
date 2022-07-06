@@ -1571,7 +1571,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Membership  (with restrictions)](https://www.codewars.com/kata/5a21dcc48f27f2afa1000065/python)
 1. [Memesorting](https://www.codewars.com/kata/5b6183066d0db7bfac0000bb/python)
 1. [Memoized Log Cutting](https://www.codewars.com/kata/54b058ce56f22dc6fe0011df/python)
-1. [Merge in 2048](https://www.codewars.com/kata/55e1990978c60e5052000011/python)
 1. [Merge Intervals](https://www.codewars.com/kata/5f177baa0910a700323463b3/python)
 1. [Merge sorted arrays without built-in functions](https://www.codewars.com/kata/57cc66affa9fc57a6a0003d1/python)
 1. [Merged String Checker](https://www.codewars.com/kata/54c9fcad28ec4c6e680011aa/python)
