@@ -1672,7 +1672,6 @@ You should see "Fork" when viewing a kata with the language you've completed in 
 1. [Readable developer-friendly large numbers](https://www.codewars.com/kata/5b57a9bec19d96c0b80000c9/javascript)
 1. [Really Complex Sum](https://www.codewars.com/kata/5a981424373c2e479c00017f/javascript)
 1. [Rearrange Number to Get its Maximum](https://www.codewars.com/kata/563700da1ac8be8f1e0000dc/javascript)
-1. [Rectangle into Squares](https://www.codewars.com/kata/55466989aeecab5aac00003e/javascript)
 1. [Recurrence by Recursion](https://www.codewars.com/kata/56f29b3b75e340627a0009d5/javascript)
 1. [Recursion  101](https://www.codewars.com/kata/5b752a42b11814b09c00005d/javascript)
 1. [Recursion #1 - Factorial](https://www.codewars.com/kata/5694cb0ec554589633000036/javascript)
