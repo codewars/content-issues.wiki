@@ -84,4 +84,3 @@ The following kata must be updated. Any help will be appreciated.
 1. [Printer Errors](https://www.codewars.com/kata/56541980fa08ab47a0000040/typescript)
 1. [Prize Draw](https://www.codewars.com/kata/5616868c81a0f281e500005c/typescript)
 1. [Projectile Motion](https://www.codewars.com/kata/5af96cea3e9715ec670001dd/typescript)
-1. [Rainfall](https://www.codewars.com/kata/56a32dd6e4f4748cc3000006/typescript)
