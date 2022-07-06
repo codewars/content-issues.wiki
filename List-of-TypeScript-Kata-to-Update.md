@@ -85,4 +85,3 @@ The following kata must be updated. Any help will be appreciated.
 1. [Prize Draw](https://www.codewars.com/kata/5616868c81a0f281e500005c/typescript)
 1. [Projectile Motion](https://www.codewars.com/kata/5af96cea3e9715ec670001dd/typescript)
 1. [Rainfall](https://www.codewars.com/kata/56a32dd6e4f4748cc3000006/typescript)
-1. [Rectangle into Squares](https://www.codewars.com/kata/55466989aeecab5aac00003e/typescript)
