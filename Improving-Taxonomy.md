@@ -116,7 +116,7 @@ Example of making some `topic`s more accessible:
 - Scheduling
 - Networks
 - Numerical Analysis
-- Machine Learning
+- Machine Learning (topic)
 - Genetic Algorithms
 - Randomized Algorithms
 - Neural Networks
