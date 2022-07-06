@@ -534,6 +534,11 @@ The third one is just the first two put together
 - [x] :small_red_triangle: https://www.codewars.com/kata/hail-caesar
 - [x] :small_red_triangle: https://www.codewars.com/kata/caesars-cypher-2
 
+## Run-length encoding
+- [ ] https://www.codewars.com/kata/546dba39fa8da224e8000467/ (6 kyu, 10 languages, +5k completions, 1 opened issue [Ruby update])
+- [ ] https://www.codewars.com/kata/578bf2d8daa01a4ee8000046/ (6 kyu, 7 languages, +1k completions, same issue as previous)
+    - similar katas, differ on the format of the output (tuple[count, elem] vs string)
+
 ## Sieve
 
 - [ ] https://www.codewars.com/kata/master-your-primes-sieve-with-memoization
