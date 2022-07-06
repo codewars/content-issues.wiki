@@ -20,7 +20,7 @@ Example tag types:
 - `topic`: Tags with wider scope than `keyword` tags (e.g., `data-structures`, `math`). May have child tags that apply this `topic` implicitly.
 - `style`: Tags describing kata style (e.g., `debugging`, `refactoring`, `restricted`, `puzzles`)
 - `domain`: Similar to `topic`, but specifically for career paths/domain (e.g., `backend`, `frontend`, `data-science`)
-- `tool`: Tags for libraries, frameworks, packages, etc.
+- `tool`: Tags for libraries, frameworks, packages, etc. (e.g., `numpy`, `flask`, `react`) (Couldn't think of a better type name.)
 
 These tag types allow using subsets of tags to provide more focused navigation.
 
