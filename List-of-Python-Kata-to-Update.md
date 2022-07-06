@@ -2044,7 +2044,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Rectangle Cipher Puzzle](https://www.codewars.com/kata/5e539724dd38d0002992eaad/python)
 1. [Rectangle Count](https://www.codewars.com/kata/58881c3e5fb13af14a000064/python)
 1. [Rectangle into Rectangles](https://www.codewars.com/kata/58b22dc7a5d5def60300002a/python)
-1. [Rectangle into Squares](https://www.codewars.com/kata/55466989aeecab5aac00003e/python)
 1. [Rectangles](https://www.codewars.com/kata/5a19be26c374cbe0b30000a3/python)
 1. [Rectangular Subsets of Tiles in Square Grids (Fixed)](https://www.codewars.com/kata/5fe0fabb14b66600090dad75/python)
 1. [Recursion  101](https://www.codewars.com/kata/5b752a42b11814b09c00005d/python)
