@@ -87,4 +87,3 @@ The following kata must be updated. Any help will be appreciated.
 1. [Rainfall](https://www.codewars.com/kata/56a32dd6e4f4748cc3000006/typescript)
 1. [Rectangle into Squares](https://www.codewars.com/kata/55466989aeecab5aac00003e/typescript)
 1. [Reducing by rules to get the result](https://www.codewars.com/kata/585ba6dff59b3cef3f000132/typescript)
-1. [Reducing by steps](https://www.codewars.com/kata/56efab15740d301ab40002ee/typescript)
