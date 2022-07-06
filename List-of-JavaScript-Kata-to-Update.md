@@ -1653,7 +1653,6 @@ You should see "Fork" when viewing a kata with the language you've completed in 
 1. [Quicksum](https://www.codewars.com/kata/569924899aa8541eb200003f/javascript)
 1. [Quidditch Scoreboard](https://www.codewars.com/kata/5b62f8a5b17883e037000136/javascript)
 1. [Quipu Calculator](https://www.codewars.com/kata/57eada2fccc3b8b66100002e/javascript)
-1. [Rainfall](https://www.codewars.com/kata/56a32dd6e4f4748cc3000006/javascript)
 1. [Random case](https://www.codewars.com/kata/57073869924f34185100036d/javascript)
 1. [Random number in range](https://www.codewars.com/kata/581056ba36a3e5446d00007f/javascript)
 1. [Randomize Objects](https://www.codewars.com/kata/5303229f1f5c12ef39000061/javascript)
