@@ -2014,7 +2014,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Radio DJ helper function](https://www.codewars.com/kata/561bbcb0fbbfb0f5010000ee/python)
 1. [Radix Tree](https://www.codewars.com/kata/5c9d62cbf1613a001af5b067/python)
 1. [Ragbaby cipher](https://www.codewars.com/kata/5a2166f355519e161a000019/python)
-1. [Rainfall](https://www.codewars.com/kata/56a32dd6e4f4748cc3000006/python)
 1. [Random case](https://www.codewars.com/kata/57073869924f34185100036d/python)
 1. [Random Integers](https://www.codewars.com/kata/580f1a22df91279f09000273/python)
 1. [Random triplets test generator](https://www.codewars.com/kata/5569a294ca3392d05200017f/python)
