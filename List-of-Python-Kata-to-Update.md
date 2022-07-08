@@ -1951,7 +1951,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Prime reversion](https://www.codewars.com/kata/59b46276afcda204ed000094/python)
 1. [Prime Sextuplets](https://www.codewars.com/kata/57bf7fae3b3164dcac000352/python)
 1. [Prime Streaming (PG-13)](https://www.codewars.com/kata/5519a584a73e70fa570005f5/python)
-1. [Primes in numbers](https://www.codewars.com/kata/54d512e62a5e54c96200019e/python)
 1. [Primes in the Last Digits of Huge Numbers](https://www.codewars.com/kata/55e61967663140aafb0001d6/python)
 1. [Primes with  Two, Even and  Double  Even Jumps](https://www.codewars.com/kata/55df9798b87f0f87d100019a/python)
 1. [Primes with Even Digits](https://www.codewars.com/kata/582dcda401f9ccb4f0000025/python)
