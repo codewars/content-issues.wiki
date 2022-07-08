@@ -1960,7 +1960,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Principal Diagonal   |  VS  |   Secondary Diagonal](https://www.codewars.com/kata/5a8c1b06fd5777d4c00000dd/python)
 1. [Print count and  numbers](https://www.codewars.com/kata/559af787b4b8eac78b000022/python)
 1. [Printing Array elements with Comma delimiters](https://www.codewars.com/kata/56e2f59fb2ed128081001328/python)
-1. [Prize Draw](https://www.codewars.com/kata/5616868c81a0f281e500005c/python)
 1. [PRNG: Linear Congruential Generator](https://www.codewars.com/kata/594979a364becbc1ab00003a/python)
 1. [Probabilities for Sums in Rolling  Cubic Dice](https://www.codewars.com/kata/56f78a42f749ba513b00037f/python)
 1. [Probable Prime or Composite (Much bigger primes)](https://www.codewars.com/kata/5742e725f81ca04d64000c11/python)
