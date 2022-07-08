@@ -65,7 +65,6 @@ If you'd like to help writing a script to update them, see [codewars/runner#89](
 1. [Count the divisors of a number](https://www.codewars.com/kata/542c0f198e077084c0000c2e/scala)
 1. [Count the smiley faces!](https://www.codewars.com/kata/583203e6eb35d7980400002a/scala)
 1. [Counting Duplicates](https://www.codewars.com/kata/54bf1c2cd5b56cc47f0007a1/scala)
-1. [Counting sheep...](https://www.codewars.com/kata/54edbc7200b811e956000556/scala)
 1. [Crack the PIN](https://www.codewars.com/kata/5efae11e2d12df00331f91a6/scala)
 1. [Currying functions: multiply all elements in an array](https://www.codewars.com/kata/586909e4c66d18dd1800009b/scala)
 1. [Decimal to Factorial and Back](https://www.codewars.com/kata/54e320dcebe1e583250008fd/scala)
