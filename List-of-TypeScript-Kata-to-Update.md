@@ -80,6 +80,4 @@ The following kata must be updated. Any help will be appreciated.
 1. [Playing with passphrases](https://www.codewars.com/kata/559536379512a64472000053/typescript)
 1. [Pong! [Basics]](https://www.codewars.com/kata/5b432bdf82417e3f39000195/typescript)
 1. [Predict your age!](https://www.codewars.com/kata/5aff237c578a14752d0035ae/typescript)
-1. [Primes in numbers](https://www.codewars.com/kata/54d512e62a5e54c96200019e/typescript)
-1. [Printer Errors](https://www.codewars.com/kata/56541980fa08ab47a0000040/typescript)
 1. [Projectile Motion](https://www.codewars.com/kata/5af96cea3e9715ec670001dd/typescript)
