@@ -986,7 +986,6 @@ You should see "Fork" when viewing a kata with the language you've completed in 
 1. [Help Suzuki count his vegetables....](https://www.codewars.com/kata/56ff1667cc08cacf4b00171b/javascript)
 1. [Help Suzuki pack his coal basket!](https://www.codewars.com/kata/57f09d0bcedb892791000255/javascript)
 1. [Help Suzuki purchase his Tofu!](https://www.codewars.com/kata/57d4ecb8164a67b97c00003c/javascript)
-1. [Help Suzuki rake his garden!](https://www.codewars.com/kata/571c1e847beb0a8f8900153d/javascript)
 1. [Help the general decode secret enemy messages.](https://www.codewars.com/kata/52cf02cd825aef67070008fa/javascript)
 1. [Help your fellow warrior!](https://www.codewars.com/kata/5660aa6fa60f03856c000045/javascript)
 1. [Help Yumi collect all the rings. Part 1](https://www.codewars.com/kata/5c70e5677c9e46000ad7eaee/javascript)
