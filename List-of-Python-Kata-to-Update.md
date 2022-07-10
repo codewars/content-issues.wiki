@@ -1198,7 +1198,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Help Suzuki count his vegetables....](https://www.codewars.com/kata/56ff1667cc08cacf4b00171b/python)
 1. [Help Suzuki pack his coal basket!](https://www.codewars.com/kata/57f09d0bcedb892791000255/python)
 1. [Help Suzuki purchase his Tofu!](https://www.codewars.com/kata/57d4ecb8164a67b97c00003c/python)
-1. [Help Suzuki rake his garden!](https://www.codewars.com/kata/571c1e847beb0a8f8900153d/python)
 1. [Help the bookseller !](https://www.codewars.com/kata/54dc6f5a224c26032800005c/python)
 1. [Help the farmer to count rabbits, chickens and cows](https://www.codewars.com/kata/5a02037ac374cbab41000089/python)
 1. [Help the Fruit Guy](https://www.codewars.com/kata/557af4c6169ac832300000ba/python)
