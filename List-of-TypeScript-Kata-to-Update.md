@@ -55,7 +55,6 @@ The following kata must be updated. Any help will be appreciated.
 1. [Magnet particules in boxes](https://www.codewars.com/kata/56c04261c3fcf33f2d000534/typescript)
 1. [Maximum Length Difference](https://www.codewars.com/kata/5663f5305102699bad000056/typescript)
 1. [Min Factor Distance](https://www.codewars.com/kata/59b8614a5227dd64dc000008/typescript)
-1. [Mirror object - tcejbo rorriM](https://www.codewars.com/kata/586305e8916e244b66001a93/typescript)
 1. [Moduli number system](https://www.codewars.com/kata/54db15b003e88a6a480000b9/typescript)
 1. [New £5 notes collectors!](https://www.codewars.com/kata/58029cc9af749f80e3001e34/typescript)
 1. [Parabolic Arc Length](https://www.codewars.com/kata/562e274ceca15ca6e70000d3/typescript)
