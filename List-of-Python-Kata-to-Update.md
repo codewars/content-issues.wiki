@@ -906,7 +906,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Fib Factorials](https://www.codewars.com/kata/589926bf7a2a3992050014f1/python)
 1. [Fibo akin](https://www.codewars.com/kata/5772382d509c65de7e000982/python)
 1. [Fibonacci on roids](https://www.codewars.com/kata/596144f0ada6db581200004f/python)
-1. [Fibonacci Rabbits](https://www.codewars.com/kata/5559e4e4bbb3925164000125/python)
 1. [Fibonacci Reloaded](https://www.codewars.com/kata/52549d3e19453df56f0000fe/python)
 1. [Fibonacci, Tribonacci and friends](https://www.codewars.com/kata/556e0fccc392c527f20000c5/python)
 1. [Fibonacci's FizzBuzz](https://www.codewars.com/kata/57bf599f102a39bb1e000ae5/python)
