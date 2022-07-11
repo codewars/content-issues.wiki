@@ -1128,7 +1128,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Global estimates](https://www.codewars.com/kata/59aa2cccd0a5ffdfa000005b/python)
 1. [Gnomes and Hats: A Horror Story](https://www.codewars.com/kata/57c4f4ac0fe1438e630007c6/python)
 1. [Go Shopping](https://www.codewars.com/kata/587aadea872647618600005d/python)
-1. [Going to the cinema](https://www.codewars.com/kata/562f91ff6a8b77dfe900006e/python)
 1. [Going to zero or to infinity?](https://www.codewars.com/kata/55a29405bc7d2efaff00007c/python)
 1. [Goldbach's conjecture (Prime numbers)](https://www.codewars.com/kata/56cf0eb69e14db4897000b97/python)
 1. [Goldbach’s Conjecture](https://www.codewars.com/kata/578dec07deaed9b17d0001b8/python)
