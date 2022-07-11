@@ -62,7 +62,6 @@ The following kata must be updated. Any help will be appreciated.
 1. [Mirror object - tcejbo rorriM](https://www.codewars.com/kata/586305e8916e244b66001a93/typescript)
 1. [Moduli number system](https://www.codewars.com/kata/54db15b003e88a6a480000b9/typescript)
 1. [New £5 notes collectors!](https://www.codewars.com/kata/58029cc9af749f80e3001e34/typescript)
-1. [Nice Array](https://www.codewars.com/kata/59b844528bcb7735560000a0/typescript)
 1. [Parabolic Arc Length](https://www.codewars.com/kata/562e274ceca15ca6e70000d3/typescript)
 1. [Parts of a list](https://www.codewars.com/kata/56f3a1e899b386da78000732/typescript)
 1. [Phone Directory](https://www.codewars.com/kata/56baeae7022c16dd7400086e/typescript)
