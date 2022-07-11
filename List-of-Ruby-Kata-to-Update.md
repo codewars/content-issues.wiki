@@ -361,7 +361,6 @@ These are grouped by the translator unless the translator only did one.
 1. [Number Shortening Filter](https://www.codewars.com/kata/56b4af8ac6167012ec00006f/ruby)
 1. [Number encrypting: cypher](https://www.codewars.com/kata/57aa3927e298a757820000a8/ruby)
 1. [Number encrypting: decypher](https://www.codewars.com/kata/57b2fc418491f9f092000029/ruby)
-1. [Number of Proper Fractions with Denominator d](https://www.codewars.com/kata/55b7bb74a0256d4467000070/ruby)
 1. [Number of measurements to spot the counterfeit coin](https://www.codewars.com/kata/59530d2401d6039f8600001f/ruby)
 1. [Number of permutations without repetitions](https://www.codewars.com/kata/571bff6082661c8a11000823/ruby)
 1. [Numbers in strings](https://www.codewars.com/kata/59dd2c38f703c4ae5e000014/ruby)
