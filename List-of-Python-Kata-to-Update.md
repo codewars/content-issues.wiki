@@ -1486,7 +1486,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [longest_palindrome](https://www.codewars.com/kata/54bb6f887e5a80180900046b/python)
 1. [Look and say numbers](https://www.codewars.com/kata/53ea07c9247bc3fcaa00084d/python)
 1. [Look and say sequence generator](https://www.codewars.com/kata/592421cb7312c23a990000cf/python)
-1. [Looking for a benefactor](https://www.codewars.com/kata/569b5cec755dd3534d00000f/python)
 1. [Looper](https://www.codewars.com/kata/5a35f08b9e5f4923790010dc/python)
 1. [Loose Change (Part 2)](https://www.codewars.com/kata/55722d67355421ab510001ac/python)
 1. [Lord Achour 10's financial balance](https://www.codewars.com/kata/5952d4466cb40b279500007e/python)
