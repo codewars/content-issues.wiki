@@ -52,7 +52,6 @@ The following kata must be updated. Any help will be appreciated.
 1. [isReallyNaN](https://www.codewars.com/kata/56c24c58e0c0f741d4001aef/typescript)
 1. [Jenny's secret message](https://www.codewars.com/kata/55225023e1be1ec8bc000390/typescript)
 1. [k-Primes](https://www.codewars.com/kata/5726f813c8dcebf5ed000a6b/typescript)
-1. [Looking for a benefactor](https://www.codewars.com/kata/569b5cec755dd3534d00000f/typescript)
 1. [Magnet particules in boxes](https://www.codewars.com/kata/56c04261c3fcf33f2d000534/typescript)
 1. [Maximum Length Difference](https://www.codewars.com/kata/5663f5305102699bad000056/typescript)
 1. [Min Factor Distance](https://www.codewars.com/kata/59b8614a5227dd64dc000008/typescript)
