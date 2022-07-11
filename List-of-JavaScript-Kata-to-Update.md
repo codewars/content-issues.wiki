@@ -1222,7 +1222,6 @@ You should see "Fork" when viewing a kata with the language you've completed in 
 1. [Longest Consecutive Sequence of Squares](https://www.codewars.com/kata/5aa69e68ba1bb5ecdf000557/javascript)
 1. [Longest palindrome](https://www.codewars.com/kata/5a0178f66f793bc5b0001728/javascript)
 1. [Longest Word in Dictionary](https://www.codewars.com/kata/5a003c8c06d5b6bb2a0000b8/javascript)
-1. [Looking for a benefactor](https://www.codewars.com/kata/569b5cec755dd3534d00000f/javascript)
 1. [Loose Change](https://www.codewars.com/kata/5571f712ddf00b54420000ee/javascript)
 1. [Loose Change!](https://www.codewars.com/kata/57e1857d333d8e0f76002169/javascript)
 1. [Lorraine Wants to Win the TV Contest](https://www.codewars.com/kata/562dbaf65d4ab6685c0000ed/javascript)
