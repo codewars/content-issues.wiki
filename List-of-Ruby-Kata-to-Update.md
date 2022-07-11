@@ -1250,7 +1250,6 @@ These are grouped by the translator unless the translator only did one.
 1. [The Hidden Word](https://www.codewars.com/kata/5906a218dfeb0dbb52000005/ruby)
 1. [Turn any word into a beef taco](https://www.codewars.com/kata/59414b46d040b7b8f7000021/ruby)
 1. [Vending Machine](https://www.codewars.com/kata/586e6d4cb98de09e3800014f/ruby)
-1. [sPoNgEbOb MeMe](https://www.codewars.com/kata/5982619d2671576e90000017/ruby)
 
 ### nbeck
 
