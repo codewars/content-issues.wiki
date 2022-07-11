@@ -1203,7 +1203,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Help your fellow warrior!](https://www.codewars.com/kata/5660aa6fa60f03856c000045/python)
 1. [Help your granny!](https://www.codewars.com/kata/5536a85b6ed4ee5a78000035/python)
 1. [Helpers For a 3DGame I: Biggest Triangle in a Sphere](https://www.codewars.com/kata/57deba2e8a8b8db0a4000ad6/python)
-1. [Hero's root](https://www.codewars.com/kata/55efecb8680f47654c000095/python)
 1. [Heroes of Might & Magic II: Chain Lightning](https://www.codewars.com/kata/5b09cd44ee196bf290000082/python)
 1. [Heron's formula](https://www.codewars.com/kata/57aa218e72292d98d500240f/python)
 1. [Hex cipher](https://www.codewars.com/kata/59c191df4f98a8a70b00001e/python)
