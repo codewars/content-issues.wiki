@@ -1410,7 +1410,6 @@ You should see "Fork" when viewing a kata with the language you've completed in 
 1. [Next Largest Value  (by rearranging the last digit and the last by one if neccessary)](https://www.codewars.com/kata/59662bd01a49677f5200019a/javascript)
 1. [Next Palindromic Number.](https://www.codewars.com/kata/56a6ce697c05fb4667000029/javascript)
 1. [Next smaller number with the same digits](https://www.codewars.com/kata/5659c6d896bc135c4c00021e/javascript)
-1. [Nice Array](https://www.codewars.com/kata/59b844528bcb7735560000a0/javascript)
 1. [Nickname Generator](https://www.codewars.com/kata/593b1909e68ff627c9000186/javascript)
 1. [NIM the game](https://www.codewars.com/kata/54120de842dff35232000195/javascript)
 1. [Ninety Nine Thousand Nine Hundred Ninety Nine](https://www.codewars.com/kata/5463c8db865001c1710003b2/javascript)
