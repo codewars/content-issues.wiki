@@ -68,7 +68,6 @@ The following kata must be updated. Any help will be appreciated.
 1. [Phone Directory](https://www.codewars.com/kata/56baeae7022c16dd7400086e/typescript)
 1. [PI approximation ](https://www.codewars.com/kata/550527b108b86f700000073f/typescript)
 1. [Pie Chart](https://www.codewars.com/kata/59006675bb1fb31ae400012b/typescript)
-1. [Pigs in a Pen](https://www.codewars.com/kata/58fdcc51b4f81a0b1e00003e/typescript)
 1. [Playing on a chessboard](https://www.codewars.com/kata/55ab4f980f2d576c070000f4/typescript)
 1. [Playing with passphrases](https://www.codewars.com/kata/559536379512a64472000053/typescript)
 1. [Pong! [Basics]](https://www.codewars.com/kata/5b432bdf82417e3f39000195/typescript)
