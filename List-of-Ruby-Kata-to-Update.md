@@ -503,7 +503,6 @@ These are grouped by the translator unless the translator only did one.
 1. [Simple Fun #7: Will You?](https://www.codewars.com/kata/58844a13aa037ff143000072/ruby)
 1. [Simple Maths Test](https://www.codewars.com/kata/5507309481b8bd3b7e001638/ruby)
 1. [Simple fraction to mixed number converter](https://www.codewars.com/kata/556b85b433fb5e899200003f/ruby)
-1. [Simple validation of a username with regex](https://www.codewars.com/kata/56a3f08aa9a6cc9b75000023/ruby)
 1. [Simplifying multilinear polynomials](https://www.codewars.com/kata/55f89832ac9a66518f000118/ruby)
 1. [Sine,cosine and others](https://www.codewars.com/kata/57d52a7f76da830e43000188/ruby)
 1. [Single Word Pig Latin](https://www.codewars.com/kata/558878ab7591c911a4000007/ruby)
