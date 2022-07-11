@@ -1892,7 +1892,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Picking the best casino game](https://www.codewars.com/kata/5dfd129673aa2c002591f65d/python)
 1. [Pig Atinlay](https://www.codewars.com/kata/58702c0ca44cfc50dc000245/python)
 1. [Pig Sursurunga](https://www.codewars.com/kata/5536aba6e4609cc6a600003d/python)
-1. [Pigs in a Pen](https://www.codewars.com/kata/58fdcc51b4f81a0b1e00003e/python)
 1. [Pillars](https://www.codewars.com/kata/5bb0c58f484fcd170700063d/python)
 1. [Ping-Pong service problem](https://www.codewars.com/kata/544bdc2ec29fb3456e00064a/python)
 1. [Pirates!! Are the Cannons ready!??](https://www.codewars.com/kata/5748a883eb737cab000022a6/python)
