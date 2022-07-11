@@ -206,7 +206,6 @@ These are grouped by the translator unless the translator only did one.
 1. [Factorial tail](https://www.codewars.com/kata/55c4eb777e07c13528000021/ruby)
 1. [Failed Filter - Bug Fixing #3](https://www.codewars.com/kata/55c606e6babfc5b2c500007c/ruby)
 1. [Feed Kahumolings!](https://www.codewars.com/kata/557b75579b03996942000061/ruby)
-1. [Fibonacci Rabbits](https://www.codewars.com/kata/5559e4e4bbb3925164000125/ruby)
 1. [Fibonacci Reloaded](https://www.codewars.com/kata/52549d3e19453df56f0000fe/ruby)
 1. [Fibonacci on roids](https://www.codewars.com/kata/596144f0ada6db581200004f/ruby)
 1. [Fibonacci, Tribonacci and friends](https://www.codewars.com/kata/556e0fccc392c527f20000c5/ruby)
