@@ -28,7 +28,6 @@ If you'd like to help writing a script to update them, see [codewars/runner#89](
 1. [Beginner Series #2 Clock](https://www.codewars.com/kata/55f9bca8ecaa9eac7100004a/scala)
 1. [Beginner Series #3 Sum of Numbers](https://www.codewars.com/kata/55f2b110f61eb01779000053/scala)
 1. [Best travel](https://www.codewars.com/kata/55e7280b40e1c4a06d0000aa/scala)
-1. [Big Factorial](https://www.codewars.com/kata/54f0d5447872e8ce9f00013d/scala)
 1. [Binaries](https://www.codewars.com/kata/5d98b6b38b0f6c001a461198/scala)
 1. [Binary to Text (ASCII) Conversion](https://www.codewars.com/kata/5583d268479559400d000064/scala)
 1. [Binomial Expansion](https://www.codewars.com/kata/540d0fdd3b6532e5c3000b5b/scala)
