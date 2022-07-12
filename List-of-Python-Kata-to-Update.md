@@ -1380,7 +1380,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Jungerstein's Math Training Room: 4. O Pascal tree, how green are your leaves? ](https://www.codewars.com/kata/58fdc09e627d2f7be3000165/python)
 1. [Jungerstein's Math Training Room: 5. Cat back](https://www.codewars.com/kata/59891e177f0876b0820000c4/python)
 1. [k-permutations of n](https://www.codewars.com/kata/5592890bb4af624e930000b5/python)
-1. [k-Primes](https://www.codewars.com/kata/5726f813c8dcebf5ed000a6b/python)
 1. [Ka Ka Ka cypher - words only vol 1](https://www.codewars.com/kata/5934d648d95386bc8200010b/python)
 1. [Kata 2019: Bonus Game I](https://www.codewars.com/kata/5c2d5de69611562191289041/python)
 1. [Kata 2019: Bonus Game II](https://www.codewars.com/kata/5c2ef8c3a305ad00139112b7/python)
