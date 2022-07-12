@@ -1155,7 +1155,6 @@ You should see "Fork" when viewing a kata with the language you've completed in 
 1. [Jumping  Number (Special Numbers Series  #4)](https://www.codewars.com/kata/5a54e796b3bfa8932c0000ed/javascript)
 1. [Jurassic Word](https://www.codewars.com/kata/55709dc15ebd283cc9000007/javascript)
 1. [Just Adding and Multiplying](https://www.codewars.com/kata/57b64627d2415635ac000529/javascript)
-1. [k-Primes](https://www.codewars.com/kata/5726f813c8dcebf5ed000a6b/javascript)
 1. [Kama Sutra Cipher Helper](https://www.codewars.com/kata/5361372e700d2a9627000cf1/javascript)
 1. [Kaprekar Split](https://www.codewars.com/kata/5b6ee22ac5cc71833f0010d7/javascript)
 1. [Kaprekar's Routine](https://www.codewars.com/kata/58790047446b034b8500002a/javascript)
