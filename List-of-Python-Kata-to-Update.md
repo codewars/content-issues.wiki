@@ -1791,7 +1791,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [One Line Task: Diamond Creator Pro](https://www.codewars.com/kata/5ad86a0fcc0f9614e1000091/python)
 1. [One line task: Is the King in check ?](https://www.codewars.com/kata/5e320fe3358578001e04ad55/python)
 1. [One Line Task: Palindrome String](https://www.codewars.com/kata/58b57f984f353b3dc9000030/python)
-1. [One Line Task: Pyramid of Spheres](https://www.codewars.com/kata/5b74532131ef05150d000109/python)
 1. [One Variable Second Degree Equation Solver ](https://www.codewars.com/kata/560ae2027dc9033b5e0000c2/python)
 1. [Ones' Complement](https://www.codewars.com/kata/59b11f57f322e5da45000254/python)
 1. [Online RPG: player to qualifying stage?](https://www.codewars.com/kata/55849d76acd73f6cc4000087/python)
