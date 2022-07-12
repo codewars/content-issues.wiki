@@ -1186,7 +1186,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Has the Largest Product Horizontal or Vertical Direction? Find it!!](https://www.codewars.com/kata/5b216555a454c8eaa2000019/python)
 1. [Heads and Legs](https://www.codewars.com/kata/574c5075d27783851800169e/python)
 1. [Heartbeat Status Montor](https://www.codewars.com/kata/56e1818a2bb22432590013ec/python)
-1. [Hëävÿ Mëtäl Ümläüts](https://www.codewars.com/kata/57d4e99bec16701a67000033/python)
 1. [Help  Mrs Jefferson](https://www.codewars.com/kata/59321f29a010d5aa80000066/python)
 1. [Help decide thief what to take.](https://www.codewars.com/kata/594d261da100d7855e000196/python)
 1. [Help Green Lantern with his web site](https://www.codewars.com/kata/57e6bcbd684e570c6700021c/python)
