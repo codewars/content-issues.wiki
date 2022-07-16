@@ -1,5 +1,16 @@
 The following kata need some updates to enable Nim 1.6.
 
+<details>
+<summary>How to Update</summary>
+
+Use the new "Fork" feature:
+
+![](https://user-images.githubusercontent.com/639336/145141942-4808f278-e911-4e50-9960-4a864219a3e5.png)
+
+You should see "Fork" when viewing a kata with the language you've completed in selected. Click that to open a translation editor with the current version filled in. The proposed changes can be merged or rejected after publishing, just like translations.
+
+</details>
+
 1. [1/n- Cycle](https://www.codewars.com/kata/5a057ec846d843c81a0000ad/nim)
 1. [A disguised sequence (I)](https://www.codewars.com/kata/563f0c54a22b9345bf000053/nim)
 1. [A Rule of Divisibility by 13](https://www.codewars.com/kata/564057bc348c7200bd0000ff/nim)
