@@ -2,7 +2,7 @@ The following kata failed to update to Scala 3 mainly because of breaking change
 
 If you'd like to help writing a script to update them, see [codewars/runner#89](https://github.com/codewars/runner/issues/89#issuecomment-943860358).
 
-
+You can also use <https://www.codewars.com/kata/search/scala?outdated> to find them.
 
 #### 1kyu
 
