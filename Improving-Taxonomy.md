@@ -17,7 +17,7 @@ The initial implementation will use the existing tag system, and introduce (inte
 Example tag types:
 
 - `keyword`: General keywords related to the kata ("normal" tag, default)
-- `topic`: Tags with wider scope than `keyword` tags (e.g., `data-structures`, `math`). May have child tags that apply this `topic` implicitly.
+- `topic`: Tags with wider scope than `keyword` tags (e.g., `data-structures`, `math`).
 - `style`: Tags describing kata style (e.g., `debugging`, `refactoring`, `restricted`, `puzzles`)
 - `domain`: Similar to `topic`, but specifically for career paths/domain (e.g., `backend`, `frontend`, `data-science`)
 - `package`: Tags for libraries, frameworks, packages, etc. (e.g., `numpy`, `flask`, `react`)
