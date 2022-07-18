@@ -4,7 +4,7 @@ The following kata need some updates to enable Nim 1.6.
 <summary>How to Update</summary>
 
 Use the new "Fork" feature:
-
+o
 ![](https://user-images.githubusercontent.com/639336/145141942-4808f278-e911-4e50-9960-4a864219a3e5.png)
 
 You should see "Fork" when viewing a kata with the language you've completed in selected. Click that to open a translation editor with the current version filled in. The proposed changes can be merged or rejected after publishing, just like translations.
@@ -77,7 +77,6 @@ You should see "Fork" when viewing a kata with the language you've completed in 
 1. [Moves in squared strings (III)](https://www.codewars.com/kata/56dbeec613c2f63be4000be6/nim)
 1. [Moves in squared strings (IV)](https://www.codewars.com/kata/56dbf59b0a10feb08c000227/nim)
 1. [Multiply](https://www.codewars.com/kata/50654ddff44f800200000004/nim)
-1. [Opposite number](https://www.codewars.com/kata/56dec885c54a926dcd001095/nim)
 1. [Parts of a list](https://www.codewars.com/kata/56f3a1e899b386da78000732/nim)
 1. [Perimeter of squares in a rectangle](https://www.codewars.com/kata/559a28007caad2ac4e000083/nim)
 1. [Phone Directory](https://www.codewars.com/kata/56baeae7022c16dd7400086e/nim)
