@@ -41,7 +41,6 @@ The following kata must be updated. Any help will be appreciated.
 1. [Help Kiyo きよ solve her problems LCM Fun!](https://www.codewars.com/kata/5872bb7faa04282110000124/typescript)
 1. [Help Suzuki count his vegetables....](https://www.codewars.com/kata/56ff1667cc08cacf4b00171b/typescript)
 1. [Help the bookseller !](https://www.codewars.com/kata/54dc6f5a224c26032800005c/typescript)
-1. [Help your granny!](https://www.codewars.com/kata/5536a85b6ed4ee5a78000035/typescript)
 1. [Integers: Recreation One](https://www.codewars.com/kata/55aa075506463dac6600010d/typescript)
 1. [Integers: Recreation Two](https://www.codewars.com/kata/55e86e212fce2aae75000060/typescript)
 1. [Irreducible Sum of Rationals](https://www.codewars.com/kata/5517fcb0236c8826940003c9/typescript)
