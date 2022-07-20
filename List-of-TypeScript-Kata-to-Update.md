@@ -52,7 +52,6 @@ The following kata must be updated. Any help will be appreciated.
 1. [New £5 notes collectors!](https://www.codewars.com/kata/58029cc9af749f80e3001e34/typescript)
 1. [Parabolic Arc Length](https://www.codewars.com/kata/562e274ceca15ca6e70000d3/typescript)
 1. [Parts of a list](https://www.codewars.com/kata/56f3a1e899b386da78000732/typescript)
-1. [Phone Directory](https://www.codewars.com/kata/56baeae7022c16dd7400086e/typescript)
 1. [PI approximation ](https://www.codewars.com/kata/550527b108b86f700000073f/typescript)
 1. [Pie Chart](https://www.codewars.com/kata/59006675bb1fb31ae400012b/typescript)
 1. [Playing on a chessboard](https://www.codewars.com/kata/55ab4f980f2d576c070000f4/typescript)
