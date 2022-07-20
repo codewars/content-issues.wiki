@@ -1365,7 +1365,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Job Matching #1](https://www.codewars.com/kata/56c22c5ae8b139416c00175d/python)
 1. [Job Matching #2](https://www.codewars.com/kata/56c2578be8b139bd5c001bd8/python)
 1. [Jobs](https://www.codewars.com/kata/5f8544e485311d0025641250/python)
-1. [John and Ann sign up for Codewars](https://www.codewars.com/kata/57591ef494aba64d14000526/python)
 1. [Johnny the Poker Player - What is my equity?](https://www.codewars.com/kata/5a061cb7c9fc0eb0530005be/python)
 1. [Josephus Permutation](https://www.codewars.com/kata/5550d638a99ddb113e0000a2/python)
 1. [Josephus Survivor](https://www.codewars.com/kata/555624b601231dc7a400017a/python)
