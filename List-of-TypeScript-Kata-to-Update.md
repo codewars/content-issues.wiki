@@ -37,8 +37,6 @@ The following kata must be updated. Any help will be appreciated.
 1. [Easy Cyclist's Training](https://www.codewars.com/kata/5879f95892074d769f000272/typescript)
 1. [Euler's method for a first-order ODE](https://www.codewars.com/kata/56347fcfd086de8f11000014/typescript)
 1. [Getting along with Integer Partitions](https://www.codewars.com/kata/55cf3b567fc0e02b0b00000b/typescript)
-1. [Going to zero or to infinity?](https://www.codewars.com/kata/55a29405bc7d2efaff00007c/typescript)
-1. [Help Kiyo きよ solve her problems LCM Fun!](https://www.codewars.com/kata/5872bb7faa04282110000124/typescript)
 1. [Help Suzuki count his vegetables....](https://www.codewars.com/kata/56ff1667cc08cacf4b00171b/typescript)
 1. [Help the bookseller !](https://www.codewars.com/kata/54dc6f5a224c26032800005c/typescript)
 1. [Integers: Recreation One](https://www.codewars.com/kata/55aa075506463dac6600010d/typescript)
