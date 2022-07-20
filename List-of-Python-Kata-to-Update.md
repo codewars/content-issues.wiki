@@ -1875,7 +1875,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Phone Directory](https://www.codewars.com/kata/56baeae7022c16dd7400086e/python)
 1. [Phone Number](https://www.codewars.com/kata/587ef906f297a6df7800005a/python)
 1. [Physics - Mechanics - Atwood Machines in Series](https://www.codewars.com/kata/5408d81ccd2e25dc0b000d28/python)
-1. [PI approximation ](https://www.codewars.com/kata/550527b108b86f700000073f/python)
 1. [Pi approximation fractions](https://www.codewars.com/kata/5b7c17fabd29b22df000004f/python)
 1. [Piano Kata, Part 1](https://www.codewars.com/kata/589273272fab865136000108/python)
 1. [Piano Kata, Part 2](https://www.codewars.com/kata/589631d24a7323d18d00016f/python)
