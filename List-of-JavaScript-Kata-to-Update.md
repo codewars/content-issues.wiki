@@ -983,7 +983,6 @@ You should see "Fork" when viewing a kata with the language you've completed in 
 1. [Help Kiyo きよ solve her problems LCM Fun!](https://www.codewars.com/kata/5872bb7faa04282110000124/javascript)
 1. [Help Mr. E](https://www.codewars.com/kata/56ce2f90aa4ac7a4770019fa/javascript)
 1. [Help Mr... Dr. Strange to bargain!](https://www.codewars.com/kata/58278683932d0cb06000008f/javascript)
-1. [Help Suzuki count his vegetables....](https://www.codewars.com/kata/56ff1667cc08cacf4b00171b/javascript)
 1. [Help Suzuki pack his coal basket!](https://www.codewars.com/kata/57f09d0bcedb892791000255/javascript)
 1. [Help Suzuki purchase his Tofu!](https://www.codewars.com/kata/57d4ecb8164a67b97c00003c/javascript)
 1. [Help the general decode secret enemy messages.](https://www.codewars.com/kata/52cf02cd825aef67070008fa/javascript)
