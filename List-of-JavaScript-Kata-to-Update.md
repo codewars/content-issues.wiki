@@ -1570,7 +1570,6 @@ You should see "Fork" when viewing a kata with the language you've completed in 
 1. [Play Tetris  :  Shape anastomosis](https://www.codewars.com/kata/56c85eebfd8fc02551000281/javascript)
 1. [Player Contact Manager](https://www.codewars.com/kata/5b203de891c7469b520000b4/javascript)
 1. [Player Methods - Dungeon crawler #2](https://www.codewars.com/kata/5601de3f54fa4b5ed9000072/javascript)
-1. [Playing on a chessboard](https://www.codewars.com/kata/55ab4f980f2d576c070000f4/javascript)
 1. [Playing with Sets : Complement](https://www.codewars.com/kata/5884e9ccf72916207900010f/javascript)
 1. [Playing with Sets : Equal or Not ?](https://www.codewars.com/kata/588502f87987a27f690001f7/javascript)
 1. [Playing with Sets : Intersection](https://www.codewars.com/kata/5884d46015a70f6cd7000035/javascript)
