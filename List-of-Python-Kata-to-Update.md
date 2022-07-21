@@ -1309,7 +1309,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Integer Triangles  Having  One Angle The Double of Another One](https://www.codewars.com/kata/56411486f3486fd9a300001a/python)
 1. [Integer Triangles I: Maximum Number of Integer Triangles with the Smallest Perimeter](https://www.codewars.com/kata/56f6de9c9400f5b7d8001190/python)
 1. [Integer with the longest Collatz sequence](https://www.codewars.com/kata/57acc8c3e298a7ae4e0007e3/python)
-1. [Integers: Recreation Two](https://www.codewars.com/kata/55e86e212fce2aae75000060/python)
 1. [Interactive Dictionary](https://www.codewars.com/kata/57a93f93bb9944516d0000c1/python)
 1. [Interlace an arbitrary Number of Strings](https://www.codewars.com/kata/5836ebe4f7e1c56e1a000033/python)
 1. [Interlaced Spiral Cipher](https://www.codewars.com/kata/5a24a35a837545ab04001614/python)
