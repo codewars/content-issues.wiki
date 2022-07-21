@@ -1302,7 +1302,6 @@ You should see "Fork" when viewing a kata with the language you've completed in 
 1. [Midtown Navigator](https://www.codewars.com/kata/59665001dc23af735700092b/javascript)
 1. [Miles per gallon to kilometers per liter](https://www.codewars.com/kata/557b5e0bddf29d861400005d/javascript)
 1. [Milliseconds](https://www.codewars.com/kata/578e8fb075ffd1891e000a6a/javascript)
-1. [Min Factor Distance](https://www.codewars.com/kata/59b8614a5227dd64dc000008/javascript)
 1. [Min or Max of . . .](https://www.codewars.com/kata/59ac6cbc589d2a4301000041/javascript)
 1. [Mind the Gap](https://www.codewars.com/kata/57c75baffa9fc534f7001475/javascript)
 1. [Mine Sweeper](https://www.codewars.com/kata/57ff9d3b8f7dda23130015fa/javascript)
