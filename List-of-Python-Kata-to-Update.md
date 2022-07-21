@@ -17,7 +17,6 @@ This section lists kata that failed to update to Python 3.10 automatically, or w
 1. [Matunga coins](https://www.codewars.com/kata/59799cb9429e83b7e500010c/python)
 1. [Mega Connect 4 ](https://www.codewars.com/kata/6250122a983b3500358fb671/python)
 1. [Newton's Method](https://www.codewars.com/kata/61939bc0d066690026006ca5/python)
-1. [NxN Connect X](https://www.codewars.com/kata/5b442a063da310049b000047/python)
 1. [Parametric to Rectangular Equation](https://www.codewars.com/kata/5b13530f828fab68820000c4/python)
 1. [Permutation-free Strings](https://www.codewars.com/kata/59b53be0bf10a4b39300001f/python)
 1. [Primitive Pythagorean Triples](https://www.codewars.com/kata/5622c008f0d21eb5ca000032/python)
