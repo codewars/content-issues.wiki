@@ -37,7 +37,6 @@ The following kata must be updated. Any help will be appreciated.
 1. [Easy Cyclist's Training](https://www.codewars.com/kata/5879f95892074d769f000272/typescript)
 1. [Euler's method for a first-order ODE](https://www.codewars.com/kata/56347fcfd086de8f11000014/typescript)
 1. [Getting along with Integer Partitions](https://www.codewars.com/kata/55cf3b567fc0e02b0b00000b/typescript)
-1. [Help the bookseller !](https://www.codewars.com/kata/54dc6f5a224c26032800005c/typescript)
 1. [Integers: Recreation One](https://www.codewars.com/kata/55aa075506463dac6600010d/typescript)
 1. [Integers: Recreation Two](https://www.codewars.com/kata/55e86e212fce2aae75000060/typescript)
 1. [Irreducible Sum of Rationals](https://www.codewars.com/kata/5517fcb0236c8826940003c9/typescript)
