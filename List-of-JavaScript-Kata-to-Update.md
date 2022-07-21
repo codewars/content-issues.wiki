@@ -1531,7 +1531,6 @@ You should see "Fork" when viewing a kata with the language you've completed in 
 1. [Partial Word Searching](https://www.codewars.com/kata/54b81566cd7f51408300022d/javascript)
 1. [Partially equal objects](https://www.codewars.com/kata/5951f7b6e99cf2dfbd0000df/javascript)
 1. [Partition On](https://www.codewars.com/kata/525a037c82bf42b9f800029b/javascript)
-1. [Parts of a list](https://www.codewars.com/kata/56f3a1e899b386da78000732/javascript)
 1. [Path Finder #2: shortest path](https://www.codewars.com/kata/57658bfa28ed87ecfa00058a/javascript)
 1. [Path Finder #3: the Alpinist](https://www.codewars.com/kata/576986639772456f6f00030c/javascript)
 1. [Path Finder #4: where are you?](https://www.codewars.com/kata/5a0573c446d8435b8e00009f/javascript)
