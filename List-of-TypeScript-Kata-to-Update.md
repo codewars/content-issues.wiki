@@ -48,5 +48,4 @@ The following kata must be updated. Any help will be appreciated.
 1. [Pie Chart](https://www.codewars.com/kata/59006675bb1fb31ae400012b/typescript)
 1. [Playing on a chessboard](https://www.codewars.com/kata/55ab4f980f2d576c070000f4/typescript)
 1. [Playing with passphrases](https://www.codewars.com/kata/559536379512a64472000053/typescript)
-1. [Pong! [Basics]](https://www.codewars.com/kata/5b432bdf82417e3f39000195/typescript)
 1. [Predict your age!](https://www.codewars.com/kata/5aff237c578a14752d0035ae/typescript)
