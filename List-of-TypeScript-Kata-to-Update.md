@@ -42,7 +42,6 @@ The following kata must be updated. Any help will be appreciated.
 1. [Integers: Recreation Two](https://www.codewars.com/kata/55e86e212fce2aae75000060/typescript)
 1. [Irreducible Sum of Rationals](https://www.codewars.com/kata/5517fcb0236c8826940003c9/typescript)
 1. [Is  my friend cheating?](https://www.codewars.com/kata/5547cc7dcad755e480000004/typescript)
-1. [Is It Negative Zero (-0)?](https://www.codewars.com/kata/5c5086287bc6600001c7589a/typescript)
 1. [Magnet particules in boxes](https://www.codewars.com/kata/56c04261c3fcf33f2d000534/typescript)
 1. [Maximum Length Difference](https://www.codewars.com/kata/5663f5305102699bad000056/typescript)
 1. [Min Factor Distance](https://www.codewars.com/kata/59b8614a5227dd64dc000008/typescript)
