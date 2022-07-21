@@ -21,7 +21,6 @@ This section lists kata that failed to update to Python 3.10 automatically, or w
 1. [Parametric to Rectangular Equation](https://www.codewars.com/kata/5b13530f828fab68820000c4/python)
 1. [Permutation-free Strings](https://www.codewars.com/kata/59b53be0bf10a4b39300001f/python)
 1. [Primitive Pythagorean Triples](https://www.codewars.com/kata/5622c008f0d21eb5ca000032/python)
-1. [Silent Import](https://www.codewars.com/kata/5bc5c064eba26ef6ed000158/python)
 1. [The Messenger's Oracle](https://www.codewars.com/kata/5f142e6407e8e40010df5998/python)
 1. [Where is the flag?](https://www.codewars.com/kata/61ea23ebb07459202178b1d0/python)
 1. [Zombie Apocalypse: the Last Number Standing](https://www.codewars.com/kata/5d9b52214a336600216bbd0e/python)
