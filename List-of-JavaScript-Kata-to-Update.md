@@ -1586,7 +1586,6 @@ You should see "Fork" when viewing a kata with the language you've completed in 
 1. [Pole Vault Starting Marks](https://www.codewars.com/kata/5786f8404c4709148f0006bf/javascript)
 1. [Polish alphabet](https://www.codewars.com/kata/57ab2d6072292dbf7c000039/javascript)
 1. [Polygon Orientation](https://www.codewars.com/kata/557ac2ba9b55bbfb76000051/javascript)
-1. [Pong! [Basics]](https://www.codewars.com/kata/5b432bdf82417e3f39000195/javascript)
 1. [Poor man's spreadsheet API](https://www.codewars.com/kata/5be3485b9bd71e334300008f/javascript)
 1. [Portion of Array](https://www.codewars.com/kata/598e3859f289bb47ba00000a/javascript)
 1. [Possibilities of throwing a coin n times](https://www.codewars.com/kata/5ad6266b673f2f067b000004/javascript)
