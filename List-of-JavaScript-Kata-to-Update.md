@@ -1091,7 +1091,6 @@ You should see "Fork" when viewing a kata with the language you've completed in 
 1. [Integer Triangles  Having  One Angle The Double of Another One](https://www.codewars.com/kata/56411486f3486fd9a300001a/javascript)
 1. [Integer with the longest Collatz sequence](https://www.codewars.com/kata/57acc8c3e298a7ae4e0007e3/javascript)
 1. [Integers Sum Square](https://www.codewars.com/kata/588b7765beb7a6fa19000008/javascript)
-1. [Integers: Recreation Two](https://www.codewars.com/kata/55e86e212fce2aae75000060/javascript)
 1. [Interactive Dictionary](https://www.codewars.com/kata/57a93f93bb9944516d0000c1/javascript)
 1. [Interesting Pyramid](https://www.codewars.com/kata/5711efdcdf94ddeeba0001d7/javascript)
 1. [Interlaced Spiral Cipher](https://www.codewars.com/kata/5a24a35a837545ab04001614/javascript)
