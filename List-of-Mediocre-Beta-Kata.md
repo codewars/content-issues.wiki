@@ -1,4 +1,4 @@
-These beta kata will be retired once we add a new condition propose in https://github.com/codewars/codewars.com/discussions/2736.
+These beta kata will be retired once we add a new condition proposed in https://github.com/codewars/codewars.com/discussions/2736.
 
 1. [Counting like a kid.](https://www.codewars.com/kata/58e8c25806db4de3da00011c) by [aweleshetu](https://www.codewars.com/users/56e66928988e85980d0004d5) (80%)
 1. [National Bath Safety Month](https://www.codewars.com/kata/57d14a9d95497e9912000267) by [PG1](https://www.codewars.com/users/561183de470bdf5eb6000022) (75%)
