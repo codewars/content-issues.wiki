@@ -1681,7 +1681,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Nearly Flatten a Messy Array](https://www.codewars.com/kata/5ae64f86783bb4722c0000d7/python)
 1. [Negative Connotation](https://www.codewars.com/kata/5ef0456fcd067000321baffa/python)
 1. [Nested List Depth](https://www.codewars.com/kata/56b3b9c7a6df24cf8c00000e/python)
-1. [New £5 notes collectors!](https://www.codewars.com/kata/58029cc9af749f80e3001e34/python)
 1. [New season, new league](https://www.codewars.com/kata/58de08d376f875dbb40000f1/python)
 1. [Next bigger number with the same digits](https://www.codewars.com/kata/55983863da40caa2c900004e/python)
 1. [Next Featured Number Higher than a Given Value](https://www.codewars.com/kata/56abc5e63c91630882000057/python)
