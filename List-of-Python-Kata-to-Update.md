@@ -1821,7 +1821,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Paperboy 2](https://www.codewars.com/kata/56fa467e0ba33b8b1100064a/python)
 1. [Papers, Please](https://www.codewars.com/kata/59d582cafbdd0b7ef90000a0/python)
 1. [Parabolas: Standard to Vertex Form](https://www.codewars.com/kata/5a74d00c0025e979c9000145/python)
-1. [Parabolic Arc Length](https://www.codewars.com/kata/562e274ceca15ca6e70000d3/python)
 1. [Parallel resistors](https://www.codewars.com/kata/5723b111101f5f905f0000a5/python)
 1. [Parametric to Rectangular Equation](https://www.codewars.com/kata/5b13530f828fab68820000c4/python)
 1. [Parentheses are loud !](https://www.codewars.com/kata/5b6711e86d0db7519a000112/python)
