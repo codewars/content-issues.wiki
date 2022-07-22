@@ -40,4 +40,3 @@ The following kata must be updated. Any help will be appreciated.
 1. [Irreducible Sum of Rationals](https://www.codewars.com/kata/5517fcb0236c8826940003c9/typescript)
 1. [Magnet particules in boxes](https://www.codewars.com/kata/56c04261c3fcf33f2d000534/typescript)
 1. [New £5 notes collectors!](https://www.codewars.com/kata/58029cc9af749f80e3001e34/typescript)
-1. [Pie Chart](https://www.codewars.com/kata/59006675bb1fb31ae400012b/typescript)
