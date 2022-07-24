@@ -2189,7 +2189,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [SevenAte9](https://www.codewars.com/kata/559f44187fa851efad000087/python)
 1. [Seventh JSON of a seventh JSON](https://www.codewars.com/kata/5a15b54bffe75f31990000e0/python)
 1. [Sexy Primes <3](https://www.codewars.com/kata/56b58d11e3a3a7cade000792/python)
-1. [SHA-256](https://www.codewars.com/kata/587fb57e12fc6eadf200009b/python)
 1. [SHA-256 Cracker](https://www.codewars.com/kata/587f0abdd8730aafd4000035/python)
 1. [Shakespearean Tug of War](https://www.codewars.com/kata/5a1a46ef80171fc2b0000064/python)
 1. [Shallowest path across the river](https://www.codewars.com/kata/585cec2471677ee42c000296/python)
