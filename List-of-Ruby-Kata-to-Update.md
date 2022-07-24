@@ -866,7 +866,6 @@ These are grouped by the translator unless the translator only did one.
 1. [John and Ann sign up for Codewars](https://www.codewars.com/kata/57591ef494aba64d14000526/ruby)
 1. [Looking for a benefactor](https://www.codewars.com/kata/569b5cec755dd3534d00000f/ruby)
 1. [Lowest product of 4 consecutive numbers](https://www.codewars.com/kata/554e52e7232cdd05650000a0/ruby)
-1. [Magnet particules in boxes](https://www.codewars.com/kata/56c04261c3fcf33f2d000534/ruby)
 1. [Matching And Substituting](https://www.codewars.com/kata/59de1e2fe50813a046000124/ruby)
 1. [Maximum Length Difference](https://www.codewars.com/kata/5663f5305102699bad000056/ruby)
 1. [Meeting](https://www.codewars.com/kata/59df2f8f08c6cec835000012/ruby)
