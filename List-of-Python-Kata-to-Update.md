@@ -219,8 +219,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Arrays of cats and dogs](https://www.codewars.com/kata/5a5f48f2880385daac00006c/python)
 1. [Arrays of Lists of Sets ](https://www.codewars.com/kata/5a296b571f7f70b0b3000100/python)
 1. [ASCII Cipher](https://www.codewars.com/kata/55e29a6b4d99b59e98000089/python)
-1. [ASCII Fun #1: X- Shape](https://www.codewars.com/kata/5906436806d25f846400009b/python)
-1. [ASCII Fun #2: Funny Dots](https://www.codewars.com/kata/59098c39d8d24d12b6000020/python)
 1. [ASCII Fun #3: Puzzle Tiles](https://www.codewars.com/kata/5947d86e07693bcf000000c4/python)
 1. [ASCII hex converter](https://www.codewars.com/kata/52fea6fd158f0576b8000089/python)
 1. [ASCII letters from Number](https://www.codewars.com/kata/589ebcb9926baae92e000001/python)
