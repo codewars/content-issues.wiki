@@ -844,7 +844,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Euclidean distance in n dimensions](https://www.codewars.com/kata/595877be60d17855980013d3/python)
 1. [Euler method for numerical integration](https://www.codewars.com/kata/587c0d396d360f3cc600003f/python)
 1. [Euler Totient Function](https://www.codewars.com/kata/53c9157c689f841d16000c03/python)
-1. [Euler's method for a first-order ODE](https://www.codewars.com/kata/56347fcfd086de8f11000014/python)
 1. [Even Fibonacci Sum](https://www.codewars.com/kata/55688b4e725f41d1e9000065/python)
 1. [Even numbers in an array](https://www.codewars.com/kata/5a431c0de1ce0ec33a00000c/python)
 1. [Even odd disparity](https://www.codewars.com/kata/59c62f1bdcc40560a2000060/python)
