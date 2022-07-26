@@ -20,6 +20,14 @@ You don't need to open an issue/suggestion and wait to edit. Forking a kata in a
 
 You should see "Fork" when viewing a kata with the language you've completed in selected. Click that to open a translation editor with the current version filled in. The proposed changes can be merged or rejected after publishing, just like translations.
 
+## Notes
+
+### Native `BigInt`s in Node
+
+Native `BigInt`s are available in Node 10.x. JS versions of all BigInt katas (arithmetic operations to numbers represented as strings) should be **removed** once Node 8.x is deprecated in the future.
+
+Though they should've been removed already anyway since `bignumber.js` is installed in the environment, which means `require` would have to be disabled. Which does nothing anyway because people can just copy the entire minified source code from the `bignumber.js` repo into their solution, and things go out of hand very quickly with this.
+
 ## List of Node 8.x Kata
 
 1. [ Calculate Fibonacci  return count of digit occurrences](https://www.codewars.com/kata/5779f894ec8832493f00002d/javascript)
@@ -2413,11 +2421,3 @@ You should see "Fork" when viewing a kata with the language you've completed in 
 1. [Zeros and Ones](https://www.codewars.com/kata/5a00a8b5ffe75f8888000080/javascript)
 1. [Ziggurat Ride of Fortune](https://www.codewars.com/kata/5a8cacb2d5261f53ec0031f3/javascript)
 1. [Zonk game](https://www.codewars.com/kata/53837b8c94c170e55f000811/javascript)
-
-## Notes
-
-### Native `BigInt`s in Node
-
-Native `BigInt`s are available in Node 10.x. JS versions of all BigInt katas (arithmetic operations to numbers represented as strings) should be **removed** once Node 8.x is deprecated in the future.
-
-Though they should've been removed already anyway since `bignumber.js` is installed in the environment, which means `require` would have to be disabled. Which does nothing anyway because people can just copy the entire minified source code from the `bignumber.js` repo into their solution, and things go out of hand very quickly with this.
