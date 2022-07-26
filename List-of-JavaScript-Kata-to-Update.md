@@ -2413,7 +2413,6 @@ You should see "Fork" when viewing a kata with the language you've completed in 
 1. [Zeros and Ones](https://www.codewars.com/kata/5a00a8b5ffe75f8888000080/javascript)
 1. [Ziggurat Ride of Fortune](https://www.codewars.com/kata/5a8cacb2d5261f53ec0031f3/javascript)
 1. [Zonk game](https://www.codewars.com/kata/53837b8c94c170e55f000811/javascript)
-1. [象棋 (Xiangqi/Chinese Chess) Board Validator](https://www.codewars.com/kata/58f1e4a2445a4ccef600006d/javascript)
 
 ## Notes
 
