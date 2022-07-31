@@ -161,6 +161,11 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] https://www.codewars.com/kata/church-numbers-add-multiply-exponents
 - [ ] https://www.codewars.com/kata/church-numbers-find-the-predecessor-and-subtract
 
+## Common directory path
+
+- [ ] [The common directory path](https://www.codewars.com/kata/5a350d5f1f7f706b59000002)
+- [ ] [Common directory path](https://www.codewars.com/kata/597f334f1fe82a950500004b)
+
 ## Coprimes
 - [ ] https://www.codewars.com/kata/59e0dbb72a7acc3610000017
 - [ ] https://www.codewars.com/kata/56b0f5f84de0afafce00004e
