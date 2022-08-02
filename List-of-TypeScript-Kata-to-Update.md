@@ -38,9 +38,6 @@ The following kata are stuck in 2.x. Any help will be appreciated.
 
 The following kata must be updated to enable 4.2.
 
-1. [Bob's reversing obfuscator](https://www.codewars.com/kata/559ee79ab98119dd0100001d/typescript)
 1. [Factorial tail](https://www.codewars.com/kata/55c4eb777e07c13528000021/typescript)
 1. [If you can't beat 'em, join 'em!](https://www.codewars.com/kata/5d37899a3b34c6002df273ee/typescript)
 1. [Learning TypeScript. Advanced Types. Intersection Types](https://www.codewars.com/kata/5916c87540ef95d8e1000007/typescript)
-1. [The Baum-Sweet sequence](https://www.codewars.com/kata/5d2659626c7aec0022cb8006/typescript)
-1. [The PaperFold sequence](https://www.codewars.com/kata/5d26721d48430e0016914faa/typescript)
