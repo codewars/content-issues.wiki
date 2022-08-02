@@ -35,7 +35,3 @@ The following kata are stuck in 2.x. Any help will be appreciated.
 
 1. [Crazy Arrays](https://www.codewars.com/kata/5d433acd863362001d310749/typescript)
 1. [Getting along with Integer Partitions](https://www.codewars.com/kata/55cf3b567fc0e02b0b00000b/typescript)
-
-The following kata must be updated to enable 4.2.
-
-1. [If you can't beat 'em, join 'em!](https://www.codewars.com/kata/5d37899a3b34c6002df273ee/typescript)
