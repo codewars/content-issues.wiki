@@ -40,4 +40,3 @@ The following kata must be updated to enable 4.2.
 
 1. [Factorial tail](https://www.codewars.com/kata/55c4eb777e07c13528000021/typescript)
 1. [If you can't beat 'em, join 'em!](https://www.codewars.com/kata/5d37899a3b34c6002df273ee/typescript)
-1. [Learning TypeScript. Advanced Types. Intersection Types](https://www.codewars.com/kata/5916c87540ef95d8e1000007/typescript)
