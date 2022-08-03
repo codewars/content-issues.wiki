@@ -1111,7 +1111,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Get Zodiac Sign](https://www.codewars.com/kata/5a376259b6cfd77ca000006b/python)
 1. [GetThePlusMethod](https://www.codewars.com/kata/5630de6e99308f1fc8000061/python)
 1. [Getting along with Bernoulli's numbers](https://www.codewars.com/kata/5a02cf76c9fc0ee71d0000d5/python)
-1. [Getting along with Integer Partitions](https://www.codewars.com/kata/55cf3b567fc0e02b0b00000b/python)
 1. [Getting MAD](https://www.codewars.com/kata/593a061b942a27ac940000a7/python)
 1. [getting started #let's piay](https://www.codewars.com/kata/57c0484849324c4174000b18/python)
 1. [Getting the neighbors](https://www.codewars.com/kata/58f8dbc387f729195300003c/python)
