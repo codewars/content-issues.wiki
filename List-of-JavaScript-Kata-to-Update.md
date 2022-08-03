@@ -937,7 +937,6 @@ Though they should've been removed already anyway since `bignumber.js` is instal
 1. [Get your steppin' on son](https://www.codewars.com/kata/55e00266d494ce5155000032/javascript)
 1. [Get Zodiac Sign](https://www.codewars.com/kata/5a376259b6cfd77ca000006b/javascript)
 1. [Getting along with Bernoulli's numbers](https://www.codewars.com/kata/5a02cf76c9fc0ee71d0000d5/javascript)
-1. [Getting along with Integer Partitions](https://www.codewars.com/kata/55cf3b567fc0e02b0b00000b/javascript)
 1. [Give me a Diamond](https://www.codewars.com/kata/5503013e34137eeeaa001648/javascript)
 1. [Give me DST !!!](https://www.codewars.com/kata/54fa3fe80609866d77001094/javascript)
 1. [Give me the k first digits. Odd digits.](https://www.codewars.com/kata/59e8afdd0863c7bcb300013a/javascript)
