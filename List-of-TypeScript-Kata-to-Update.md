@@ -30,7 +30,3 @@ Also, consider fixing unidiomatic TypeScript:
 Don't worry about invalidating solutions.
 
 ## List of Kata
-
-The following kata are stuck in 2.x. Any help will be appreciated.
-
-1. [Crazy Arrays](https://www.codewars.com/kata/5d433acd863362001d310749/typescript)
