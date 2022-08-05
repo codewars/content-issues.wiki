@@ -40,8 +40,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [[Geometry A-3] Does point belong to the vector? [DRY]](https://www.codewars.com/kata/554e5ef27daf4082f6000071/python)
 1. [[Geometry B -1] Point in a triangle?](https://www.codewars.com/kata/55675eb82a2ca0bcd300006d/python)
 1. [[Minecraft Series #2] Minimum amount of fuel needed to get some iron ingots](https://www.codewars.com/kata/583a02740b0a9fdf5900007c/python)
-1. [@count_calls](https://www.codewars.com/kata/59ffe8bbffe75f6d94000016/python)
-1. [@memoize](https://www.codewars.com/kata/59ffef8246d8434b0700001d/python)
 1. [/*  Strip my Comments  */](https://www.codewars.com/kata/559abfbe866963ca00000032/python)
 1. [# 2 Sequences: Pure Odd Digit Perfect Cubic (P.O.D.P.C)](https://www.codewars.com/kata/59f04228e63f8ceb92000038/python)
 1. [# Counting 1: I  Want Some Subsets, Not All!](https://www.codewars.com/kata/591392af88a4994caa0000e0/python)
