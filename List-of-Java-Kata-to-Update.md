@@ -9,7 +9,6 @@ The following kata failed to update to Java 17 automatically.
 1. [Exploit indirection to escalate permissions.](https://www.codewars.com/kata/5d29643e0abb7b00018ca140/java)
 1. [Find nth Digit In a Infinite Addition Result](https://www.codewars.com/kata/59f6e1af3640ce12510000ad/java)
 1. [FIXME: Static electrickery](https://www.codewars.com/kata/596c55fc7bd5476bf60000d5/java)
-1. [Four/Seven](https://www.codewars.com/kata/5ff50f64c0afc50008861bf0/java)
 1. [Generator Functions](https://www.codewars.com/kata/59e7c7e5fc3c49d93f0000d3/java)
 1. [Java Hacking: Hijack a JVM](https://www.codewars.com/kata/5c6d5da8b3c7662bfbe33231/java)
 1. [My friend time](https://www.codewars.com/kata/605f7759c8a98c0023833718/java)
@@ -31,7 +30,7 @@ The following kata failed to update to Java 17 automatically.
 
 The following **was using** `/home/codewarrior/solution.txt` which no longer exists in Java 17 environment, but **passed** the tests. Double check these because the test case might be invalid. Try changing the solution path back to `/home/codewariror/solution.txt` and see if the test fails.
 
-1. [calculate a ^ b % m](https://www.codewars.com/kata/595a49e1291e4f61b70000ad/java)
+1. ~~[calculate a ^ b % m](https://www.codewars.com/kata/595a49e1291e4f61b70000ad/java)~~ _retired_
 1. [Calculator for expressions with fractions](https://www.codewars.com/kata/5a2b093f8f27f23a100000ae/java)
 
 ### A note on reflection
