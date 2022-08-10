@@ -161,6 +161,11 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] https://www.codewars.com/kata/church-numbers-add-multiply-exponents
 - [ ] https://www.codewars.com/kata/church-numbers-find-the-predecessor-and-subtract
 
+## Collatz length
+
+- [ ] [Collatz Conjecture Length](https://www.codewars.com/kata/54fb963d3fe32351f2000102/)
+- [ ] [Collatz Conjecture (3n+1)](https://www.codewars.com/kata/577a6e90d48e51c55e000217)
+
 ## Common directory path
 
 - [ ] [The common directory path](https://www.codewars.com/kata/5a350d5f1f7f706b59000002)
