@@ -617,22 +617,22 @@ _Suggestions:_
   - available only in Clojure; duplicate of https://www.codewars.com/kata/reversed-strings
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/narcissistic-numbers-1
   - duplicate to (at least) https://www.codewars.com/kata/narcissistic-numbers and https://www.codewars.com/kata/5287e858c6b5a9678200083c
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/switch
+- [ ] :small_orange_diamond: ~~https://www.codewars.com/kata/switch~~
   - JS, Ruby; low quality
 - [x] :small_red_triangle: https://www.codewars.com/kata/hello-world
   - JS, Python, Rust, exact duplicate of https://www.codewars.com/kata/thinkful-string-drills-hello-world
   - Close duplicate of https://www.codewars.com/kata/grasshopper-debug-sayhello
 - [ ] https://www.codewars.com/kata/see-you-next-happy-year/
   - same problem as https://www.codewars.com/kata/simple-fun-number-144-distinct-digit-year/, copy-pasted function body to solve in C
-- [ ] :small_orange_diamond: [This is odd](https://www.codewars.com/kata/554003323fd6af1c4200004e)
+- [ ] :small_orange_diamond: ~~[This is odd](https://www.codewars.com/kata/554003323fd6af1c4200004e)~~
   - Like [Even or Odd](https://www.codewars.com/kata/53da3dbb4a5168369a0000fe/discuss/python), but throws floats into the problem, and expects bool instead of string
 - [x] :small_orange_diamond: ~~[Sum of values from 1 to n inclusive { nΣn=1 }](https://www.codewars.com/kata/578a55517c77f535a8000064)~~
   - The same task as [Grasshopper - Summation](https://www.codewars.com/kata/55d24f55d7dd296eb9000030), but _does not_ accept O(n) solutions.
-- [ ] :small_orange_diamond: [Thinkful - String Drills: Hello, World](https://www.codewars.com/kata/5859d3325a8a0747180000c6)
+- [ ] :small_orange_diamond: ~~[Thinkful - String Drills: Hello, World](https://www.codewars.com/kata/5859d3325a8a0747180000c6)~~
   - Just like [Hello, Name or World!](https://www.codewars.com/kata/57e3f79c9cb119374600046b) minus the default parameter
 - [x] :small_orange_diamond: ~~[Perimeter of a Rectangle](https://www.codewars.com/kata/58424c2e5692f50715000080)~~
   - Subset of [Area or Perimeter](https://www.codewars.com/kata/area-or-perimeter)
-- [ ] :small_orange_diamond: [Beginner friendly: remove the letter o](https://www.codewars.com/kata/58d3dd53b0fe8c9ac10000b3)
+- [ ] :small_orange_diamond: ~~[Beginner friendly: remove the letter o](https://www.codewars.com/kata/58d3dd53b0fe8c9ac10000b3)~~
   - Similar to [Remove exclamation marks](https://www.codewars.com/kata/58d3dd53b0fe8c9ac10000b3), but calls for removing a letter: maybe could be saved by re-making it into something more challenging?
 ---
 
