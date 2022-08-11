@@ -122,11 +122,6 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] https://www.codewars.com/kata/596f7d99f468ae8daa00000b
 - [ ] https://www.codewars.com/kata/582c2dffd82a1ff03000000a
 
-## Brainfuck generators (dedicated issue: [#84](https://github.com/codewars/content-issues/issues/84))
-- [ ] https://www.codewars.com/kata/579e646353ba33cce2000093
-- [ ] https://www.codewars.com/kata/585ddf096d36a5a143000178
- - Same katas, but in different languages - should be merged (?).
-
 ## BrainFuck Sort the input
 - [ ] https://www.codewars.com/kata/582cb38ecd8583b168000114
 - [ ] https://www.codewars.com/kata/596f90c2f468ae8daa00002f
@@ -643,3 +638,8 @@ Resolved:
 
 - [ ] https://www.codewars.com/kata/regular-expression-for-binary-numbers-divisible-by-5
 - [x] ~~https://www.codewars.com/kata/regular-expression-check-if-divisible-by-0b101-5~~
+
+## Brainfuck generators (dedicated issue: [#84](https://github.com/codewars/content-issues/issues/84))
+- [ ] https://www.codewars.com/kata/579e646353ba33cce2000093
+- [x] ~~https://www.codewars.com/kata/585ddf096d36a5a143000178~~
+ - Same katas, but in different languages - should be merged (?).
