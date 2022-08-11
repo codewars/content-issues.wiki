@@ -619,8 +619,8 @@ _Suggestions:_
   - duplicate to (at least) https://www.codewars.com/kata/narcissistic-numbers and https://www.codewars.com/kata/5287e858c6b5a9678200083c
 - [ ] :small_orange_diamond: ~~https://www.codewars.com/kata/switch~~
   - JS, Ruby; low quality
-- [x] :small_red_triangle: https://www.codewars.com/kata/hello-world
-  - JS, Python, Rust, exact duplicate of https://www.codewars.com/kata/thinkful-string-drills-hello-world
+- [x] :small_red_triangle: ~~https://www.codewars.com/kata/hello-world~~
+  - JS, Python, Rust, exact duplicate of ~~https://www.codewars.com/kata/thinkful-string-drills-hello-world~~
   - Close duplicate of https://www.codewars.com/kata/grasshopper-debug-sayhello
 - [ ] https://www.codewars.com/kata/see-you-next-happy-year/
   - same problem as https://www.codewars.com/kata/simple-fun-number-144-distinct-digit-year/, copy-pasted function body to solve in C
