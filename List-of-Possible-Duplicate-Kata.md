@@ -242,6 +242,8 @@ _Suggestion: retire the beta (ruby only) version._
 
 - [ ] https://www.codewars.com/kata/complete-fibonacci-series
 - [ ] https://www.codewars.com/kata/fibonacci-reloaded
+- [ ] https://www.codewars.com/kata/fibonacci
+  - The next one is older
 - [ ] https://www.codewars.com/kata/n-th-fibonacci
 - [ ] https://www.codewars.com/kata/memoized-fibonacci
 - [ ] https://www.codewars.com/kata/fast-fibonacci
