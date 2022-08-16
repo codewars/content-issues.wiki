@@ -13,6 +13,7 @@
 - [List of C Kata to Update](https://github.com/codewars/content-issues/wiki/List-of-C-Kata-to-Update)
 - [List of C++ Kata to Update](https://github.com/codewars/content-issues/wiki/List-of-Cpp-Kata-to-Update)
 - [List of COBOL Kata to Update](https://github.com/codewars/content-issues/wiki/List-of-COBOL-Kata-to-Update)
+- [List of Coq Kata to Update](https://github.com/codewars/content-issues/wiki/List-of-Coq-Kata-to-Update)
 - [List of Crystal Kata to Update](https://github.com/codewars/content-issues/wiki/List-of-Crystal-Kata-to-Update)
 - [List of C# Kata to Update](https://github.com/Codewars/content-issues/wiki/List-of-C-Sharp-Kata-to-Update)
 - [List of Dart Kata to Update](https://github.com/codewars/content-issues/wiki/List-of-Dart-Kata-to-Update)
