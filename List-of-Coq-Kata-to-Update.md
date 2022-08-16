@@ -1,6 +1,5 @@
 The following kata need updates to enable Coq 8.15.
 
-1. [Cardinality of N and N x N](https://www.codewars.com/kata/5ca40e41bfaf24001980d07a/coq)
 1. [Efficient Fibonacci: proof and extraction](https://www.codewars.com/kata/5e2e66e8948634002d33e560/coq)
 1. [Finding the maximal program, revamped](https://www.codewars.com/kata/5d0dce505d55e00019a15aed/coq)
 1. [SKI-ing in Chicken's style 2: Church arithmetic and recursive functions](https://www.codewars.com/kata/5d097654ac68b80017244e1f/coq)
