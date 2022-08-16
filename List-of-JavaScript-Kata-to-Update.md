@@ -453,7 +453,6 @@ Though they should've been removed already anyway since `bignumber.js` is instal
 1. [Coding with Squared Strings](https://www.codewars.com/kata/56fcc393c5957c666900024d/javascript)
 1. [Collatz](https://www.codewars.com/kata/5286b2e162056fd0cb000c20/javascript)
 1. [Collatz Conjecture (Recursive)](https://www.codewars.com/kata/57b93d3b8f58135e84000092/javascript)
-1. [Collatz Conjecture Length](https://www.codewars.com/kata/54fb963d3fe32351f2000102/javascript)
 1. [Collision Detection](https://www.codewars.com/kata/599da159a30addffd00000af/javascript)
 1. [Color Ghost](https://www.codewars.com/kata/53f1015fa9fe02cbda00111a/javascript)
 1. [Color of the moment](https://www.codewars.com/kata/55f416b2019f552cb0000086/javascript)
