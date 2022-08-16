@@ -596,7 +596,7 @@ _Suggestions:_
   - Differ only on details, when string must be trimmed to 0.
 - [ ] https://www.codewars.com/kata/5208fc3cb613bc725f000142
 
-## Vector class
+## Vector class (dedicated issue: #121)
 
 - [ ] [Vector Class](https://www.codewars.com/kata/532a69ee484b0e27120000b6)
 - [ ] [Vector class](https://www.codewars.com/kata/526dad7f8c0eb5c4640000a4)
