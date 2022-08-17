@@ -191,11 +191,6 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] https://www.codewars.com/kata/576b072359b1161a7b000a17
 - [ ] https://www.codewars.com/kata/559b8e46fa060b2c6a0000bf
 
-## Is n divisible by x and y? / Can we divide it? (dedicated issue: #113)
-- [ ] https://www.codewars.com/kata/5545f109004975ea66000086 (8 kyu, 43 languages, 59,189 completions)
-- [ ] https://www.codewars.com/kata/5a2b703dc5e2845c0900005a (8 kyu, 13 languages, 25,124 completions)
-  - Identic katas.
-
 ## Evaluate profix notation
 
 - [ ] https://www.codewars.com/kata/52f78966747862fc9a0009ae (more languages, more completion)
@@ -645,3 +640,9 @@ Resolved:
 - [ ] https://www.codewars.com/kata/579e646353ba33cce2000093
 - [x] ~~https://www.codewars.com/kata/585ddf096d36a5a143000178~~
  - Same katas, but in different languages - should be merged (?).
+
+
+## Is n divisible by x and y? / Can we divide it? (dedicated issue: #113)
+- [x] https://www.codewars.com/kata/5545f109004975ea66000086 (8 kyu, 43 languages, 59,189 completions)
+- [x] https://www.codewars.com/kata/5a2b703dc5e2845c0900005a (8 kyu, 13 languages, 25,124 completions)
+  - Identic katas.
