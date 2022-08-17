@@ -118,10 +118,6 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] https://www.codewars.com/kata/large-factorials
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/exponentiation-of-numbers
 
-## Brainfuck hello world (dedicated issue: #115)
-- [ ] https://www.codewars.com/kata/596f7d99f468ae8daa00000b
-- [ ] https://www.codewars.com/kata/582c2dffd82a1ff03000000a
-
 ## BrainFuck Sort the input
 - [ ] https://www.codewars.com/kata/582cb38ecd8583b168000114
 - [ ] https://www.codewars.com/kata/596f90c2f468ae8daa00002f
@@ -646,3 +642,7 @@ Resolved:
 - [x] https://www.codewars.com/kata/5545f109004975ea66000086 (8 kyu, 43 languages, 59,189 completions)
 - [x] https://www.codewars.com/kata/5a2b703dc5e2845c0900005a (8 kyu, 13 languages, 25,124 completions)
   - Identic katas.
+
+## Brainfuck hello world (dedicated issue: #115)
+- [x] https://www.codewars.com/kata/596f7d99f468ae8daa00000b
+- [x] https://www.codewars.com/kata/582c2dffd82a1ff03000000a
