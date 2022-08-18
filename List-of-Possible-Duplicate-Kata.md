@@ -370,11 +370,6 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] [IP Address to Number](https://www.codewars.com/kata/541a354c39c5efa5fa001372/)
 - [ ] [Networking 101/1: Convert IPv4 address to Dotted Binary Notation](https://www.codewars.com/kata/6288de23ab7ede0031602521)
 
-## Is negative zero? (dedicated issue: #116)
-- [ ] https://www.codewars.com/kata/5c5086287bc6600001c7589a
-- [ ] https://www.codewars.com/kata/563c39f92f7bed9572000011
- - same katas except on the second, in JS and CoffeeScript only, input is not always a number
-
 ## Left-to-right mathematical operation
 - [ ] https://www.codewars.com/kata/5e9df3a0a758c80033cefca1 (6kyu, JS & Python, good shape)
 - [ ] https://www.codewars.com/kata/5900f47f9a1d60510c00009f (5kyu, JS only, slightly overranked, lots of issues)
@@ -639,9 +634,14 @@ Resolved:
 
 
 ## Is n divisible by x and y? / Can we divide it? (dedicated issue: [#113](https://github.com/codewars/content-issues/issues/113))
-- [x] https://www.codewars.com/kata/5545f109004975ea66000086 (8 kyu, 43 languages, 59,189 completions)
+- [ ] https://www.codewars.com/kata/5545f109004975ea66000086 (8 kyu, 43 languages, 59,189 completions)
 - [x] ~~https://www.codewars.com/kata/5a2b703dc5e2845c0900005a~~ (8 kyu, 13 languages, 25,124 completions)
 
 ## Brainfuck hello world (dedicated issue: [#115](https://github.com/codewars/content-issues/issues/115))
-- [x] https://www.codewars.com/kata/596f7d99f468ae8daa00000b
+- [ ] https://www.codewars.com/kata/596f7d99f468ae8daa00000b
 - [x] ~~https://www.codewars.com/kata/582c2dffd82a1ff03000000a~~
+
+## Is negative zero? (dedicated issue: #116)
+- [ ] https://www.codewars.com/kata/5c5086287bc6600001c7589a
+- [x] ~~https://www.codewars.com/kata/563c39f92f7bed9572000011~~
+ - same katas except on the second, in JS and CoffeeScript only, input is not always a number
