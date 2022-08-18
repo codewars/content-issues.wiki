@@ -638,11 +638,10 @@ Resolved:
  - Same katas, but in different languages - should be merged (?).
 
 
-## Is n divisible by x and y? / Can we divide it? (dedicated issue: #113)
+## Is n divisible by x and y? / Can we divide it? (dedicated issue: [#113](https://github.com/codewars/content-issues/issues/113))
 - [x] https://www.codewars.com/kata/5545f109004975ea66000086 (8 kyu, 43 languages, 59,189 completions)
-- [x] https://www.codewars.com/kata/5a2b703dc5e2845c0900005a (8 kyu, 13 languages, 25,124 completions)
-  - Identic katas.
+- [x] ~~https://www.codewars.com/kata/5a2b703dc5e2845c0900005a~~ (8 kyu, 13 languages, 25,124 completions)
 
-## Brainfuck hello world (dedicated issue: #115)
+## Brainfuck hello world (dedicated issue: [#115](https://github.com/codewars/content-issues/issues/115))
 - [x] https://www.codewars.com/kata/596f7d99f468ae8daa00000b
-- [x] https://www.codewars.com/kata/582c2dffd82a1ff03000000a
+- [x] ~~https://www.codewars.com/kata/582c2dffd82a1ff03000000a~~
