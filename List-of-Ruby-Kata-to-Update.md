@@ -44,6 +44,14 @@ Unfortunately, there are many from myjinxin. Also, remove/minimize any logs in t
 
 Assertions can be updated to use RSpec matchers at the same time, but fixing the test structure to make it Ruby 3.0 compatible should be prioritized.
 
+Use the new "Fork" feature to update:
+
+![](https://user-images.githubusercontent.com/639336/145141942-4808f278-e911-4e50-9960-4a864219a3e5.png)
+
+You should see "Fork" when viewing a kata with the language you've completed in selected. Click that to open a translation editor with the current version filled in. The proposed changes can be merged or rejected after publishing, just like translations.
+
+## List of Kata
+
 > NOTE: If you find a repeating pattern that can be fixed using a Ruby script, let me know.
 
 These are grouped by the translator unless the translator only did one.
