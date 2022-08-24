@@ -11,7 +11,6 @@ The following kata need some updates to enable Solidity 0.8.16.
 1. [Is n divisible by x and y?](https://www.codewars.com/kata/5545f109004975ea66000086/solidity)
 1. [Maximum Multiple](https://www.codewars.com/kata/5aba780a6a176b029800041c/solidity)
 1. [Roman Numerals Encoder](https://www.codewars.com/kata/51b62bf6a9c58071c600001b/solidity)
-1. [Smart Contracts Introduction: GiftCoin](https://www.codewars.com/kata/59bc5750460387a5120000ad/solidity)
 1. [Store Smart Contract!](https://www.codewars.com/kata/5a63ca6380eba8bb5600005a/solidity)
 1. [String repeat](https://www.codewars.com/kata/57a0e5c372292dd76d000d7e/solidity)
 1. [Sum of angles](https://www.codewars.com/kata/5a03b3f6a1c9040084001765/solidity)
