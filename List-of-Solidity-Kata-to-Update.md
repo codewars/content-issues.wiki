@@ -1,5 +1,33 @@
 The following kata need some updates to enable Solidity 0.8.16.
 
+See <https://hardhat.org/tutorial/testing-contracts> for how to write tests.
+
+<details>
+<summary>Click to see a basic test example</summary>
+
+```javascript
+const { loadFixture } = require("@nomicfoundation/hardhat-network-helpers");
+const { assert } = require("chai");
+
+describe('GiftCoin', function() {
+  async function deployFixture() {
+    const accounts = await ethers.getSigners();
+    const Contract = await ethers.getContractFactory("GiftCoin");
+    const contract = await Contract.deploy();
+    await contract.deployed();
+    return { accounts, contract }; 
+  } 
+
+  it("should start an account with 0 coins", async function() {
+    const { accounts, contract } = await loadFixture(deployFixture);
+    const balance = await contract.balanceOf(accounts[0].address);
+    assert.equal(balance, 0, "addresses should initially have zero coins");
+  });
+});
+```
+
+</details>
+
 1. [Beginner Series #2 Clock](https://www.codewars.com/kata/55f9bca8ecaa9eac7100004a/solidity)
 1. [Century From Year](https://www.codewars.com/kata/5a3fe3dde1ce0e8ed6000097/solidity)
 1. [Count by X](https://www.codewars.com/kata/5513795bd3fafb56c200049e/solidity)
