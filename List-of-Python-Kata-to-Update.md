@@ -2098,7 +2098,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Roman Numerals Decoder](https://www.codewars.com/kata/51b6249c4612257ac0000005/python)
 1. [Roman Numerals Helper](https://www.codewars.com/kata/51b66044bce5799a7f000003/python)
 1. [Roman numerals, Zeroes and Fractions](https://www.codewars.com/kata/55832eda1430b01275000059/python)
-1. [Rot13](https://www.codewars.com/kata/530e15517bc88ac656000716/python)
 1. [ROT13 variant cipher](https://www.codewars.com/kata/56fb3cde26cc99c2fd000009/python)
 1. [Rotate a square matrix in place](https://www.codewars.com/kata/53fe3578d5679bf04900093f/python)
 1. [Rotate Array (JS)](https://www.codewars.com/kata/54f8b0c7a58bce9db6000dc4/python)
