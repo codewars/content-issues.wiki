@@ -361,7 +361,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Calculate Monthly Mortgage Payment](https://www.codewars.com/kata/5886677b9a08e2f9c90000c7/python)
 1. [Calculate Price Excluding VAT](https://www.codewars.com/kata/5890d8bc9f0f422cf200006b/python)
 1. [Calculate String Rotation](https://www.codewars.com/kata/5596f6e9529e9ab6fb000014/python)
-1. [Calculate the area of a regular n sides polygon inside a circle of radius r](https://www.codewars.com/kata/5a58ca28e626c55ae000018a/python)
 1. [Calculate the derivative of a polynomial](https://www.codewars.com/kata/56d060d90f9408fb3b000b03/python)
 1. [Calculate the expression](https://www.codewars.com/kata/582b3b085ad95285c4000013/python)
 1. [Calculate the function f(x) for a simple linear sequence (Medium)](https://www.codewars.com/kata/54784a99b5339e1eaf000807/python)
