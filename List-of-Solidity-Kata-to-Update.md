@@ -1,6 +1,6 @@
 The following kata need some updates to enable Solidity 0.8.16.
 
-Note that `web3` package is no longer used and not installed.
+Note that `web3` package is no longer used and not installed.  
 See <https://hardhat.org/tutorial/testing-contracts> for how to write tests.
 
 <details>
