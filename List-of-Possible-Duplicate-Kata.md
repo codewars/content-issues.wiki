@@ -171,12 +171,6 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] https://www.codewars.com/kata/56882731514ec3ec3d000009
 - [ ] https://www.codewars.com/kata/586c0909c1923fdb89002031
 
-
-## Create power set (dedicated issue: #130)
-- [ ] https://www.codewars.com/kata/53d3173cf4eb7605c10001a8 (overranked at 5kyu, 5 languages)
-- [ ] https://www.codewars.com/kata/5a0127028ba91430e80000a8 (6kyu, JS only, should be kept)
-- [x] :small_red_triangle: ~~https://www.codewars.com/kata/571c0124d63e2c5eb8000608~~ (beta, ruby only, should be retired)
-
 ## Data Types à la Carte
 
 - [ ] https://www.codewars.com/kata/data-types-a-la-carte
@@ -645,3 +639,8 @@ Resolved:
 - [ ] [Sum of Intervals](https://www.codewars.com/kata/52b7ed099cdc285c300001cd)
 - [ ] [How many days are we represented in a foreign country?](https://www.codewars.com/kata/58e93b4706db4d24ee000096)
  - Both kata kept, one is meant to have performance requirements
+
+## Create power set (dedicated issue: #130)
+- [ ] https://www.codewars.com/kata/53d3173cf4eb7605c10001a8 (overranked at 5kyu, 5 languages)
+- [x] https://www.codewars.com/kata/5a0127028ba91430e80000a8 (6kyu, JS only, should be kept)
+- [x] :small_red_triangle: ~~https://www.codewars.com/kata/571c0124d63e2c5eb8000608~~ (beta, ruby only, should be retired)
