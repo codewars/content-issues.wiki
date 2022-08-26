@@ -29,10 +29,7 @@ describe('GiftCoin', function() {
 
 </details>
 
-1. [Beginner Series #2 Clock](https://www.codewars.com/kata/55f9bca8ecaa9eac7100004a/solidity)
-1. [Century From Year](https://www.codewars.com/kata/5a3fe3dde1ce0e8ed6000097/solidity)
 1. [Count by X](https://www.codewars.com/kata/5513795bd3fafb56c200049e/solidity)
-1. [Expressions Matter ](https://www.codewars.com/kata/5ae62fcf252e66d44d00008e/solidity)
 1. [Grasshopper - Check for factor](https://www.codewars.com/kata/55cbc3586671f6aa070000fb/solidity)
 1. [Grasshopper - Summation](https://www.codewars.com/kata/55d24f55d7dd296eb9000030/solidity)
 1. [Grasshopper - Terminal game move function](https://www.codewars.com/kata/563a631f7cbbc236cf0000c2/solidity)
