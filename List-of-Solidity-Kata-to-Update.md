@@ -31,8 +31,6 @@ describe('GiftCoin', function() {
 
 1. [Count by X](https://www.codewars.com/kata/5513795bd3fafb56c200049e/solidity)
 1. [Grasshopper - Check for factor](https://www.codewars.com/kata/55cbc3586671f6aa070000fb/solidity)
-1. [Grasshopper - Summation](https://www.codewars.com/kata/55d24f55d7dd296eb9000030/solidity)
-1. [Grasshopper - Terminal game move function](https://www.codewars.com/kata/563a631f7cbbc236cf0000c2/solidity)
 1. [HelloWorld Smart Contract!](https://www.codewars.com/kata/5a62e568e626c512fd000007/solidity)
 1. [Is n divisible by x and y?](https://www.codewars.com/kata/5545f109004975ea66000086/solidity)
 1. [Maximum Multiple](https://www.codewars.com/kata/5aba780a6a176b029800041c/solidity)
