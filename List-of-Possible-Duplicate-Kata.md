@@ -193,6 +193,7 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] https://www.codewars.com/kata/55b7bb74a0256d4467000070
 - [ ] https://www.codewars.com/kata/53c9157c689f841d16000c03
 - [ ] https://www.codewars.com/kata/5908033e30e4f546bc00003d 
+- [ ] https://www.codewars.com/kata/58326ae9ea9e320bf5000083
 
 
 ## Extend prototype of Array
