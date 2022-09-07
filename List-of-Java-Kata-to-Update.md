@@ -23,7 +23,6 @@ The following kata failed to update to Java 17 automatically.
 1. [Square sums](https://www.codewars.com/kata/5a667236145c462103000091/java)
 1. [The Prediction](https://www.codewars.com/kata/52672d961283975bd70002b0/java)
 1. [Thread Bomb](https://www.codewars.com/kata/5d4ae6bfe4e39d00240bc0ac/java)
-1. [Throw without throwing](https://www.codewars.com/kata/5943db60800cebe12000003d/java) (fixed, pending approval)
 1. [Triangle area](https://www.codewars.com/kata/59bd84b8a0640e7c49002398/java)
 1. [Using Java libraries #1: Food to JSON and back](https://www.codewars.com/kata/5f44257d01e9c60010a3b58a/java)
 1. [Where's the field?](https://www.codewars.com/kata/55dfb7be3a3603f32100005a/java)
