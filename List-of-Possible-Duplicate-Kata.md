@@ -578,6 +578,10 @@ _Suggestions:_
 - [ ] [Vector class](https://www.codewars.com/kata/526dad7f8c0eb5c4640000a4)
 - [ ] [Program a Calculator #2 - 3D Vectors](https://www.codewars.com/kata/58ee4962dc4f81d6f400001c)
 
+## Arrange array of numbers to form max possible number
+
+- [ ] [I love big nums and I cannot lie](https://www.codewars.com/kata/56121f3312baa28c8500005b) - reported to have performance reqs
+- [ ] [Largest Number Arrangement](https://www.codewars.com/kata/59d902f627ee004281000160)
 
 ## Other
 - [ ] https://www.codewars.com/kata/summarize-ranges
