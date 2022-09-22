@@ -583,6 +583,11 @@ _Suggestions:_
 - [ ] [I love big nums and I cannot lie](https://www.codewars.com/kata/56121f3312baa28c8500005b) - reported to have performance reqs
 - [ ] [Largest Number Arrangement](https://www.codewars.com/kata/59d902f627ee004281000160)
 
+## Find transpose of a matrix - matrix transposition
+
+- [ ] [Transpose of a Matrix](https://www.codewars.com/kata/559656796d8fb52e17000003/)
+- [ ] [Matrix Transpose](https://www.codewars.com/kata/52fba2a9adcd10b34300094c/)
+
 ## Other
 - [ ] https://www.codewars.com/kata/summarize-ranges
   - 3 languages only; duplicate of https://www.codewars.com/kata/range-extraction
