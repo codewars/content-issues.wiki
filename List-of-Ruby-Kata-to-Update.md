@@ -293,7 +293,6 @@ These are grouped by the translator unless the translator only did one.
 1. [Is Integer Array?](https://www.codewars.com/kata/52a112d9488f506ae7000b95/ruby)
 1. [Is your period late?](https://www.codewars.com/kata/578a8a01e9fd1549e50001f1/ruby)
 1. [Javascript filter - 1](https://www.codewars.com/kata/525d9b1a037b7a9da7000905/ruby)
-1. [JoJo's Bizarre Kata](https://www.codewars.com/kata/55327e12f5363713200000e4/ruby)
 1. [Job Matching #1](https://www.codewars.com/kata/56c22c5ae8b139416c00175d/ruby)
 1. [Job Matching #2](https://www.codewars.com/kata/56c2578be8b139bd5c001bd8/ruby)
 1. [Josephus Permutation](https://www.codewars.com/kata/5550d638a99ddb113e0000a2/ruby)
