@@ -13,3 +13,6 @@ The following kata needs some update to enable Kotlin 1.5.
 1. [To BrainFuck Transpiler](https://www.codewars.com/kata/59f9cad032b8b91e12000035/kotlin)
 1. [Tower Defense: Risk Analysis](https://www.codewars.com/kata/5a57faad880385f3b60000d0/kotlin)
 1. [Ziggurat Ride of Fortune](https://www.codewars.com/kata/5a8cacb2d5261f53ec0031f3/kotlin)
+
+
+On Codewars: https://www.codewars.com/kata/search/kotlin?outdated=true
