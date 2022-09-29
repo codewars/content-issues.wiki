@@ -589,6 +589,8 @@ _Suggestions:_
 
 - [ ] [I love big nums and I cannot lie](https://www.codewars.com/kata/56121f3312baa28c8500005b) - reported to have performance reqs
 - [ ] [Largest Number Arrangement](https://www.codewars.com/kata/59d902f627ee004281000160)
+- [ ] [Penalty for speeding]
+(https://www.codewars.com/kata/5a05a4d206d5b61ba70000f9) - This one asks for minimum possible number, the logic is basically the same.
 
 ## Find transpose of a matrix - matrix transposition
 
