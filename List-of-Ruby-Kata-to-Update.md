@@ -561,7 +561,6 @@ These are grouped by the translator unless the translator only did one.
 1. [Sweet Dreams are Made of Cheese](https://www.codewars.com/kata/5ab7ee556a176b1043000047/ruby)
 1. [Switch/Case - Bug Fixing #6](https://www.codewars.com/kata/55c933c115a8c426ac000082/ruby)
 1. [T.T.T.27: Four piles of apples](https://www.codewars.com/kata/57aae4facf1fa57b3300005d/ruby)
-1. [Take a Ten Minute Walk](https://www.codewars.com/kata/54da539698b8a2ad76000228/ruby)
 1. [Take a picture !](https://www.codewars.com/kata/56c9f47b0844d85f81000fc2/ruby)
 1. [Temperature analysis I](https://www.codewars.com/kata/588e0f11b7b4a5b373000041/ruby)
 1. [Testing the Porges hypothesis](https://www.codewars.com/kata/5adf3cd70774db8e8c000007/ruby)
