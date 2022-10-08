@@ -111,7 +111,6 @@ These are grouped by the translator unless the translator only did one.
 1. [Breadcrumb Generator](https://www.codewars.com/kata/563fbac924106b8bf7000046/ruby)
 1. [C.Wars](https://www.codewars.com/kata/55968ab32cf633c3f8000008/ruby)
 1. [Caesar Cipher Helper](https://www.codewars.com/kata/526d42b6526963598d0004db/ruby)
-1. [Caffeine Script](https://www.codewars.com/kata/5434283682b0fdb0420000e6/ruby)
 1. [Calculate Monthly Mortgage Payment](https://www.codewars.com/kata/5886677b9a08e2f9c90000c7/ruby)
 1. [Calculate mean and concatenate string](https://www.codewars.com/kata/56f7493f5d7c12d1690000b6/ruby)
 1. [Calculating Expected Utility](https://www.codewars.com/kata/5543e329a69dcb81b9000111/ruby)
