@@ -242,7 +242,6 @@ These are grouped by the translator unless the translator only did one.
 1. [Finish Guess the Number Game](https://www.codewars.com/kata/568018a64f35f0c613000054/ruby)
 1. [Fix the Bugs (Syntax) - My First Kata](https://www.codewars.com/kata/56aed32a154d33a1f3000018/ruby)
 1. [Fix your code before the garden dies! ](https://www.codewars.com/kata/57158fb92ad763bb180004e7/ruby)
-1. [Fruit string calculator](https://www.codewars.com/kata/57b9fc5b8f5813384a000aa3/ruby)
 1. [Fuel economy converter (mpg  <-> L/100 km)](https://www.codewars.com/kata/558aa460dcfb4a94c40001d7/ruby)
 1. [Fuel usage reporting](https://www.codewars.com/kata/55cb8b5ddd6a67fef7000070/ruby)
 1. [Function-Factory](https://www.codewars.com/kata/5963a97e33b908c26400000c/ruby)
