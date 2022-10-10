@@ -1459,7 +1459,6 @@ These are grouped by the translator unless the translator only did one.
 ### 10XL
 
 1. [Argue the toss](https://www.codewars.com/kata/5758a91bbd1fdd2033000947/ruby)
-1. [Array Deep Count](https://www.codewars.com/kata/596f72bbe7cd7296d1000029/ruby)
 1. [Convert an array of strings to array of numbers](https://www.codewars.com/kata/5783d8f3202c0e486c001d23/ruby)
 1. [Crash Override](https://www.codewars.com/kata/578c1e2edaa01a9a02000b7f/ruby)
 1. [Duck Duck Goose](https://www.codewars.com/kata/582e0e592029ea10530009ce/ruby)
