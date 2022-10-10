@@ -542,7 +542,6 @@ These are grouped by the translator unless the translator only did one.
 1. [String subpattern recognition I](https://www.codewars.com/kata/5a49f074b3bfa89b4c00002b/ruby)
 1. [String to integer conversion](https://www.codewars.com/kata/54fdadc8762e2e51e400032c/ruby)
 1. [String to list of integers.](https://www.codewars.com/kata/5727868888095bdf5c001d3d/ruby)
-1. [String tops](https://www.codewars.com/kata/59b7571bbf10a48c75000070/ruby)
 1. [Sub-array elements sum](https://www.codewars.com/kata/5b5e0ef007a26632c400002a/ruby)
 1. [Sudoku Solution Validator](https://www.codewars.com/kata/529bf0e9bdf7657179000008/ruby)
 1. [Sum Times Tables](https://www.codewars.com/kata/551e51155ed5ab41450006e1/ruby)
