@@ -2478,7 +2478,6 @@ These are grouped by the translator unless the translator only did one.
 1. [Counting Array Elements](https://www.codewars.com/kata/5569b10074fe4a6715000054/ruby)
 1. [Help the Fruit Guy](https://www.codewars.com/kata/557af4c6169ac832300000ba/ruby)
 1. [Is n divisible by (...)?](https://www.codewars.com/kata/558ee8415872565824000007/ruby)
-1. [Alternate Square Sum](https://www.codewars.com/kata/559d7951ce5e0da654000073/ruby)
 1. [Capitals first!](https://www.codewars.com/kata/55c353487fe3cc80660001d4/ruby)
 1. [Trigrams](https://www.codewars.com/kata/55d8dc4c8e629e55dc000068/ruby)
 1. [Filter Coffee](https://www.codewars.com/kata/56069d0c4af7f633910000d3/ruby)
