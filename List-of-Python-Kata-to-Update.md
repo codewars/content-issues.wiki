@@ -157,7 +157,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Alphabetize a list by the nth character ](https://www.codewars.com/kata/54eea36b7f914221eb000e2f/python)
 1. [Alphabetized](https://www.codewars.com/kata/5970df092ef474680a0000c9/python)
 1. [Alternate capitalization](https://www.codewars.com/kata/59cfc000aeb2844d16000075/python)
-1. [Alternate Square Sum](https://www.codewars.com/kata/559d7951ce5e0da654000073/python)
 1. [Alternating between three values](https://www.codewars.com/kata/596776fbb4f24d0d82000141/python)
 1. [altERnaTIng cAsE <=> ALTerNAtiNG CaSe](https://www.codewars.com/kata/56efc695740d30f963000557/python)
 1. [Alternating Loops](https://www.codewars.com/kata/55e529bf6c6497394a0000b5/python)
