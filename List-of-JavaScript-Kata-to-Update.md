@@ -46,7 +46,6 @@ Though they should've been removed already anyway since `bignumber.js` is instal
 1. [[BF] Sort string](https://www.codewars.com/kata/582cb38ecd8583b168000114/javascript)
 1. [[BF] Squares](https://www.codewars.com/kata/58330c230474d1a22800055d/javascript)
 1. [[Geometry A-1]  Locate point - to the right, to the left or on the vector?](https://www.codewars.com/kata/554c8a93e466e794fe000001/javascript)
-1. [[Geometry A-2]: Length of a vector](https://www.codewars.com/kata/554dc2b88fbafd2e95000125/javascript)
 1. [/*  Strip my Comments  */](https://www.codewars.com/kata/559abfbe866963ca00000032/javascript)
 1. [# Counting 1: I  Want Some Subsets, Not All!](https://www.codewars.com/kata/591392af88a4994caa0000e0/javascript)
 1. [#~For Kids~#  Date decryption. ](https://www.codewars.com/kata/5887140d2640aea82f0000d3/javascript)
