@@ -31,7 +31,6 @@ Though they should've been removed already anyway since `bignumber.js` is instal
 ## List of Node 8.x Kata
 
 1. ~~[-Reverse it, quickly!](https://www.codewars.com/kata/59ae589c07157afba80000a7/javascript)~~ - meant for retirement
-1. ['x' marks the spot.](https://www.codewars.com/kata/5777fe3f355edbf0a5000d11/javascript)
 1. ["AURUM RECLUDIT CUNCTA"](https://www.codewars.com/kata/59bcd995bf10a4206d00004d/javascript)
 1. ["console.log" and the Lexical "this"](https://www.codewars.com/kata/56fa93d36883c783ec0001d1/javascript)
 1. ["string".forEachMatch(regex, callback, [context]);](https://www.codewars.com/kata/52a4545199b32d4074000176/javascript)
