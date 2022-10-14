@@ -30,7 +30,6 @@ Though they should've been removed already anyway since `bignumber.js` is instal
 
 ## List of Node 8.x Kata
 
-1. ~~[-Reverse it, quickly!](https://www.codewars.com/kata/59ae589c07157afba80000a7/javascript)~~ - meant for retirement
 1. ["AURUM RECLUDIT CUNCTA"](https://www.codewars.com/kata/59bcd995bf10a4206d00004d/javascript) - yet another FUBAR kata with restrictions which relies on specific setup of Node 8.
 1. ["console.log" and the Lexical "this"](https://www.codewars.com/kata/56fa93d36883c783ec0001d1/javascript)
 1. ["string".forEachMatch(regex, callback, [context]);](https://www.codewars.com/kata/52a4545199b32d4074000176/javascript)
@@ -148,7 +147,6 @@ Though they should've been removed already anyway since `bignumber.js` is instal
 1. [Apply offset to subtitles](https://www.codewars.com/kata/5e454bf176551c002ee36486/javascript)
 1. [Approving Kata](https://www.codewars.com/kata/5706f1b4fb3008814d0013d2/javascript)
 1. [Approximate  Fractions](https://www.codewars.com/kata/56797325703d8b34a4000014/javascript)
-1. ~~[Arbitrary-Length Integer Arithmetic](https://www.codewars.com/kata/530e69ae72d6dfced0000a9e/javascript)~~ - requested for retirement (see [#159](https://github.com/codewars/content-issues/issues/159))
 1. [Are arrow functions odd?](https://www.codewars.com/kata/559f80b87fa8512e3e0000f5/javascript)
 1. [Are the values equal?](https://www.codewars.com/kata/5814d0efad98ccb8d100012f/javascript)
 1. [Are there any arrows left?](https://www.codewars.com/kata/559f860f8c0d6c7784000119/javascript)
