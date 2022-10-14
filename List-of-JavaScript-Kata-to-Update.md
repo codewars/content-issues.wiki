@@ -55,7 +55,6 @@ Though they should've been removed already anyway since `bignumber.js` is instal
 1. [#7 Matrices: Focused on the Contour](https://www.codewars.com/kata/590572de63bfadf5d4000027/javascript)
 1. [#8 Matrices: Up and Down Sorting For Each Column](https://www.codewars.com/kata/590b8d5cee471472f40000aa/javascript)
 1. [1 Two 3 Four 5!](https://www.codewars.com/kata/59f2746e50c8c2b55d000085/javascript)
-1. [1's, 0's and wildcards](https://www.codewars.com/kata/588f3e0dfa74475a2600002a/javascript)
 1. [1RM Calculator](https://www.codewars.com/kata/595bbea8a930ac0b91000130/javascript)
 1. [1st day of month that are Sunday in a year range](https://www.codewars.com/kata/587dfbfc80be384fd30002de/javascript)
 1. [2 DNAs sequences, coding for same protein? ](https://www.codewars.com/kata/57cbb9e240e3024aae000b26/javascript)
