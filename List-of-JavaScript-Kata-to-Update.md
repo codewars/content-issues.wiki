@@ -2179,7 +2179,6 @@ Though they should've been removed already anyway since `bignumber.js` is instal
 
 The following failed to update automatically by prepending `const Test = require('@codewars/test-compat');` to tests.
 
-1. [Are the numbers in order?](https://www.codewars.com/kata/56b7f2f3f18876033f000307/javascript)
 1. [Array.diff hero](https://www.codewars.com/kata/581fc49b55c3d2d83c0000f8/javascript)
 1. [Binomial Expansion](https://www.codewars.com/kata/540d0fdd3b6532e5c3000b5b/javascript)
 1. [Brick by Boring Brick - Mathematical expression  interpreter](https://www.codewars.com/kata/60cc835d382b9000181e2a9a/javascript)
