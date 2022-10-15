@@ -2185,7 +2185,7 @@ The following failed to update automatically by prepending `const Test = require
 1. [Challenge Fun #18: Freak Contaz Sequence](https://www.codewars.com/kata/58b8e48a4dda07e85f00013a/javascript)
 1. [Digit Recovery](https://www.codewars.com/kata/5964d7e633b908e172000046/javascript)
 1. [Dots and Boxes Validator](https://www.codewars.com/kata/5d81d8571c6411001a40ba66/javascript)
-1. [Evaluate mathematical expression](https://www.codewars.com/kata/52a78825cdfc2cfc87000005/javascript)
+1. [Evaluate mathematical expression](https://www.codewars.com/kata/52a78825cdfc2cfc87000005/javascript) -- update available
 1. [Find the Square Root](https://www.codewars.com/kata/56426b4e971f01fd2f00005b/javascript)
 1. [Full Metal Chemist #2: parse me...](https://www.codewars.com/kata/5a529cced8e145207e000010/javascript)
 1. [Function composition](https://www.codewars.com/kata/5655c60db4c2ce0c2e000026/javascript)
@@ -2202,13 +2202,13 @@ The following failed to update automatically by prepending `const Test = require
 1. [Mad Mathematician's Calculator (Hardcore Version)](https://www.codewars.com/kata/5a42497e55519ef5c5000015/javascript)
 1. [Maximum and minimum](https://www.codewars.com/kata/59c0cd4f46038781010000ac/javascript)
 1. [Mean Means](https://www.codewars.com/kata/57c6b44f58da9ea6c20003da/javascript)
-1. [Most consecutive 0's in a row [Code-golf]](https://www.codewars.com/kata/5b901127d0093853470001e7/javascript)
+1. [Most consecutive 0's in a row [Code-golf]](https://www.codewars.com/kata/5b901127d0093853470001e7/javascript) -- update available
 1. [Multiplying numbers as strings: Part II](https://www.codewars.com/kata/5923fbc72eafa9bcff00011a/javascript)
 1. [Nth Root of a Number Redux](https://www.codewars.com/kata/552679ea44a9e400b600124f/javascript)
 1. [one line task : date converter (not that date, the other one)](https://www.codewars.com/kata/5b925cd69cc49d4d87000117/javascript)
 1. [Papers, Please](https://www.codewars.com/kata/59d582cafbdd0b7ef90000a0/javascript)
 1. [Parsing JSON leaves](https://www.codewars.com/kata/59b065ba8173abcf92000135/javascript)
-1. [Return 1, 2, 3 randomly](https://www.codewars.com/kata/593e84f16e836ca9a9000054/javascript)
+1. [Return 1, 2, 3 randomly](https://www.codewars.com/kata/593e84f16e836ca9a9000054/javascript) -- update available
 1. [Save the Spice Harvester (Dune Universe)](https://www.codewars.com/kata/587d7544f1be39c48c000109/javascript)
 1. [Simple Fun #242: Caesar Box Cipher Encoding](https://www.codewars.com/kata/590a853a093675b283000008/javascript)
 1. [Simple Fun #379: Division](https://www.codewars.com/kata/5a125226ffe75ff829000040/javascript)
