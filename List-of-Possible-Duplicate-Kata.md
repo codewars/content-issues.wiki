@@ -537,6 +537,12 @@ The third one is just the first two put together
 - [ ] https://www.codewars.com/kata/sieve-of-eratosthenes
 - [x] :small_red_triangle: https://www.codewars.com/kata/sieve-of-eratosthenes-1
 
+## String Integer Greater-than
+
+- [ ] https://www.codewars.com/kata/54d3eae3525c153b21000e3b
+- [ ] https://www.codewars.com/kata/5981a04b8ce866705d00002f
+
+
 ## Sudoku Board Validation
 
 - [ ] https://www.codewars.com/kata/did-i-finish-my-sudoku
