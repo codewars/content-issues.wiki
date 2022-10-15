@@ -672,7 +672,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Decipher this! ](https://www.codewars.com/kata/581e014b55f2c52bb00000f8/python)
 1. [Deciphering bugged phrases](https://www.codewars.com/kata/5ef3ddbeb212270035e5d09e/python)
 1. [Decode Morse](https://www.codewars.com/kata/54b0306c56f22d0bf9000ffb/python)
-1. [Decode the Morse code ](https://www.codewars.com/kata/54b724efac3d5402db00065e/python)
 1. [Decode the Morse code, advanced](https://www.codewars.com/kata/54b72c16cd7f5154e9000457/python)
 1. [Decode the Morse code, for real](https://www.codewars.com/kata/54acd76f7207c6a2880012bb/python)
 1. [Decoded String by the Numbers](https://www.codewars.com/kata/562c3b54746f50d28d000027/python)
