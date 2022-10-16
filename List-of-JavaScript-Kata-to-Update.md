@@ -58,7 +58,6 @@ Though they should've been removed already anyway since `bignumber.js` is instal
 1. [1st day of month that are Sunday in a year range](https://www.codewars.com/kata/587dfbfc80be384fd30002de/javascript)
 1. [2 DNAs sequences, coding for same protein? ](https://www.codewars.com/kata/57cbb9e240e3024aae000b26/javascript)
 1. [2048!](https://www.codewars.com/kata/55d3671f6f432dc888000013/javascript)
-1. [254 shades of grey](https://www.codewars.com/kata/54d22119beeaaaf663000024/javascript)
 1. [5command - Esoteric programming #1](https://www.codewars.com/kata/55653db7b0075fe1f000000a/javascript)
 1. [5x5 Tap Code](https://www.codewars.com/kata/56d877bd97c0e584b2000053/javascript)
 1. [7-segment converter](https://www.codewars.com/kata/52a7099f8a4d9604bb000472/javascript)
