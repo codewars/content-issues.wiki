@@ -585,6 +585,11 @@ _Suggestions:_
   - Differ only on details, when string must be trimmed to 0.
 - [ ] https://www.codewars.com/kata/5208fc3cb613bc725f000142
 
+## Two sum
+
+- [ ] [Two Sum](https://www.codewars.com/kata/52c31f8e6605bcc646000082)
+- [ ] [A Gift well spent](https://www.codewars.com/kata/54554846126a002d5b000854/) - Noticed that this kata is basically Two Sum, differences are that it asks for a specific valid pair of indices (the one with lowest first index) while Two Sum accepts any valid pair of indices, it also has inputs with no valid answers (requiring to return None etc). Also it is ranked 7 kyu vs 6 kyu for Two Sum.
+
 ## Vector class (dedicated issue: #121)
 
 - [ ] [Vector Class](https://www.codewars.com/kata/532a69ee484b0e27120000b6)
