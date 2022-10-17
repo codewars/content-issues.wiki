@@ -2206,7 +2206,7 @@ The following failed to update automatically by prepending `const Test = require
 1. [one line task : date converter (not that date, the other one)](https://www.codewars.com/kata/5b925cd69cc49d4d87000117/javascript)
 1. [Papers, Please](https://www.codewars.com/kata/59d582cafbdd0b7ef90000a0/javascript)
 1. [Parsing JSON leaves](https://www.codewars.com/kata/59b065ba8173abcf92000135/javascript)
-1. [Return 1, 2, 3 randomly](https://www.codewars.com/kata/593e84f16e836ca9a9000054/javascript) -- update approved but anti-cheat is now insufficient
+1. ~~[Return 1, 2, 3 randomly](https://www.codewars.com/kata/593e84f16e836ca9a9000054/javascript)~~
 1. [Save the Spice Harvester (Dune Universe)](https://www.codewars.com/kata/587d7544f1be39c48c000109/javascript)
 1. [Simple Fun #242: Caesar Box Cipher Encoding](https://www.codewars.com/kata/590a853a093675b283000008/javascript)
 1. [Simple Fun #379: Division](https://www.codewars.com/kata/5a125226ffe75ff829000040/javascript)
