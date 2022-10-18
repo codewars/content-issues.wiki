@@ -2186,7 +2186,7 @@ The following failed to update automatically by prepending `const Test = require
 1. ~~[Evaluate mathematical expression](https://www.codewars.com/kata/52a78825cdfc2cfc87000005/javascript)~~
 1. [Find the Square Root](https://www.codewars.com/kata/56426b4e971f01fd2f00005b/javascript)
 1. [Full Metal Chemist #2: parse me...](https://www.codewars.com/kata/5a529cced8e145207e000010/javascript)
-1. [Function composition](https://www.codewars.com/kata/5655c60db4c2ce0c2e000026/javascript)
+1. [Function composition](https://www.codewars.com/kata/5655c60db4c2ce0c2e000026/javascript) -- update available
 1. [Game of Go](https://www.codewars.com/kata/59de9f8ff703c4891900005c/javascript)
 1. [Greedy seller's quotes](https://www.codewars.com/kata/5534c7858f06db29b8000075/javascript)
 1. [Hexagon Beam Max Sum](https://www.codewars.com/kata/5ecc1d68c6029000017d8aaf/javascript)
