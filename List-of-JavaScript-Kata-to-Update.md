@@ -2191,7 +2191,7 @@ The following failed to update automatically by prepending `const Test = require
 1. [Greedy seller's quotes](https://www.codewars.com/kata/5534c7858f06db29b8000075/javascript)
 1. [Hexagon Beam Max Sum](https://www.codewars.com/kata/5ecc1d68c6029000017d8aaf/javascript)
 1. [How can I throw an error here?](https://www.codewars.com/kata/5970f479e75b6c00ce000043/javascript)
-1. [Implementing Object.create](https://www.codewars.com/kata/5366cfe48d004ce19600104b/javascript)
+1. [Implementing Object.create](https://www.codewars.com/kata/5366cfe48d004ce19600104b/javascript) -- update available
 1. ~~[Interesting substring](https://www.codewars.com/kata/57bb67d88f58131569000336/javascript)~~ -- unpublished
 1. ~~[IP address finder [Code-golf]](https://www.codewars.com/kata/5b883cdecc7c03c0fa00015a/javascript)~~
 1. [Lempel–Ziv–Welch](https://www.codewars.com/kata/55833364a2e09a6887000166/javascript)
