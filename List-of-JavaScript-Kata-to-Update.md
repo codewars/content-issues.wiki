@@ -2181,12 +2181,12 @@ The following failed to update automatically by prepending `const Test = require
 1. [Binomial Expansion](https://www.codewars.com/kata/540d0fdd3b6532e5c3000b5b/javascript)
 1. [Brick by Boring Brick - Mathematical expression  interpreter](https://www.codewars.com/kata/60cc835d382b9000181e2a9a/javascript)
 1. ~~[Challenge Fun #18: Freak Contaz Sequence](https://www.codewars.com/kata/58b8e48a4dda07e85f00013a/javascript)~~
-1. [Digit Recovery](https://www.codewars.com/kata/5964d7e633b908e172000046/javascript)
+1. [Digit Recovery](https://www.codewars.com/kata/5964d7e633b908e172000046/javascript) -- update available
 1. [Dots and Boxes Validator](https://www.codewars.com/kata/5d81d8571c6411001a40ba66/javascript)
 1. ~~[Evaluate mathematical expression](https://www.codewars.com/kata/52a78825cdfc2cfc87000005/javascript)~~
 1. [Find the Square Root](https://www.codewars.com/kata/56426b4e971f01fd2f00005b/javascript)
 1. [Full Metal Chemist #2: parse me...](https://www.codewars.com/kata/5a529cced8e145207e000010/javascript)
-1. [Function composition](https://www.codewars.com/kata/5655c60db4c2ce0c2e000026/javascript) -- update available
+1. ~~[Function composition](https://www.codewars.com/kata/5655c60db4c2ce0c2e000026/javascript)~~
 1. [Game of Go](https://www.codewars.com/kata/59de9f8ff703c4891900005c/javascript)
 1. [Greedy seller's quotes](https://www.codewars.com/kata/5534c7858f06db29b8000075/javascript)
 1. [Hexagon Beam Max Sum](https://www.codewars.com/kata/5ecc1d68c6029000017d8aaf/javascript)
