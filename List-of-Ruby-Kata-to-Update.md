@@ -1246,7 +1246,6 @@ These are grouped by the translator unless the translator only did one.
 1. [Snakes and Ladders](https://www.codewars.com/kata/587136ba2eefcb92a9000027/ruby)
 1. [Street Fighter 2 - Character Selection - Part 2](https://www.codewars.com/kata/58583922c1d5b415b00000ff/ruby)
 1. [Sum of all the multiples of 3 or 5](https://www.codewars.com/kata/57f36495c0bb25ecf50000e7/ruby)
-1. [Sushi-go-round (Beginner's)](https://www.codewars.com/kata/59619e4609868dd923000041/ruby)
 1. [Ten-Pin Bowling](https://www.codewars.com/kata/5531abe4855bcc8d1f00004c/ruby)
 1. [The Hidden Word](https://www.codewars.com/kata/5906a218dfeb0dbb52000005/ruby)
 1. [Turn any word into a beef taco](https://www.codewars.com/kata/59414b46d040b7b8f7000021/ruby)
