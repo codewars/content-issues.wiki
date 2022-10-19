@@ -789,7 +789,6 @@ Though they should've been removed already anyway since `bignumber.js` is instal
 1. [Fruit string calculator](https://www.codewars.com/kata/57b9fc5b8f5813384a000aa3/javascript)
 1. [Fuel economy converter (mpg  <-> L/100 km)](https://www.codewars.com/kata/558aa460dcfb4a94c40001d7/javascript)
 1. [Fuel usage reporting](https://www.codewars.com/kata/55cb8b5ddd6a67fef7000070/javascript)
-1. [Full Metal Chemist #1: build me...](https://www.codewars.com/kata/5a27ca7ab6cfd70f9300007a/javascript)
 1. [Fun with ES6 Classes #1 - People, people, people](https://www.codewars.com/kata/56f7f8215d7c12c0e7000b19/javascript)
 1. [Fun with ES6 Classes #2 - Animals and Inheritance](https://www.codewars.com/kata/56f935002e6c0d55fa000d92/javascript)
 1. [Fun with ES6 Classes #3 - Cuboids, Cubes and Getters](https://www.codewars.com/kata/56fbdda707cff41b68000de2/javascript)
