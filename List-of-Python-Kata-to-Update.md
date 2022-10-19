@@ -2663,7 +2663,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Super Coordinate Sums!](https://www.codewars.com/kata/5966ec8e62d030d8530000a7/python)
 1. [Supernatural](https://www.codewars.com/kata/55c9a8cda33889d69e00008b/python)
 1. [Surrounding Primes for a value](https://www.codewars.com/kata/560b8d7106ede725dd0000e2/python)
-1. [Sushi-go-round (Beginner's)](https://www.codewars.com/kata/59619e4609868dd923000041/python)
 1. [Suzuki needs help lining up his students!](https://www.codewars.com/kata/5701800886306a876a001031/python)
 1. [Swap items in a dictionary](https://www.codewars.com/kata/5a21e090f28b824def00013c/python)
 1. [Swap Row In Certain Columns of a Matrix](https://www.codewars.com/kata/572edd4cd59ee714b90004e6/python)
