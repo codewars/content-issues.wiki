@@ -1526,7 +1526,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Max number of people and year in a specific place](https://www.codewars.com/kata/5c01c1525486bf12bd0001cd/python)
 1. [Max-min arrays](https://www.codewars.com/kata/5a090c4e697598d0b9000004/python)
 1. [Maximum  Product of Parts](https://www.codewars.com/kata/5a3a95c2e1ce0efe2c0001b0/python)
-1. [Maximum  subarray sum](https://www.codewars.com/kata/54521e9ec8e60bc4de000d6c/python)
 1. [Maximum 2d subarray sum](https://www.codewars.com/kata/585fc200db20cf20ab00018a/python)
 1. [Maximum and Minimum Numbers as a Result of all  Possible Concatenations and Fulfilling Certain Constraints](https://www.codewars.com/kata/57180ffc1c27346abd0011ee/python)
 1. [Maximum Area in Histogram](https://www.codewars.com/kata/55c8a81424d93e8f4000001f/python)
