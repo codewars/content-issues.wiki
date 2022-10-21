@@ -41,7 +41,6 @@ Any help is appreciated!
 1. [Buying a car](https://www.codewars.com/kata/554a44516729e4d80b000012/php)
 1. [By 3, or not by 3?  That is the question . . .](https://www.codewars.com/kata/59f7fc109f0e86d705000043/php)
 1. [Caesar Cipher Helper](https://www.codewars.com/kata/526d42b6526963598d0004db/php)
-1. [Calculate Price Excluding VAT](https://www.codewars.com/kata/5890d8bc9f0f422cf200006b/php)
 1. [Calculate the stars](https://www.codewars.com/kata/5c6c2af5a2420770839bbac1/php)
 1. [Car Park Escape](https://www.codewars.com/kata/591eab1d192fe0435e000014/php)
 1. [Car Wars](https://www.codewars.com/kata/5d00c013cfd096001cfc7ec9/php)
