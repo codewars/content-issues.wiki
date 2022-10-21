@@ -1,4 +1,4 @@
-PHP 7.4 with PHPUnit 9 was added.
+PHP 8.0 with PHPUnit 9.5.2 was added.
 The kata on this page needs to be updated manually.
 Any help is appreciated!
 
