@@ -32,7 +32,6 @@ Any help is appreciated!
 1. [Bleatrix Trotter (The Counting Sheep)](https://www.codewars.com/kata/59245b3c794d54b06600002a/php)
 1. [Bouncing Balls](https://www.codewars.com/kata/5544c7a5cb454edb3c000047/php)
 1. [Brainfuck Translator](https://www.codewars.com/kata/58924f2ca8c628f21a0001a1/php)
-1. [Braking well](https://www.codewars.com/kata/565c0fa6e3a7d39dee000125/php)
 1. [Breaking chocolate problem](https://www.codewars.com/kata/534ea96ebb17181947000ada/php)
 1. [Brick pyramid.](https://www.codewars.com/kata/5836f1bb44ff28b068000ba4/php)
 1. [Buddy Pairs](https://www.codewars.com/kata/59ccf051dcc4050f7800008f/php)
