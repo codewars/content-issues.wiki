@@ -549,7 +549,6 @@ After changing assertEquals with assertSame to avoid [this problem](https://gith
 1. [Binary Genetic Algorithms](https://www.codewars.com/kata/526f35b9c103314662000007/php)
 1. [Brainfuck Translator](https://www.codewars.com/kata/58924f2ca8c628f21a0001a1/php)
 1. [Buying a car](https://www.codewars.com/kata/554a44516729e4d80b000012/php)
-1. [Calculate Price Excluding VAT](https://www.codewars.com/kata/5890d8bc9f0f422cf200006b/php)
 1. [Calculate mean and concatenate string](https://www.codewars.com/kata/56f7493f5d7c12d1690000b6/php)
 1. [Closest and Smallest](https://www.codewars.com/kata/5868b2de442e3fb2bb000119/php)
 1. [Convert a String to a Number!](https://www.codewars.com/kata/544675c6f971f7399a000e79/php)
