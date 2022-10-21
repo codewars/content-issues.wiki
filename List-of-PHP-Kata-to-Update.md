@@ -35,7 +35,7 @@ Any help is appreciated!
 1. [Brick pyramid.](https://www.codewars.com/kata/5836f1bb44ff28b068000ba4/php)
 1. [Buddy Pairs](https://www.codewars.com/kata/59ccf051dcc4050f7800008f/php)
 1. [Build a Directory](https://www.codewars.com/kata/5d5f0ea6748c550019ff80f8/php)
-1. [Build a square](https://www.codewars.com/kata/59a96d71dbe3b06c0200009c/php)
+
 1. [Bumps in the Road](https://www.codewars.com/kata/57ed30dde7728215300005fa/php)
 1. [Buying a car](https://www.codewars.com/kata/554a44516729e4d80b000012/php)
 1. [By 3, or not by 3?  That is the question . . .](https://www.codewars.com/kata/59f7fc109f0e86d705000043/php)
