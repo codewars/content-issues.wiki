@@ -100,7 +100,6 @@ Any help is appreciated!
 1. [Decipher this! ](https://www.codewars.com/kata/581e014b55f2c52bb00000f8/php)
 1. [Decode the Morse code ](https://www.codewars.com/kata/54b724efac3d5402db00065e/php)
 1. [Deodorant Evaporator](https://www.codewars.com/kata/5506b230a11c0aeab3000c1f/php)
-1. [Descending Order](https://www.codewars.com/kata/5467e4d82edf8bbf40000155/php)
 1. [Detect Pangram](https://www.codewars.com/kata/545cedaa9943f7fe7b000048/php)
 1. [Determine if the poker hand is flush](https://www.codewars.com/kata/5acbc3b3481ebb23a400007d/php)
 1. [Determine offspring sex based on genes XX and XY chromosomes](https://www.codewars.com/kata/56530b444e831334c0000020/php)
