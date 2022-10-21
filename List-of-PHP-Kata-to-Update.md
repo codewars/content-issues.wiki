@@ -510,7 +510,6 @@ Any help is appreciated!
 1. [Total amount of points](https://www.codewars.com/kata/5bb904724c47249b10000131/php)
 1. [Tribonacci Sequence](https://www.codewars.com/kata/556deca17c58da83c00002db/php)
 1. [TV Remote](https://www.codewars.com/kata/5a5032f4fd56cb958e00007a/php)
-1. [Twice as old](https://www.codewars.com/kata/5b853229cfde412a470000d0/php)
 1. [Twice linear](https://www.codewars.com/kata/5672682212c8ecf83e000050/php)
 1. [Two Oldest Ages](https://www.codewars.com/kata/511f11d355fe575d2c000001/php)
 1. [Two to One](https://www.codewars.com/kata/5656b6906de340bd1b0000ac/php)
