@@ -10,7 +10,7 @@ Any help is appreciated!
   - Runner prepends this if missing for backwards compatibility, but any new code should include it
 - Test file should have `<?php use PHPUnit\Framework\TestCase;`
   - Runner prepends this if `<?php` is missing for backwards compatibility, but any new code should include it
-- PHPUnit is updated to 9.1 so there are some breaking changes
+- PHPUnit is updated to 9.5.2 so there are some breaking changes
 
 ### List of Kata
 
