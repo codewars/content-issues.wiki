@@ -20,7 +20,6 @@ Any help is appreciated!
 1. [Ball and Cups ](https://www.codewars.com/kata/5b715fd11db5ce5912000019/php)
 1. [Ball Upwards](https://www.codewars.com/kata/566be96bb3174e155300001b/php)
 1. [Banker's Plan](https://www.codewars.com/kata/56445c4755d0e45b8c00010a/php)
-1. [Basic Mathematical Operations](https://www.codewars.com/kata/57356c55867b9b7a60000bd7/php)
 1. [Basic variable assignment](https://www.codewars.com/kata/50ee6b0bdeab583673000025/php)
 1. [Basics 08: Find next higher number with same Bits (1's)](https://www.codewars.com/kata/56bdd0aec5dc03d7780010a5/php)
 1. [Battle of the characters (Easy)](https://www.codewars.com/kata/595519279be6c575b5000016/php)
