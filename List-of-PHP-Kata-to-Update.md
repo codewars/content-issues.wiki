@@ -35,7 +35,6 @@ Any help is appreciated!
 1. [Brick pyramid.](https://www.codewars.com/kata/5836f1bb44ff28b068000ba4/php)
 1. [Buddy Pairs](https://www.codewars.com/kata/59ccf051dcc4050f7800008f/php)
 1. [Build a Directory](https://www.codewars.com/kata/5d5f0ea6748c550019ff80f8/php)
-
 1. [Bumps in the Road](https://www.codewars.com/kata/57ed30dde7728215300005fa/php)
 1. [Buying a car](https://www.codewars.com/kata/554a44516729e4d80b000012/php)
 1. [By 3, or not by 3?  That is the question . . .](https://www.codewars.com/kata/59f7fc109f0e86d705000043/php)
@@ -45,7 +44,6 @@ Any help is appreciated!
 1. [Car Wars](https://www.codewars.com/kata/5d00c013cfd096001cfc7ec9/php)
 1. [Cartesian neighbors](https://www.codewars.com/kata/58989a079c70093f3e00008d/php)
 1. [Catalog](https://www.codewars.com/kata/59d9d8cb27ee005972000045/php)
-1. [Century From Year](https://www.codewars.com/kata/5a3fe3dde1ce0e8ed6000097/php)
 1. [Challenge Fun #14: Target Game](https://www.codewars.com/kata/58acf858154165363c00004e/php)
 1. [Champernowne's Championship](https://www.codewars.com/kata/5ac53c71376b11df7e0001a9/php)
 1. [Check three and two](https://www.codewars.com/kata/5a9e86705ee396d6be000091/php)
