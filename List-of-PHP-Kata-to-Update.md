@@ -550,7 +550,6 @@ Any help is appreciated!
 
 After changing assertEquals with assertSame to avoid [this problem](https://github.com/codewars/content-issues/issues/99) some katas failed the automatic change and require manual editing:
 1. [A Rule of Divisibility by 7](https://www.codewars.com/kata/55e6f5e58f7817808e00002e/php)
-1. [Area of a Square](https://www.codewars.com/kata/5748838ce2fab90b86001b1a/php)
 1. [Area of an arrow](https://www.codewars.com/kata/589478160c0f8a40870000bc/php)
 1. [Binary Genetic Algorithms](https://www.codewars.com/kata/526f35b9c103314662000007/php)
 1. [Brainfuck Translator](https://www.codewars.com/kata/58924f2ca8c628f21a0001a1/php)
