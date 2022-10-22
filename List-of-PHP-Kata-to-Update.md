@@ -587,7 +587,6 @@ After changing assertEquals with assertSame to avoid [this problem](https://gith
 1. [Simple Fun #181: Rounding](https://www.codewars.com/kata/58bccdf56f25ff6b6d00002f/php)
 1. [Simple Fun #74: Growing Plant](https://www.codewars.com/kata/58941fec8afa3618c9000184/php)
 1. [Simple Fun #87: Shuffled Array](https://www.codewars.com/kata/589573e3f0902e8919000109/php)
-1. [Square Every Digit](https://www.codewars.com/kata/546e2562b03326a88e000020/php)
 1. [Square Pi's](https://www.codewars.com/kata/5cd12646cf44af0020c727dd/php)
 1. [Sum and Length](https://www.codewars.com/kata/571965ccdf7fdb10a00000ea/php)
 1. [Sum of Array Averages](https://www.codewars.com/kata/56d5166ec87df55dbe000063/php)
