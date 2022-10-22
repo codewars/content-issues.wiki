@@ -578,7 +578,6 @@ After changing assertEquals with assertSame to avoid [this problem](https://gith
 1. [Quarter of the year](https://www.codewars.com/kata/5ce9c1000bab0b001134f5af/php)
 1. [Regex Tic Tac Toe Win Checker](https://www.codewars.com/kata/582e0450fe38013dbc0002d3/php)
 1. [Regexp Basics - is it IPv4 address?](https://www.codewars.com/kata/567fe8b50c201947bc000056/php)
-1. [Return Negative](https://www.codewars.com/kata/55685cd7ad70877c23000102/php)
 1. [Return the closest number multiple of 10](https://www.codewars.com/kata/58249d08b81f70a2fc0001a4/php)
 1. [Return the first M multiples of N](https://www.codewars.com/kata/593c9175933500f33400003e/php)
 1. [Reverse polish notation calculator](https://www.codewars.com/kata/52f78966747862fc9a0009ae/php)
