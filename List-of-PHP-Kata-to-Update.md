@@ -561,7 +561,6 @@ After changing assertEquals with assertSame to avoid [this problem](https://gith
 1. [Fun with lists: map](https://www.codewars.com/kata/58259d9062cfb45e1a00006b/php)
 1. [Functions of Integers on Cartesian Plane](https://www.codewars.com/kata/559e3224324a2b6e66000046/php)
 1. [Heron's formula](https://www.codewars.com/kata/57aa218e72292d98d500240f/php)
-1. [Holiday VIII - Duty Free](https://www.codewars.com/kata/57e92e91b63b6cbac20001e5/php)
 1. [How good are you really?](https://www.codewars.com/kata/5601409514fc93442500010b/php)
 1. [How many dots are covered](https://www.codewars.com/kata/590c6a479f4b9f28e6000084/php)
 1. [League Player Rank](https://www.codewars.com/kata/5b59513abdd074895c00004d/php)
