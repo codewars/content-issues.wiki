@@ -156,7 +156,6 @@ Any help is appreciated!
 1. [Find the missing term in an Arithmetic Progression](https://www.codewars.com/kata/52de553ebb55d1fca3000371/php)
 1. [Find the odd int](https://www.codewars.com/kata/54da5a58ea159efa38000836/php)
 1. [Find The Parity Outlier](https://www.codewars.com/kata/5526fc09a1bbd946250002dc/php)
-1. [Find the Remainder](https://www.codewars.com/kata/524f5125ad9c12894e00003f/php)
 1. [Find the smallest](https://www.codewars.com/kata/573992c724fc289553000e95/php)
 1. [Find the smallest integer in the array](https://www.codewars.com/kata/55a2d7ebe362935a210000b2/php)
 1. [Find the stray number](https://www.codewars.com/kata/57f609022f4d534f05000024/php)
