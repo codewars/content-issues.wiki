@@ -529,7 +529,6 @@ Any help is appreciated!
 1. [Will there be enough space?](https://www.codewars.com/kata/5875b200d520904a04000003/php)
 1. [Word Count](https://www.codewars.com/kata/586eca1ac66d18eeaf0002d2/php)
 1. [World Bits War](https://www.codewars.com/kata/58865bfb41e04464240000b0/php)
-1. [You Can't Code Under Pressure #1](https://www.codewars.com/kata/53ee5429ba190077850011d4/php)
 
 After changing assertEquals with assertSame to avoid [this problem](https://github.com/codewars/content-issues/issues/99) some katas failed the automatic change and require manual editing:
 1. [A Rule of Divisibility by 7](https://www.codewars.com/kata/55e6f5e58f7817808e00002e/php)
