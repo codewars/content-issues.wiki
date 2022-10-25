@@ -128,7 +128,6 @@ Any help is appreciated!
 1. [Esolang: InfiniTick](https://www.codewars.com/kata/58817056e7a31c2ceb000052/php)
 1. [Euler's method for a first-order ODE](https://www.codewars.com/kata/56347fcfd086de8f11000014/php)
 1. [Evaluate mathematical expression](https://www.codewars.com/kata/52a78825cdfc2cfc87000005/php)
-1. [Exes and Ohs](https://www.codewars.com/kata/55908aad6620c066bc00002a/php)
 1. [Experimenting with a sequence of complex numbers](https://www.codewars.com/kata/5b06c990908b7eea73000069/php)
 1. [Expressions Matter ](https://www.codewars.com/kata/5ae62fcf252e66d44d00008e/php)
 1. [Extra Perfect Numbers (Special Numbers Series  #7)](https://www.codewars.com/kata/5a662a02e626c54e87000123/php)
