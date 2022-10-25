@@ -49,7 +49,6 @@ Any help is appreciated!
 1. [Check three and two](https://www.codewars.com/kata/5a9e86705ee396d6be000091/php)
 1. [Ciphers #1 - The  01 Cipher](https://www.codewars.com/kata/593f50f343030bd35e0000c6/php)
 1. [Circularly Sorted Array](https://www.codewars.com/kata/544975fc18f47481ba00107b/php)
-1. [Classic Hello World](https://www.codewars.com/kata/57036f007fd72e3b77000023/php)
 1. [Closest and Smallest](https://www.codewars.com/kata/5868b2de442e3fb2bb000119/php)
 1. [Closest elevator](https://www.codewars.com/kata/5c374b346a5d0f77af500a5a/php)
 1. [Coding with Squared Strings](https://www.codewars.com/kata/56fcc393c5957c666900024d/php)
