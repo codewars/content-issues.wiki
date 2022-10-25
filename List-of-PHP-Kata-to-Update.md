@@ -126,7 +126,6 @@ Any help is appreciated!
 1. [Errors : histogram](https://www.codewars.com/kata/59f44c7bd4b36946fd000052/php)
 1. [Esolang Interpreters #1 - Introduction to Esolangs and My First Interpreter (MiniStringFuck)](https://www.codewars.com/kata/586dd26a69b6fd46dd0000c0/php)
 1. [Esolang: InfiniTick](https://www.codewars.com/kata/58817056e7a31c2ceb000052/php)
-1. [esreveR](https://www.codewars.com/kata/5413759479ba273f8100003d/php)
 1. [Euler's method for a first-order ODE](https://www.codewars.com/kata/56347fcfd086de8f11000014/php)
 1. [Evaluate mathematical expression](https://www.codewars.com/kata/52a78825cdfc2cfc87000005/php)
 1. [Exes and Ohs](https://www.codewars.com/kata/55908aad6620c066bc00002a/php)
