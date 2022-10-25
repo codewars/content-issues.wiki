@@ -222,7 +222,6 @@ Any help is appreciated!
 1. [If you can't beat 'em, join 'em!](https://www.codewars.com/kata/5d37899a3b34c6002df273ee/php)
 1. [If you can't sleep, just count sheep!!](https://www.codewars.com/kata/5b077ebdaf15be5c7f000077/php)
 1. [Implement the (Unnormalized) Cardinal Sine](https://www.codewars.com/kata/5963a29980509479cd000075/php)
-1. [Incrementer ](https://www.codewars.com/kata/590e03aef55cab099a0002e8/php)
 1. [Integers: Recreation One](https://www.codewars.com/kata/55aa075506463dac6600010d/php)
 1. [Integers: Recreation Two](https://www.codewars.com/kata/55e86e212fce2aae75000060/php)
 1. [IP Validation](https://www.codewars.com/kata/515decfd9dcfc23bb6000006/php)
