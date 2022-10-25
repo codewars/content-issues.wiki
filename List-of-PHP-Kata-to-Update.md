@@ -73,7 +73,6 @@ Any help is appreciated!
 1. [Correct the mistakes of the character recognition software](https://www.codewars.com/kata/577bd026df78c19bca0002c0/php)
 1. [Correct the time-string](https://www.codewars.com/kata/57873ab5e55533a2890000c7/php)
 1. [Count by X](https://www.codewars.com/kata/5513795bd3fafb56c200049e/php)
-1. [Count Odd Numbers below n](https://www.codewars.com/kata/59342039eb450e39970000a6/php)
 1. [Count of positives / sum of negatives](https://www.codewars.com/kata/576bb71bbbcf0951d5000044/php)
 1. [Count the Digit](https://www.codewars.com/kata/566fc12495810954b1000030/php)
 1. [Count the divisors of a number](https://www.codewars.com/kata/542c0f198e077084c0000c2e/php)
