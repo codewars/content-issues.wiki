@@ -2931,7 +2931,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Valid Parentheses](https://www.codewars.com/kata/52774a314c2333f0a7000688/python)
 1. [Valid Phone Number](https://www.codewars.com/kata/525f47c79f2f25a4db000025/python)
 1. [Valid Shuffle](https://www.codewars.com/kata/5773e83810a0a60dca000a1b/python)
-1. [Validate Credit Card Number](https://www.codewars.com/kata/5418a1dd6d8216e18a0012b2/python)
 1. [Validate Sudoku with size `NxN`](https://www.codewars.com/kata/540afbe2dc9f615d5e000425/python)
 1. [validDate Regex](https://www.codewars.com/kata/548db0bd1df5bbf29b0000b7/python)
 1. [Vampire Numbers](https://www.codewars.com/kata/54d418bd099d650fa000032d/python)
