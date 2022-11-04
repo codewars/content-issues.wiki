@@ -77,7 +77,6 @@ Any help is appreciated!
 1. [Going to zero or to infinity?](https://www.codewars.com/kata/55a29405bc7d2efaff00007c/php)
 1. [Good words](https://www.codewars.com/kata/59bb88b84603877db400003b/php)
 1. [Gravity Flip](https://www.codewars.com/kata/5f70c883e10f9e0001c89673/php)
-1. [Growth of a Population](https://www.codewars.com/kata/563b662a59afc2b5120000c6/php)
 1. [Guess the list pattern #2](https://www.codewars.com/kata/59baef94afcda27a78000021/php)
 1. [Hero's root](https://www.codewars.com/kata/55efecb8680f47654c000095/php)
 1. [Hofstadter Q](https://www.codewars.com/kata/5897cdc26551af891c000124/php)
