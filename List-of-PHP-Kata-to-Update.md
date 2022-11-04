@@ -94,7 +94,6 @@ Any help is appreciated!
 1. [IPv4 Network and Broadcast Addresses](https://www.codewars.com/kata/5c2d8ff035d2910009761227/php)
 1. [Is  my friend cheating?](https://www.codewars.com/kata/5547cc7dcad755e480000004/php)
 1. [Is a point inside an random area...](https://www.codewars.com/kata/58997cea2481724dfd0000d8/php)
-1. [Is the string uppercase?](https://www.codewars.com/kata/56cd44e1aa4ac7879200010b/php)
 1. [Is there a vowel in there?](https://www.codewars.com/kata/57cff961eca260b71900008f/php)
 1. [Is there an arrow missing ?  (Relations - Part1: Reflexivity)](https://www.codewars.com/kata/583f4a7e522561aa5f000200/php)
 1. [Jaden Casing Strings](https://www.codewars.com/kata/5390bac347d09b7da40006f6/php)
