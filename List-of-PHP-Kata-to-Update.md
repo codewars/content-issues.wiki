@@ -42,7 +42,6 @@ Any help is appreciated!
 1. [Coordinates Validator](https://www.codewars.com/kata/5269452810342858ec000951/php)
 1. [Count up the points for the 7 Wonders board game! Easy version](https://www.codewars.com/kata/5adadcb36edb07df5600092e/php)
 1. [Counting Duplicates](https://www.codewars.com/kata/54bf1c2cd5b56cc47f0007a1/php)
-1. [Create Phone Number](https://www.codewars.com/kata/525f50e3b73515a6db000b83/php)
 1. [Creating a custom PHP stream wrapper](https://www.codewars.com/kata/5e45099685b5c10030a18252/php)
 1. [Debug the functions EASY](https://www.codewars.com/kata/5844a422cbd2279a0c000281/php)
 1. [Determine offspring sex based on genes XX and XY chromosomes](https://www.codewars.com/kata/56530b444e831334c0000020/php)
