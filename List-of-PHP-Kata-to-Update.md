@@ -80,7 +80,6 @@ Any help is appreciated!
 1. [Growth of a Population](https://www.codewars.com/kata/563b662a59afc2b5120000c6/php)
 1. [Guess the list pattern #2](https://www.codewars.com/kata/59baef94afcda27a78000021/php)
 1. [Hero's root](https://www.codewars.com/kata/55efecb8680f47654c000095/php)
-1. [Highest and Lowest](https://www.codewars.com/kata/554b4ac871d6813a03000035/php)
 1. [Hofstadter Q](https://www.codewars.com/kata/5897cdc26551af891c000124/php)
 1. [How many dots are covered](https://www.codewars.com/kata/590c6a479f4b9f28e6000084/php)
 1. [How many e-mails we sent today?](https://www.codewars.com/kata/58a369fa5b3daf464200006c/php)
