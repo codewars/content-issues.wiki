@@ -106,7 +106,6 @@ Any help is appreciated!
 1. [Make sets](https://www.codewars.com/kata/5ccbd8ed3957a2002458e797/php)
 1. [Mirrored Exponential Chunks](https://www.codewars.com/kata/5852d0d463adbd39670000a1/php)
 1. [Mutual Recursion](https://www.codewars.com/kata/53a1eac7e0afd3ad3300008b/php)
-1. [My head is at the wrong end!](https://www.codewars.com/kata/56f699cd9400f5b7d8000b55/php)
 1. [Mystery Class](https://www.codewars.com/kata/5d7169ce7bf8d000180c7fe9/php)
 1. [Not very secure](https://www.codewars.com/kata/526dbd6c8c0eb53254000110/php)
 1. [Object-Oriented PHP #1 - Classes, Public Properties and Methods](https://www.codewars.com/kata/579735144be912fd220001d8/php)
