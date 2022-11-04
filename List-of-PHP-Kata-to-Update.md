@@ -185,7 +185,6 @@ Any help is appreciated!
 1. [Uglify Word](https://www.codewars.com/kata/5ce6cf94cb83dc0020da1929/php)
 1. [URL building](https://www.codewars.com/kata/585de868851516395e0003d3/php)
 1. [Vigenère Cipher Helper](https://www.codewars.com/kata/52d1bd3694d26f8d6e0000d3/php)
-1. [Vowel Count](https://www.codewars.com/kata/54ff3102c1bad923760001f3/php)
 1. [Wave Sorting](https://www.codewars.com/kata/596f28fd9be8ebe6ec0000c1/php)
 1. [We are Family](https://www.codewars.com/kata/5b602842146a2862d9000085/php)
 1. [Weight for weight](https://www.codewars.com/kata/55c6126177c9441a570000cc/php)
