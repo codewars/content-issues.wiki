@@ -15,7 +15,6 @@ Any help is appreciated!
 ### List of Kata
 
 1. ['Magic' recursion call depth number](https://www.codewars.com/kata/5c1b23aa34fb628f2e000043/php)
-1. [Abbreviate a Two Word Name](https://www.codewars.com/kata/57eadb7ecd143f4c9c0000a3/php)
 1. [Address Book by State](https://www.codewars.com/kata/59d0ee709f0cbcf65400003b/php)
 1. [Alphabet war](https://www.codewars.com/kata/59377c53e66267c8f6000027/php)
 1. [Ball and Cups ](https://www.codewars.com/kata/5b715fd11db5ce5912000019/php)
