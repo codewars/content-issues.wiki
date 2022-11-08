@@ -1838,7 +1838,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Pell Numbers](https://www.codewars.com/kata/5818d00a559ff57a2f000082/python)
 1. [Penalty for speeding](https://www.codewars.com/kata/5a05a4d206d5b61ba70000f9/python)
 1. [Pentabonacci](https://www.codewars.com/kata/55c9172ee4bb15af9000005d/python)
-1. [Perfect Number Verifier](https://www.codewars.com/kata/56a28c30d7eb6acef700004d/python)
 1. [Perfect squares,  perfect fun](https://www.codewars.com/kata/5705ca6a41e5be67720012c0/python)
 1. [Perimeter of a Rectangle](https://www.codewars.com/kata/58424c2e5692f50715000080/python)
 1. [Perimeter Sum](https://www.codewars.com/kata/5e7ffb4336bb0a0032afbf68/python)
