@@ -579,6 +579,11 @@ _Suggestions:_
     * the "hard one" is too close to the 2 kyus, but has homogeneous versions
     * the "not hard" is further so more interesting as a companion for the 2 kyus, but as more languages that aren't consistent with each other and have generally not the random tests.
 
+## Tap Code
+- [ ] [Tap Code Translation](https://www.codewars.com/kata/605f5d33f38ca800322cb18f)
+- [ ] [5x5 Tap Code](https://www.codewars.com/kata/56d877bd97c0e584b2000053)
+
+
 ## Trim string
 - [ ] [Trimming a string](https://www.codewars.com/kata/563fb342f47611dae800003c/)
 - [ ] [Truncate a string!](https://www.codewars.com/kata/57af26297f75b57d1f000225)
