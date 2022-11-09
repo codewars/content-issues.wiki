@@ -118,6 +118,10 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] https://www.codewars.com/kata/large-factorials
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/exponentiation-of-numbers
 
+## BMI
+- [ ] https://www.codewars.com/kata/57a429e253ba3381850000fb/
+- [ ] https://www.codewars.com/kata/55f810474dc34c5a25000016/
+
 ## BrainFuck Sort the input
 - [ ] https://www.codewars.com/kata/582cb38ecd8583b168000114
 - [ ] https://www.codewars.com/kata/596f90c2f468ae8daa00002f
