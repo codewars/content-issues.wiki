@@ -599,6 +599,7 @@ _Suggestions:_
 - [ ] [Two Sum](https://www.codewars.com/kata/52c31f8e6605bcc646000082)
 - [ ] [A Gift well spent](https://www.codewars.com/kata/54554846126a002d5b000854/) - Noticed that this kata is basically Two Sum, differences are that it asks for a specific valid pair of indices (the one with lowest first index) while Two Sum accepts any valid pair of indices, it also has inputs with no valid answers (requiring to return None etc). Also it is ranked 7 kyu vs 6 kyu for Two Sum.
 - [ ] [Sum of Pairs](https://www.codewars.com/kata/54d81488b981293527000c8f) - 5 kyu, basically the same but requires returning the values themselves that sum to target rather than their indices. Requires returning the pair whose second element has lowest index. Has inputs with no valid answers.
+- [ ] [Get Indices of Item Weights](https://www.codewars.com/kata/5959c8784787d0c51100020f) - 6 kyu, Ruby only, 63% satisfaction. The same requirements as in "A Gift well spent".
 
 ## Vector class (dedicated issue: #121)
 
