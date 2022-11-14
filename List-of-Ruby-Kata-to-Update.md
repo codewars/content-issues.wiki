@@ -631,7 +631,6 @@ These are grouped by the translator unless the translator only did one.
 1. [Yes No Yes No](https://www.codewars.com/kata/573c84bf0addf9568d001299/ruby)
 1. [You are a Cube!](https://www.codewars.com/kata/57da5365a82a1998440000a9/ruby)
 1. [Zebulan's Nightmare](https://www.codewars.com/kata/570fd7ad34e6130455001835/ruby)
-1. [altERnaTIng cAsE <=> ALTerNAtiNG CaSe](https://www.codewars.com/kata/56efc695740d30f963000557/ruby)
 1. [draw me a chessboard](https://www.codewars.com/kata/56242b89689c35449b000059/ruby)
 1. [filterEvenLengthWords](https://www.codewars.com/kata/59564f3bcc15b5591a00004a/ruby)
 1. [longest_palindrome](https://www.codewars.com/kata/54bb6f887e5a80180900046b/ruby)
