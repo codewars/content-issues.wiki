@@ -83,7 +83,6 @@ Any help is appreciated!
 1. [How many urinals are free?](https://www.codewars.com/kata/5e2733f0e7432a000fb5ecc4/php)
 1. [How Much?](https://www.codewars.com/kata/55b4d87a3766d9873a0000d4/php)
 1. [Human readable duration format](https://www.codewars.com/kata/52742f58faf5485cae000b9a/php)
-1. [Human Readable Time](https://www.codewars.com/kata/52685f7382004e774f0001f7/php)
 1. [Hungry Hippos](https://www.codewars.com/kata/590300eb378a9282ba000095/php)
 1. [Implement the (Unnormalized) Cardinal Sine](https://www.codewars.com/kata/5963a29980509479cd000075/php)
 1. [IP Validation](https://www.codewars.com/kata/515decfd9dcfc23bb6000006/php)
