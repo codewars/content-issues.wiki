@@ -2250,7 +2250,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Simple Fun #14: Line Up](https://www.codewars.com/kata/5884658d02accbd0a7000039/python)
 1. [Simple Fun #140: Circle Slash](https://www.codewars.com/kata/58a6ac309b5762b7aa000030/python)
 1. [Simple Fun #141: Hamming Distance](https://www.codewars.com/kata/58a6af7e8c08b1e9c40001c1/python)
-1. [Simple Fun #142: Mobius function](https://www.codewars.com/kata/58aa5d32c9eb04d90b000107/python)
 1. [Simple Fun #143: Is Survivor Number?](https://www.codewars.com/kata/58aa6141c9eb047fec000133/python)
 1. [Simple Fun #144: Distinct Digit Year](https://www.codewars.com/kata/58aa68605aab54a26c0001a6/python)
 1. [Simple Fun #145: Table Game](https://www.codewars.com/kata/58aa7f18821a769a7d000190/python)
