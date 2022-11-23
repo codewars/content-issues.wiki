@@ -1950,7 +1950,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Puzzle Fighter](https://www.codewars.com/kata/5a3cbf29ee1aae06160000c9/python)
 1. [Puzzle rotation](https://www.codewars.com/kata/584e8adf660d8c46920000a0/python)
 1. [Pyramid Array](https://www.codewars.com/kata/515f51d438015969f7000013/python)
-1. [Pythagorean Triple](https://www.codewars.com/kata/5951d30ce99cf2467e000013/python)
 1. [Pythagorean Triplets](https://www.codewars.com/kata/59c32c609f0cbce0ea000073/python)
 1. [Python Reflection: Disassembling the secret](https://www.codewars.com/kata/59b5896322f6bbe260002aa0/python)
 1. [Python's Dynamic Classes #1](https://www.codewars.com/kata/55ddb0ea5a133623b6000043/python)
