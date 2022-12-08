@@ -20,7 +20,6 @@ Any help is appreciated!
 1. [Ball and Cups ](https://www.codewars.com/kata/5b715fd11db5ce5912000019/php)
 1. [Basic variable assignment](https://www.codewars.com/kata/50ee6b0bdeab583673000025/php)
 1. [Binary multiple of 3](https://www.codewars.com/kata/54de279df565808f8b00126a/php)
-1. [Bouncing Balls](https://www.codewars.com/kata/5544c7a5cb454edb3c000047/php)
 1. [Brainfuck Translator](https://www.codewars.com/kata/58924f2ca8c628f21a0001a1/php)
 1. [Brick pyramid.](https://www.codewars.com/kata/5836f1bb44ff28b068000ba4/php)
 1. [Buddy Pairs](https://www.codewars.com/kata/59ccf051dcc4050f7800008f/php)
