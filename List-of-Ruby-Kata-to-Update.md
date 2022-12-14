@@ -1578,7 +1578,6 @@ These are grouped by the translator unless the translator only did one.
 1. [Operations With Sets](https://www.codewars.com/kata/5609fd5b44e602b2ff00003a/ruby)
 1. [Share prices](https://www.codewars.com/kata/5603a4dd3d96ef798f000068/ruby)
 1. [Surrounding Primes for a value](https://www.codewars.com/kata/560b8d7106ede725dd0000e2/ruby)
-1. [Take a Number And Sum  Its Digits Raised To The Consecutive Powers And ....¡Eureka!!](https://www.codewars.com/kata/5626b561280a42ecc50000d1/ruby)
 
 ### Insti
 
