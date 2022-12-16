@@ -2201,7 +2201,7 @@ The following failed to update automatically by prepending `const Test = require
 1. [Mean Means](https://www.codewars.com/kata/57c6b44f58da9ea6c20003da/javascript)
 1. ~~[Most consecutive 0's in a row [Code-golf]](https://www.codewars.com/kata/5b901127d0093853470001e7/javascript)~~
 1. [Multiplying numbers as strings: Part II](https://www.codewars.com/kata/5923fbc72eafa9bcff00011a/javascript) -- update available
-1. [Nth Root of a Number Redux](https://www.codewars.com/kata/552679ea44a9e400b600124f/javascript)
+1. [Nth Root of a Number Redux](https://www.codewars.com/kata/552679ea44a9e400b600124f/javascript) -- update available
 1. [one line task : date converter (not that date, the other one)](https://www.codewars.com/kata/5b925cd69cc49d4d87000117/javascript)
 1. [Papers, Please](https://www.codewars.com/kata/59d582cafbdd0b7ef90000a0/javascript)
 1. [Parsing JSON leaves](https://www.codewars.com/kata/59b065ba8173abcf92000135/javascript)
