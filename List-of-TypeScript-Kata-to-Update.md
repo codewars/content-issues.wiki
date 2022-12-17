@@ -1,7 +1,6 @@
 The following kata failed to update to TypeScript 4.9 automatically.
 
 1. [Character with longest consecutive repetition](https://www.codewars.com/kata/586d6cefbcc21eed7a001155/typescript)
-1. [Correct the time-string](https://www.codewars.com/kata/57873ab5e55533a2890000c7/typescript)
 1. [Evaluate mathematical expression](https://www.codewars.com/kata/52a78825cdfc2cfc87000005/typescript)
 1. [Functional SQL](https://www.codewars.com/kata/545434090294935e7d0010ab/typescript)
 1. [Hex Hash Sum](https://www.codewars.com/kata/5ab363ff6a176b29880000dd/typescript)
