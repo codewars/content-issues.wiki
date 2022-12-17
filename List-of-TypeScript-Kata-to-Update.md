@@ -9,7 +9,6 @@ The following kata failed to update to TypeScript 4.9 automatically.
 1. [Learning TypeScript. Mixins](https://www.codewars.com/kata/597277844998c50c9a000051/typescript)
 1. [Looking for a benefactor](https://www.codewars.com/kata/569b5cec755dd3534d00000f/typescript)
 1. [Recursion #1 - Factorial](https://www.codewars.com/kata/5694cb0ec554589633000036/typescript)
-1. [Simple Fun #27: Rectangle Rotation](https://www.codewars.com/kata/5886e082a836a691340000c3/typescript)
 
 
 
