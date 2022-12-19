@@ -5,8 +5,6 @@ The following kata failed to update to TypeScript 4.9 automatically.
 1. [Hex Hash Sum](https://www.codewars.com/kata/5ab363ff6a176b29880000dd/typescript)
 1. [Hide a message in a deck of playing cards](https://www.codewars.com/kata/59b9a92a6236547247000110/typescript)
 1. [Learning TypeScript. Mixins](https://www.codewars.com/kata/597277844998c50c9a000051/typescript)
-1. [Looking for a benefactor](https://www.codewars.com/kata/569b5cec755dd3534d00000f/typescript)
-1. [Recursion #1 - Factorial](https://www.codewars.com/kata/5694cb0ec554589633000036/typescript)
 
 
 
