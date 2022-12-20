@@ -2172,6 +2172,16 @@ Though they should've been removed already anyway since `bignumber.js` is instal
 1. [Zonk game](https://www.codewars.com/kata/53837b8c94c170e55f000811/javascript)
 
 
+## List of Node 12.x Kata
+
+The following failed to upgrade to Node 14.x/18.x automatically.
+
+1. [Ludicrous Coloured Triangles](https://codewars.com/kata/5b84d6d6b2f82f34d00000d7/javascript)
+1. [Bresenham Circle Algorithm](https://codewars.com/kata/5f32db85c6197b0017ff6b47/javascript)
+1. [Two Become One - Self-extracting image](https://codewars.com/kata/60cec7b3068ae6002582a93e/javascript)
+1. [Impossible Palindrome Regex](https://codewars.com/kata/610b9a6a5474ea0056879f56/javascript)
+
+
 ## List of Node 10.x kata
 
 The following failed to update automatically by prepending `const Test = require('@codewars/test-compat');` to tests.
