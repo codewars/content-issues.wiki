@@ -2171,6 +2171,12 @@ Though they should've been removed already anyway since `bignumber.js` is instal
 1. [Ziggurat Ride of Fortune](https://www.codewars.com/kata/5a8cacb2d5261f53ec0031f3/javascript)
 1. [Zonk game](https://www.codewars.com/kata/53837b8c94c170e55f000811/javascript)
 
+## List of Node 14.x Kata
+
+The following failed to upgrade to Node 18.x automatically.
+
+1. [Word, char and line count](https://codewars.com/kata/5286a298f8fc1b7667000c1c/javascript)
+1. [Codewars Leaderboard](https://codewars.com/kata/5a57d101cadebf03d40000b9/javascript)
 
 ## List of Node 12.x Kata
 
