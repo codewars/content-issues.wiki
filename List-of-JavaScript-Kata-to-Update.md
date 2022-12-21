@@ -2225,7 +2225,7 @@ The following failed to update automatically by prepending `const Test = require
 1. [Save the Spice Harvester (Dune Universe)](https://www.codewars.com/kata/587d7544f1be39c48c000109/javascript)
 1. [Simple Fun #242: Caesar Box Cipher Encoding](https://www.codewars.com/kata/590a853a093675b283000008/javascript)
 1. [Simple Fun #379: Division](https://www.codewars.com/kata/5a125226ffe75ff829000040/javascript)
-1. [Simpler Interactive Interpreter](https://www.codewars.com/kata/53005a7b26d12be55c000243/javascript)
+1. [Simpler Interactive Interpreter](https://www.codewars.com/kata/53005a7b26d12be55c000243/javascript) -- update available
 1. ~~[Sorting Dictionaries](https://www.codewars.com/kata/53da6a7e112bd15cbc000012/javascript)~~
 1. [splicing](https://www.codewars.com/kata/52f29bab392fb83e0d000656/javascript)
 1. ~~[Sqrt approximation](https://www.codewars.com/kata/52ecde1244751a799b00018a/javascript)~~
