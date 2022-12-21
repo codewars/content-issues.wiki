@@ -2198,7 +2198,7 @@ The following failed to update automatically by prepending `const Test = require
 1. [longest_palindrome](https://www.codewars.com/kata/54bb6f887e5a80180900046b/javascript)
 1. [Mad Mathematician's Calculator (Basic Version)](https://www.codewars.com/kata/5a60b017fd56cb469e000279/javascript)
 1. [Mad Mathematician's Calculator (Hardcore Version)](https://www.codewars.com/kata/5a42497e55519ef5c5000015/javascript)
-1. [Mean Means](https://www.codewars.com/kata/57c6b44f58da9ea6c20003da/javascript)
+1. [Mean Means](https://www.codewars.com/kata/57c6b44f58da9ea6c20003da/javascript) -- update available
 1. [one line task : date converter (not that date, the other one)](https://www.codewars.com/kata/5b925cd69cc49d4d87000117/javascript)
 1. [Papers, Please](https://www.codewars.com/kata/59d582cafbdd0b7ef90000a0/javascript)
 1. [Save the Spice Harvester (Dune Universe)](https://www.codewars.com/kata/587d7544f1be39c48c000109/javascript) -- update available
