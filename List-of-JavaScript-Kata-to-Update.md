@@ -2214,7 +2214,7 @@ The following failed to update automatically by prepending `const Test = require
 1. [Mad Mathematician's Calculator (Basic Version)](https://www.codewars.com/kata/5a60b017fd56cb469e000279/javascript)
 1. [Mad Mathematician's Calculator (Hardcore Version)](https://www.codewars.com/kata/5a42497e55519ef5c5000015/javascript)
 1. ~~[Maximum and minimum](https://www.codewars.com/kata/59c0cd4f46038781010000ac/javascript)~~
-1. [Mean Means](https://www.codewars.com/kata/57c6b44f58da9ea6c20003da/javascript)
+1. [Mean Means](https://www.codewars.com/kata/57c6b44f58da9ea6c20003da/javascript) -- update available
 1. ~~[Most consecutive 0's in a row [Code-golf]](https://www.codewars.com/kata/5b901127d0093853470001e7/javascript)~~
 1. ~~[Multiplying numbers as strings: Part II](https://www.codewars.com/kata/5923fbc72eafa9bcff00011a/javascript)~~
 1. ~~[Nth Root of a Number Redux](https://www.codewars.com/kata/552679ea44a9e400b600124f/javascript)~~
