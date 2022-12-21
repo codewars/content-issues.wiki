@@ -2228,7 +2228,7 @@ The following failed to update automatically by prepending `const Test = require
 1. [Simpler Interactive Interpreter](https://www.codewars.com/kata/53005a7b26d12be55c000243/javascript)
 1. ~~[Sorting Dictionaries](https://www.codewars.com/kata/53da6a7e112bd15cbc000012/javascript)~~
 1. [splicing](https://www.codewars.com/kata/52f29bab392fb83e0d000656/javascript)
-1. [Sqrt approximation](https://www.codewars.com/kata/52ecde1244751a799b00018a/javascript) -- update available
+1. ~~[Sqrt approximation](https://www.codewars.com/kata/52ecde1244751a799b00018a/javascript)~~
 1. [Stable Weight Arrangement](https://www.codewars.com/kata/5d6eef37f257f8001c886d97/javascript) -- fix available
 1. [The Coins of Ter | Round to the Next N](https://www.codewars.com/kata/55d38b959f9c33f3fb00007d/javascript)
 1. [Type Checking](https://www.codewars.com/kata/54149054c1f3a6675b0009c2/javascript)
