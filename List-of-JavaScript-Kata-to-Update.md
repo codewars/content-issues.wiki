@@ -2175,7 +2175,7 @@ Though they should've been removed already anyway since `bignumber.js` is instal
 
 The following failed to upgrade to Node 18.x automatically.
 
-1. [Word, char and line count](https://codewars.com/kata/5286a298f8fc1b7667000c1c/javascript)
+1. [Word, char and line count](https://codewars.com/kata/5286a298f8fc1b7667000c1c/javascript) -- update available
 
 ## List of Node 12.x Kata
 
