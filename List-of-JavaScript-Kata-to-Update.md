@@ -2205,5 +2205,5 @@ The following failed to update automatically by prepending `const Test = require
 1. [Simple Fun #242: Caesar Box Cipher Encoding](https://www.codewars.com/kata/590a853a093675b283000008/javascript) -- update available
 1. [Simple Fun #379: Division](https://www.codewars.com/kata/5a125226ffe75ff829000040/javascript) -- update available
 1. [splicing](https://www.codewars.com/kata/52f29bab392fb83e0d000656/javascript)
-1. [Stable Weight Arrangement](https://www.codewars.com/kata/5d6eef37f257f8001c886d97/javascript) -- fix available
+1. ~~[Stable Weight Arrangement](https://www.codewars.com/kata/5d6eef37f257f8001c886d97/javascript)~~
 1. ~~[The Coins of Ter | Round to the Next N](https://www.codewars.com/kata/55d38b959f9c33f3fb00007d/javascript)~~
