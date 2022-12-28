@@ -2179,7 +2179,7 @@ The following failed to upgrade to Node 14.x/18.x automatically.
 
 1. [Bresenham Circle Algorithm](https://www.codewars.com/kata/5f32db85c6197b0017ff6b47/javascript)
 1. [Ludicrous Coloured Triangles](https://www.codewars.com/kata/5b84d6d6b2f82f34d00000d7/javascript)
-1. [Two Become One - Self-extracting image](https://www.codewars.com/kata/60cec7b3068ae6002582a93e/javascript)
+
 
 ## List of Node 10.x kata
 
