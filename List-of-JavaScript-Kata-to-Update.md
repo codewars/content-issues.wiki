@@ -530,7 +530,6 @@ Though they should've been removed already anyway since `bignumber.js` is instal
 1. [Defeat the Elemental Titans](https://www.codewars.com/kata/583d71ff28a0c08ee70003fc/javascript)
 1. [Defend your castle](https://www.codewars.com/kata/574b00f499d8f8fe1e0013bb/javascript)
 1. [Deferred Objects](https://www.codewars.com/kata/53da21d54a51689580000e42/javascript)
-1. [Defuse the bombs!](https://www.codewars.com/kata/54d558c72a5e542c0600060f/javascript)
 1. [Déjà vu Duplicates](https://www.codewars.com/kata/547f601b4a437a2048000981/javascript)
 1. [Delete occurrences of an element if it occurs more than n times](https://www.codewars.com/kata/554ca54ffa7d91b236000023/javascript)
 1. [Deletion in an array](https://www.codewars.com/kata/5505552bd181b990d9000caf/javascript)
