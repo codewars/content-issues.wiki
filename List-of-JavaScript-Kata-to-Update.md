@@ -1100,7 +1100,6 @@ Though they should've been removed already anyway since `bignumber.js` is instal
 1. [Loose Change!](https://www.codewars.com/kata/57e1857d333d8e0f76002169/javascript)
 1. [Lost number in number sequence](https://www.codewars.com/kata/595aa94353e43a8746000120/javascript)
 1. [Lottery machine](https://www.codewars.com/kata/5832db03d5bafb7d96000107/javascript)
-1. [Lottery Ticket](https://www.codewars.com/kata/57f625992f4d53c24200070e/javascript)
 1. [Lowercase strings in array](https://www.codewars.com/kata/5729fa716c7d26dc84000040/javascript)
 1. [Lowest product of 4 consecutive numbers](https://www.codewars.com/kata/554e52e7232cdd05650000a0/javascript)
 1. [LRU Cache](https://www.codewars.com/kata/53b406e67040e51e17000c0a/javascript)
