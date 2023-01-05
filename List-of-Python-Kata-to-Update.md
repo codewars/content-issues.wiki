@@ -1470,7 +1470,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Lord Achour 10's financial balance](https://www.codewars.com/kata/5952d4466cb40b279500007e/python)
 1. [Lorraine Wants to Win the TV Contest](https://www.codewars.com/kata/562dbaf65d4ab6685c0000ed/python)
 1. [Lottery machine](https://www.codewars.com/kata/5832db03d5bafb7d96000107/python)
-1. [Lottery Ticket](https://www.codewars.com/kata/57f625992f4d53c24200070e/python)
 1. [LOTTO 6 aus 49 - 6 of 49](https://www.codewars.com/kata/57a98e8172292d977b000079/python)
 1. [Love Percentages](https://www.codewars.com/kata/58b0119997cabe92780000bb/python)
 1. [Lowest product of 4 consecutive numbers](https://www.codewars.com/kata/554e52e7232cdd05650000a0/python)
