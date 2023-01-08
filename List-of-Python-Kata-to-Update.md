@@ -1549,7 +1549,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Message from Aliens](https://www.codewars.com/kata/598980a41e55117d93000015/python)
 1. [Method For Counting Total Occurence Of Specific Digits](https://www.codewars.com/kata/56311e4fdd811616810000ce/python)
 1. [Metric Units - 1](https://www.codewars.com/kata/5264f5685fda8ed370000265/python)
-1. [Micro Optimization: Digit Sum](https://www.codewars.com/kata/59a2af923203e8220b00008f/python)
 1. [Mid-Endian numbers](https://www.codewars.com/kata/5b3e3ca99c9a75a62400016d/python)
 1. [Midpoint Sum](https://www.codewars.com/kata/54d3bb4dfc75996c1c000c6d/python)
 1. [Miles per gallon to kilometers per liter](https://www.codewars.com/kata/557b5e0bddf29d861400005d/python)
