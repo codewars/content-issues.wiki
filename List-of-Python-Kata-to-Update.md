@@ -41,7 +41,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [/*  Strip my Comments  */](https://www.codewars.com/kata/559abfbe866963ca00000032/python)
 1. [# 2 Sequences: Pure Odd Digit Perfect Cubic (P.O.D.P.C)](https://www.codewars.com/kata/59f04228e63f8ceb92000038/python)
 1. [# Counting 1: I  Want Some Subsets, Not All!](https://www.codewars.com/kata/591392af88a4994caa0000e0/python)
-1. [#01 - Music theory - Minor/Major chords](https://www.codewars.com/kata/57052ac958b58fbede001616/python)
 1. [#02 - Music Theory - Validate rhythm](https://www.codewars.com/kata/57091b473f1008c03f001a2a/python)
 1. [#1 • A nugget problem](https://www.codewars.com/kata/5e823c4f0ab797001fde366b/python)
 1. [#1 Sequences: Pure Even Digit Perfect Squares (P.E.D.P.S)](https://www.codewars.com/kata/59290e641a640c53d000002c/python)
