@@ -58,7 +58,6 @@ These are grouped by the translator unless the translator only did one.
 
 ### GiacomoSorbi
 
-1. [#01 - Music theory - Minor/Major chords](https://www.codewars.com/kata/57052ac958b58fbede001616/ruby)
 1. [+1 Array](https://www.codewars.com/kata/5514e5b77e6b2f38e0000ca9/ruby)
 1. [/*  Strip my Comments  */](https://www.codewars.com/kata/559abfbe866963ca00000032/ruby)
 1. [1's, 0's and wildcards](https://www.codewars.com/kata/588f3e0dfa74475a2600002a/ruby)
