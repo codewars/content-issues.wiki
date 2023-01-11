@@ -2187,7 +2187,7 @@ The following failed to update automatically by prepending `const Test = require
 1. [Game of Go](https://www.codewars.com/kata/59de9f8ff703c4891900005c/javascript)
 1. [Greedy seller's quotes](https://www.codewars.com/kata/5534c7858f06db29b8000075/javascript) -- update available
 1. [How can I throw an error here?](https://www.codewars.com/kata/5970f479e75b6c00ce000043/javascript) -- update available
-1. [Implementing Object.create](https://www.codewars.com/kata/5366cfe48d004ce19600104b/javascript) -- update available
+1. ~~[Implementing Object.create](https://www.codewars.com/kata/5366cfe48d004ce19600104b/javascript)~~
 1. [Lempel–Ziv–Welch](https://www.codewars.com/kata/55833364a2e09a6887000166/javascript)
 1. [longest_palindrome](https://www.codewars.com/kata/54bb6f887e5a80180900046b/javascript)
 1. [Mad Mathematician's Calculator (Basic Version)](https://www.codewars.com/kata/5a60b017fd56cb469e000279/javascript)
