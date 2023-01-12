@@ -109,7 +109,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Add numbers](https://www.codewars.com/kata/5926d7494b2b1843780001e6/python)
 1. [Adding Fractions](https://www.codewars.com/kata/5816f2580e80c5e075000a4f/python)
 1. [Adding remainders to a list](https://www.codewars.com/kata/5acc3634c6fde760ec0001f7/python)
-1. [Adding values of arrays in a shifted way](https://www.codewars.com/kata/57c7231c484cf9e6ac000090/python)
 1. [Adding words - Part I](https://www.codewars.com/kata/592eaf848c91f248ca000012/python)
 1. [Adding words - Part II](https://www.codewars.com/kata/592eccf7d6a5403edf000aa1/python)
 1. [Address Book by State](https://www.codewars.com/kata/59d0ee709f0cbcf65400003b/python)
