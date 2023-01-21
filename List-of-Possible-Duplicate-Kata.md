@@ -322,6 +322,8 @@ _Suggestion: retire the beta (ruby only) version._
 ## Group consecutive numbers
 - [ ] https://www.codewars.com/kata/559ecfd712d412121000001d
 - [ ] https://www.codewars.com/kata/57d83dfc950d842dcb00005b
+- [ ] https://www.codewars.com/kata/51ba717bb08c1cd60f00002f
+- [ ] https://www.codewars.com/kata/58ab002d68ee07c57b000118
 
 ## Happy Numbers
 
