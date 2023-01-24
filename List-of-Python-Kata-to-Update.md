@@ -2878,7 +2878,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Triple Shiftian Numbers](https://www.codewars.com/kata/56b7526481290c2ff1000c75/python)
 1. [Triple trouble](https://www.codewars.com/kata/55d5434f269c0c3f1b000058/python)
 1. [Trumpness detector](https://www.codewars.com/kata/57829376a1b8d576640000d6/python)
-1. [Truncate a string!](https://www.codewars.com/kata/57af26297f75b57d1f000225/python)
 1. [Tube strike options calculator](https://www.codewars.com/kata/568ade64cfd7a55d9300003e/python)
 1. [Tug-o'-War](https://www.codewars.com/kata/547fb94931cce5f5de00024f/python)
 1. [Turkish National Identity Number](https://www.codewars.com/kata/556021360863a1708900007b/python)
