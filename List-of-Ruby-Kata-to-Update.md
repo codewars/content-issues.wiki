@@ -596,7 +596,6 @@ These are grouped by the translator unless the translator only did one.
 1. [Triple Shiftian Numbers](https://www.codewars.com/kata/56b7526481290c2ff1000c75/ruby)
 1. [Triple trouble](https://www.codewars.com/kata/55d5434f269c0c3f1b000058/ruby)
 1. [Trumpness detector](https://www.codewars.com/kata/57829376a1b8d576640000d6/ruby)
-1. [Truncate a string!](https://www.codewars.com/kata/57af26297f75b57d1f000225/ruby)
 1. [Tube strike options calculator](https://www.codewars.com/kata/568ade64cfd7a55d9300003e/ruby)
 1. [Turkish National Identity Number](https://www.codewars.com/kata/556021360863a1708900007b/ruby)
 1. [Two Joggers](https://www.codewars.com/kata/5274d9d3ebc3030802000165/ruby)
