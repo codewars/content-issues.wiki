@@ -644,7 +644,6 @@ These are grouped by the translator unless the translator only did one.
 
 ### anter69
 
-1. [Bouncy Numbers](https://www.codewars.com/kata/5769a78c6f2dea72b3000027/ruby)
 1. [Build a square](https://www.codewars.com/kata/59a96d71dbe3b06c0200009c/ruby)
 1. [Calculate Derivative #1 - Single Integer Equation](https://www.codewars.com/kata/5a0350c380171ffd7b00012a/ruby)
 1. [Cat and Mouse - 2D Version](https://www.codewars.com/kata/57f8842367c96a89dc00018e/ruby)
