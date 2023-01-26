@@ -474,7 +474,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Codewars API](https://www.codewars.com/kata/5a6b80cb880385a8f7000089/python)
 1. [Codewars Leaderboard](https://www.codewars.com/kata/5a57d101cadebf03d40000b9/python)
 1. [Codewars Leaderboard Climber](https://www.codewars.com/kata/57d28215264276ea010002cf/python)
-1. [Codewars style ranking system](https://www.codewars.com/kata/51fda2d95d6efda45e00004e/python)
 1. [Coding Meetup #17 - Higher-Order Functions Series - Sort by programming language](https://www.codewars.com/kata/583ea278c68d96a5fd000abd/python)
 1. [Coding Meetup #4 - Higher-Order Functions Series - Find the first Python developer](https://www.codewars.com/kata/5827bc50f524dd029d0005f2/python)
 1. [Coding with Squared Strings](https://www.codewars.com/kata/56fcc393c5957c666900024d/python)
