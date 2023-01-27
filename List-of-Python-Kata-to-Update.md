@@ -262,7 +262,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Batman Quotes](https://www.codewars.com/kata/551614eb77dd9ee37100003e/python)
 1. [Battle ships: Sunk damaged or not touched?](https://www.codewars.com/kata/58d06bfbc43d20767e000074/python)
 1. [Battleship field validator](https://www.codewars.com/kata/52bb6539a4cf1b12d90005b7/python)
-1. [BECOME IMMORTAL](https://www.codewars.com/kata/59568be9cc15b57637000054/python)
 1. [Become The Ultimate Phychic](https://www.codewars.com/kata/55b2d9bd2d3e974dfb000030/python)
 1. [Beeramid](https://www.codewars.com/kata/51e04f6b544cf3f6550000c1/python)
 1. [Beggar Thy Neighbour](https://www.codewars.com/kata/58dbea57d6f8f53fec0000fb/python)
