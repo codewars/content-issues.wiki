@@ -7,7 +7,6 @@
 
 This section lists kata that failed to update to Python 3.10 automatically, or was added after the update.
 
-1. [ Maximum  Possible Amount of Lattice Points That May Be Encountered By a Single Laser Beam.](https://www.codewars.com/kata/56ccc33b29aab18ca4001c64/python)
 1. [Consecutive Digit Constraints](https://www.codewars.com/kata/5700f27ec15557962000058c/python)
 1. [Create a one-liner  FTP client with the ftplib](https://www.codewars.com/kata/5b061462af15bebc57000024/python)
 1. [Find Ends of Each Paths](https://www.codewars.com/kata/581418a8c190873d4d0002aa/python)
