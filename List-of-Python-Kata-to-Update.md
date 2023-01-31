@@ -13,7 +13,6 @@ This section lists kata that failed to update to Python 3.10 automatically, or w
 1. [Integer Triangles  Having  One Angle The Double of Another One](https://www.codewars.com/kata/56411486f3486fd9a300001a/python)
 1. [Matunga coins](https://www.codewars.com/kata/59799cb9429e83b7e500010c/python)
 1. [Newton's Method](https://www.codewars.com/kata/61939bc0d066690026006ca5/python)
-1. [Parametric to Rectangular Equation](https://www.codewars.com/kata/5b13530f828fab68820000c4/python)
 1. [Primitive Pythagorean Triples](https://www.codewars.com/kata/5622c008f0d21eb5ca000032/python)
 1. [The Messenger's Oracle](https://www.codewars.com/kata/5f142e6407e8e40010df5998/python)
 1. [Where is the flag?](https://www.codewars.com/kata/61ea23ebb07459202178b1d0/python)
