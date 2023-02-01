@@ -50,7 +50,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [#7 Matrices: Focused on the Contour](https://www.codewars.com/kata/590572de63bfadf5d4000027/python)
 1. [#8 Matrices: Up and Down Sorting For Each Column](https://www.codewars.com/kata/590b8d5cee471472f40000aa/python)
 1. [+1 Array](https://www.codewars.com/kata/5514e5b77e6b2f38e0000ca9/python)
-1. [02. Sum of array's elements](https://www.codewars.com/kata/58f475735e78fde4a2000011/python)
 1. [2 Arrays 1 Sort](https://www.codewars.com/kata/546b22225874d24fbd00005b/python)
 1. [2 numbers, 1 solution ](https://www.codewars.com/kata/58b81b350e8b4275530000c7/python)
 1. [21 Sticks](https://www.codewars.com/kata/5866a58b9cbc02c4f8000cac/python)
