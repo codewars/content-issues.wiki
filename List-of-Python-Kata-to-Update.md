@@ -15,7 +15,6 @@ This section lists kata that failed to update to Python 3.10 automatically, or w
 1. [Newton's Method](https://www.codewars.com/kata/61939bc0d066690026006ca5/python)
 1. [Primitive Pythagorean Triples](https://www.codewars.com/kata/5622c008f0d21eb5ca000032/python)
 1. [The Messenger's Oracle](https://www.codewars.com/kata/5f142e6407e8e40010df5998/python)
-1. [Where is the flag?](https://www.codewars.com/kata/61ea23ebb07459202178b1d0/python)
 1. [Zombie Apocalypse: the Last Number Standing](https://www.codewars.com/kata/5d9b52214a336600216bbd0e/python)
 
 
