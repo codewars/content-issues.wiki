@@ -537,6 +537,7 @@ The third one is just the first two put together
 - [ ] https://www.codewars.com/kata/546dba39fa8da224e8000467/ (6 kyu, 10 languages, +5k completions, 1 opened issue [Ruby update])
 - [ ] https://www.codewars.com/kata/578bf2d8daa01a4ee8000046/ (6 kyu, 7 languages, +1k completions, same issue as previous)
     - similar katas, differ on the format of the output (tuple[count, elem] vs string)
+- [ ] https://www.codewars.com/kata/57d6c3fb950d84fcfb0015c8/ (6 kyu, python only, ~300 completions, no issue (aside of being a duplicate)
 
 ## Sieve
 
