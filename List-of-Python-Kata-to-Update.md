@@ -1,18 +1,69 @@
-- [Update to Python 3.10](#python-310) List of kata stuck in older Python version. Should be prioritized so we can get rid of the older version. Note that updating to decorator syntax is not required.
+- [Update to Python 3.11](#python-311) List of kata stuck in Python 3.10.
+- [Update to Python 3.10](#python-310) List of kata stuck in Python 3.8. Should be prioritized so we can get rid of the older version. Note that updating to decorator syntax is not required.
 - [Update to decorator syntax](#test-framework) List of kata not using the new decorator syntax.
 
 > NOTE: Simply remove the kata from the list after updating.
 
+
+## Python 3.11
+
+This section lists kata that failed to update to Python 3.11 from 3.10 automatically.
+
+1. [ Calculate Fibonacci  return count of digit occurrences](https://www.codewars.com/kata/5779f894ec8832493f00002d/python)
+1. [[Code Golf] blue ball counter](https://www.codewars.com/kata/5e68b3c5a2e8070029f87280/python)
+1. [Area of House from Path of Mouse](https://www.codewars.com/kata/5d2f93da71baf7000fe9f096/python)
+1. [Around Fibonacci: chunks and counts](https://www.codewars.com/kata/59bf943cafcda28e31000130/python)
+1. [Big Big Big Padovan Number ](https://www.codewars.com/kata/5819f1c3c6ab1b2b28000624/python)
+1. [Big Factorial](https://www.codewars.com/kata/54f0d5447872e8ce9f00013d/python)
+1. [Big Generalized Fibonacci numbers](https://www.codewars.com/kata/5d7bb3eda58b36000fcc0bbb/python)
+1. [Byte me!](https://www.codewars.com/kata/636f26f52aae8fcf3fa35819/python)
+1. [Calculate k-th digit of π (Pi) ](https://www.codewars.com/kata/6357205000fba205ed189a52/python)
+1. [Convergents of e](https://www.codewars.com/kata/5a8d63930025e92f4c000086/python)
+1. [Count cubes in a Menger Sponge](https://www.codewars.com/kata/59d28768a25c8c51a6000057/python)
+1. [Count the Domain Names](https://www.codewars.com/kata/595120ac5afb2e5c1d000001/python)
+1. [Currying vs. Partial Application](https://www.codewars.com/kata/53cf7e37e9876c35a60002c9/python)
+1. [Data mining #2](https://www.codewars.com/kata/591748b3f014a2593d0000d9/python)
+1. [Fabergé Easter Eggs crush test](https://www.codewars.com/kata/54cb771c9b30e8b5250011d4/python)
+1. [Fib Factorials](https://www.codewars.com/kata/589926bf7a2a3992050014f1/python)
+1. [Fibonacci Reloaded](https://www.codewars.com/kata/52549d3e19453df56f0000fe/python)
+1. [fibonacci with a broken interpreter](https://www.codewars.com/kata/637d054dca318e60ef4a3830/python)
+1. [How many double digits?](https://www.codewars.com/kata/60fb2e158b940b00191e24fb/python)
+1. [I said the word WOULD instead of  WOULDN'T](https://www.codewars.com/kata/5b4e9d82beb865d4150000b1/python)
+1. [Last digits of N^2 == N](https://www.codewars.com/kata/584dee06fe9c9aef810001e8/python)
+1. [Matrix Exponentiation](https://www.codewars.com/kata/5791bdba3467db61ff000040/python)
+1. [Micro Optimization: Digit Sum](https://www.codewars.com/kata/59a2af923203e8220b00008f/python)
+1. [Number Decoding](https://www.codewars.com/kata/5940ec284aafb87ef3000028/python)
+1. [Numbers with this digit inside](https://www.codewars.com/kata/57ad85bb7cb1f3ae7c000039/python)
+1. [Pack Some Chocolates](https://www.codewars.com/kata/5f5daf1a209a64001183af9b/python)
+1. [Pandas Series 103: Filter Rows From DataFrames That Don't Satisfy Condition](https://www.codewars.com/kata/5ea2baed9345eb001e8ce394/python)
+1. [Perimeter of squares in a rectangle](https://www.codewars.com/kata/559a28007caad2ac4e000083/python)
+1. [pipi Numbers!](https://www.codewars.com/kata/5af27e3ed2ee278c2c0000e2/python)
+1. [Planning a city quarantine](https://www.codewars.com/kata/5edb7119dfc86200246a24fb/python)
+1. [Prime Sextuplets](https://www.codewars.com/kata/57bf7fae3b3164dcac000352/python)
+1. [Primes with Even Digits](https://www.codewars.com/kata/582dcda401f9ccb4f0000025/python)
+1. [Reverse a singly-linked list](https://www.codewars.com/kata/57262ca48565846f33001365/python)
+1. [Shuffle It Up](https://www.codewars.com/kata/5b997b066c77d521880001bd/python)
+1. [Shuffle It Up II](https://www.codewars.com/kata/5bbecf840441ca6d6a000126/python)
+1. [Something similar to RokuLiuYeoseot- Nacci](https://www.codewars.com/kata/5683838837b2d1db32000021/python)
+1. [Squares sequence](https://www.codewars.com/kata/5546180ca783b6d2d5000062/python)
+1. [Sum of all numbers with the same digits (performance edition)](https://www.codewars.com/kata/5eb9a92898f59000184c8e34/python)
+1. [Sum of certain products II](https://www.codewars.com/kata/5715455ae1bf81a64a001671/python)
+1. [The Primes as a Result of the Longest Consecutive Sum  I ](https://www.codewars.com/kata/56e93159f6c72164b700062b/python)
+1. [Time Is Money (number of operations)](https://www.codewars.com/kata/636b03830ae6cd00388cd228/python)
+1. [Turn any word into a beef taco](https://www.codewars.com/kata/59414b46d040b7b8f7000021/python)
+1. [Validate FEN notation](https://www.codewars.com/kata/5e343ecbcd2b84001f5594b9/python)
+1. [Web Polygons](https://www.codewars.com/kata/609243c36e796b003e79e6b5/python)
+1. [Wordle! Cheat bot](https://www.codewars.com/kata/6255e6f2c53cc9001e5ef629/python)
+
+
 ## Python 3.10
 
-This section lists kata that failed to update to Python 3.10 automatically, or was added after the update.
+This section lists kata that failed to update to Python 3.10 or 3.11 automatically.
 
-1. [Consecutive Digit Constraints](https://www.codewars.com/kata/5700f27ec15557962000058c/python)
 1. [Create a one-liner  FTP client with the ftplib](https://www.codewars.com/kata/5b061462af15bebc57000024/python)
 1. [Find Ends of Each Paths](https://www.codewars.com/kata/581418a8c190873d4d0002aa/python)
 1. [Integer Triangles  Having  One Angle The Double of Another One](https://www.codewars.com/kata/56411486f3486fd9a300001a/python)
 1. [Matunga coins](https://www.codewars.com/kata/59799cb9429e83b7e500010c/python)
-1. [Newton's Method](https://www.codewars.com/kata/61939bc0d066690026006ca5/python)
 1. [Primitive Pythagorean Triples](https://www.codewars.com/kata/5622c008f0d21eb5ca000032/python)
 1. [The Messenger's Oracle](https://www.codewars.com/kata/5f142e6407e8e40010df5998/python)
 1. [Zombie Apocalypse: the Last Number Standing](https://www.codewars.com/kata/5d9b52214a336600216bbd0e/python)
