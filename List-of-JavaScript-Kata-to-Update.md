@@ -2184,7 +2184,6 @@ The following failed to upgrade to Node 14.x/18.x automatically.
 The following failed to update automatically by prepending `const Test = require('@codewars/test-compat');` to tests.
 
 1. [Brick by Boring Brick - Mathematical expression  interpreter](https://www.codewars.com/kata/60cc835d382b9000181e2a9a/javascript)
-1. [Game of Go](https://www.codewars.com/kata/59de9f8ff703c4891900005c/javascript)
 1. [Lempel–Ziv–Welch](https://www.codewars.com/kata/55833364a2e09a6887000166/javascript)
 1. [longest_palindrome](https://www.codewars.com/kata/54bb6f887e5a80180900046b/javascript)
 1. [Mad Mathematician's Calculator (Basic Version)](https://www.codewars.com/kata/5a60b017fd56cb469e000279/javascript)
