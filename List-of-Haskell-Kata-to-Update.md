@@ -6,8 +6,8 @@ The following kata are not compatible with the new GHC 9.2.5. Please help with u
 1. ~~[A Rule of Divisibility by 7](https://www.codewars.com/kata/55e6f5e58f7817808e00002e/haskell)~~
 1. [A\*B=B\*A? Prove it!](https://www.codewars.com/kata/5c302f562f6fe300155a1933/haskell)
 1. [A+A=B+B so A=B? Prove it in Haskell!](https://www.codewars.com/kata/60ae5db1639df90055068d20/haskell)
-1. [A+B=B+A? Prove it!](https://www.codewars.com/kata/59db393bc1596bd2b700007f/haskell)
-1. [Abstraction elimination](https://www.codewars.com/kata/601c6f43bee795000d950ed1/haskell)
+1. ~~[A+B=B+A? Prove it!](https://www.codewars.com/kata/59db393bc1596bd2b700007f/haskell)~~
+1. ~~[Abstraction elimination](https://www.codewars.com/kata/601c6f43bee795000d950ed1/haskell)~~
 1. ~~[Alternating between three values](https://www.codewars.com/kata/596776fbb4f24d0d82000141/haskell)~~
 1. ~~[ASCII85 Encoding & Decoding](https://www.codewars.com/kata/5277dc3ff4bfbd9a36000c1c/haskell)~~
 1. ~~[Associative Operation on Range](https://www.codewars.com/kata/608cc9666513cc00192a67a9/haskell)~~
@@ -71,13 +71,13 @@ The following kata are not compatible with the new GHC 9.2.5. Please help with u
 1. ~~[Summing Large Amounts of Numbers](https://www.codewars.com/kata/549c7ae26d86c7c3ed000b87/haskell)~~
 1. ~~[Swap Case Using N](https://www.codewars.com/kata/5f3afc40b24f090028233490/haskell)~~
 1. ~~[Taylor Series](https://www.codewars.com/kata/5db2e08962f03600188654ad/haskell)~~
-1. [Template Haskell: Tuple maker](https://www.codewars.com/kata/59c6fa2886a6fd5f820000b4/haskell)
+1. ~~[Template Haskell: Tuple maker](https://www.codewars.com/kata/59c6fa2886a6fd5f820000b4/haskell)~~
 1. ~~[Ten-Pin Bowling](https://www.codewars.com/kata/5531abe4855bcc8d1f00004c/haskell)~~
 1. ~~[The Great Digital Conflict](https://www.codewars.com/kata/605150ba96ff8c000b6e3df8/haskell)~~
 1. ~~[Tracking Sums in a Process](https://www.codewars.com/kata/56dbb6603e5dd6543c00098d/haskell)~~
 1. ~~[Turn with a Compass](https://www.codewars.com/kata/61a8c3a9e5a7b9004a48ccc2/haskell)~~
 1. ~~[Upside-Down Pyramid Addition...REVERSED!](https://www.codewars.com/kata/5cc1e284ece231001ccf7014/haskell)~~
-1. [Waring's problem](https://www.codewars.com/kata/54c9fa0c7120b55bb500021b/haskell)~~
+1. ~~[Waring's problem](https://www.codewars.com/kata/54c9fa0c7120b55bb500021b/haskell)~~
 1. ~~[What comes after? ](https://www.codewars.com/kata/590f5b4a7bbb3e246000007d/haskell)~~
 1. ~~[Yes No Yes No](https://www.codewars.com/kata/573c84bf0addf9568d001299/haskell)~~
-1. [Yoneda lemma](https://www.codewars.com/kata/5af33bcdde4c7f94a90000b3/haskell)
+1. ~~[Yoneda lemma](https://www.codewars.com/kata/5af33bcdde4c7f94a90000b3/haskell)~~
