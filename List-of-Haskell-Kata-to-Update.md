@@ -1,11 +1,15 @@
 The following kata are not compatible with the new GHC 9.2.5. Please help with updating.
 
 1. [(A+B)+C=A+(B+C)? Prove it!](https://www.codewars.com/kata/5c2fcbcba305ad2c4a91122d/haskell)
+1. [A\*B=B\*A? Prove it!](https://www.codewars.com/kata/5c302f562f6fe300155a1933/haskell)
+1. [A+A=B+B so A=B? Prove it in Haskell!](https://www.codewars.com/kata/60ae5db1639df90055068d20/haskell)
+1. [Count them all!](https://www.codewars.com/kata/5b1bdc2bccef79e948000086/haskell)
+
+These kata have already been updated:
+
 1. ~~[⚠️Fusion  Chamber Shutdown⚠️](https://www.codewars.com/kata/5fde1ea66ba4060008ea5bd9/haskell)~~
 1. ~~[16+18=214](https://www.codewars.com/kata/5effa412233ac3002a9e471d/haskell)~~
 1. ~~[A Rule of Divisibility by 7](https://www.codewars.com/kata/55e6f5e58f7817808e00002e/haskell)~~
-1. [A\*B=B\*A? Prove it!](https://www.codewars.com/kata/5c302f562f6fe300155a1933/haskell)
-1. [A+A=B+B so A=B? Prove it in Haskell!](https://www.codewars.com/kata/60ae5db1639df90055068d20/haskell)
 1. ~~[A+B=B+A? Prove it!](https://www.codewars.com/kata/59db393bc1596bd2b700007f/haskell)~~
 1. ~~[Abstraction elimination](https://www.codewars.com/kata/601c6f43bee795000d950ed1/haskell)~~
 1. ~~[Alternating between three values](https://www.codewars.com/kata/596776fbb4f24d0d82000141/haskell)~~
@@ -19,7 +23,6 @@ The following kata are not compatible with the new GHC 9.2.5. Please help with u
 1. ~~[Church Booleans](https://www.codewars.com/kata/5ac739ed3fdf73d3f0000048/haskell)~~
 1. ~~[City Swim - 2D (TowerFlood And PlainFlood)](https://www.codewars.com/kata/58e77c88fd2d893a77000102/haskell)~~
 1. ~~[Consecutive Vowels in a String](https://www.codewars.com/kata/62a933d6d6deb7001093de16/haskell)~~
-1. [Count them all!](https://www.codewars.com/kata/5b1bdc2bccef79e948000086/haskell)
 1. ~~[Dating with hypergamy](https://www.codewars.com/kata/5f304fb8785c540016b9a97b/haskell)~~
 1. ~~[Easy Diagonal](https://www.codewars.com/kata/559b8e46fa060b2c6a0000bf/haskell)~~
 1. ~~[Enumerable Magic #5- True for Just One?](https://www.codewars.com/kata/54599705cbae2aa60b0011a4/haskell)~~
