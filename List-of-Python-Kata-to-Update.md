@@ -2611,6 +2611,4 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Yuddh - At War!!](https://www.codewars.com/kata/62a89b1e936a4a003d0b659b/python)
 1. [Z-algorithm](https://www.codewars.com/kata/56d30dadc554829d55000578/python)
 1. [Zero Terminated Sum](https://www.codewars.com/kata/5a2d70a6f28b821ab4000004/python)
-1. [Zeros and Ones](https://www.codewars.com/kata/5a00a8b5ffe75f8888000080/python)
 1. [Ziggurat Ride of Fortune](https://www.codewars.com/kata/5a8cacb2d5261f53ec0031f3/python)
-1. [Zombie Apocalypse: the Last Number Standing](https://www.codewars.com/kata/5d9b52214a336600216bbd0e/python)
