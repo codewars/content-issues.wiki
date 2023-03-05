@@ -2231,7 +2231,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Stacked Balls - 3D (square base)](https://www.codewars.com/kata/5bb493932ce53339dc0000c2/python)
 1. [Statistics for an Athletic Association](https://www.codewars.com/kata/55b3425df71c1201a800009c/python)
 1. [Statistics in Kata 1: OR case - Unfair dice](https://www.codewars.com/kata/575eac1f484486d4600000b2/python)
-1. [Statistics in Kata 2: AND case - Ball bags](https://www.codewars.com/kata/576a527ea25aae70b7000c77/python)
 1. [Stem-and-leaf plot](https://www.codewars.com/kata/5cc80fbe701f0d001136e5eb/python)
 1. [Steps in k-primes](https://www.codewars.com/kata/5a48948e145c46820b00002f/python)
 1. [Stern-Brocot Sequence Part I](https://www.codewars.com/kata/59986011d85bdd7fd7000621/python)
