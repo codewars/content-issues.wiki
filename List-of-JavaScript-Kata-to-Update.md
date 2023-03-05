@@ -1760,7 +1760,6 @@ Though they should've been removed already anyway since `bignumber.js` is instal
 1. [Stargate SG-1: Cute and Fuzzy (Improved version)](https://www.codewars.com/kata/59669eba1b229e32a300001a/javascript)
 1. [Statistics - Fundamentals](https://www.codewars.com/kata/56c31c6ec44a3ab033000eaf/javascript)
 1. [Statistics for an Athletic Association](https://www.codewars.com/kata/55b3425df71c1201a800009c/javascript)
-1. [Statistics in Kata 2: AND case - Ball bags](https://www.codewars.com/kata/576a527ea25aae70b7000c77/javascript)
 1. [Steer the Ship](https://www.codewars.com/kata/5a36f95fb6486a3b4300009d/javascript)
 1. [Steps in k-primes](https://www.codewars.com/kata/5a48948e145c46820b00002f/javascript)
 1. [Steven's Password Decryption](https://www.codewars.com/kata/53e20276af0d91c206000972/javascript)
