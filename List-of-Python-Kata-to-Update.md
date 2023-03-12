@@ -1137,7 +1137,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Interactive Dictionary](https://www.codewars.com/kata/57a93f93bb9944516d0000c1/python)
 1. [Interlace an arbitrary Number of Strings](https://www.codewars.com/kata/5836ebe4f7e1c56e1a000033/python)
 1. [Interlaced Spiral Cipher](https://www.codewars.com/kata/5a24a35a837545ab04001614/python)
-1. [International Morse Code Encryption](https://www.codewars.com/kata/55b8c0276a7930249e00003c/python)
 1. [Interweaving strings and removing digits](https://www.codewars.com/kata/588a7d45019c42be61000009/python)
 1. [Intro to Statistics - Part 1: A Five figure summary](https://www.codewars.com/kata/555c7fa8d8cb57834a000028/python)
 1. [Intro to Statistics - Part 2: Boxplots](https://www.codewars.com/kata/55636d7b9cc0d8a79e00009b/python)
