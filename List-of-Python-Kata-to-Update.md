@@ -19,8 +19,6 @@ This section lists kata that failed to update to Python 3.11 from 3.10 automatic
 1. [Byte me!](https://www.codewars.com/kata/636f26f52aae8fcf3fa35819/python)
 1. [Calculate k-th digit of π (Pi) ](https://www.codewars.com/kata/6357205000fba205ed189a52/python)
 1. [Convergents of e](https://www.codewars.com/kata/5a8d63930025e92f4c000086/python)
-1. [Count cubes in a Menger Sponge](https://www.codewars.com/kata/59d28768a25c8c51a6000057/python)
-1. [Count the Domain Names](https://www.codewars.com/kata/595120ac5afb2e5c1d000001/python)
 1. [Currying vs. Partial Application](https://www.codewars.com/kata/53cf7e37e9876c35a60002c9/python)
 1. [Data mining #2](https://www.codewars.com/kata/591748b3f014a2593d0000d9/python)
 1. [Fabergé Easter Eggs crush test](https://www.codewars.com/kata/54cb771c9b30e8b5250011d4/python)
