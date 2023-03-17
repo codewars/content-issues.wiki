@@ -41,7 +41,6 @@ Any help is appreciated!
 1. [Counting Duplicates](https://www.codewars.com/kata/54bf1c2cd5b56cc47f0007a1/php)
 1. [Creating a custom PHP stream wrapper](https://www.codewars.com/kata/5e45099685b5c10030a18252/php)
 1. [Debug the functions EASY](https://www.codewars.com/kata/5844a422cbd2279a0c000281/php)
-1. [Determine offspring sex based on genes XX and XY chromosomes](https://www.codewars.com/kata/56530b444e831334c0000020/php)
 1. [Divide numbers as strings](https://www.codewars.com/kata/598dba93700c2c0f470000dc/php)
 1. [Domain name validator](https://www.codewars.com/kata/5893933e1a88084be10001a3/php)
 1. [Don't rely on luck.](https://www.codewars.com/kata/5268af3872b786f006000228/php)
