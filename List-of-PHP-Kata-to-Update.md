@@ -151,7 +151,6 @@ Any help is appreciated!
 1. [Simple consecutive pairs](https://www.codewars.com/kata/5a3e1319b6486ac96f000049/php)
 1. [Simple Fun #151: Rocks](https://www.codewars.com/kata/58acf6c20b3b251d6d00002d/php)
 1. [Simple Fun #87: Shuffled Array](https://www.codewars.com/kata/589573e3f0902e8919000109/php)
-1. [Simple multiplication](https://www.codewars.com/kata/583710ccaa6717322c000105/php)
 1. [Simplifying multilinear polynomials](https://www.codewars.com/kata/55f89832ac9a66518f000118/php)
 1. [Smallest possible sum ](https://www.codewars.com/kata/52f677797c461daaf7000740/php)
 1. [Snakes and Ladders](https://www.codewars.com/kata/587136ba2eefcb92a9000027/php)
