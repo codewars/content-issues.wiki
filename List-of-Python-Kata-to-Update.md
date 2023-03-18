@@ -1206,7 +1206,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Kooka-Counter](https://www.codewars.com/kata/58e8cad9fd89ea0c6c000258/python)
 1. [Krazy King Blackjack](https://www.codewars.com/kata/57bb798756449dea77000020/python)
 1. [Lambdas as a mechanism for Open/Closed](https://www.codewars.com/kata/53574972e727385ad10002ca/python)
-1. [Land perimeter](https://www.codewars.com/kata/5839c48f0cf94640a20001d3/python)
 1. [Langton's ant](https://www.codewars.com/kata/58e6996019af2cff71000081/python)
 1. [Langton's Ant - Advanced Version](https://www.codewars.com/kata/5c99553d5c67244b60cb5722/python)
 1. [Largest Elements](https://www.codewars.com/kata/53d32bea2f2a21f666000256/python)
