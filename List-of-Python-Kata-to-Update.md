@@ -799,7 +799,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Find  Cracker.](https://www.codewars.com/kata/59f70440bee845599c000085/python)
 1. [Find a Bunch of Common Elements of Two Lists in a Certain Range](https://www.codewars.com/kata/58161c5ac7e37d17fc00002f/python)
 1. [Find Added ](https://www.codewars.com/kata/58de77a2c19f096a5a00013f/python)
-1. [Find all non-consecutive numbers](https://www.codewars.com/kata/58f8b35fda19c0c79400020f/python)
 1. [Find all occurrences of an element in an array](https://www.codewars.com/kata/59a9919107157a45220000e1/python)
 1. [Find all possible number combos that sum to a number](https://www.codewars.com/kata/555b1890a75b930e63000023/python)
 1. [Find All the Possible Numbers Multiple of 3 with the Digits of a Positive Integer.](https://www.codewars.com/kata/5828b9455421a4a4e8000007/python)
