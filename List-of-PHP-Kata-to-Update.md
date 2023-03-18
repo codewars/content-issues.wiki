@@ -16,7 +16,6 @@ Any help is appreciated!
 
 1. ['Magic' recursion call depth number](https://www.codewars.com/kata/5c1b23aa34fb628f2e000043/php)
 1. [Address Book by State](https://www.codewars.com/kata/59d0ee709f0cbcf65400003b/php)
-1. [Alphabet war](https://www.codewars.com/kata/59377c53e66267c8f6000027/php)
 1. [Basic variable assignment](https://www.codewars.com/kata/50ee6b0bdeab583673000025/php)
 1. [Binary multiple of 3](https://www.codewars.com/kata/54de279df565808f8b00126a/php)
 1. [Brainfuck Translator](https://www.codewars.com/kata/58924f2ca8c628f21a0001a1/php)
