@@ -1098,7 +1098,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Ideal electron distribution](https://www.codewars.com/kata/59175441e76dc9f9bc00000f/python)
 1. [Identify the array's ordering](https://www.codewars.com/kata/57f669477c9a2b1b9700022d/python)
 1. [Identifying Top Users  and their Corresponding Purchases On a Website](https://www.codewars.com/kata/5838b5eb1adeb6b7220000f5/python)
-1. [If you can read this...](https://www.codewars.com/kata/586538146b56991861000293/python)
 1. [Image host filename generator](https://www.codewars.com/kata/586a933fc66d187b6e00031a/python)
 1. [Image Processing: Gaussian Blurring](https://www.codewars.com/kata/5841e48ca87f76b5e700011a/python)
 1. [Imaginary Base Conversion](https://www.codewars.com/kata/583a47342fb0ba1418000060/python)
