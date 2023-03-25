@@ -35,7 +35,6 @@ Any help is appreciated!
 1. [Color Choice](https://www.codewars.com/kata/55be10de92aad5ef28000023/php)
 1. [Connect 4](https://www.codewars.com/kata/586c0909c1923fdb89002031/php)
 1. [Convert string to camel case](https://www.codewars.com/kata/517abf86da9663f1d2000003/php)
-1. [Coordinates Validator](https://www.codewars.com/kata/5269452810342858ec000951/php)
 1. [Count up the points for the 7 Wonders board game! Easy version](https://www.codewars.com/kata/5adadcb36edb07df5600092e/php)
 1. [Counting Duplicates](https://www.codewars.com/kata/54bf1c2cd5b56cc47f0007a1/php)
 1. [Creating a custom PHP stream wrapper](https://www.codewars.com/kata/5e45099685b5c10030a18252/php)
