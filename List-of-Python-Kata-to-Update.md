@@ -1965,7 +1965,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Simple Fun #187: Does Fred Need A Houseboat?](https://www.codewars.com/kata/58bf72b02d1c7c18d9000127/python)
 1. [Simple Fun #188: Slogans](https://www.codewars.com/kata/58bf79fdc8bd4432d6000029/python)
 1. [Simple Fun #189: Plant Doubling](https://www.codewars.com/kata/58bf97cde4a5edfd4f00008d/python)
-1. [Simple Fun #19: Count Black Cells](https://www.codewars.com/kata/588475d575431d0a0e000023/python)
 1. [Simple Fun #190: Folding Paper](https://www.codewars.com/kata/58bfa1ea43fadb41840000b4/python)
 1. [Simple Fun #191: Sum Of Regular Numbers](https://www.codewars.com/kata/58c20c8d61aefc518f0000fd/python)
 1. [Simple Fun #192: Three Details](https://www.codewars.com/kata/58c212c6f130b7c4660000a5/python)
