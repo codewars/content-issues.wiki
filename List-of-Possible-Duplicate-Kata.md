@@ -433,6 +433,10 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] [The Office III - Broken Photocopier](https://www.codewars.com/kata/57ed56657b45ef922300002b) (2,634 completions, 10 languages)
  - Same kata (swap '1' and '0' in a binary string)
 
+## Paginating a huge book / Rocks
+- [ ] [Paginating a huge book](https://www.codewars.com/kata/55905b7597175ffc1a00005a)
+- [ ] [Simple Fun #151: Rocks](https://www.codewars.com/kata/58acf6c20b3b251d6d00002d)
+
 ## Pairs of integers
 - [ ] [Pairs of integers from 0 to n](https://www.codewars.com/kata/588e27b7d1140d31cb000060) (7 kyu, ~1550 completions, 7 languages)
 - [ ] [Pairs of integers from m to n](https://www.codewars.com/kata/588e2a1ad1140d31cb00008c) (7 kyu, ~1800 completions, 5 languages)
