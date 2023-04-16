@@ -73,7 +73,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [(m, k)-Perfect Number](https://www.codewars.com/kata/5597ca93d5b5b37db8000066/python)
 1. [[Code War] The Weapon Factory: Assembly Line](https://www.codewars.com/kata/5bfa7ba46cbbc6bebf000139/python)
 1. [[Geometry A-1.1] Modify point location detector to handle zero-length vectors and precision errors [DRY]](https://www.codewars.com/kata/5550f37131caf073b8000025/python)
-1. [[Geometry A-1]  Locate point - to the right, to the left or on the vector?](https://www.codewars.com/kata/554c8a93e466e794fe000001/python)
 1. [[Geometry A-3] Does point belong to the vector? [DRY]](https://www.codewars.com/kata/554e5ef27daf4082f6000071/python)
 1. [[Geometry B -1] Point in a triangle?](https://www.codewars.com/kata/55675eb82a2ca0bcd300006d/python)
 1. [[Minecraft Series #2] Minimum amount of fuel needed to get some iron ingots](https://www.codewars.com/kata/583a02740b0a9fdf5900007c/python)
