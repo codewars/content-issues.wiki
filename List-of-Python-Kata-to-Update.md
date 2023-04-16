@@ -90,7 +90,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [#8 Matrices: Up and Down Sorting For Each Column](https://www.codewars.com/kata/590b8d5cee471472f40000aa/python)
 1. [2 Arrays 1 Sort](https://www.codewars.com/kata/546b22225874d24fbd00005b/python)
 1. [21 Sticks](https://www.codewars.com/kata/5866a58b9cbc02c4f8000cac/python)
-1. [2D / 1D array coordinates mapping](https://www.codewars.com/kata/588dd9c3dc49de0bd400016d/python)
 1. [2D Cellular Neighbourhood](https://www.codewars.com/kata/5b2e5a02a454c82fb9000048/python)
 1. [2D Cellular Neighbourhood - Part 2](https://www.codewars.com/kata/5b315b8ca454c8c5b40003a2/python)
 1. [2D list by the sequential integers](https://www.codewars.com/kata/5a8897d4ba1bb5f266000057/python)
