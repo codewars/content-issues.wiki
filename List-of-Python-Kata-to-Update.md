@@ -272,7 +272,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Binary Simulation](https://www.codewars.com/kata/5cb9f138b5c9080019683864/python)
 1. [Binary sXORe](https://www.codewars.com/kata/56d3e702fc231fdf72001779/python)
 1. [Binary to string](https://www.codewars.com/kata/5ab3495595df9ec78f0000b4/python)
-1. [Binary to Text (ASCII) Conversion](https://www.codewars.com/kata/5583d268479559400d000064/python)
 1. [Binary Tree Compare](https://www.codewars.com/kata/55847fcd3e7dadc9f800005f/python)
 1. [Binding of Algebraic Data Types](https://www.codewars.com/kata/5e4cf596dc3099002a30cbb1/python)
 1. [Bingo Card](https://www.codewars.com/kata/566d5e2e57d8fae53c00000c/python)
