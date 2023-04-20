@@ -1091,7 +1091,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Increasing Numbers with N Digits](https://www.codewars.com/kata/57698ec6dd8944888e000110/python)
 1. [Indexed capitalization](https://www.codewars.com/kata/59cfc09a86a6fdf6df0000f1/python)
 1. [Inertial Array](https://www.codewars.com/kata/59a151c53f64cdd94c00008f/python)
-1. [Infected Zeroes](https://www.codewars.com/kata/5a511db1b3bfa8f45b000098/python)
 1. [Infinite continued fractions](https://www.codewars.com/kata/63178f6f358563cdbe128886/python)
 1. [Initialize my name](https://www.codewars.com/kata/5768a693a3205e1cc100071f/python)
 1. [Inner Calls In Recursion I](https://www.codewars.com/kata/5737f14449fc581de9001845/python)
