@@ -56,7 +56,6 @@ Any help is appreciated!
 1. [Filter valid romans](https://www.codewars.com/kata/58334362c5637ad0bb0001c2/php)
 1. [Financing Plan on Planet XY140Z-n](https://www.codewars.com/kata/559ce00b70041bc7b600013d/php)
 1. [Find all pairs](https://www.codewars.com/kata/5c55ad8c9d76d41a62b4ede3/php)
-1. [Find the odd int](https://www.codewars.com/kata/54da5a58ea159efa38000836/php)
 1. [Find The Parity Outlier](https://www.codewars.com/kata/5526fc09a1bbd946250002dc/php)
 1. [Find the smallest integer in the array](https://www.codewars.com/kata/55a2d7ebe362935a210000b2/php)
 1. [Find twins](https://www.codewars.com/kata/5834315e06f227a6ac000099/php)
