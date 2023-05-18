@@ -172,7 +172,6 @@ Any help is appreciated!
 1. [We are Family](https://www.codewars.com/kata/5b602842146a2862d9000085/php)
 1. [Weight for weight](https://www.codewars.com/kata/55c6126177c9441a570000cc/php)
 1. [Which x for that sum?](https://www.codewars.com/kata/5b1cd19fcd206af728000056/php)
-1. [Who likes it?](https://www.codewars.com/kata/5266876b8f4bf2da9b000362/php)
 
 After changing assertEquals with assertSame to avoid [this problem](https://github.com/codewars/content-issues/issues/99) some katas failed the automatic change and require manual editing:
 1. [A Rule of Divisibility by 7](https://www.codewars.com/kata/55e6f5e58f7817808e00002e/php)
