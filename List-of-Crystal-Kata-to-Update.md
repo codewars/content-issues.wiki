@@ -126,9 +126,5 @@ These are group by the translator unless they did only one.
 ### Others
 
 1. [Alex & snooker: points earned.](https://www.codewars.com/kata/58b96d99404be9187c000003/crystal)
-1. [Casino chips](https://www.codewars.com/kata/5e0b72d2d772160011133654/crystal)
-1. [Eliminate the intruders! Bit manipulation](https://www.codewars.com/kata/5a0d38c9697598b67a000041/crystal)
 1. [Forth](https://www.codewars.com/kata/5e29d57ac6b9af00333abd19/crystal)
-1. [Ninety Nine Thousand Nine Hundred Ninety Nine](https://www.codewars.com/kata/5463c8db865001c1710003b2/crystal)
-1. [No ifs no buts](https://www.codewars.com/kata/592915cc1fad49252f000006/crystal)
 1. [SHA-256 Cracker](https://www.codewars.com/kata/587f0abdd8730aafd4000035/crystal)
