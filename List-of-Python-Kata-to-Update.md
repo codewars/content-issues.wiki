@@ -2495,7 +2495,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Unicode Math](https://www.codewars.com/kata/582fe441fd25e9773e0009cb/python)
 1. [Unique Strings](https://www.codewars.com/kata/586c7cd3b98de02ef60001ab/python)
 1. [Unix command line `ls -l`  extract the file type. ](https://www.codewars.com/kata/5822b65bb81f702016000026/python)
-1. [Unknown amount of duplicates. One missing number.](https://www.codewars.com/kata/5a5cdb07fd56cbdd3c00005b/python)
 1. [Unknown Amount of Missing Numbers  in an Unordered Array.  (Hardcore version)](https://www.codewars.com/kata/5b559899f7e38620ef000803/python)
 1. [Unpacking Arguments](https://www.codewars.com/kata/540de1f0716ab384b4000828/python)
 1. [Unscrambled eggs](https://www.codewars.com/kata/55ea5650fe9247a2ea0000a7/python)
