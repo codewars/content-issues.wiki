@@ -957,7 +957,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Goldbach’s Conjecture](https://www.codewars.com/kata/578dec07deaed9b17d0001b8/python)
 1. [Golden Section Search](https://www.codewars.com/kata/5a7671e6373c2e8c3e00008d/python)
 1. [GPS coordinate conversions  - DD to DMS](https://www.codewars.com/kata/5a72fd224a6b3463b00000a0/python)
-1. [Grab CSV Columns](https://www.codewars.com/kata/5276c0f3f4bfbd5aae0001ad/python)
 1. [Graceful Tipping](https://www.codewars.com/kata/5eb27d81077a7400171c6820/python)
 1. [Grader](https://www.codewars.com/kata/53d16bd82578b1fb5b00128c/python)
 1. [Gradually Adding Parameters](https://www.codewars.com/kata/555b73a81a6285b6ce000047/python)
