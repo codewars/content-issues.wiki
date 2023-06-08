@@ -16,7 +16,6 @@ The following kata needs some update to enable Dart 2.14.
 1. [Schrödinger's Boolean](https://www.codewars.com/kata/5a5f9f80f5dc3f942b002309/dart)
 1. [Screen Locking Patterns](https://www.codewars.com/kata/585894545a8a07255e0002f1/dart)
 1. [Simple remove duplicates](https://www.codewars.com/kata/5ba38ba180824a86850000f7/dart)
-1. [Steps in k-primes](https://www.codewars.com/kata/5a48948e145c46820b00002f/dart)
 1. [Sum by Factors](https://www.codewars.com/kata/54d496788776e49e6b00052f/dart)
 1. [Tiny Three-Pass Compiler](https://www.codewars.com/kata/5265b0885fda8eac5900093b/dart)
 1. [To BrainFuck Transpiler](https://www.codewars.com/kata/59f9cad032b8b91e12000035/dart)
