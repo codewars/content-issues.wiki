@@ -97,12 +97,6 @@ These are group by the translator unless they did only one.
 1. [Statistics for an Athletic Association](https://www.codewars.com/kata/55b3425df71c1201a800009c/crystal)
 1. [k-Primes](https://www.codewars.com/kata/5726f813c8dcebf5ed000a6b/crystal)
 
-### user8436785
-
-1. [Basics 08: Find next higher number with same Bits (1's)](https://www.codewars.com/kata/56bdd0aec5dc03d7780010a5/crystal)
-1. [Computer problem series #1: Fill the Hard Disk Drive](https://www.codewars.com/kata/5d49c93d089c6e000ff8428c/crystal)
-1. [Hello World - Without Strings](https://www.codewars.com/kata/584c7b1e2cb5e1a727000047/crystal)
-
 ### tachyonlabs
 
 1. [Resistor Color Codes, Part 2](https://www.codewars.com/kata/5855777bb45c01bada0002ac/crystal)
