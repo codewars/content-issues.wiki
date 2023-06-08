@@ -4,7 +4,6 @@ The following kata needs some update to enable Dart 2.14.
 1. [Consecutive strings](https://www.codewars.com/kata/56a5d994ac971f1ac500003e/dart)
 1. [Esolang Interpreters #3 - Custom Paintf**k Interpreter](https://www.codewars.com/kata/5868a68ba44cfc763e00008d/dart)
 1. [Esolang Interpreters #4 - Boolfuck Interpreter](https://www.codewars.com/kata/5861487fdb20cff3ab000030/dart)
-1. [Evaluate mathematical expression](https://www.codewars.com/kata/52a78825cdfc2cfc87000005/dart)
 1. [Factorial decomposition](https://www.codewars.com/kata/5a045fee46d843effa000070/dart)
 1. [If you can't beat 'em, join 'em!](https://www.codewars.com/kata/5d37899a3b34c6002df273ee/dart)
 1. [John and Ann sign up for Codewars](https://www.codewars.com/kata/57591ef494aba64d14000526/dart)
