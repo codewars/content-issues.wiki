@@ -10,7 +10,6 @@
 This section lists kata that failed to update to Python 3.11 from 3.10 automatically.
 
 1. [[Code Golf] blue ball counter](https://www.codewars.com/kata/5e68b3c5a2e8070029f87280/python)
-1. [Area of House from Path of Mouse](https://www.codewars.com/kata/5d2f93da71baf7000fe9f096/python)
 1. [Around Fibonacci: chunks and counts](https://www.codewars.com/kata/59bf943cafcda28e31000130/python)
 1. [Big Big Big Padovan Number ](https://www.codewars.com/kata/5819f1c3c6ab1b2b28000624/python)
 1. [Big Factorial](https://www.codewars.com/kata/54f0d5447872e8ce9f00013d/python)
