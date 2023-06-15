@@ -108,7 +108,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [8kyu interpreters: HQ9+](https://www.codewars.com/kata/591588d49f4056e13f000001/python)
 1. [A Crazy Robot? Who's is behind the scenes to make that?](https://www.codewars.com/kata/56a313a0538696bcab000004/python)
 1. [A for Apple](https://www.codewars.com/kata/55de3f83e92c3e521a00002a/python)
-1. [A Knight's Tour](https://www.codewars.com/kata/5664740e6072d2eebe00001b/python)
 1. [A Python iterator for people scared of Exceptions.](https://www.codewars.com/kata/5fda527cfb41260010be13f8/python)
 1. [A Simple Music Encoder](https://www.codewars.com/kata/58db9545facc51e3db00000a/python)
 1. [A Simplistic TCP Finite State Machine (FSM)](https://www.codewars.com/kata/54acc128329e634e9a000362/python)
