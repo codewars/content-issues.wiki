@@ -79,7 +79,6 @@ Though they should've been removed already anyway since `bignumber.js` is instal
 1. [A for Apple](https://www.codewars.com/kata/55de3f83e92c3e521a00002a/javascript)
 1. [A functional deck of cards....](https://www.codewars.com/kata/535742c7e727388cdc000297/javascript)
 1. [A kata is a kata, you can't say it's only a half!](https://www.codewars.com/kata/5915648051f1d324ef00007a/javascript)
-1. [A Knight's Tour](https://www.codewars.com/kata/5664740e6072d2eebe00001b/javascript)
 1. [A Man and his Umbrellas](https://www.codewars.com/kata/58298e19c983caf4ba000c8d/javascript)
 1. [A Memory game array](https://www.codewars.com/kata/55437532b73f053bac000096/javascript)
 1. [A Promise is a Promise](https://www.codewars.com/kata/5b61d6ef07a266d40b000097/javascript)
