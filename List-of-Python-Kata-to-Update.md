@@ -1189,7 +1189,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Largest prime number containing n digit](https://www.codewars.com/kata/5676f07029da352ba2000065/python)
 1. [Largest product in a series](https://www.codewars.com/kata/529872bdd0f550a06b00026e/python)
 1. [Largest rectangle in background](https://www.codewars.com/kata/595db7e4c1b631ede30004c4/python)
-1. [Largest Value of a Power Less Than a Number](https://www.codewars.com/kata/5e860c16c7826f002dc60ebb/python)
 1. [Lario and Muigi Pipe Problem](https://www.codewars.com/kata/56b29582461215098d00000f/python)
 1. [Last](https://www.codewars.com/kata/541629460b198da04e000bb9/python)
 1. [Last digit of a huge number](https://www.codewars.com/kata/5518a860a73e708c0a000027/python)
