@@ -2557,8 +2557,3 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [World Bits War](https://www.codewars.com/kata/58865bfb41e04464240000b0/python)
 1. [Would you believe... Talk like Siegfried](https://www.codewars.com/kata/57fd6c4fa5372ead1f0004aa/python)
 1. [Write Number in Expanded Form](https://www.codewars.com/kata/5842df8ccbd22792a4000245/python)
-1. [Write Number in Expanded Form - Part 2](https://www.codewars.com/kata/58cda88814e65627c5000045/python)
-1. [X marks the spot!](https://www.codewars.com/kata/55cc20eb943f1d8b11000045/python)
-1. [Yes No Yes No](https://www.codewars.com/kata/573c84bf0addf9568d001299/python)
-1. [Yoga Class](https://www.codewars.com/kata/5c79c07b4ba1e100097f4e1a/python)
-1. [You look like a classy instance! Show me what you've got! - Part 1](https://www.codewars.com/kata/561f9d37e4786544e0000035/python)
