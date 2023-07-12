@@ -2552,8 +2552,3 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [WordSquare](https://www.codewars.com/kata/578e07d590f2bb8d3300001d/python)
 1. [Working with arithmetic progressions](https://www.codewars.com/kata/5649b84bf237f5efa5000077/python)
 1. [Working With Coloured Numbers](https://www.codewars.com/kata/57f891255cae44b2e10000c5/python)
-1. [Working With Coloured Numbers II](https://www.codewars.com/kata/57fb33039610ce3b490000f9/python)
-1. [Working with Dictionaries](https://www.codewars.com/kata/5639302a802494696d000077/python)
-1. [World Bits War](https://www.codewars.com/kata/58865bfb41e04464240000b0/python)
-1. [Would you believe... Talk like Siegfried](https://www.codewars.com/kata/57fd6c4fa5372ead1f0004aa/python)
-1. [Write Number in Expanded Form](https://www.codewars.com/kata/5842df8ccbd22792a4000245/python)
