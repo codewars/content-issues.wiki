@@ -2562,8 +2562,3 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Yes No Yes No](https://www.codewars.com/kata/573c84bf0addf9568d001299/python)
 1. [Yoga Class](https://www.codewars.com/kata/5c79c07b4ba1e100097f4e1a/python)
 1. [You look like a classy instance! Show me what you've got! - Part 1](https://www.codewars.com/kata/561f9d37e4786544e0000035/python)
-1. [Yu-Gi-Oh! kata: kaiba's Ultimate dream](https://www.codewars.com/kata/5943f1d6ed724ca56f000022/python)
-1. [Yuddh - At War!!](https://www.codewars.com/kata/62a89b1e936a4a003d0b659b/python)
-1. [Z-algorithm](https://www.codewars.com/kata/56d30dadc554829d55000578/python)
-1. [Zero Terminated Sum](https://www.codewars.com/kata/5a2d70a6f28b821ab4000004/python)
-1. [Ziggurat Ride of Fortune](https://www.codewars.com/kata/5a8cacb2d5261f53ec0031f3/python)
