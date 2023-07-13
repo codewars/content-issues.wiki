@@ -2519,10 +2519,10 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Waiting room](https://www.codewars.com/kata/542f0c36d002f8cd8a0005e5/python)
 1. [Walk-up Stairs ](https://www.codewars.com/kata/566c3f5b9de85fdd0e000026/python)
 1. [Warm Up for Speed.](https://www.codewars.com/kata/5b4dee5d05f04bba43000138/python)
-1. [Watchmaker problems - watch hands issue](https://www.codewars.com/kata/57dfb787eb0537061a0003da/python)
 1. [We are the Robots d[(0)(0)]b](https://www.codewars.com/kata/587ae98e2ab0ef32ef00004c/python)
 1. [We've crashed on a distance planet in our galaxy! When do leap years occur here?](https://www.codewars.com/kata/5af43416882143534300142c/python)
 
 ### Beta kata
 
+1. [Watchmaker problems - watch hands issue](https://www.codewars.com/kata/57dfb787eb0537061a0003da/python)
 1. [Where am I again?](https://www.codewars.com/kata/5cca28520cbae0002ba9f870/python)
