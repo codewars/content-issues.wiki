@@ -2537,8 +2537,7 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [When The Sum of The Divisors Is A Multiple Of The Prime Factors Sum](https://www.codewars.com/kata/562c04fc8546d8147b000039/python)
 1. [Where am I again?](https://www.codewars.com/kata/5cca28520cbae0002ba9f870/python)
 1. [Where's Wally](https://www.codewars.com/kata/55f91a98db47502cfc00001b/python)
-1. [Which Gas Station should I pick?](https://www.codewars.com/kata/5877839c0594a6ead600012c/python)
+
+### Kata with a pending, unapproved fork with improvements
+
 1. [Whitespace Interpreter](https://www.codewars.com/kata/52dc4688eca89d0f820004c6/python)
-1. [Who ate the cookie?](https://www.codewars.com/kata/55a996e0e8520afab9000055/python)
-1. [Who has the most money?](https://www.codewars.com/kata/528d36d7cc451cd7e4000339/python)
-1. [Who is going to pay for the wall?](https://www.codewars.com/kata/58bf9bd943fadb2a980000a7/python)
