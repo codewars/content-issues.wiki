@@ -2522,11 +2522,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Watchmaker problems - watch hands issue](https://www.codewars.com/kata/57dfb787eb0537061a0003da/python)
 1. [We are the Robots d[(0)(0)]b](https://www.codewars.com/kata/587ae98e2ab0ef32ef00004c/python)
 1. [We've crashed on a distance planet in our galaxy! When do leap years occur here?](https://www.codewars.com/kata/5af43416882143534300142c/python)
-1. [Web Scraping: Find Every Link to Another Wikipedia Article in a Wikipedia Article](https://www.codewars.com/kata/5ecb44975864da0012572d5c/python)
-1. [Weird IPv6 hex string parsing](https://www.codewars.com/kata/5f5bc8a04e485f002d85b303/python)
-1. [Welcome!](https://www.codewars.com/kata/577ff15ad648a14b780000e7/python)
-1. [Well efficiency calculator](https://www.codewars.com/kata/5649b9f069dacef88400005e/python)
-1. [What adds up](https://www.codewars.com/kata/53cce49fdf221844de0004bd/python)
 
 ### Beta kata
 
