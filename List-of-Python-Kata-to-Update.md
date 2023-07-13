@@ -2532,10 +2532,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [What's A Name In?](https://www.codewars.com/kata/59daf400beec9780a9000045/python)
 1. [What's a Perfect Power  anyway?](https://www.codewars.com/kata/54d4c8b08776e4ad92000835/python)
 1. [Wheel of Fortune](https://www.codewars.com/kata/55191f78cd82ff246f000784/python)
-1. [When greatest is less than smallest](https://www.codewars.com/kata/55f2a1c2cb3c95af75000045/python)
-1. [When Sigma1 Function Has Equals Values For an Integer and Its Reversed One](https://www.codewars.com/kata/5619dbc22e69620e5a000010/python)
-1. [When The Sum of The Divisors Is A Multiple Of The Prime Factors Sum](https://www.codewars.com/kata/562c04fc8546d8147b000039/python)
-1. [Where's Wally](https://www.codewars.com/kata/55f91a98db47502cfc00001b/python)
 
 ### Beta kata
 
