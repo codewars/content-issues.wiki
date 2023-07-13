@@ -2537,7 +2537,3 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [When The Sum of The Divisors Is A Multiple Of The Prime Factors Sum](https://www.codewars.com/kata/562c04fc8546d8147b000039/python)
 1. [Where am I again?](https://www.codewars.com/kata/5cca28520cbae0002ba9f870/python)
 1. [Where's Wally](https://www.codewars.com/kata/55f91a98db47502cfc00001b/python)
-
-### Kata with a pending, unapproved fork with improvements
-
-1. [Whitespace Interpreter](https://www.codewars.com/kata/52dc4688eca89d0f820004c6/python)
