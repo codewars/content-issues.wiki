@@ -2542,8 +2542,3 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Who ate the cookie?](https://www.codewars.com/kata/55a996e0e8520afab9000055/python)
 1. [Who has the most money?](https://www.codewars.com/kata/528d36d7cc451cd7e4000339/python)
 1. [Who is going to pay for the wall?](https://www.codewars.com/kata/58bf9bd943fadb2a980000a7/python)
-1. [Who is the killer?](https://www.codewars.com/kata/5f709c8fb0d88300292a7a9d/python)
-1. [Who likes it?](https://www.codewars.com/kata/5266876b8f4bf2da9b000362/python)
-1. [Who Took The Car Key?](https://www.codewars.com/kata/57a23c2acf1fa514d0001034/python)
-1. [Will it balance?](https://www.codewars.com/kata/5a8328fefd57777fa3000072/python)
-1. [Word Challenges at School](https://www.codewars.com/kata/580be55ca671827cfd000043/python)
