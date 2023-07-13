@@ -2527,11 +2527,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Welcome!](https://www.codewars.com/kata/577ff15ad648a14b780000e7/python)
 1. [Well efficiency calculator](https://www.codewars.com/kata/5649b9f069dacef88400005e/python)
 1. [What adds up](https://www.codewars.com/kata/53cce49fdf221844de0004bd/python)
-1. [What time is it?](https://www.codewars.com/kata/57729a09914da60e17000329/python)
-1. [What Would They Have in Common?](https://www.codewars.com/kata/58e8561f06db4d4cc600008c/python)
-1. [What's A Name In?](https://www.codewars.com/kata/59daf400beec9780a9000045/python)
-1. [What's a Perfect Power  anyway?](https://www.codewars.com/kata/54d4c8b08776e4ad92000835/python)
-1. [Wheel of Fortune](https://www.codewars.com/kata/55191f78cd82ff246f000784/python)
 
 ### Beta kata
 
