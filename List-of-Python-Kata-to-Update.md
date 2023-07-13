@@ -2547,8 +2547,3 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Who Took The Car Key?](https://www.codewars.com/kata/57a23c2acf1fa514d0001034/python)
 1. [Will it balance?](https://www.codewars.com/kata/5a8328fefd57777fa3000072/python)
 1. [Word Challenges at School](https://www.codewars.com/kata/580be55ca671827cfd000043/python)
-1. [Word Mesh](https://www.codewars.com/kata/5c1ae703ba76f438530000a2/python)
-1. [Word Spiral](https://www.codewars.com/kata/583726b8aa6717a718000002/python)
-1. [WordSquare](https://www.codewars.com/kata/578e07d590f2bb8d3300001d/python)
-1. [Working with arithmetic progressions](https://www.codewars.com/kata/5649b84bf237f5efa5000077/python)
-1. [Working With Coloured Numbers](https://www.codewars.com/kata/57f891255cae44b2e10000c5/python)
