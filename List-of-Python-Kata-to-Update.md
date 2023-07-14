@@ -2516,11 +2516,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Vowel remover](https://www.codewars.com/kata/5547929140907378f9000039/python)
 1. [Vowel Shifting](https://www.codewars.com/kata/577e277c9fb2a5511c00001d/python)
 1. [Vowel-consonant lexicon](https://www.codewars.com/kata/59cf8bed1a68b75ffb000026/python)
-1. [Waiting room](https://www.codewars.com/kata/542f0c36d002f8cd8a0005e5/python)
-1. [Walk-up Stairs ](https://www.codewars.com/kata/566c3f5b9de85fdd0e000026/python)
-1. [Warm Up for Speed.](https://www.codewars.com/kata/5b4dee5d05f04bba43000138/python)
-1. [We are the Robots d[(0)(0)]b](https://www.codewars.com/kata/587ae98e2ab0ef32ef00004c/python)
-1. [We've crashed on a distance planet in our galaxy! When do leap years occur here?](https://www.codewars.com/kata/5af43416882143534300142c/python)
 
 ### Beta kata
 
