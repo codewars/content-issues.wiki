@@ -2506,11 +2506,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Variance in a array of words](https://www.codewars.com/kata/55f2afa960aeea545a000049/python)
 1. [Vector Affinity](https://www.codewars.com/kata/5498505a43e0fd83620010a9/python)
 1. [Vector class](https://www.codewars.com/kata/526dad7f8c0eb5c4640000a4/python)
-1. [Vector Operations and Functionals](https://www.codewars.com/kata/59a8dc83ba7b60426b000059/python)
-1. [Vending Machine Problems [#1]](https://www.codewars.com/kata/586b1b91c66d181c2c00016f/python)
-1. [Very Simple Inheritance for Beginners](https://www.codewars.com/kata/585d7447f2d8dd59ad000197/python)
-1. [Visible Dots On a Die](https://www.codewars.com/kata/5a39724945ddce2223000800/python)
-1. [Volume of a cup](https://www.codewars.com/kata/56a13035eb55c8436a000041/python)
 
 ### Beta kata
 
