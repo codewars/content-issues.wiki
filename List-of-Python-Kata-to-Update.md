@@ -2511,11 +2511,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Very Simple Inheritance for Beginners](https://www.codewars.com/kata/585d7447f2d8dd59ad000197/python)
 1. [Visible Dots On a Die](https://www.codewars.com/kata/5a39724945ddce2223000800/python)
 1. [Volume of a cup](https://www.codewars.com/kata/56a13035eb55c8436a000041/python)
-1. [Vowel Alternations](https://www.codewars.com/kata/54221c16dda52609b1000ffb/python)
-1. [Vowel one](https://www.codewars.com/kata/580751a40b5a777a200000a1/python)
-1. [Vowel remover](https://www.codewars.com/kata/5547929140907378f9000039/python)
-1. [Vowel Shifting](https://www.codewars.com/kata/577e277c9fb2a5511c00001d/python)
-1. [Vowel-consonant lexicon](https://www.codewars.com/kata/59cf8bed1a68b75ffb000026/python)
 
 ### Beta kata
 
