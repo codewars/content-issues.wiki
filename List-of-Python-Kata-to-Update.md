@@ -2501,13 +2501,11 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Validate Sudoku with size `NxN`](https://www.codewars.com/kata/540afbe2dc9f615d5e000425/python)
 1. [Vampire Numbers](https://www.codewars.com/kata/54d418bd099d650fa000032d/python)
 1. [Vampire numbers less than 1 000 000](https://www.codewars.com/kata/558d5c71c68d1e86b000010f/python)
-1. [Vanilla Neural Network from scratch](https://www.codewars.com/kata/5ab3deb4e7093b5a2800014c/python)
-1. [Vanity Plates](https://www.codewars.com/kata/56b3690bd930a05597000031/python)
-1. [Variance in a array of words](https://www.codewars.com/kata/55f2afa960aeea545a000049/python)
-1. [Vector Affinity](https://www.codewars.com/kata/5498505a43e0fd83620010a9/python)
-1. [Vector class](https://www.codewars.com/kata/526dad7f8c0eb5c4640000a4/python)
+
 
 ### Beta kata
 
+1. [Vanilla Neural Network from scratch](https://www.codewars.com/kata/5ab3deb4e7093b5a2800014c/python)
+1. [Vanity Plates](https://www.codewars.com/kata/56b3690bd930a05597000031/python)
 1. [Watchmaker problems - watch hands issue](https://www.codewars.com/kata/57dfb787eb0537061a0003da/python)
 1. [Where am I again?](https://www.codewars.com/kata/5cca28520cbae0002ba9f870/python)
