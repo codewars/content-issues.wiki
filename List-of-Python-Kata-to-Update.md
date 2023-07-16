@@ -2496,11 +2496,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Upstream/Downstream](https://www.codewars.com/kata/58162692c2a518f03a000189/python)
 1. [User class for Banking System](https://www.codewars.com/kata/5a03af9606d5b65ff7000009/python)
 1. [UVB-76 Message Validator](https://www.codewars.com/kata/56445cc2e5747d513c000033/python)
-1. [Valid HK Phone Number](https://www.codewars.com/kata/56f54d45af5b1fec4b000cce/python)
-1. [Valid Parentheses](https://www.codewars.com/kata/52774a314c2333f0a7000688/python)
-1. [Validate Sudoku with size `NxN`](https://www.codewars.com/kata/540afbe2dc9f615d5e000425/python)
-1. [Vampire Numbers](https://www.codewars.com/kata/54d418bd099d650fa000032d/python)
-1. [Vampire numbers less than 1 000 000](https://www.codewars.com/kata/558d5c71c68d1e86b000010f/python)
 
 
 ### Beta kata
