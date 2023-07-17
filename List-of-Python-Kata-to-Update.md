@@ -2481,15 +2481,10 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Undirected  weighted graph](https://www.codewars.com/kata/5aaea7a25084d71006000082/python)
 1. [Unexpected parsing](https://www.codewars.com/kata/54fdaa4a50f167b5c000005f/python)
 1. [Unflatten a list (Easy)](https://www.codewars.com/kata/57e2dd0bec7d247e5600013a/python)
-1. [Unflatten a list (Harder than easy)](https://www.codewars.com/kata/57e5aa1d7fbcc988800001ae/python)
-1. [Unicode Math](https://www.codewars.com/kata/582fe441fd25e9773e0009cb/python)
-1. [Unique Strings](https://www.codewars.com/kata/586c7cd3b98de02ef60001ab/python)
-1. [Unix command line `ls -l`  extract the file type. ](https://www.codewars.com/kata/5822b65bb81f702016000026/python)
-1. [Unknown Amount of Missing Numbers  in an Unordered Array.  (Hardcore version)](https://www.codewars.com/kata/5b559899f7e38620ef000803/python)
-
 
 ### Beta kata
 
+1. [Unicode Math](https://www.codewars.com/kata/582fe441fd25e9773e0009cb/python)
 1. [Vanilla Neural Network from scratch](https://www.codewars.com/kata/5ab3deb4e7093b5a2800014c/python)
 1. [Vanity Plates](https://www.codewars.com/kata/56b3690bd930a05597000031/python)
 1. [Watchmaker problems - watch hands issue](https://www.codewars.com/kata/57dfb787eb0537061a0003da/python)
