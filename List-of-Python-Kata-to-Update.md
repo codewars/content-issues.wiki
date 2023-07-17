@@ -2491,11 +2491,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Untangle list deletion/insertion](https://www.codewars.com/kata/5a179d4346d843ff1200000c/python)
 1. [Unusual Cipher](https://www.codewars.com/kata/5efdde81543b3b00153e918a/python)
 1. [Unusual Lex Order](https://www.codewars.com/kata/5a438bc1e1ce0e129100005a/python)
-1. [Unwanted dollars](https://www.codewars.com/kata/587309155cfd6b9fb60000a0/python)
-1. [Upside-Down Numbers - Challenge Edition](https://www.codewars.com/kata/59f98052120be4abfa000304/python)
-1. [Upstream/Downstream](https://www.codewars.com/kata/58162692c2a518f03a000189/python)
-1. [User class for Banking System](https://www.codewars.com/kata/5a03af9606d5b65ff7000009/python)
-1. [UVB-76 Message Validator](https://www.codewars.com/kata/56445cc2e5747d513c000033/python)
 
 
 ### Beta kata
