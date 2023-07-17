@@ -2470,15 +2470,10 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Turkish Numbers, 0-99](https://www.codewars.com/kata/5ebd53ea50d0680031190b96/python)
 1. [Turn any word into a beef taco](https://www.codewars.com/kata/59414b46d040b7b8f7000021/python)
 1. [Twice Their Age](https://www.codewars.com/kata/57ec4c00f670e9a47a0004f3/python)
-1. [Two Joggers](https://www.codewars.com/kata/5274d9d3ebc3030802000165/python)
-1. [Two Sum](https://www.codewars.com/kata/52c31f8e6605bcc646000082/python)
-1. [Two's complement](https://www.codewars.com/kata/5874d1c9d5abe8e534000235/python)
-1. [Two's Complement](https://www.codewars.com/kata/58d4785a2285e7795c00013b/python)
-1. [Typoglycemia Generator](https://www.codewars.com/kata/55953e906851cf2441000032/python)
-1. [Undirected  weighted graph](https://www.codewars.com/kata/5aaea7a25084d71006000082/python)
 
 ### Beta kata
 
+1. [Two's complement](https://www.codewars.com/kata/5874d1c9d5abe8e534000235/python)
 1. [Understanding epidemic.](https://www.codewars.com/kata/5e91d9e5911cba0016844516/python)
 1. [Unicode Math](https://www.codewars.com/kata/582fe441fd25e9773e0009cb/python)
 1. [Vanilla Neural Network from scratch](https://www.codewars.com/kata/5ab3deb4e7093b5a2800014c/python)
