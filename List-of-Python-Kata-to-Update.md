@@ -2475,15 +2475,11 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Two's complement](https://www.codewars.com/kata/5874d1c9d5abe8e534000235/python)
 1. [Two's Complement](https://www.codewars.com/kata/58d4785a2285e7795c00013b/python)
 1. [Typoglycemia Generator](https://www.codewars.com/kata/55953e906851cf2441000032/python)
-1. [Ulam Sequences](https://www.codewars.com/kata/5995ff073acba5fa3a00011d/python)
-1. [UN-usual Sort](https://www.codewars.com/kata/5443b8857fc4473cb90008e4/python)
-1. [Understanding epidemic.](https://www.codewars.com/kata/5e91d9e5911cba0016844516/python)
 1. [Undirected  weighted graph](https://www.codewars.com/kata/5aaea7a25084d71006000082/python)
-1. [Unexpected parsing](https://www.codewars.com/kata/54fdaa4a50f167b5c000005f/python)
-1. [Unflatten a list (Easy)](https://www.codewars.com/kata/57e2dd0bec7d247e5600013a/python)
 
 ### Beta kata
 
+1. [Understanding epidemic.](https://www.codewars.com/kata/5e91d9e5911cba0016844516/python)
 1. [Unicode Math](https://www.codewars.com/kata/582fe441fd25e9773e0009cb/python)
 1. [Vanilla Neural Network from scratch](https://www.codewars.com/kata/5ab3deb4e7093b5a2800014c/python)
 1. [Vanity Plates](https://www.codewars.com/kata/56b3690bd930a05597000031/python)
