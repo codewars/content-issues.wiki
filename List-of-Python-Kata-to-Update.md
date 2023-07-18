@@ -2450,11 +2450,7 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Transforming Maze Solver](https://www.codewars.com/kata/5b86a6d7a4dcc13cd900000b/python)
 1. [Translate DNA  in 6 frames](https://www.codewars.com/kata/5708ef48fe2d018413000776/python)
 1. [Transpose of a Matrix](https://www.codewars.com/kata/559656796d8fb52e17000003/python)
-1. [Transpose two strings in an array](https://www.codewars.com/kata/581f4ac139dc423f04000b99/python)
-1. [Transposing a song](https://www.codewars.com/kata/55b6a3a3c776ce185c000021/python)
-1. [Traverse array elements diagonally](https://www.codewars.com/kata/5968fb556875980bd900000f/python)
-1. [Tri-Bicolor Tiling](https://www.codewars.com/kata/599266b417bc9785f2000001/python)
-1. [Triangle number check](https://www.codewars.com/kata/557e8a141ca1f4caa70000a6/python)
+
 
 ### Beta kata
 
