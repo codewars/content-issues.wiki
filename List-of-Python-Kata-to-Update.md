@@ -2465,14 +2465,11 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Trumpness detector](https://www.codewars.com/kata/57829376a1b8d576640000d6/python)
 1. [Try without letter "r"! - Pontius Pilate will tly it :)](https://www.codewars.com/kata/5b01e9f73e971587e70001ab/python)
 1. [Tube strike options calculator](https://www.codewars.com/kata/568ade64cfd7a55d9300003e/python)
-1. [Tug-o'-War](https://www.codewars.com/kata/547fb94931cce5f5de00024f/python)
-1. [Turkish National Identity Number](https://www.codewars.com/kata/556021360863a1708900007b/python)
-1. [Turkish Numbers, 0-99](https://www.codewars.com/kata/5ebd53ea50d0680031190b96/python)
-1. [Turn any word into a beef taco](https://www.codewars.com/kata/59414b46d040b7b8f7000021/python)
-1. [Twice Their Age](https://www.codewars.com/kata/57ec4c00f670e9a47a0004f3/python)
 
 ### Beta kata
 
+1. [Tug-o'-War](https://www.codewars.com/kata/547fb94931cce5f5de00024f/python)
+1. [Twice Their Age](https://www.codewars.com/kata/57ec4c00f670e9a47a0004f3/python)
 1. [Two's complement](https://www.codewars.com/kata/5874d1c9d5abe8e534000235/python)
 1. [Understanding epidemic.](https://www.codewars.com/kata/5e91d9e5911cba0016844516/python)
 1. [Unicode Math](https://www.codewars.com/kata/582fe441fd25e9773e0009cb/python)
