@@ -2460,11 +2460,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Triangular range](https://www.codewars.com/kata/5620dc848370b4ad750000a1/python)
 1. [Triangulate a konvex polygon](https://www.codewars.com/kata/5620ff7c5a045d448c000059/python)
 1. [Tribonacci Sequence](https://www.codewars.com/kata/556deca17c58da83c00002db/python)
-1. [Triple Shiftian Numbers](https://www.codewars.com/kata/56b7526481290c2ff1000c75/python)
-1. [Triple trouble](https://www.codewars.com/kata/55d5434f269c0c3f1b000058/python)
-1. [Trumpness detector](https://www.codewars.com/kata/57829376a1b8d576640000d6/python)
-1. [Try without letter "r"! - Pontius Pilate will tly it :)](https://www.codewars.com/kata/5b01e9f73e971587e70001ab/python)
-1. [Tube strike options calculator](https://www.codewars.com/kata/568ade64cfd7a55d9300003e/python)
 
 ### Beta kata
 
