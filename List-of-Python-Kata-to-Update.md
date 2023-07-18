@@ -2455,14 +2455,10 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Traverse array elements diagonally](https://www.codewars.com/kata/5968fb556875980bd900000f/python)
 1. [Tri-Bicolor Tiling](https://www.codewars.com/kata/599266b417bc9785f2000001/python)
 1. [Triangle number check](https://www.codewars.com/kata/557e8a141ca1f4caa70000a6/python)
-1. [Triangle of Multiples (Easy One)](https://www.codewars.com/kata/58ecc0a8342ee5e920000115/python)
-1. [Triangle type](https://www.codewars.com/kata/53907ac3cd51b69f790006c5/python)
-1. [Triangular range](https://www.codewars.com/kata/5620dc848370b4ad750000a1/python)
-1. [Triangulate a konvex polygon](https://www.codewars.com/kata/5620ff7c5a045d448c000059/python)
-1. [Tribonacci Sequence](https://www.codewars.com/kata/556deca17c58da83c00002db/python)
 
 ### Beta kata
 
+1. [Triangulate a konvex polygon](https://www.codewars.com/kata/5620ff7c5a045d448c000059/python)
 1. [Tug-o'-War](https://www.codewars.com/kata/547fb94931cce5f5de00024f/python)
 1. [Twice Their Age](https://www.codewars.com/kata/57ec4c00f670e9a47a0004f3/python)
 1. [Two's complement](https://www.codewars.com/kata/5874d1c9d5abe8e534000235/python)
