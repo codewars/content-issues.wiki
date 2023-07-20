@@ -969,7 +969,6 @@ Though they should've been removed already anyway since `bignumber.js` is instal
 1. [Infinite Diceworks: MeanMaxing your rolls (Quantum Mechanically)](https://www.codewars.com/kata/58de2be7b4b74ca1c8000205/javascript)
 1. [Infinite Sequences](https://www.codewars.com/kata/5440f068cf362592e4000cd6/javascript)
 1. [Ins and Outs--Play game Series #6:](https://www.codewars.com/kata/576bbb41b1abc47b3900015e/javascript)
-1. [Insane Coloured Triangles](https://www.codewars.com/kata/5a331ea7ee1aae8f24000175/javascript)
 1. [Insane Permutation Promenade (from AoC 2017 Day 16)](https://www.codewars.com/kata/5a45edc4d39ec5632000003f/javascript)
 1. [Insert Dashes 2](https://www.codewars.com/kata/55c3026406402936bc000026/javascript)
 1. [Insert into xml object - xml #3](https://www.codewars.com/kata/56cf504761603455580012ab/javascript)
