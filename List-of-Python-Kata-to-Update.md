@@ -2445,8 +2445,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Training JS #18: Methods of String object--concat() split() and its good friend join()](https://www.codewars.com/kata/57280481e8118511f7000ffa/python)
 1. [Training Time](https://www.codewars.com/kata/572ab0cfa3af384df7000ff8/python)
 1. [Tram Capacity](https://www.codewars.com/kata/5b190aa7803388ec97000054/python)
-1. [Transform To Prime](https://www.codewars.com/kata/5a946d9fba1bb5135100007c/python)
-1. [Transformation of a Number Through Prime Factorization](https://www.codewars.com/kata/572caa2672a38ba648001dcd/python)
 
 
 ### Beta kata
