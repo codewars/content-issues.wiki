@@ -2448,8 +2448,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Transform To Prime](https://www.codewars.com/kata/5a946d9fba1bb5135100007c/python)
 1. [Transformation of a Number Through Prime Factorization](https://www.codewars.com/kata/572caa2672a38ba648001dcd/python)
 1. [Transforming Maze Solver](https://www.codewars.com/kata/5b86a6d7a4dcc13cd900000b/python)
-1. [Translate DNA  in 6 frames](https://www.codewars.com/kata/5708ef48fe2d018413000776/python)
-1. [Transpose of a Matrix](https://www.codewars.com/kata/559656796d8fb52e17000003/python)
 
 
 ### Beta kata
