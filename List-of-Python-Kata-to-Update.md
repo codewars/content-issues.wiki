@@ -2447,7 +2447,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Tram Capacity](https://www.codewars.com/kata/5b190aa7803388ec97000054/python)
 1. [Transform To Prime](https://www.codewars.com/kata/5a946d9fba1bb5135100007c/python)
 1. [Transformation of a Number Through Prime Factorization](https://www.codewars.com/kata/572caa2672a38ba648001dcd/python)
-1. [Transforming Maze Solver](https://www.codewars.com/kata/5b86a6d7a4dcc13cd900000b/python)
 
 
 ### Beta kata
