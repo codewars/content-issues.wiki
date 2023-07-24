@@ -2440,11 +2440,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Traffic Count During Peak Hours](https://www.codewars.com/kata/586ed2dbaa0428f791000885/python)
 1. [Traffic Jam](https://www.codewars.com/kata/5a26073ce1ce0e3c01000023/python)
 1. [Traffic lights](https://www.codewars.com/kata/6163384eec0bee005ae7d6ae/python)
-1. [Trailing zeros in factorials, in any given integer base](https://www.codewars.com/kata/544483c6435206617a00012c/python)
-1. [Train of dominoes](https://www.codewars.com/kata/5c356d3977bd7254d7191403/python)
-1. [Training JS #18: Methods of String object--concat() split() and its good friend join()](https://www.codewars.com/kata/57280481e8118511f7000ffa/python)
-1. [Training Time](https://www.codewars.com/kata/572ab0cfa3af384df7000ff8/python)
-1. [Tram Capacity](https://www.codewars.com/kata/5b190aa7803388ec97000054/python)
 
 
 ### Beta kata
