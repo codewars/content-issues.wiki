@@ -649,7 +649,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Dragon's Curve](https://www.codewars.com/kata/53ad7224454985e4e8000eaa/python)
 1. [Draw a Circle.](https://www.codewars.com/kata/59c804d923dacc6c41000004/python)
 1. [draw me a chessboard](https://www.codewars.com/kata/56242b89689c35449b000059/python)
-1. [Draw stairs](https://www.codewars.com/kata/5b4e779c578c6a898e0005c5/python)
 1. [Drinking Game](https://www.codewars.com/kata/5a491f0be6be389dbb000117/python)
 1. [Driving School Series #1 ](https://www.codewars.com/kata/58999425006ee3f97c00011f/python)
 1. [Dropcaps](https://www.codewars.com/kata/559e5b717dd758a3eb00005a/python)
