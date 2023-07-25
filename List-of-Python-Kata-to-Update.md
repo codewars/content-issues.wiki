@@ -2434,15 +2434,11 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Total Sums of Coefficients of a Binomial Raised to the Nth-Power](https://www.codewars.com/kata/584a6d9d7d22f8fa09000094/python)
 1. [Tournament Cross Table with Sonneborn-Berger Score](https://www.codewars.com/kata/5a392890c5e284a7a300003f/python)
 1. [Tower Defense: Risk Analysis](https://www.codewars.com/kata/5a57faad880385f3b60000d0/python)
-1. [Tracking Hits for Different Sum Values  for Different Kinds of Dice](https://www.codewars.com/kata/56f852635d7c12fb610013d7/python)
-1. [Tracking pawns](https://www.codewars.com/kata/56b012bbee8829c4ea00002c/python)
-1. [Traffic Count During Peak Hours](https://www.codewars.com/kata/586ed2dbaa0428f791000885/python)
-1. [Traffic Jam](https://www.codewars.com/kata/5a26073ce1ce0e3c01000023/python)
-1. [Traffic lights](https://www.codewars.com/kata/6163384eec0bee005ae7d6ae/python)
 
 
 ### Beta kata
 
+1. [Traffic lights](https://www.codewars.com/kata/6163384eec0bee005ae7d6ae/python)
 1. [Triangulate a konvex polygon](https://www.codewars.com/kata/5620ff7c5a045d448c000059/python)
 1. [Tug-o'-War](https://www.codewars.com/kata/547fb94931cce5f5de00024f/python)
 1. [Twice Their Age](https://www.codewars.com/kata/57ec4c00f670e9a47a0004f3/python)
