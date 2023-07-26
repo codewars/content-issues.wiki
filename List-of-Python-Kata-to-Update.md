@@ -2429,12 +2429,10 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Top Down Movement System](https://www.codewars.com/kata/59315ad28f0ebeebee000159/python)
 1. [Topological Image Processing: 4-Connected Components](https://www.codewars.com/kata/5e452a0a5111c7001faa2a71/python)
 1. [Total increasing or decreasing numbers up to a power of 10](https://www.codewars.com/kata/55b195a69a6cc409ba000053/python)
-1. [Total pressure calculation](https://www.codewars.com/kata/5b7ea71db90cc0f17c000a5a/python)
-1. [Total Primes](https://www.codewars.com/kata/5a516c2efd56cbd7a8000058/python)
-1. [Total Sums of Coefficients of a Binomial Raised to the Nth-Power](https://www.codewars.com/kata/584a6d9d7d22f8fa09000094/python)
-1. [Tournament Cross Table with Sonneborn-Berger Score](https://www.codewars.com/kata/5a392890c5e284a7a300003f/python)
-1. [Tower Defense: Risk Analysis](https://www.codewars.com/kata/5a57faad880385f3b60000d0/python)
 
+### Pending approval
+
+1. [Tower Defense: Risk Analysis](https://www.codewars.com/kata/5a57faad880385f3b60000d0/python)
 
 ### Beta kata
 
