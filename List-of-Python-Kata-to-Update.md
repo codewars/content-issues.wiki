@@ -2424,11 +2424,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [TIY-FizzBuzz](https://www.codewars.com/kata/5889177bf148eddd150002cc/python)
 1. [ToLeetSpeak](https://www.codewars.com/kata/57c1ab3949324c321600013f/python)
 1. [Tom's Allergies](https://www.codewars.com/kata/58be35e9e36224a33f000023/python)
-1. [Tombola - validation](https://www.codewars.com/kata/5898a751b2edc082f60005f4/python)
-1. [Toothpick Sequence](https://www.codewars.com/kata/5c258f3c48925d030200014b/python)
-1. [Top Down Movement System](https://www.codewars.com/kata/59315ad28f0ebeebee000159/python)
-1. [Topological Image Processing: 4-Connected Components](https://www.codewars.com/kata/5e452a0a5111c7001faa2a71/python)
-1. [Total increasing or decreasing numbers up to a power of 10](https://www.codewars.com/kata/55b195a69a6cc409ba000053/python)
 
 ### Pending approval
 
