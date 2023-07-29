@@ -2414,11 +2414,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Ticker](https://www.codewars.com/kata/5a959662373c2e761d000183/python)
 1. [Tidy Number (Special Numbers Series  #9)](https://www.codewars.com/kata/5a87449ab1710171300000fd/python)
 1. [Time Converter: hours, minutes, seconds and milliseconds](https://www.codewars.com/kata/56b8b0ae1d36bb86b2000eaa/python)
-1. [Time Degrees](https://www.codewars.com/kata/5782a87d9fb2a5e623000158/python)
-1. [Time For Validation](https://www.codewars.com/kata/560316ebd59297a89a000094/python)
-1. [Time Simulation](https://www.codewars.com/kata/5858326b994864753d0000d1/python)
-1. [Time to Watch a Parade!](https://www.codewars.com/kata/560d41fd7e0b946ac700011c/python)
-1. [Time until distance between moving ships](https://www.codewars.com/kata/5d4dd5c9af0c4c0019247110/python)
 
 
 ### Pending approval
@@ -2427,6 +2422,7 @@ This section lists Python kata without `@test.it` in submission tests. This does
 
 ### Beta kata
 
+1. [Time For Validation](https://www.codewars.com/kata/560316ebd59297a89a000094/python)
 1. [Traffic lights](https://www.codewars.com/kata/6163384eec0bee005ae7d6ae/python)
 1. [Triangulate a konvex polygon](https://www.codewars.com/kata/5620ff7c5a045d448c000059/python)
 1. [Tug-o'-War](https://www.codewars.com/kata/547fb94931cce5f5de00024f/python)
