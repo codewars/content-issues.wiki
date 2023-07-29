@@ -2419,11 +2419,7 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Time Simulation](https://www.codewars.com/kata/5858326b994864753d0000d1/python)
 1. [Time to Watch a Parade!](https://www.codewars.com/kata/560d41fd7e0b946ac700011c/python)
 1. [Time until distance between moving ships](https://www.codewars.com/kata/5d4dd5c9af0c4c0019247110/python)
-1. [Timer Decorator](https://www.codewars.com/kata/56f84d093b164c2e490013cb/python)
-1. [Tiny Three-Pass Compiler](https://www.codewars.com/kata/5265b0885fda8eac5900093b/python)
-1. [TIY-FizzBuzz](https://www.codewars.com/kata/5889177bf148eddd150002cc/python)
-1. [ToLeetSpeak](https://www.codewars.com/kata/57c1ab3949324c321600013f/python)
-1. [Tom's Allergies](https://www.codewars.com/kata/58be35e9e36224a33f000023/python)
+
 
 ### Pending approval
 
