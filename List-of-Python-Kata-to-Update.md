@@ -2406,14 +2406,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Thinking & Testing : Uniq or not Uniq](https://www.codewars.com/kata/56d949281b5fdc7666000004/python)
 1. [Thinking & Testing: A and B?](https://www.codewars.com/kata/56d904db9963e9cf5000037d/python)
 1. [Three added Characters](https://www.codewars.com/kata/5971b219d5db74843a000052/python)
-1. [Three Body Problem](https://www.codewars.com/kata/5b61aa2b51f0b33ae0000145/python)
-1. [Three sticks](https://www.codewars.com/kata/57c1f22d8fbb9fd88700009b/python)
-1. [Tic-Tac-Toe (3D)](https://www.codewars.com/kata/5aa67541373c2e69a20000c9/python)
-1. [Tic-Tac-Toe Checker](https://www.codewars.com/kata/525caa5c1bf619d28c000335/python)
-1. [Tic-Tac-Toe-like table Generator](https://www.codewars.com/kata/5b817c2a0ce070ace8002be0/python)
-1. [Ticker](https://www.codewars.com/kata/5a959662373c2e761d000183/python)
-1. [Tidy Number (Special Numbers Series  #9)](https://www.codewars.com/kata/5a87449ab1710171300000fd/python)
-1. [Time Converter: hours, minutes, seconds and milliseconds](https://www.codewars.com/kata/56b8b0ae1d36bb86b2000eaa/python)
 
 
 ### Pending approval
