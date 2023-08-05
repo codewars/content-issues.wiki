@@ -2399,14 +2399,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Thinking & Testing : How many "word"?](https://www.codewars.com/kata/56eff1e64794404a720002d2/python)
 1. [Thinking & Testing : Incomplete string](https://www.codewars.com/kata/56d9292cc11bcc3629000533/python)
 1. [Thinking & Testing : Mobile phone simulator](https://www.codewars.com/kata/56de82fb9905a1c3e6000b52/python)
-1. [Thinking & Testing : Operator hidden in a string](https://www.codewars.com/kata/56e1161fef93568228000aad/python)
-1. [Thinking & Testing : Something capitalized](https://www.codewars.com/kata/56d93f249c844788bc000002/python)
-1. [Thinking & Testing : Sport Star](https://www.codewars.com/kata/56dd927e4c9055f8470013a5/python)
-1. [Thinking & Testing : True or False](https://www.codewars.com/kata/56d931ecc443d475d5000003/python)
-1. [Thinking & Testing : Uniq or not Uniq](https://www.codewars.com/kata/56d949281b5fdc7666000004/python)
-1. [Thinking & Testing: A and B?](https://www.codewars.com/kata/56d904db9963e9cf5000037d/python)
-1. [Three added Characters](https://www.codewars.com/kata/5971b219d5db74843a000052/python)
-
 
 ### Pending approval
 
