@@ -1821,13 +1821,6 @@ These are grouped by the translator unless the translator only did one.
 1. [Making Change](https://www.codewars.com/kata/5365bb5d5d0266cd010009be/ruby)
 1. [Name That Integer](https://www.codewars.com/kata/535e88e608035176670014b8/ruby)
 
-### SagePtr
-
-1. [Don't Eat the Last Cake!](https://www.codewars.com/kata/5384df88aa6fc164bb000e7d/ruby)
-1. [Simple CSS selector comparison](https://www.codewars.com/kata/5379fdfad08fab63c6000a63/ruby)
-1. [Triangle type](https://www.codewars.com/kata/53907ac3cd51b69f790006c5/ruby)
-1. [Zonk game](https://www.codewars.com/kata/53837b8c94c170e55f000811/ruby)
-
 ### mcclaskc
 
 1. [1337 Classes](https://www.codewars.com/kata/53ab2721283d237fee00017f/ruby)
