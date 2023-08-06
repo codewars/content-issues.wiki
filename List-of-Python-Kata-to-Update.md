@@ -2376,17 +2376,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [The unknown but known variables: Addition](https://www.codewars.com/kata/5716955a794d3013d00013f9/python)
 1. [The Walker](https://www.codewars.com/kata/5b40b666dfb4291ad9000049/python)
 1. [The wheat/rice and chessboard problem](https://www.codewars.com/kata/5b0d67c1cb35dfa10b0022c7/python)
-1. [The Wrong-Way Cow](https://www.codewars.com/kata/57d7536d950d8474f6000a06/python)
-1. [These are not my grades! (Revamped !)](https://www.codewars.com/kata/5956d127a817c7c51b000026/python)
-1. [These aren't the numbers you're looking for! (Find a number by approximation)](https://www.codewars.com/kata/57d93978950d8486a3000def/python)
-1. [They say that only the name is long enough to attract attention. They also said that only a simple Kata will have someone to solve it. This is a sadly story #1: Are they opposite?](https://www.codewars.com/kata/574b1916a3ebd6e4fa0012e7/python)
-1. [Thinkful - List and Loop Drills: Inverse Slicer](https://www.codewars.com/kata/586ec0b8d098206cce001141/python)
-1. [Thinkful - List and Loop Drills: Lists of lists](https://www.codewars.com/kata/586e1d458cb711f0a800033b/python)
-1. [Thinkful - Logic Drills: Graceful addition](https://www.codewars.com/kata/58659b1261cbfc8bfc00020a/python)
-1. [Thinkful - Logic Drills: Hacking p-hackers](https://www.codewars.com/kata/5864af6739c5ab26e80000bf/python)
-1. [Thinkful - Logic Drills: Red and bumpy](https://www.codewars.com/kata/5864cdc483f7e6df980001c8/python)
-1. [Thinkful - Logic Drills: Umbrella decider](https://www.codewars.com/kata/5865a28fa5f191d35f0000f8/python)
-
 
 ### Pending approval
 
