@@ -2386,16 +2386,7 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Thinkful - Logic Drills: Hacking p-hackers](https://www.codewars.com/kata/5864af6739c5ab26e80000bf/python)
 1. [Thinkful - Logic Drills: Red and bumpy](https://www.codewars.com/kata/5864cdc483f7e6df980001c8/python)
 1. [Thinkful - Logic Drills: Umbrella decider](https://www.codewars.com/kata/5865a28fa5f191d35f0000f8/python)
-1. [Thinkful - Number Drills: Congo warehouses](https://www.codewars.com/kata/5862e7c63f8628a126000e18/python)
-1. [Thinkful - Number Drills: Quadratic formula](https://www.codewars.com/kata/58635f1b2489549be50003f1/python)
-1. [Thinkful - Number Drills: Rømer temperature](https://www.codewars.com/kata/5862eeeae20244d5eb000005/python)
-1. [Thinkful - Object Drills: Puzzlebox](https://www.codewars.com/kata/587f0871f297a6df780000cd/python)
-1. [Thinkful - Object Drills: Quarks](https://www.codewars.com/kata/5882b052bdeafec15e0000e6/python)
-1. [Thinkful - Object Drills: Vectors](https://www.codewars.com/kata/587f1e1f39d444cee6000ad4/python)
-1. [Thinkful - String Drills: Areacode extractor](https://www.codewars.com/kata/585a36b445376cbc22000072/python)
-1. [Thinkful - String Drills: Jedi name](https://www.codewars.com/kata/585a29183d357b31f700023f/python)
-1. [Thinkful - String Drills: Poem formatter](https://www.codewars.com/kata/585af8f645376cda59000200/python)
-1. [Thinkful - String Drills: Quotable](https://www.codewars.com/kata/5859c82bd41fc6207900007a/python)
+
 
 ### Pending approval
 
