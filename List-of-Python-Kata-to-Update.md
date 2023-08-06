@@ -2396,9 +2396,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Thinkful - String Drills: Jedi name](https://www.codewars.com/kata/585a29183d357b31f700023f/python)
 1. [Thinkful - String Drills: Poem formatter](https://www.codewars.com/kata/585af8f645376cda59000200/python)
 1. [Thinkful - String Drills: Quotable](https://www.codewars.com/kata/5859c82bd41fc6207900007a/python)
-1. [Thinking & Testing : How many "word"?](https://www.codewars.com/kata/56eff1e64794404a720002d2/python)
-1. [Thinking & Testing : Incomplete string](https://www.codewars.com/kata/56d9292cc11bcc3629000533/python)
-1. [Thinking & Testing : Mobile phone simulator](https://www.codewars.com/kata/56de82fb9905a1c3e6000b52/python)
 
 ### Pending approval
 
