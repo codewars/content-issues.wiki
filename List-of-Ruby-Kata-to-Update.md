@@ -572,7 +572,6 @@ These are grouped by the translator unless the translator only did one.
 1. [The most asked question on CodeWars](https://www.codewars.com/kata/5935ecef7705f9614500002d/ruby)
 1. [The old switcheroo 2](https://www.codewars.com/kata/55d6a0e4ededb894be000005/ruby)
 1. [The old switcheroo](https://www.codewars.com/kata/55d410c492e6ed767000004f/ruby)
-1. [The wheat/rice and chessboard problem](https://www.codewars.com/kata/5b0d67c1cb35dfa10b0022c7/ruby)
 1. [There are two kinds of people](https://www.codewars.com/kata/59686005664610557c0000d6/ruby)
 1. [Thinkful - List and Loop Drills: Inverse Slicer](https://www.codewars.com/kata/586ec0b8d098206cce001141/ruby)
 1. [Thinkful - Logic Drills: Red and bumpy](https://www.codewars.com/kata/5864cdc483f7e6df980001c8/ruby)
