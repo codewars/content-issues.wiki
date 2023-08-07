@@ -2356,16 +2356,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [The position of a digital string in a infinite digital string](https://www.codewars.com/kata/582c1092306063791c000c00/python)
 1. [The Prime Probability Mystery ](https://www.codewars.com/kata/591ce4c2e51f4a1aad000065/python)
 1. [The Primes as a Result of the Longest Consecutive Sum  I ](https://www.codewars.com/kata/56e93159f6c72164b700062b/python)
-1. [The queen on the chessboard](https://www.codewars.com/kata/5aa1031a7c7a532be30000e5/python)
-1. [The rarest pepe](https://www.codewars.com/kata/595d4823c31ba629d90000d2/python)
-1. [The Rhinestone Cowboy  ~ Count the dollars in his boots!](https://www.codewars.com/kata/58a2a561f749ed763c00000b/python)
-1. [The Road-Kill Detective](https://www.codewars.com/kata/58e18c5434a3022d270000f2/python)
-1. [The Rubik's Cube](https://www.codewars.com/kata/5b3bec086be5d8893000002e/python)
-1. [The Sceptical Kid Generator](https://www.codewars.com/kata/570957fc20a35bd2df0004f9/python)
-1. [The Seven Bridges of Königsberg](https://www.codewars.com/kata/5e386b25ea93c40015d05314/python)
-1. [The smallest n such that n^n mod m = 0](https://www.codewars.com/kata/638b4205f418c4ab857f2692/python)
-1. [The smallest number with a given number of divisors](https://www.codewars.com/kata/638af78312eae9a23c9ec5d6/python)
-1. [The Sum and The Rest of Certain Pairs of Numbers have to be Perfect Squares](https://www.codewars.com/kata/561e1e2e6b2e78407d000011/python)
 
 ### Pending approval
 
@@ -2373,6 +2363,7 @@ This section lists Python kata without `@test.it` in submission tests. This does
 
 ### Beta kata
 
+1. [The Seven Bridges of Königsberg](https://www.codewars.com/kata/5e386b25ea93c40015d05314/python)
 1. [Time For Validation](https://www.codewars.com/kata/560316ebd59297a89a000094/python)
 1. [Traffic lights](https://www.codewars.com/kata/6163384eec0bee005ae7d6ae/python)
 1. [Triangulate a konvex polygon](https://www.codewars.com/kata/5620ff7c5a045d448c000059/python)
