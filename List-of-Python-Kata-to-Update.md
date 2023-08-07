@@ -2366,16 +2366,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [The smallest n such that n^n mod m = 0](https://www.codewars.com/kata/638b4205f418c4ab857f2692/python)
 1. [The smallest number with a given number of divisors](https://www.codewars.com/kata/638af78312eae9a23c9ec5d6/python)
 1. [The Sum and The Rest of Certain Pairs of Numbers have to be Perfect Squares](https://www.codewars.com/kata/561e1e2e6b2e78407d000011/python)
-1. [The Sum and The Rest of Certain Pairs of Numbers have to be Perfect Squares (more Challenging)](https://www.codewars.com/kata/57aaaada72292d3b8f0001b4/python)
-1. [The Sum of The First and The Last Prime Factor Make Chains of Numbers](https://www.codewars.com/kata/5629b94e34e04f8fb200008e/python)
-1. [The Sum Of The Prime Factors Of a Number... What For?](https://www.codewars.com/kata/5626ec066d35051d4500009e/python)
-1. [The Supermarket Queue](https://www.codewars.com/kata/57b06f90e298a7b53d000a86/python)
-1. [The Three Amigos](https://www.codewars.com/kata/59922d2ab14298db2b00003a/python)
-1. [The U-n-KNOWN but known variables: Multiplication](https://www.codewars.com/kata/571a8920b29485b065000582/python)
-1. [The Union Jack](https://www.codewars.com/kata/5620281f0eeee479cd000020/python)
-1. [The unknown but known variables: Addition](https://www.codewars.com/kata/5716955a794d3013d00013f9/python)
-1. [The Walker](https://www.codewars.com/kata/5b40b666dfb4291ad9000049/python)
-1. [The wheat/rice and chessboard problem](https://www.codewars.com/kata/5b0d67c1cb35dfa10b0022c7/python)
 
 ### Pending approval
 
