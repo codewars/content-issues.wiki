@@ -2347,18 +2347,10 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [The Most Amicable of Numbers](https://www.codewars.com/kata/56b5ebaa26fd54188b000018/python)
 1. [The most asked question on CodeWars](https://www.codewars.com/kata/5935ecef7705f9614500002d/python)
 1. [The Mysterious Wall](https://www.codewars.com/kata/5939b753942a2700860000df/python)
-1. [The Office I - Outed](https://www.codewars.com/kata/57ecf6efc7fe13eb070000e1/python)
-1. [The Office II - Boredom Score](https://www.codewars.com/kata/57ed4cef7b45ef8774000014/python)
-1. [The Office V - Find a Chair ](https://www.codewars.com/kata/57f6051c3ff02f3b7300008b/python)
-1. [The old switcheroo](https://www.codewars.com/kata/55d410c492e6ed767000004f/python)
-1. [The old switcheroo 2](https://www.codewars.com/kata/55d6a0e4ededb894be000005/python)
-1. [The Owls Are Not What They Seem](https://www.codewars.com/kata/55aa7acc42216b3dd6000022/python)
-1. [The position of a digital string in a infinite digital string](https://www.codewars.com/kata/582c1092306063791c000c00/python)
-1. [The Prime Probability Mystery ](https://www.codewars.com/kata/591ce4c2e51f4a1aad000065/python)
-1. [The Primes as a Result of the Longest Consecutive Sum  I ](https://www.codewars.com/kata/56e93159f6c72164b700062b/python)
 
 ### Pending approval
 
+1. [The position of a digital string in a infinite digital string](https://www.codewars.com/kata/582c1092306063791c000c00/python)
 1. [Tower Defense: Risk Analysis](https://www.codewars.com/kata/5a57faad880385f3b60000d0/python)
 
 ### Beta kata
