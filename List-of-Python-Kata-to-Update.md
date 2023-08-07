@@ -2342,11 +2342,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [The maximum and minimum difference -- Simple version](https://www.codewars.com/kata/583c5469977933319f000403/python)
 1. [The maximum sum value of ranges -- Simple version](https://www.codewars.com/kata/583d10c03f02f41462000137/python)
 1. [The mean of two means](https://www.codewars.com/kata/583df40bf30065fa9900010c/python)
-1. [The Millionth Fibonacci Kata](https://www.codewars.com/kata/53d40c1e2f13e331fc000c26/python)
-1. [The Modulo-3 Sequence](https://www.codewars.com/kata/589d33e4e0bbce5d6300061c/python)
-1. [The Most Amicable of Numbers](https://www.codewars.com/kata/56b5ebaa26fd54188b000018/python)
-1. [The most asked question on CodeWars](https://www.codewars.com/kata/5935ecef7705f9614500002d/python)
-1. [The Mysterious Wall](https://www.codewars.com/kata/5939b753942a2700860000df/python)
 
 ### Pending approval
 
@@ -2355,6 +2350,7 @@ This section lists Python kata without `@test.it` in submission tests. This does
 
 ### Beta kata
 
+1. [The most asked question on CodeWars](https://www.codewars.com/kata/5935ecef7705f9614500002d/python)
 1. [The Seven Bridges of Königsberg](https://www.codewars.com/kata/5e386b25ea93c40015d05314/python)
 1. [Time For Validation](https://www.codewars.com/kata/560316ebd59297a89a000094/python)
 1. [Traffic lights](https://www.codewars.com/kata/6163384eec0bee005ae7d6ae/python)
