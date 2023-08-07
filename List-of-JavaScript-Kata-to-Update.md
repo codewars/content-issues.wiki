@@ -568,7 +568,6 @@ Though they should've been removed already anyway since `bignumber.js` is instal
 1. [Domino Tiling - 5 x 2N Board](https://www.codewars.com/kata/5a77f76bfd5777c6c300001c/javascript)
 1. [Domino Tiling - M x N Board with Holes](https://www.codewars.com/kata/5a77f87ffd5777ef15000041/javascript)
 1. [Don't Drink the Water](https://www.codewars.com/kata/562e6df5cf2d3908ad00019e/javascript)
-1. [Don't Eat the Last Cake!](https://www.codewars.com/kata/5384df88aa6fc164bb000e7d/javascript)
 1. [Don't get stressed](https://www.codewars.com/kata/563b9941f72effc59d000031/javascript)
 1. [Don't rely on luck HARDCORE](https://www.codewars.com/kata/54f6e7a62e2c167e29000112/javascript)
 1. [Dont drive too long!](https://www.codewars.com/kata/5835b48cd8bab5d6de00001c/javascript)
@@ -1642,7 +1641,6 @@ Though they should've been removed already anyway since `bignumber.js` is instal
 1. [Simple Change Machine ](https://www.codewars.com/kata/57238766214e4b04b8000011/javascript)
 1. [Simple Comparison? ](https://www.codewars.com/kata/57f6ecdfcca6e045d2001207/javascript)
 1. [Simple consecutive pairs](https://www.codewars.com/kata/5a3e1319b6486ac96f000049/javascript)
-1. [Simple CSS selector comparison](https://www.codewars.com/kata/5379fdfad08fab63c6000a63/javascript)
 1. [Simple digit code breaker](https://www.codewars.com/kata/52657e805fda8ea5590007e5/javascript)
 1. [Simple directions reversal](https://www.codewars.com/kata/5b94d7eb1d5ed297680000ca/javascript)
 1. [Simple equation reversal](https://www.codewars.com/kata/5aa3af22ba1bb5209f000037/javascript)
@@ -1920,7 +1918,6 @@ Though they should've been removed already anyway since `bignumber.js` is instal
 1. [The ugly truth about reduce (ii)](https://www.codewars.com/kata/54c8df9c331458279e00145e/javascript)
 1. [The ugly truth about reduce (iii)](https://www.codewars.com/kata/54c2d10ffb7da04f04000bca/javascript)
 1. [The Walker](https://www.codewars.com/kata/5b40b666dfb4291ad9000049/javascript)
-1. [The wheat/rice and chessboard problem](https://www.codewars.com/kata/5b0d67c1cb35dfa10b0022c7/javascript)
 1. [There are two kinds of people](https://www.codewars.com/kata/59686005664610557c0000d6/javascript)
 1. [They say that only the name is long enough to attract attention. They also said that only a simple Kata will have someone to solve it. This is a sadly story #1: Are they opposite?](https://www.codewars.com/kata/574b1916a3ebd6e4fa0012e7/javascript)
 1. [Thinkful - Logic Drills: Red and bumpy](https://www.codewars.com/kata/5864cdc483f7e6df980001c8/javascript)
@@ -2038,7 +2035,6 @@ Though they should've been removed already anyway since `bignumber.js` is instal
 1. [Tree Directory](https://www.codewars.com/kata/5949eb5f6fca09b09a0000b0/javascript)
 1. [Triangle Line Task: Fizz Buzz](https://www.codewars.com/kata/5937782609515c4ac300001d/javascript)
 1. [Triangle of Multiples (Easy One)](https://www.codewars.com/kata/58ecc0a8342ee5e920000115/javascript)
-1. [Triangle type](https://www.codewars.com/kata/53907ac3cd51b69f790006c5/javascript)
 1. [Triangular matrices.](https://www.codewars.com/kata/551602850cc0afa0a60000e6/javascript)
 1. [Tribonacci Sequence](https://www.codewars.com/kata/556deca17c58da83c00002db/javascript)
 1. [Triple Shiftian Numbers](https://www.codewars.com/kata/56b7526481290c2ff1000c75/javascript)
@@ -2164,7 +2160,6 @@ Though they should've been removed already anyway since `bignumber.js` is instal
 1. [zero-balanced Array](https://www.codewars.com/kata/59c6fa6972851e8959000067/javascript)
 1. [Zeros and Ones](https://www.codewars.com/kata/5a00a8b5ffe75f8888000080/javascript)
 1. [Ziggurat Ride of Fortune](https://www.codewars.com/kata/5a8cacb2d5261f53ec0031f3/javascript)
-1. [Zonk game](https://www.codewars.com/kata/53837b8c94c170e55f000811/javascript)
 
 
 
