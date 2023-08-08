@@ -2339,9 +2339,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [The learning game - Machine Learning #1](https://www.codewars.com/kata/5695995cc26a1e90fe00004d/python)
 1. [The Lift](https://www.codewars.com/kata/58905bfa1decb981da00009e/python)
 1. [The longest bracket substring in the string](https://www.codewars.com/kata/584c3e45710dca21be000088/python)
-1. [The maximum and minimum difference -- Simple version](https://www.codewars.com/kata/583c5469977933319f000403/python)
-1. [The maximum sum value of ranges -- Simple version](https://www.codewars.com/kata/583d10c03f02f41462000137/python)
-1. [The mean of two means](https://www.codewars.com/kata/583df40bf30065fa9900010c/python)
 
 ### Pending approval
 
