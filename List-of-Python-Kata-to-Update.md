@@ -2337,8 +2337,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [The latest clock](https://www.codewars.com/kata/58925dcb71f43f30cd00005f/python)
 1. [The Lazy Startup Office](https://www.codewars.com/kata/578fdcfc75ffd1112c0001a1/python)
 1. [The learning game - Machine Learning #1](https://www.codewars.com/kata/5695995cc26a1e90fe00004d/python)
-1. [The Lift](https://www.codewars.com/kata/58905bfa1decb981da00009e/python)
-1. [The longest bracket substring in the string](https://www.codewars.com/kata/584c3e45710dca21be000088/python)
 
 ### Pending approval
 
