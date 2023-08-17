@@ -76,7 +76,6 @@ These are grouped by the translator unless the translator only did one.
 1. [Acronym Buster](https://www.codewars.com/kata/58397ee871df657929000209/ruby)
 1. [Add Length](https://www.codewars.com/kata/559d2284b5bb6799e9000047/ruby)
 1. [Adding Binary Numbers](https://www.codewars.com/kata/55c11989e13716e35f000013/ruby)
-1. [After(?)  Midnight](https://www.codewars.com/kata/56fac4cfda8ca6ec0f001746/ruby)
 1. [Airport Arrivals/Departures - #1](https://www.codewars.com/kata/57feb00f08d102352400026e/ruby)
 1. [Alan Partridge I - Partridge Watch](https://www.codewars.com/kata/5808c8eff0ed4210de000008/ruby)
 1. [Algorithmic predicament- Bug Fixing #9](https://www.codewars.com/kata/55d3b1f2c1b2f0d3470000a9/ruby)
