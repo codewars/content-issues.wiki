@@ -124,7 +124,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [AdFly Encoder and Decoder](https://www.codewars.com/kata/56896d1d6ba4e91b8c00000d/python)
 1. [Advanced Grade Marks Sorting](https://www.codewars.com/kata/5db23ce73ec379001c6f9b84/python)
 1. [Aerial Firefighting](https://www.codewars.com/kata/5d10d53a4b67bb00211ca8af/python)
-1. [After(?)  Midnight](https://www.codewars.com/kata/56fac4cfda8ca6ec0f001746/python)
 1. [Age in days](https://www.codewars.com/kata/5803753aab6c2099e600000e/python)
 1. [Age Range Compatibility Equation](https://www.codewars.com/kata/5803956ddb07c5c74200144e/python)
 1. [Airport Arrivals/Departures - #1](https://www.codewars.com/kata/57feb00f08d102352400026e/python)
