@@ -2337,11 +2337,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [The Lazy Startup Office](https://www.codewars.com/kata/578fdcfc75ffd1112c0001a1/python)
 1. [The learning game - Machine Learning #1](https://www.codewars.com/kata/5695995cc26a1e90fe00004d/python)
 
-### Pending approval
-
-1. [The position of a digital string in a infinite digital string](https://www.codewars.com/kata/582c1092306063791c000c00/python)
-1. [Tower Defense: Risk Analysis](https://www.codewars.com/kata/5a57faad880385f3b60000d0/python)
-
 ### Beta kata
 
 1. [The most asked question on CodeWars](https://www.codewars.com/kata/5935ecef7705f9614500002d/python)
