@@ -755,7 +755,6 @@ These are grouped by the translator unless the translator only did one.
 1. [Sum of a Beach](https://www.codewars.com/kata/5b37a50642b27ebf2e000010/ruby)
 1. [Sum of all numbers with the same digits (performance edition)](https://www.codewars.com/kata/5eb9a92898f59000184c8e34/ruby)
 1. [T9 Predictor](https://www.codewars.com/kata/5b085335abe956c1ef000266/ruby)
-1. [Tail Swap](https://www.codewars.com/kata/5868812b15f0057e05000001/ruby)
 1. [Take the Derivative](https://www.codewars.com/kata/5963c18ecb97be020b0000a2/ruby)
 1. [Test's results](https://www.codewars.com/kata/599db0a227ca9f294b0000c8/ruby)
 1. [The Pony Express](https://www.codewars.com/kata/5b18e9e06aefb52e1d0001e9/ruby)
