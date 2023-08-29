@@ -672,7 +672,6 @@ Though they should've been removed already anyway since `bignumber.js` is instal
 1. [Feynman's square question](https://www.codewars.com/kata/551186edce486caa61000f5c/javascript)
 1. [Fibo akin](https://www.codewars.com/kata/5772382d509c65de7e000982/javascript)
 1. [Fibonacci Generator](https://www.codewars.com/kata/522498c9906b0cfcb40001fc/javascript)
-1. [Fibonacci on roids](https://www.codewars.com/kata/596144f0ada6db581200004f/javascript)
 1. [Fibonacci, Tribonacci and friends](https://www.codewars.com/kata/556e0fccc392c527f20000c5/javascript)
 1. [Fifa 17 Launch](https://www.codewars.com/kata/57ed6361e77282ee9300019f/javascript)
 1. [Figure Out the Notes](https://www.codewars.com/kata/5602e85d255e3240c2000024/javascript)
