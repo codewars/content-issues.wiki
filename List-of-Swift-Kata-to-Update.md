@@ -13,3 +13,5 @@ Stack dump:
 3.	While evaluating request ExecuteSILPipelineRequest(Run pipelines { IRGen Preparation } on SIL for test.test)
 4.	While running pass #96 SILModuleTransform "LoadableByAddress".
 ```
+
+Most probably the incopatibility is a result of a bug in Swift compiler: https://github.com/codewars/runner/issues/261#issuecomment-1706867603 . The kata can be updated after updating version of Swift, or would have to have tests rewritten slightly.
