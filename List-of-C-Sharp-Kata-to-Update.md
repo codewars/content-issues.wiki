@@ -1,7 +1,9 @@
-The following kata need manual update to enable C# 10.0. Any help is appreciated.
 
-1. [Psychic Guesser for the guessing game](https://www.codewars.com/kata/5c0ce510316a58fa7f000025/csharp)
 
+_No C# kata need uptading._
+
+
+### How to update a kata
 
 Use the new "Fork" feature to update kata:
 
