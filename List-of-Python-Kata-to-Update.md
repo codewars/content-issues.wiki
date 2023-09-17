@@ -2327,14 +2327,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [The Hunger Games - Foxes and Chickens](https://www.codewars.com/kata/591144f42e6009675300001f/python)
 1. [The Hunger Games - Foxes and Chickens (Poison)](https://www.codewars.com/kata/5916c21917db4a0ad800002d/python)
 1. [The Hunger Games - Shut the gate](https://www.codewars.com/kata/59218bf66034acb9b7000040/python)
-1. [The Hunger Games - Zoo Disaster!](https://www.codewars.com/kata/5902bc7aba39542b4a00003d/python)
-1. [The Ice Cream Vendors Dilema](https://www.codewars.com/kata/597c82c5213e128eed000072/python)
-1. [The Inside of a Triangle](https://www.codewars.com/kata/5710751568340a8071000a5a/python)
-1. [The Ladies of ENIAC](https://www.codewars.com/kata/56d31aaefd3a52902a000d66/python)
-1. [The Lamp: Revisited](https://www.codewars.com/kata/570e6e32de4dc8a8340016dd/python)
-1. [The latest clock](https://www.codewars.com/kata/58925dcb71f43f30cd00005f/python)
-1. [The Lazy Startup Office](https://www.codewars.com/kata/578fdcfc75ffd1112c0001a1/python)
-1. [The learning game - Machine Learning #1](https://www.codewars.com/kata/5695995cc26a1e90fe00004d/python)
 
 ### Beta kata
 
