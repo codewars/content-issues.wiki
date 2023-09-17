@@ -2307,20 +2307,18 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [The boolean order](https://www.codewars.com/kata/59eb1e4a0863c7ff7e000008/python)
 1. [The Boring Problem](https://www.codewars.com/kata/5e3c6ee0fd5dde00161d436f/python)
 1. [The builder of things](https://www.codewars.com/kata/5571d9fc11526780a000011a/python)
-1. [The Chakitra's language](https://www.codewars.com/kata/5e6634e06353a40032b894e1/python)
-1. [The Coins of Ter | Round to the Next N](https://www.codewars.com/kata/55d38b959f9c33f3fb00007d/python)
-1. [The Coupon Code](https://www.codewars.com/kata/539de388a540db7fec000642/python)
-1. [The cross-stitch Kata](https://www.codewars.com/kata/556c138a49403cb0b30000c8/python)
-1. [The Deaf Rats of Hamelin](https://www.codewars.com/kata/598106cb34e205e074000031/python)
-1. [The dropWhile Function](https://www.codewars.com/kata/54f9c37106098647f400080a/python)
-1. [The Enigma Machine - Part 1: The Plugboard](https://www.codewars.com/kata/5523b97ac8f5025c45000900/python)
-1. [The Enigma Machine - Part 2: A Rotor](https://www.codewars.com/kata/5523d69ec8f5025540000b47/python)
-1. [The Enigma Machine - Part 3: The Reflector](https://www.codewars.com/kata/5523f26ec8f5025286000d53/python)
-1. [The Enigma Machine - Part 4: A Rotor Part II](https://www.codewars.com/kata/5525507f2142d7947d001034/python)
+
+### Pending forks
+
 1. [The Greatest Warrior](https://www.codewars.com/kata/5941c545f5c394fef900000c/python)
 
 ### Beta kata
 
+1. [The Chakitra's language](https://www.codewars.com/kata/5e6634e06353a40032b894e1/python)
+1. [The cross-stitch Kata](https://www.codewars.com/kata/556c138a49403cb0b30000c8/python)
+1. [The Enigma Machine - Part 2: A Rotor](https://www.codewars.com/kata/5523d69ec8f5025540000b47/python)
+1. [The Enigma Machine - Part 3: The Reflector](https://www.codewars.com/kata/5523f26ec8f5025286000d53/python)
+1. [The Enigma Machine - Part 4: A Rotor Part II](https://www.codewars.com/kata/5525507f2142d7947d001034/python)
 1. [The most asked question on CodeWars](https://www.codewars.com/kata/5935ecef7705f9614500002d/python)
 1. [The Seven Bridges of Königsberg](https://www.codewars.com/kata/5e386b25ea93c40015d05314/python)
 1. [Time For Validation](https://www.codewars.com/kata/560316ebd59297a89a000094/python)
