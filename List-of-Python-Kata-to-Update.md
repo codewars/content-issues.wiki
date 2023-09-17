@@ -2308,10 +2308,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [The Boring Problem](https://www.codewars.com/kata/5e3c6ee0fd5dde00161d436f/python)
 1. [The builder of things](https://www.codewars.com/kata/5571d9fc11526780a000011a/python)
 
-### Pending forks
-
-1. [The Greatest Warrior](https://www.codewars.com/kata/5941c545f5c394fef900000c/python)
-
 ### Beta kata
 
 1. [The Chakitra's language](https://www.codewars.com/kata/5e6634e06353a40032b894e1/python)
