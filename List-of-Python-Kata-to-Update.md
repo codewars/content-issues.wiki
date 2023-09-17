@@ -2317,16 +2317,7 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [The Enigma Machine - Part 2: A Rotor](https://www.codewars.com/kata/5523d69ec8f5025540000b47/python)
 1. [The Enigma Machine - Part 3: The Reflector](https://www.codewars.com/kata/5523f26ec8f5025286000d53/python)
 1. [The Enigma Machine - Part 4: A Rotor Part II](https://www.codewars.com/kata/5525507f2142d7947d001034/python)
-1. [The fibfusc function -- Part 1](https://www.codewars.com/kata/570f147ccd0531d55d000788/python)
-1. [The fibfusc function -- Part 2](https://www.codewars.com/kata/570f1c56cd0531d88e000832/python)
-1. [The First Non Repeated Character In A String ](https://www.codewars.com/kata/570f6436b29c708a32000826/python)
-1. [The Freeway Game](https://www.codewars.com/kata/59279aea8270cc30080000df/python)
-1. [The furthest distance of index](https://www.codewars.com/kata/581963edc929ba19e7000148/python)
-1. [The fusc function  -- Part 1](https://www.codewars.com/kata/570409d3d80ec699af001bf9/python)
 1. [The Greatest Warrior](https://www.codewars.com/kata/5941c545f5c394fef900000c/python)
-1. [The Hunger Games - Foxes and Chickens](https://www.codewars.com/kata/591144f42e6009675300001f/python)
-1. [The Hunger Games - Foxes and Chickens (Poison)](https://www.codewars.com/kata/5916c21917db4a0ad800002d/python)
-1. [The Hunger Games - Shut the gate](https://www.codewars.com/kata/59218bf66034acb9b7000040/python)
 
 ### Beta kata
 
