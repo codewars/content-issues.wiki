@@ -2297,16 +2297,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Test's results](https://www.codewars.com/kata/599db0a227ca9f294b0000c8/python)
 1. [Tetris Series #2 — Primitive Gameplay](https://www.codewars.com/kata/5db8a241b8d7260011746407/python)
 1. [Texas Hold'em Hands](https://www.codewars.com/kata/524c74f855025e2495000262/python)
-1. [Text align justify](https://www.codewars.com/kata/537e18b6147aa838f600001b/python)
-1. [Text align right](https://www.codewars.com/kata/583601518d3b9b8d3b0000c9/python)
-1. [The  Takeuchi function](https://www.codewars.com/kata/5d2477487c046b0011b45254/python)
-1. [The 5 Love Languages](https://www.codewars.com/kata/5aa7a581fd8c06b552000177/python)
-1. [The animals went in two by two](https://www.codewars.com/kata/578de3801499359921000130/python)
-1. [The Binary Binary Expansion](https://www.codewars.com/kata/59a818191c55c44f3900053f/python)
-1. [The Book of Mormon](https://www.codewars.com/kata/58373ba351e3b615de0001c3/python)
-1. [The boolean order](https://www.codewars.com/kata/59eb1e4a0863c7ff7e000008/python)
-1. [The Boring Problem](https://www.codewars.com/kata/5e3c6ee0fd5dde00161d436f/python)
-1. [The builder of things](https://www.codewars.com/kata/5571d9fc11526780a000011a/python)
 
 ### Beta kata
 
