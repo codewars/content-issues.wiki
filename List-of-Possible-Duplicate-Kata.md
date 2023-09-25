@@ -41,6 +41,7 @@ Information like "this has X but not Y", what makes this different, etc will be 
     - Assessed rank 2 kyu. Only Java
 - [ ] https://www.codewars.com/kata/my-bedmas-approved-calculator
     - 3 kyu. Only C#
+- [ ] https://www.codewars.com/kata/54224ce3dda526a97d00127d (6kyu, JS only, tons of issues)
 
 related: [Idea: Deduplicate "evaluate math expression" katas. #1563](https://github.com/Codewars/codewars.com/issues/1563)
 
