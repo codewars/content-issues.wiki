@@ -43,6 +43,7 @@ Information like "this has X but not Y", what makes this different, etc will be 
     - 3 kyu. Only C#
 - [ ] https://www.codewars.com/kata/54224ce3dda526a97d00127d (6kyu, JS only, tons of issues)
 - [ ] https://www.codewars.com/kata/56b71974bd06e679a800090b (6kyu, C# only, + => -, - => +, * => /, / => *)
+- [ ] https://www.codewars.com/kata/5759513c94aba6a30900094d (6kyu, Python only, output in scientific notation)
 
 related: [Idea: Deduplicate "evaluate math expression" katas. #1563](https://github.com/Codewars/codewars.com/issues/1563)
 
