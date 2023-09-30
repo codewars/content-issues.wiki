@@ -402,6 +402,7 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] [Counting Change Combinations](https://www.codewars.com/kata/541af676b589989aed0009e7)
 - [ ] [Minimum Number of Coins](https://www.codewars.com/kata/557f138eb472f5caa7000062)
 - [ ] [Minimum dollar bill's count](https://www.codewars.com/kata/58e4d3530e1018e155000058)
+- [ ] [[Minecraft Series #2] Minimum amount of fuel needed to get some iron ingots](https://www.codewars.com/kata/583a02740b0a9fdf5900007c)
 
 ## Morse Decoder
 
