@@ -7,12 +7,10 @@
 
 ## Python 3.11
 
-This section lists kata that failed to update to Python 3.11 from 3.10 automatically.
+This section lists kata that failed to update to Python 3.11 from 3.10 automatically or was created with Python 3.10 after the attempt.
 
 1. [[Code Golf] blue ball counter](https://www.codewars.com/kata/5e68b3c5a2e8070029f87280/python)
-1. [Around Fibonacci: chunks and counts](https://www.codewars.com/kata/59bf943cafcda28e31000130/python)
 1. [Big Big Big Padovan Number ](https://www.codewars.com/kata/5819f1c3c6ab1b2b28000624/python)
-1. [Big Factorial](https://www.codewars.com/kata/54f0d5447872e8ce9f00013d/python)
 1. [Big Generalized Fibonacci numbers](https://www.codewars.com/kata/5d7bb3eda58b36000fcc0bbb/python)
 1. [Byte me!](https://www.codewars.com/kata/636f26f52aae8fcf3fa35819/python)
 1. [Calculate k-th digit of π (Pi) ](https://www.codewars.com/kata/6357205000fba205ed189a52/python)
@@ -21,12 +19,13 @@ This section lists kata that failed to update to Python 3.11 from 3.10 automatic
 1. [Fabergé Easter Eggs crush test](https://www.codewars.com/kata/54cb771c9b30e8b5250011d4/python)
 1. [Fib Factorials](https://www.codewars.com/kata/589926bf7a2a3992050014f1/python)
 1. [Fibonacci Reloaded](https://www.codewars.com/kata/52549d3e19453df56f0000fe/python)
-1. [fibonacci with a broken interpreter](https://www.codewars.com/kata/637d054dca318e60ef4a3830/python)
+1. [Fibonacci With a Broken Interpreter](https://www.codewars.com/kata/637d054dca318e60ef4a3830/python)
 1. [How many double digits?](https://www.codewars.com/kata/60fb2e158b940b00191e24fb/python)
 1. [I said the word WOULD instead of  WOULDN'T](https://www.codewars.com/kata/5b4e9d82beb865d4150000b1/python)
 1. [Last digits of N^2 == N](https://www.codewars.com/kata/584dee06fe9c9aef810001e8/python)
 1. [Matrix Exponentiation](https://www.codewars.com/kata/5791bdba3467db61ff000040/python)
 1. [Micro Optimization: Digit Sum](https://www.codewars.com/kata/59a2af923203e8220b00008f/python)
+1. [Next smaller pronic](https://www.codewars.com/kata/5a90f6d457c5624ecc000012/python)
 1. [Number Decoding](https://www.codewars.com/kata/5940ec284aafb87ef3000028/python)
 1. [Numbers with this digit inside](https://www.codewars.com/kata/57ad85bb7cb1f3ae7c000039/python)
 1. [Pack Some Chocolates](https://www.codewars.com/kata/5f5daf1a209a64001183af9b/python)
@@ -42,7 +41,6 @@ This section lists kata that failed to update to Python 3.11 from 3.10 automatic
 1. [Squares sequence](https://www.codewars.com/kata/5546180ca783b6d2d5000062/python)
 1. [Sum of all numbers with the same digits (performance edition)](https://www.codewars.com/kata/5eb9a92898f59000184c8e34/python)
 1. [Sum of certain products II](https://www.codewars.com/kata/5715455ae1bf81a64a001671/python)
-1. [The Primes as a Result of the Longest Consecutive Sum  I ](https://www.codewars.com/kata/56e93159f6c72164b700062b/python)
 1. [Time Is Money (number of operations)](https://www.codewars.com/kata/636b03830ae6cd00388cd228/python)
 1. [Turn any word into a beef taco](https://www.codewars.com/kata/59414b46d040b7b8f7000021/python)
 1. [Validate FEN notation](https://www.codewars.com/kata/5e343ecbcd2b84001f5594b9/python)
