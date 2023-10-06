@@ -1,5 +1,5 @@
 - [Update to Python 3.11](#python-311) List of kata stuck in Python 3.10.
-- [Update to Python 3.10](#python-310) List of kata stuck in Python 3.8. Should be prioritized so we can get rid of the older version. Note that updating to decorator syntax is not required.
+- [Stuck in Python 3.8](#python-38) List of kata stuck in Python 3.8. Should be prioritized so we can get rid of the older version. Note that updating to decorator syntax is not required.
 - [Update to decorator syntax](#test-framework) List of kata not using the new decorator syntax.
 
 > NOTE: Simply remove the kata from the list after updating.
@@ -50,17 +50,15 @@ This section lists kata that failed to update to Python 3.11 from 3.10 automatic
 1. [Wordle! Cheat bot](https://www.codewars.com/kata/6255e6f2c53cc9001e5ef629/python)
 
 
-## Python 3.10
+## Python 3.8
 
 This section lists kata that failed to update to Python 3.10 or 3.11 automatically.
 
 1. [Create a one-liner  FTP client with the ftplib](https://www.codewars.com/kata/5b061462af15bebc57000024/python)
 1. [Find Ends of Each Paths](https://www.codewars.com/kata/581418a8c190873d4d0002aa/python)
-1. [Integer Triangles  Having  One Angle The Double of Another One](https://www.codewars.com/kata/56411486f3486fd9a300001a/python)
-1. [Matunga coins](https://www.codewars.com/kata/59799cb9429e83b7e500010c/python)
-1. [Primitive Pythagorean Triples](https://www.codewars.com/kata/5622c008f0d21eb5ca000032/python)
+1. [Linear Feedback Shift Register](https://www.codewars.com/kata/645797bd67ad1d92efea25a1/python)
+1. [One Line Task: Zero Or One](https://www.codewars.com/kata/59031db02b0070a923000110/python)
 1. [The Messenger's Oracle](https://www.codewars.com/kata/5f142e6407e8e40010df5998/python)
-1. [Zombie Apocalypse: the Last Number Standing](https://www.codewars.com/kata/5d9b52214a336600216bbd0e/python)
 
 
 ## Test Framework
