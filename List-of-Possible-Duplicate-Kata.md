@@ -533,6 +533,7 @@ The third one is just the first two put together
 
 - [ ] https://www.codewars.com/kata/rot13
 - [ ] https://www.codewars.com/kata/rot13-1
+- [ ] [Simple ROT13.5 cypher](https://www.codewars.com/kata/5894986e2ddc8f6805000036)
 - [x]  ~~https://www.codewars.com/kata/rot13-2~~
 - [x] :small_red_triangle: https://www.codewars.com/kata/hail-caesar
 - [x] :small_red_triangle: https://www.codewars.com/kata/caesars-cypher-2
