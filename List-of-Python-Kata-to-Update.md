@@ -62,7 +62,6 @@ This section lists kata that failed to update to Python 3.11 from 3.10 automatic
 
 This section lists Python kata without `@test.it` in submission tests. This doesn't prevent Python 3.8 upgrade, but we'll be able to make the test framework behave less awkwardly if we can update all kata to the new syntax.
 
-1. ["I said: Count them", not "Produce them"- The Instructor has spoken.](https://www.codewars.com/kata/5b6381bc51f0b3974800004c/python)
 1. [(m, k)-Perfect Number](https://www.codewars.com/kata/5597ca93d5b5b37db8000066/python)
 1. [[Code War] The Weapon Factory: Assembly Line](https://www.codewars.com/kata/5bfa7ba46cbbc6bebf000139/python)
 1. [#1 Strings: Find The Longest Substring and Required Data.](https://www.codewars.com/kata/59167d51c63c18af32000055/python)
