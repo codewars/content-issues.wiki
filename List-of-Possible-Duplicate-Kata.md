@@ -544,6 +544,10 @@ The third one is just the first two put together
     - similar katas, differ on the format of the output (tuple[count, elem] vs string)
 - [ ] https://www.codewars.com/kata/57d6c3fb950d84fcfb0015c8/ (6 kyu, python only, ~300 completions, no issue (aside of being a duplicate)
 
+## Shortest steps to a number
+- [ ] https://www.codewars.com/kata/5cd4aec6abc7260028dcd942
+- [ ] https://www.codewars.com/kata/636b03830ae6cd00388cd228
+
 ## Sieve
 
 - [ ] https://www.codewars.com/kata/master-your-primes-sieve-with-memoization
