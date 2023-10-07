@@ -1507,7 +1507,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Selective memory](https://www.codewars.com/kata/58bee820e9f98b215200007c/python)
 1. [self_converge](https://www.codewars.com/kata/54ab259e15613ce0c8001bab/python)
 1. [Self-closing Cookie Jar](https://www.codewars.com/kata/583b33786e3994f54e000142/python)
-1. [Self-Descriptive Numbers](https://www.codewars.com/kata/56a628758f8d06b59800000f/python)
 1. [Semi-Thue Systems - The Word Problem [Part 1]](https://www.codewars.com/kata/5e453b6476551c0029e275db/python)
 1. [Send in the Clones](https://www.codewars.com/kata/58ddffda929dfc2cae0000a5/python)
 1. [Sentence to words](https://www.codewars.com/kata/57a05e0172292dd8510001f7/python)
