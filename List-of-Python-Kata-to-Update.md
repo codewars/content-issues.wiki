@@ -1392,7 +1392,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Rectangular Subsets of Tiles in Square Grids (Fixed)](https://www.codewars.com/kata/5fe0fabb14b66600090dad75/python)
 1. [Recursion  101](https://www.codewars.com/kata/5b752a42b11814b09c00005d/python)
 1. [Recursion puzzle](https://www.codewars.com/kata/587a58d008236e4951000197/python)
-1. [Recursive Floor Sequence](https://www.codewars.com/kata/56b85fc4f18876abf0000877/python)
 1. [Recursive Replication](https://www.codewars.com/kata/57547f9182655569ab0008c4/python)
 1. [regex  validation of 24 hours time.](https://www.codewars.com/kata/56a4a3d4043c316002000042/python)
 1. [Regex for a decimal number divisible by 4](https://www.codewars.com/kata/5bf6bd7a3efceeda4700011f/python)
