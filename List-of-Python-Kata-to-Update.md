@@ -607,7 +607,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Exclamation marks series #4: Remove all exclamation marks from sentence but ensure a exclamation mark at the end of string](https://www.codewars.com/kata/57faf12b21c84b5ba30001b0/python)
 1. [Exclamation marks series #5: Remove all exclamation marks from the end of words](https://www.codewars.com/kata/57faf32df815ebd49e000117/python)
 1. [Exclamation marks series #6: Remove n exclamation marks in the sentence from left to right](https://www.codewars.com/kata/57faf7275c991027af000679/python)
-1. [Exclamation marks series #7: Remove words from  the sentence if it contains one exclamation mark ](https://www.codewars.com/kata/57fafb6d2b5314c839000195/python)
 1. [Exclusive presentations](https://www.codewars.com/kata/57dd8c78eb0537722f0006bd/python)
 1. [Exercise in Summing](https://www.codewars.com/kata/52cd0d600707d0abcd0003eb/python)
 1. [Experimenting with a sequence of complex numbers](https://www.codewars.com/kata/5b06c990908b7eea73000069/python)
