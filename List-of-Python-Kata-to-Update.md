@@ -1180,8 +1180,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Numbers With a Certain Amount of Permutable Powers ](https://www.codewars.com/kata/5646226a784d9e4301000039/python)
 1. [Numbers with Collatz Starting Patterns](https://www.codewars.com/kata/5992e103b1429877bb00006b/python)
 1. [Numbers with The Highest Amount of Divisors](https://www.codewars.com/kata/55ef57064cb8418a3f000061/python)
-1. [Numerical Palindrome #3.5](https://www.codewars.com/kata/58e2708f9bd67fee17000080/python)
-1. [Numerical Palindrome #4](https://www.codewars.com/kata/58df8b4d010a9456140000c7/python)
 1. [Nut Farm](https://www.codewars.com/kata/59884371d1d8d3d9270000a5/python)
 1. [Nut Farm  2](https://www.codewars.com/kata/59b24a2158ef58966e00005e/python)
 1. [Objectify all the strings](https://www.codewars.com/kata/55dd54631827120dd800002b/python)
