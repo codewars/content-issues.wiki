@@ -1512,7 +1512,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Simple Fun #147: Find The Missing Tree](https://www.codewars.com/kata/58aa8698ae929e1c830001c7/python)
 1. [Simple Fun #148: Exchange Sort](https://www.codewars.com/kata/58aa8b0538cf2eced5000115/python)
 1. [Simple Fun #149: Next Day Of Week](https://www.codewars.com/kata/58aa9662c55ffbdceb000101/python)
-1. [Simple Fun #15: Addition without Carrying](https://www.codewars.com/kata/588468f3b3d02cf67b0005cd/python)
 1. [Simple Fun #150: Robot Transfer](https://www.codewars.com/kata/58aaa3ca821a767300000017/python)
 1. [Simple Fun #151: Rocks](https://www.codewars.com/kata/58acf6c20b3b251d6d00002d/python)
 1. [Simple Fun #153: Knight Rescue](https://www.codewars.com/kata/58ad0159c9e5b0399b0001b8/python)
