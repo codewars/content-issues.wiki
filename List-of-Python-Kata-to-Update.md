@@ -27,7 +27,6 @@ This section lists kata that failed to update to Python 3.11 from 3.10 automatic
 1. [Convergents of e](https://www.codewars.com/kata/5a8d63930025e92f4c000086/python)
 1. [Data mining #2](https://www.codewars.com/kata/591748b3f014a2593d0000d9/python)
 1. [Fabergé Easter Eggs crush test](https://www.codewars.com/kata/54cb771c9b30e8b5250011d4/python)
-1. [Fib Factorials](https://www.codewars.com/kata/589926bf7a2a3992050014f1/python)
 1. [Fibonacci Reloaded](https://www.codewars.com/kata/52549d3e19453df56f0000fe/python)
 1. [Fibonacci With a Broken Interpreter](https://www.codewars.com/kata/637d054dca318e60ef4a3830/python)
 1. [How many double digits?](https://www.codewars.com/kata/60fb2e158b940b00191e24fb/python)
