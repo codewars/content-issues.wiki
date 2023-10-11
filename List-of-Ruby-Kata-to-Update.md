@@ -937,7 +937,6 @@ These are grouped by the translator unless the translator only did one.
 1. [Simple Fun #110: Array Operations](https://www.codewars.com/kata/589aca25fef1a81a10000057/ruby)
 1. [Simple Fun #111: Reverse Brackets](https://www.codewars.com/kata/589ace5eeef39faf49000061/ruby)
 1. [Simple Fun #120: Range Collapse Representation](https://www.codewars.com/kata/589d6bc33b368ea992000035/ruby)
-1. [Simple Fun #121: Mr.Odd](https://www.codewars.com/kata/589d74722cae97a7260000d9/ruby)
 1. [Simple Fun #122: String Constructing](https://www.codewars.com/kata/58a3a735cebc0630830000c0/ruby)
 1. [Simple Fun #124: Lamps](https://www.codewars.com/kata/58a3c1f12f949e21b300005c/ruby)
 1. [Simple Fun #125: Array Equalization](https://www.codewars.com/kata/58a3c836623e8c72eb000188/ruby)
