@@ -1047,7 +1047,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Missing Angle](https://www.codewars.com/kata/58417e9ab9c25c774500001f/python)
 1. [Mistaking a forest for a tree](https://www.codewars.com/kata/5a752a0b0136a1266c0000b5/python)
 1. [Mix Fruit Juice ](https://www.codewars.com/kata/5905871c00881d0e85000015/python)
-1. [Mobile Display Keystrokes](https://www.codewars.com/kata/59564a286e595346de000079/python)
 1. [Mobile operator detector](https://www.codewars.com/kata/55f8ba3be8d585b81e000080/python)
 1. [Modular Multiplicative Inverse](https://www.codewars.com/kata/53c945d750fe7094ee00016b/python)
 1. [Modulus 11 - Check Digit](https://www.codewars.com/kata/568d1ee43ee6afb3ad00001d/python)
