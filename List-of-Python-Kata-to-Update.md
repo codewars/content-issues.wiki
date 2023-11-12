@@ -123,7 +123,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Allergy to Palindromes.](https://www.codewars.com/kata/5b33452ab6989d2407000100/python)
 1. [Almost Even](https://www.codewars.com/kata/529e2e1f16cb0fcccb000a6b/python)
 1. [Alpha to Numeric and Numeric to Alpha](https://www.codewars.com/kata/5995ceb5d4280d07f6000822/python)
-1. [Alphabet symmetry](https://www.codewars.com/kata/59d9ff9f7905dfeed50000b0/python)
 1. [Alphabet war -  Wo lo loooooo priests join the war](https://www.codewars.com/kata/59473c0a952ac9b463000064/python)
 1. [Alphabet wars - nuclear strike](https://www.codewars.com/kata/59437bd7d8c9438fb5000004/python)
 1. [Alphabet wars - reinforces massacre](https://www.codewars.com/kata/593e2077edf0d3e2d500002d/python)
