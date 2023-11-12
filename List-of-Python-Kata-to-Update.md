@@ -19,7 +19,6 @@ This section lists kata that failed to update to Python 3.10 or 3.11 automatical
 
 This section lists kata that failed to update to Python 3.11 from 3.10 automatically or was created with Python 3.10 after the attempt.
 
-1. [[Code Golf] blue ball counter](https://www.codewars.com/kata/5e68b3c5a2e8070029f87280/python)
 1. [Big Big Big Padovan Number ](https://www.codewars.com/kata/5819f1c3c6ab1b2b28000624/python)
 1. [Big Generalized Fibonacci numbers](https://www.codewars.com/kata/5d7bb3eda58b36000fcc0bbb/python)
 1. [Byte me!](https://www.codewars.com/kata/636f26f52aae8fcf3fa35819/python)
