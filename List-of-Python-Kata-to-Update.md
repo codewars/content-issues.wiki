@@ -678,7 +678,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Gambling Game:  Choosing Order](https://www.codewars.com/kata/62beb16449b0514570659a4d/python)
 1. [Game of Go](https://www.codewars.com/kata/59de9f8ff703c4891900005c/python)
 1. [Game of Thrones : Wildlings are coming!](https://www.codewars.com/kata/56d1e13be0b15062d5001148/python)
-1. [Gap in Primes](https://www.codewars.com/kata/561e9c843a2ef5a40c0000a4/python)
 1. [GCD Matrix](https://www.codewars.com/kata/58a30be22d5b6ca8d9000012/python)
 1. [Generate  Numbers From Digits #2](https://www.codewars.com/kata/584e936ae82520a397000027/python)
 1. [Generate user links](https://www.codewars.com/kata/57037ed25a7263ac35000c80/python)
