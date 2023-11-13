@@ -1660,7 +1660,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Spy Agent](https://www.codewars.com/kata/5a86dc05fd5777891e00007b/python)
 1. [Spy games -  rebuild your decoder](https://www.codewars.com/kata/586988b82e8d9cdc520003ac/python)
 1. [Squad number generator](https://www.codewars.com/kata/5d62961d18198b000e2f22b3/python)
-1. [Square and Cube of a Number Become Prime When Reversed](https://www.codewars.com/kata/5644a69f7849c9c097000073/python)
 1. [Square and Cubic Factors](https://www.codewars.com/kata/582b0d73c190130d550000c6/python)
 1. [Square Cubic  Triples](https://www.codewars.com/kata/5618716a738b95cee8000062/python)
 1. [Square Pi's](https://www.codewars.com/kata/5cd12646cf44af0020c727dd/python)
