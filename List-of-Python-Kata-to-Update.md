@@ -839,7 +839,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Is it an isogram?](https://www.codewars.com/kata/586d79182e8d9cfaba0000f1/python)
 1. [Is n divisible by (...)?](https://www.codewars.com/kata/558ee8415872565824000007/python)
 1. [Is that a real phone number?  (British version)](https://www.codewars.com/kata/581a52d305fe7756720002eb/python)
-1. [Is the string uppercase?](https://www.codewars.com/kata/56cd44e1aa4ac7879200010b/python)
 1. [Is there a sequence re-occuring in the list](https://www.codewars.com/kata/5a7e6bd576c0e2f27d00237a/python)
 1. [Is There an Odd Bit?](https://www.codewars.com/kata/5d6f49d85e45290016bf4718/python)
 1. [Is this  a good batch of stout? (Student's t test)](https://www.codewars.com/kata/595dab6c5834558a5d0000cd/python)
