@@ -62,7 +62,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [(m, k)-Perfect Number](https://www.codewars.com/kata/5597ca93d5b5b37db8000066/python)
 1. [[Code War] The Weapon Factory: Assembly Line](https://www.codewars.com/kata/5bfa7ba46cbbc6bebf000139/python)
 1. [#1 Strings: Find The Longest Substring and Required Data.](https://www.codewars.com/kata/59167d51c63c18af32000055/python)
-1. [#10 Matrices: Creating Hankel Matrices ](https://www.codewars.com/kata/5a48c7e1e626c56fb7000092/python)
 1. [#3 Matrices: Rearrange the matrix](https://www.codewars.com/kata/5901aee0af945e3a35000068/python)
 1. [#4 Matrices: Process for a Square Matrix](https://www.codewars.com/kata/58fef91f184b6dcc07000179/python)
 1. [#5 Matrices: Sort The Matrix](https://www.codewars.com/kata/590363d57e16c9b3c0000014/python)
