@@ -317,7 +317,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [compute cube as sums](https://www.codewars.com/kata/58af1bb7ac7e31b192000020/python)
 1. [Compute Nullable Non-Terminals](https://www.codewars.com/kata/566b0ad71935ac8eb3000013/python)
 1. [Compute the Largest Sum of all Contiguous Subsequences](https://www.codewars.com/kata/56001790ac99763af400008c/python)
-1. [Condi cipher](https://www.codewars.com/kata/59bf6b73bf10a4c8e5000047/python)
 1. [Conference Traveller](https://www.codewars.com/kata/56f5594a575d7d3c0e000ea0/python)
 1. [Confidence Intervals](https://www.codewars.com/kata/59a77cad485a4d2dc900007a/python)
 1. [Conic Classification](https://www.codewars.com/kata/56546460730f15790b000075/python)
