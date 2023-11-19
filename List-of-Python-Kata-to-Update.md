@@ -1592,7 +1592,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Sort an array by value and index](https://www.codewars.com/kata/58e0cb3634a3027180000040/python)
 1. [Sort Arrays (Ignoring Case)](https://www.codewars.com/kata/51f41fe7e8f176e70d0002b9/python)
 1. [Sort by Example](https://www.codewars.com/kata/5747fcfce2fab91f43000697/python)
-1. [Sort by number](https://www.codewars.com/kata/5e4ee2c17770f20016d52f60/python)
 1. [Sort deck of cards](https://www.codewars.com/kata/56f399b59821793533000683/python)
 1. [Sort My Textbooks](https://www.codewars.com/kata/5a07e5b7ffe75fd049000051/python)
 1. [Sort only integers in Nested List](https://www.codewars.com/kata/5a4bdd73d8e145f17d000035/python)
