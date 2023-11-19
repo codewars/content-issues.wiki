@@ -562,7 +562,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Find amplitude of a binary tree](https://www.codewars.com/kata/55eab8c5a15df752cc00002b/python)
 1. [Find an area](https://www.codewars.com/kata/59b166f0a35510270800018d/python)
 1. [Find Ends of Each Paths](https://www.codewars.com/kata/581418a8c190873d4d0002aa/python)
-1. [Find Factors Down to Limit](https://www.codewars.com/kata/58f6024e1e26ec376900004f/python)
 1. [Find how many times did a team from a given country win the Champions League?](https://www.codewars.com/kata/581b30af1ef8ee6aea0015b9/python)
 1. [Find missing numbers](https://www.codewars.com/kata/56d02e6cc6c8b49c510005bb/python)
 1. [Find Numbers with Same Amount of Divisors](https://www.codewars.com/kata/55f1614853ddee8bd4000014/python)
