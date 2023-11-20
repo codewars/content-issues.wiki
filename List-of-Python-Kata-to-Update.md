@@ -482,7 +482,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Elections: Weighted Average](https://www.codewars.com/kata/5827d31b86f3b0d9390001d4/python)
 1. [Elo rating - one game, one pair](https://www.codewars.com/kata/55633765da97b266e3000067/python)
 1. [Email Address Obfuscator](https://www.codewars.com/kata/562d8d4c434582007300004e/python)
-1. [Emirps](https://www.codewars.com/kata/55de8eabd9bef5205e0000ba/python)
 1. [Encrypt this!](https://www.codewars.com/kata/5848565e273af816fb000449/python)
 1. [Endianness Conversion](https://www.codewars.com/kata/56f2dd31e40b7042ad001026/python)
 1. [Endless String](https://www.codewars.com/kata/57048c1275263af10b00063e/python)
