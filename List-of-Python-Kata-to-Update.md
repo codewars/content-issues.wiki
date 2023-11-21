@@ -1189,8 +1189,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Prime factorization](https://www.codewars.com/kata/534a0c100d03ad9772000539/python)
 1. [Prime number decompositions](https://www.codewars.com/kata/53c93982689f84e321000d62/python)
 1. [Prime Streaming (PG-13)](https://www.codewars.com/kata/5519a584a73e70fa570005f5/python)
-1. [Primes in the Last Digits of Huge Numbers](https://www.codewars.com/kata/55e61967663140aafb0001d6/python)
-1. [Primes with  Two, Even and  Double  Even Jumps](https://www.codewars.com/kata/55df9798b87f0f87d100019a/python)
 1. [Principal Diagonal   |  VS  |   Secondary Diagonal](https://www.codewars.com/kata/5a8c1b06fd5777d4c00000dd/python)
 1. [Print count and  numbers](https://www.codewars.com/kata/559af787b4b8eac78b000022/python)
 1. [Printing Array elements with Comma delimiters](https://www.codewars.com/kata/56e2f59fb2ed128081001328/python)
