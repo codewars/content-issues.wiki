@@ -1589,7 +1589,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Sorting Time](https://www.codewars.com/kata/57024825005264fe9200057d/python)
 1. [Space Invaders Underdog](https://www.codewars.com/kata/59fabc2406d5b638f200004a/python)
 1. [Spanish class help](https://www.codewars.com/kata/563995ce3c2f6f0626000035/python)
-1. [Special Multiples](https://www.codewars.com/kata/55e785dfcb59864f200000d9/python)
 1. [Special Scores For Words](https://www.codewars.com/kata/563c9f8073ccb1464d0000ae/python)
 1. [Speed Control](https://www.codewars.com/kata/56484848ba95170a8000004d/python)
 1. [Spelling Bee](https://www.codewars.com/kata/57d6b40fbfcdc5e9280002ee/python)
