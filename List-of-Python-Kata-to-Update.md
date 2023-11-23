@@ -1173,7 +1173,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Polydivisible Numbers](https://www.codewars.com/kata/556206664efbe6376700005c/python)
 1. [Polynomial Evaluation - Binomial Form](https://www.codewars.com/kata/56782b25c05cad45f700000f/python)
 1. [Polynomials I: String Format](https://www.codewars.com/kata/56917304360b39073f00003b/python)
-1. [Positions Average](https://www.codewars.com/kata/59f4a0acbee84576800000af/python)
 1. [Posix command](https://www.codewars.com/kata/5a6986abe626c5d3e9000063/python)
 1. [Possibilities Array](https://www.codewars.com/kata/59b710ed70a3b7dd8f000027/python)
 1. [Possibilities of throwing a coin n times](https://www.codewars.com/kata/5ad6266b673f2f067b000004/python)
