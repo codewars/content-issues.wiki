@@ -28,6 +28,24 @@ Native `BigInt`s are available in Node 10.x. JS versions of all BigInt katas (ar
 
 Though they should've been removed already anyway since `bignumber.js` is installed in the environment, which means `require` would have to be disabled. Which does nothing anyway because people can just copy the entire minified source code from the `bignumber.js` repo into their solution, and things go out of hand very quickly with this.
 
+## List of Node 12.x Kata
+
+The following failed to upgrade to Node 14.x/18.x automatically.
+
+1. [Bresenham Circle Algorithm](https://www.codewars.com/kata/5f32db85c6197b0017ff6b47/javascript)
+1. [Ludicrous Coloured Triangles](https://www.codewars.com/kata/5b84d6d6b2f82f34d00000d7/javascript)
+
+
+## List of Node 10.x kata
+
+The following failed to update automatically by prepending `const Test = require('@codewars/test-compat');` to tests.
+
+1. [Brick by Boring Brick - Mathematical expression  interpreter](https://www.codewars.com/kata/60cc835d382b9000181e2a9a/javascript)
+1. [longest_palindrome](https://www.codewars.com/kata/54bb6f887e5a80180900046b/javascript)
+1. [Mad Mathematician's Calculator (Basic Version)](https://www.codewars.com/kata/5a60b017fd56cb469e000279/javascript)
+1. [Mad Mathematician's Calculator (Hardcore Version)](https://www.codewars.com/kata/5a42497e55519ef5c5000015/javascript)
+1. [one line task : date converter (not that date, the other one)](https://www.codewars.com/kata/5b925cd69cc49d4d87000117/javascript)
+
 ## List of Node 8.x Kata
 
 1. ["AURUM RECLUDIT CUNCTA"](https://www.codewars.com/kata/59bcd995bf10a4206d00004d/javascript) - yet another FUBAR kata with restrictions which relies on specific setup of Node 8.
@@ -2160,23 +2178,3 @@ Though they should've been removed already anyway since `bignumber.js` is instal
 1. [Zeros and Ones](https://www.codewars.com/kata/5a00a8b5ffe75f8888000080/javascript)
 1. [Ziggurat Ride of Fortune](https://www.codewars.com/kata/5a8cacb2d5261f53ec0031f3/javascript)
 
-
-
-## List of Node 12.x Kata
-
-The following failed to upgrade to Node 14.x/18.x automatically.
-
-1. [Bresenham Circle Algorithm](https://www.codewars.com/kata/5f32db85c6197b0017ff6b47/javascript)
-1. [Ludicrous Coloured Triangles](https://www.codewars.com/kata/5b84d6d6b2f82f34d00000d7/javascript)
-
-
-## List of Node 10.x kata
-
-The following failed to update automatically by prepending `const Test = require('@codewars/test-compat');` to tests.
-
-1. [Brick by Boring Brick - Mathematical expression  interpreter](https://www.codewars.com/kata/60cc835d382b9000181e2a9a/javascript)
-1. [Lempel–Ziv–Welch](https://www.codewars.com/kata/55833364a2e09a6887000166/javascript)
-1. [longest_palindrome](https://www.codewars.com/kata/54bb6f887e5a80180900046b/javascript)
-1. [Mad Mathematician's Calculator (Basic Version)](https://www.codewars.com/kata/5a60b017fd56cb469e000279/javascript)
-1. [Mad Mathematician's Calculator (Hardcore Version)](https://www.codewars.com/kata/5a42497e55519ef5c5000015/javascript)
-1. [one line task : date converter (not that date, the other one)](https://www.codewars.com/kata/5b925cd69cc49d4d87000117/javascript)
