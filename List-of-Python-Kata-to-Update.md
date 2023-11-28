@@ -699,7 +699,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Grid index](https://www.codewars.com/kata/5f5802bf4c2cc4001a6f859e/python)
 1. [Grill it!](https://www.codewars.com/kata/595b3f0ad26b2d817400002a/python)
 1. [Group prime numbers](https://www.codewars.com/kata/593e8d839335005b42000097/python)
-1. [Group Repeating Fractions](https://www.codewars.com/kata/5613475e4778aab4d600004f/python)
 1. [Grouped by commas](https://www.codewars.com/kata/5274e122fc75c0943d000148/python)
 1. [Gryffindor vs Slytherin Quidditch Game](https://www.codewars.com/kata/5840946ea3d4c78e90000068/python)
 1. [Guess and convert](https://www.codewars.com/kata/59affdeb7d3c9de7ca0000ec/python)
