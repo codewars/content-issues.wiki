@@ -1054,7 +1054,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [No musical :(](https://www.codewars.com/kata/5e65916b4696e500134987e1/python)
 1. [No unknown variables!](https://www.codewars.com/kata/56dac3157955f2c7eb000dfd/python)
 1. [Noob Debug 1: Fix the string sum!](https://www.codewars.com/kata/5848cd33c3689be0dc00175c/python)
-1. [Noonerize Me](https://www.codewars.com/kata/56dbed3a13c2f61ae3000bcd/python)
 1. [Northwest and Southeast corners ](https://www.codewars.com/kata/58ed139326f519019a000053/python)
 1. [Not all but sometimes all](https://www.codewars.com/kata/564ab935de55a747d7000040/python)
 1. [Nothing special](https://www.codewars.com/kata/57029e77005264a3b9000eb5/python)
