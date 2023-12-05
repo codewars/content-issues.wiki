@@ -2,7 +2,6 @@ The following kata needs some update to enable Kotlin 1.9.
 
 1. [Alphametics Solver](https://www.codewars.com/kata/5b5fe164b88263ad3d00250b/kotlin)
 1. [Bagels](https://www.codewars.com/kata/54bd6b4c956834c9870001a1/kotlin)
-1. [Matching And Substituting](https://www.codewars.com/kata/59de1e2fe50813a046000124/kotlin)
 1. [Psychic](https://www.codewars.com/kata/54bd79a7956834e767001357/kotlin)
 1. [To BrainFuck Transpiler](https://www.codewars.com/kata/59f9cad032b8b91e12000035/kotlin)
 1. [Tower Defense: Risk Analysis](https://www.codewars.com/kata/5a57faad880385f3b60000d0/kotlin)
