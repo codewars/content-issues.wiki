@@ -2,12 +2,8 @@ The following kata failed to update to Java 17 automatically.
 
 > If the kata uses `/home/codewarrior/solution.txt`, replace with `/workspace/solution.txt`, and fix any incompatibility.
 
-1. [Are Module Boundaries also Security Boundaries?](https://www.codewars.com/kata/5d27fede89bffab4a48dedab/java)
-1. [Bagels](https://www.codewars.com/kata/54bd6b4c956834c9870001a1/java)
-1. [Class Loader Bomb](https://www.codewars.com/kata/5d48eed05d7d3c001e8bc2e3/java)
-1. [Coffee machine ](https://www.codewars.com/kata/5980de1a17d1fee3db000059/java)
-1. [Exploit indirection to escalate permissions.](https://www.codewars.com/kata/5d29643e0abb7b00018ca140/java)
-1. [Find nth Digit In a Infinite Addition Result](https://www.codewars.com/kata/59f6e1af3640ce12510000ad/java)
+1. ~~[Coffee machine](https://www.codewars.com/kata/5980de1a17d1fee3db000059/java)~~ fixed
+1. ~~[Find nth Digit In a Infinite Addition Result](https://www.codewars.com/kata/59f6e1af3640ce12510000ad/java)~~ fixed
 1. [FIXME: Static electrickery](https://www.codewars.com/kata/596c55fc7bd5476bf60000d5/java)
 1. [Generator Functions](https://www.codewars.com/kata/59e7c7e5fc3c49d93f0000d3/java)
 1. [Java Hacking: Hijack a JVM](https://www.codewars.com/kata/5c6d5da8b3c7662bfbe33231/java)
@@ -25,7 +21,17 @@ The following kata failed to update to Java 17 automatically.
 1. [Thread Bomb](https://www.codewars.com/kata/5d4ae6bfe4e39d00240bc0ac/java)
 1. [Triangle area](https://www.codewars.com/kata/59bd84b8a0640e7c49002398/java)
 1. [Using Java libraries #1: Food to JSON and back](https://www.codewars.com/kata/5f44257d01e9c60010a3b58a/java)
-1. [Where's the field?](https://www.codewars.com/kata/55dfb7be3a3603f32100005a/java)
+
+### Unfixable
+
+#### CVEs
+1. [Are Module Boundaries also Security Boundaries?](https://www.codewars.com/kata/5d27fede89bffab4a48dedab/java) intended solution [exploits a CVE](https://www.zerodayinitiative.com/advisories/ZDI-13-002/) which is fixed in JDK 17
+1. [Exploit indirection to escalate permissions.](https://www.codewars.com/kata/5d29643e0abb7b00018ca140/java) intended solution [exploits a CVE (Issue 57 and 58)](https://security-explorations.com/materials/SE-2012-01-ORACLE-11.pdf) which is fixed in JDK 17
+
+#### [JEP 403](https://openjdk.org/jeps/403) blocks reflective access to JDK internals since JDK 16/17
+1. [Bagels](https://www.codewars.com/kata/54bd6b4c956834c9870001a1/java)
+1. [Class Loader Bomb](https://www.codewars.com/kata/5d48eed05d7d3c001e8bc2e3/java)
+1. ~~[Where's the field?](https://www.codewars.com/kata/55dfb7be3a3603f32100005a/java)~~ retired
 
 The following **was using** `/home/codewarrior/solution.txt` which no longer exists in Java 17 environment, but **passed** the tests. Double check these because the test case might be invalid. Try changing the solution path back to `/home/codewariror/solution.txt` and see if the test fails.
 
