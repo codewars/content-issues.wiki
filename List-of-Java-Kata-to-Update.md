@@ -7,7 +7,7 @@ The following kata failed to update to Java 17 automatically.
 1. ~~[FIXME: Static electrickery](https://www.codewars.com/kata/596c55fc7bd5476bf60000d5/java)~~ _fixed_
 1. [Generator Functions](https://www.codewars.com/kata/59e7c7e5fc3c49d93f0000d3/java)
 1. [Java Hacking: Hijack a JVM](https://www.codewars.com/kata/5c6d5da8b3c7662bfbe33231/java)
-1. [My friend time](https://www.codewars.com/kata/605f7759c8a98c0023833718/java)
+1. ~~[My friend time](https://www.codewars.com/kata/605f7759c8a98c0023833718/java)~~ _fixed, Fiji stopped observing DST_
 1. [Numberless Number Representation](https://www.codewars.com/kata/59df8cdc49aaab7061000297/java)
 1. [One-Semicolon Array Reversal](https://www.codewars.com/kata/59f0f9e127402fb0c4000110/java)
 1. [One-Semicolon Cartesian Product](https://www.codewars.com/kata/59f7679d3640cef20e0000a0/java)
