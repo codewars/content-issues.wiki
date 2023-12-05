@@ -2,9 +2,9 @@ The following kata failed to update to Java 17 automatically.
 
 > If the kata uses `/home/codewarrior/solution.txt`, replace with `/workspace/solution.txt`, and fix any incompatibility.
 
-1. ~~[Coffee machine](https://www.codewars.com/kata/5980de1a17d1fee3db000059/java)~~ fixed
-1. ~~[Find nth Digit In a Infinite Addition Result](https://www.codewars.com/kata/59f6e1af3640ce12510000ad/java)~~ fixed
-1. [FIXME: Static electrickery](https://www.codewars.com/kata/596c55fc7bd5476bf60000d5/java)
+1. ~~[Coffee machine](https://www.codewars.com/kata/5980de1a17d1fee3db000059/java)~~ _fixed_
+1. ~~[Find nth Digit In a Infinite Addition Result](https://www.codewars.com/kata/59f6e1af3640ce12510000ad/java)~~ _fixed_
+1. ~~[FIXME: Static electrickery](https://www.codewars.com/kata/596c55fc7bd5476bf60000d5/java)~~ _fixed_
 1. [Generator Functions](https://www.codewars.com/kata/59e7c7e5fc3c49d93f0000d3/java)
 1. [Java Hacking: Hijack a JVM](https://www.codewars.com/kata/5c6d5da8b3c7662bfbe33231/java)
 1. [My friend time](https://www.codewars.com/kata/605f7759c8a98c0023833718/java)
@@ -31,7 +31,7 @@ The following kata failed to update to Java 17 automatically.
 #### [JEP 403](https://openjdk.org/jeps/403) blocks reflective access to JDK internals since JDK 16/17
 1. [Bagels](https://www.codewars.com/kata/54bd6b4c956834c9870001a1/java)
 1. [Class Loader Bomb](https://www.codewars.com/kata/5d48eed05d7d3c001e8bc2e3/java)
-1. ~~[Where's the field?](https://www.codewars.com/kata/55dfb7be3a3603f32100005a/java)~~ retired
+1. ~~[Where's the field?](https://www.codewars.com/kata/55dfb7be3a3603f32100005a/java)~~ _retired_
 
 The following **was using** `/home/codewarrior/solution.txt` which no longer exists in Java 17 environment, but **passed** the tests. Double check these because the test case might be invalid. Try changing the solution path back to `/home/codewariror/solution.txt` and see if the test fails.
 
