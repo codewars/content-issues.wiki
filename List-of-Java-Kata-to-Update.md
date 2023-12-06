@@ -9,7 +9,7 @@ The following kata failed to update to Java 17 automatically.
 1. [Java Hacking: Hijack a JVM](https://www.codewars.com/kata/5c6d5da8b3c7662bfbe33231/java)
 1. ~~[My friend time](https://www.codewars.com/kata/605f7759c8a98c0023833718/java)~~ _fixed, Fiji stopped observing DST_
 1. ~~[Numberless Number Representation](https://www.codewars.com/kata/59df8cdc49aaab7061000297/java)~~ _fixed_
-1. [One-Semicolon Array Reversal](https://www.codewars.com/kata/59f0f9e127402fb0c4000110/java)
+1. ~~[One-Semicolon Array Reversal](https://www.codewars.com/kata/59f0f9e127402fb0c4000110/java)~~ _fixed_
 1. [One-Semicolon Cartesian Product](https://www.codewars.com/kata/59f7679d3640cef20e0000a0/java)
 1. [One-Semicolon Fibonacci Stream](https://www.codewars.com/kata/59e625bf3d09a7471d00020e/java)
 1. [One-Semicolon Matrix Multiplication](https://www.codewars.com/kata/59e779513d09a7b1090000b1/java)
