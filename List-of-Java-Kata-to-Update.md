@@ -13,7 +13,7 @@ The following kata failed to update to Java 17 automatically.
 1. ~~[One-Semicolon Cartesian Product](https://www.codewars.com/kata/59f7679d3640cef20e0000a0/java)~~ _fixed_
 1. ~~[One-Semicolon Fibonacci Stream](https://www.codewars.com/kata/59e625bf3d09a7471d00020e/java)~~ _fixed_
 1. ~~[One-Semicolon Matrix Multiplication](https://www.codewars.com/kata/59e779513d09a7b1090000b1/java)~~ _fixed_
-1. [One-Semicolon Vector Dot Product](https://www.codewars.com/kata/59e63e53a95427051400007b/java)
+1. ~~[One-Semicolon Vector Dot Product](https://www.codewars.com/kata/59e63e53a95427051400007b/java)~~ _fixed_
 1. [Psychic](https://www.codewars.com/kata/54bd79a7956834e767001357/java)
 1. ~~[Regular Expression for Binary Numbers Divisible by n](https://www.codewars.com/kata/5993c1d917bc97d05d000068/java)~~ _fixed_
 1. [Square sums](https://www.codewars.com/kata/5a667236145c462103000091/java)
