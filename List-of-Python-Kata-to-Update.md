@@ -644,7 +644,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Functional Addition](https://www.codewars.com/kata/538835ae443aae6e03000547/python)
 1. [Fundamentals: Return](https://www.codewars.com/kata/55a5befdf16499bffb00007b/python)
 1. [Funnel Out A String](https://www.codewars.com/kata/5a4b612ee626c5d116000084/python)
-1. [GA-DE-RY-PO-LU-KI cypher](https://www.codewars.com/kata/592a6ad46d6c5a62b600003f/python)
 1. [GA-DE-RY-PO-LU-KI cypher vol 2](https://www.codewars.com/kata/592b7b16281da94068000107/python)
 1. [GA-DE-RY-PO-LU-KI cypher vol 3 - Missing key](https://www.codewars.com/kata/592bdf59912f2209710000e9/python)
 1. [Gambling Game:  Choosing Order](https://www.codewars.com/kata/62beb16449b0514570659a4d/python)
