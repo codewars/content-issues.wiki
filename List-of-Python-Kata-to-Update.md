@@ -1067,7 +1067,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Offload your work!](https://www.codewars.com/kata/5b3e1dca3da310a4390000f3/python)
 1. [Offspring Traits](https://www.codewars.com/kata/5b011461de4c7f8d78000052/python)
 1. [Old Mobile Display](https://www.codewars.com/kata/584e8bba044a15d3ed00016c/python)
-1. [One down](https://www.codewars.com/kata/56419475931903e9d1000087/python)
 1. [One for His Nob: Scoring Cribbage Hands](https://www.codewars.com/kata/5e56e0fd67ef0f002f51bce2/python)
 1. [One Line Task: Diamond Creator Pro](https://www.codewars.com/kata/5ad86a0fcc0f9614e1000091/python)
 1. [One line task: Is the King in check ?](https://www.codewars.com/kata/5e320fe3358578001e04ad55/python)
