@@ -10,7 +10,6 @@ This section lists kata that failed to update to Python 3.10 or 3.11 automatical
 
 1. [Create a one-liner  FTP client with the ftplib](https://www.codewars.com/kata/5b061462af15bebc57000024/python)
 1. [Find Ends of Each Paths](https://www.codewars.com/kata/581418a8c190873d4d0002aa/python)
-1. [Linear Feedback Shift Register](https://www.codewars.com/kata/645797bd67ad1d92efea25a1/python)
 1. [One Line Task: Zero Or One](https://www.codewars.com/kata/59031db02b0070a923000110/python)
 1. [The Messenger's Oracle](https://www.codewars.com/kata/5f142e6407e8e40010df5998/python)
 
