@@ -1226,7 +1226,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Remember](https://www.codewars.com/kata/55a243393fb3e87021000198/python)
 1. [Remember members decorator](https://www.codewars.com/kata/571957959906af00f90012f3/python)
 1. [Remove a Specific Element of an Array](https://www.codewars.com/kata/581bb3c1c221fb8e790001ef/python)
-1. [Remove All The Marked Elements of a List](https://www.codewars.com/kata/563089b9b7be03472d00002b/python)
 1. [Remove HTML tags using regexp](https://www.codewars.com/kata/58488e89cc8feac6cb000941/python)
 1. [Remove the parentheses](https://www.codewars.com/kata/5f7c38eb54307c002a2b8cc8/python)
 1. [Remove Unnecessary Characters from Items in List](https://www.codewars.com/kata/586d12f0aa042830910001d1/python)
