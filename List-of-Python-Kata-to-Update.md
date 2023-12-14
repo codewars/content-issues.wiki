@@ -535,7 +535,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Filter valid romans](https://www.codewars.com/kata/58334362c5637ad0bb0001c2/python)
 1. [Filtering Values For an Election](https://www.codewars.com/kata/574b448ed27783868600004c/python)
 1. [Financing a purchase](https://www.codewars.com/kata/59c68ea2aeb2843e18000109/python)
-1. [Find a Bunch of Common Elements of Two Lists in a Certain Range](https://www.codewars.com/kata/58161c5ac7e37d17fc00002f/python)
 1. [Find Added ](https://www.codewars.com/kata/58de77a2c19f096a5a00013f/python)
 1. [Find all occurrences of an element in an array](https://www.codewars.com/kata/59a9919107157a45220000e1/python)
 1. [Find all possible number combos that sum to a number](https://www.codewars.com/kata/555b1890a75b930e63000023/python)
