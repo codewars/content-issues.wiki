@@ -1510,7 +1510,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Sir , showMe  yourID ](https://www.codewars.com/kata/574c51aa3e4ea6de22001363/python)
 1. [Slamming Lockers](https://www.codewars.com/kata/55a5085c1a3d379fbb000062/python)
 1. [Sleigh Authentication](https://www.codewars.com/kata/52adc142b2651f25a8000643/python)
-1. [Slice the middle of a list backwards](https://www.codewars.com/kata/5a043724ffe75fbab000009f/python)
 1. [Smoking Timmy](https://www.codewars.com/kata/5a0aae48ba2a14cfa600016d/python)
 1. [So Easy: Charge time calculation](https://www.codewars.com/kata/57ea0ee4491a151fc5000acf/python)
 1. [So many kinds of numbers!](https://www.codewars.com/kata/599b4e682b862b8498000021/python)
