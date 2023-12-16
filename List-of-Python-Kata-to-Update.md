@@ -953,7 +953,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Multi Poly Coordinates](https://www.codewars.com/kata/58278983932d0cb0600000b6/python)
 1. [Multicast IP Address to MAC address mapping](https://www.codewars.com/kata/5a9d43ceba1bb52492000080/python)
 1. [Multiple implications](https://www.codewars.com/kata/58f671ee5522a9c33800009b/python)
-1. [Multiples of Ten in a Sequence Which  Values  Climb Up](https://www.codewars.com/kata/561d54055e399e2f62000045/python)
 1. [Multiplication - Generators #2](https://www.codewars.com/kata/5637ead70013386e30000027/python)
 1. [Multiply Two Numbers Without Integers](https://www.codewars.com/kata/55429103e302cfd97500004e/python)
 1. [Multiply without asterisk](https://www.codewars.com/kata/56f3255275e3403fba00193d/python)
