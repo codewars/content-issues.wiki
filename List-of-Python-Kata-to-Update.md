@@ -1580,7 +1580,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Sum of differences between products and LCMs](https://www.codewars.com/kata/56e56756404bb1c950000992/python)
 1. [Sum of integer combinations](https://www.codewars.com/kata/59f3178e3640cef6d90000d5/python)
 1. [Sum of many ints](https://www.codewars.com/kata/54c2fc0552791928c9000517/python)
-1. [Sum squares of numbers in list that may contain more lists](https://www.codewars.com/kata/57882daf90b2f375280000ad/python)
 1. [Sum the Repeats](https://www.codewars.com/kata/56b4bae128644b5613000037/python)
 1. [Sum Times Tables](https://www.codewars.com/kata/551e51155ed5ab41450006e1/python)
 1. [Sum to infinity of a Geometric Sequence](https://www.codewars.com/kata/589b137753a9a4ab5700009a/python)
