@@ -284,7 +284,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Color Ghost](https://www.codewars.com/kata/53f1015fa9fe02cbda00111a/python)
 1. [Coloured Lattice Points Forming Coloured Triangles](https://www.codewars.com/kata/57cebf1472f98327760003cd/python)
 1. [Columnar Transposition Cipher Collisions](https://www.codewars.com/kata/5a7a2a3bb17101dce8000115/python)
-1. [Competitive eating scoreboard](https://www.codewars.com/kata/571d2e9eeed4a150d30011e7/python)
 1. [Composed Integers Having Prime Factors Only Once](https://www.codewars.com/kata/562b2ef267350ad163000106/python)
 1. [Compound Nouns,  Common Nouns, and Adjectives Test](https://www.codewars.com/kata/5ac9662d58b03979d800000d/python)
 1. [Compress/Encode a Message with RLE (Run Length Encoding)](https://www.codewars.com/kata/57d6c3fb950d84fcfb0015c8/python)
