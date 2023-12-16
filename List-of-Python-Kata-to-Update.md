@@ -799,7 +799,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Kata 2019: Fibonacci Bus](https://www.codewars.com/kata/5c2c0c5e2f172f0fae21729f/python)
 1. [Kata Impossible I - The Impossible Lottery](https://www.codewars.com/kata/56caf4a1145912a5c4000b76/python)
 1. [Katastrophe!](https://www.codewars.com/kata/55a3cb91d1c9ecaa2900001b/python)
-1. [Keith Numbers](https://www.codewars.com/kata/590e4940defcf1751c000009/python)
 1. [Keyword Cipher Helper](https://www.codewars.com/kata/535c1c80cdbf5011e600030f/python)
 1. [kinematics 1](https://www.codewars.com/kata/5ec3867dce108b0015a5f23b/python)
 1. [KISS - Keep It Simple Stupid](https://www.codewars.com/kata/57eeb8cc5f79f6465a0015c1/python)
