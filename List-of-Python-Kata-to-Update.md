@@ -968,7 +968,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Multiples of Ten in a Sequence Which  Values  Climb Up](https://www.codewars.com/kata/561d54055e399e2f62000045/python)
 1. [Multiples!](https://www.codewars.com/kata/55a8a36703fe4c45ed00005b/python)
 1. [Multiplication - Generators #2](https://www.codewars.com/kata/5637ead70013386e30000027/python)
-1. [Multiply list by integer (with restrictions)](https://www.codewars.com/kata/57f7e7617a28db2a2200021a/python)
 1. [Multiply the number](https://www.codewars.com/kata/5708f682c69b48047b000e07/python)
 1. [Multiply Two Numbers Without Integers](https://www.codewars.com/kata/55429103e302cfd97500004e/python)
 1. [Multiply without asterisk](https://www.codewars.com/kata/56f3255275e3403fba00193d/python)
