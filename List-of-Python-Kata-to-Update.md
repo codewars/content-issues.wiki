@@ -194,7 +194,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Bridge: SAYC Openings](https://www.codewars.com/kata/5932d028f47e1bb48a0000f1/python)
 1. [Bubble Sort](https://www.codewars.com/kata/57403b5ad67e87b5e7000d1d/python)
 1. [Build a Trie](https://www.codewars.com/kata/5b65c47cbedf7b69ab00066e/python)
-1. [Building a Sequence Cocatenating Digits with a Given Order.](https://www.codewars.com/kata/5717924a1c2734e78f000430/python)
 1. [Building blocks](https://www.codewars.com/kata/55b75fcf67e558d3750000a3/python)
 1. [Building Chains Using  the Arithmetic Derivative of a Number](https://www.codewars.com/kata/572ced1822719279fa0005ea/python)
 1. [Bulk up!](https://www.codewars.com/kata/5863f1c8b359c4dd4e000001/python)
