@@ -150,7 +150,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Base Conversion](https://www.codewars.com/kata/526a569ca578d7e6e300034e/python)
 1. [Base Reduction](https://www.codewars.com/kata/5840e31f770be1636e0000d3/python)
 1. [BasE91 encoding & decoding](https://www.codewars.com/kata/58a57c6bcebc069d7e0001fe/python)
-1. [Bases Everywhere](https://www.codewars.com/kata/5f47e79e18330d001a195b55/python)
 1. [Basic Bitmapping](https://www.codewars.com/kata/59f8dd1132b8b9af150001ea/python)
 1. [Basic Nico variation](https://www.codewars.com/kata/5968bb83c307f0bb86000015/python)
 1. [Basic Optimization - Collatz Sum Sequence](https://www.codewars.com/kata/5e45119cfd130c0010caa1a5/python)
