@@ -162,7 +162,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Become The Ultimate Phychic](https://www.codewars.com/kata/55b2d9bd2d3e974dfb000030/python)
 1. [Beeramid](https://www.codewars.com/kata/51e04f6b544cf3f6550000c1/python)
 1. [Beggar Thy Neighbour](https://www.codewars.com/kata/58dbea57d6f8f53fec0000fb/python)
-1. [Begin your day with a challenge, but an easy one.](https://www.codewars.com/kata/5873b2010565844b9100026d/python)
 1. [Bernoulli numbers](https://www.codewars.com/kata/567ffb369f7f92e53800005b/python)
 1. [Berserk rater: CG Vs. Clang](https://www.codewars.com/kata/57fa3a33e8c829780a0001d2/python)
 1. [Best Parking Spot](https://www.codewars.com/kata/5859aaf04facfeb0d4002051/python)
