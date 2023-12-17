@@ -336,7 +336,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Create palindrome](https://www.codewars.com/kata/5b7bd90ef643c4df7400015d/python)
 1. [Creating a Bitset, Part 1](https://www.codewars.com/kata/594c6ad5d909ca19e200002f/python)
 1. [Creating a string for an array of objects from a set of words](https://www.codewars.com/kata/5877786688976801ad000100/python)
-1. [Credit Card Checker](https://www.codewars.com/kata/56d55dcdc87df58c81000605/python)
 1. [Cricket Scores](https://www.codewars.com/kata/5a5ed3d1e626c5140f00000e/python)
 1. [Crouching Distribution, Hidden Constant](https://www.codewars.com/kata/5a0da79b32b8b98b8d000097/python)
 1. [Cryptography #1 - Viva Cesare](https://www.codewars.com/kata/576fac714bc84c312c0000b7/python)
