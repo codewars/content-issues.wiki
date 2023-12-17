@@ -220,7 +220,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Car Rental Business Needs Statistics and Programming](https://www.codewars.com/kata/570176b0d1acef5778000fbd/python)
 1. [Card-Chameleon, a Cipher with Playing Cards](https://www.codewars.com/kata/59c2ff946bddd2a2fd00009e/python)
 1. [Carpet shop](https://www.codewars.com/kata/592c6d71d2c6d91643000009/python)
-1. [Cartesian neighbors](https://www.codewars.com/kata/58989a079c70093f3e00008d/python)
 1. [Cartesian neighbors distance](https://www.codewars.com/kata/59cd39a7a25c8c117d00020c/python)
 1. [Cartesian product](https://www.codewars.com/kata/59ca6fda23dacca1e300003e/python)
 1. [Castle of Cubes](https://www.codewars.com/kata/5cbcf4d4a0dcd2001e28fc79/python)
