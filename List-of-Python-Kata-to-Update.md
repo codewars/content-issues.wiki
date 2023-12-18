@@ -243,7 +243,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Clocky Mc Clock-Face](https://www.codewars.com/kata/59752e1f064d1261cb0000ec/python)
 1. [Clone Graph](https://www.codewars.com/kata/5c9a6e225ae9822e70abc7c1/python)
 1. [Closest and Smallest](https://www.codewars.com/kata/5868b2de442e3fb2bb000119/python)
-1. [Closest Neighbouring Points II](https://www.codewars.com/kata/55e47815d7055e1a97000128/python)
 1. [Cockroach Bug Scatter](https://www.codewars.com/kata/59aac7a9485a4dd82e00003e/python)
 1. [Codenames - matrix conversions](https://www.codewars.com/kata/5a6ccef6b17101c74900004e/python)
 1. [Codewars API](https://www.codewars.com/kata/5a6b80cb880385a8f7000089/python)
