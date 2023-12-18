@@ -273,7 +273,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Convergents of e](https://www.codewars.com/kata/5a8d63930025e92f4c000086/python)
 1. [Conversion between Kilobyte and  KibiByte](https://www.codewars.com/kata/5a115ff080171f9651000046/python)
 1. [Convert between radians and degrees](https://www.codewars.com/kata/544e2c60908f2da03600022a/python)
-1. [Convert Integer to Binary](https://www.codewars.com/kata/55606aeebf1f0305f900006f/python)
 1. [Convert integer to Whitespace format](https://www.codewars.com/kata/55b350026cc02ac1a7000032/python)
 1. [Convert Numbers to a 32-bitmap Hex ASCII Representation](https://www.codewars.com/kata/597a0293fd74f59b170000c8/python)
 1. [Converting 24-hour time to 12-hour time](https://www.codewars.com/kata/59b0ab12cf3395ef68000081/python)
