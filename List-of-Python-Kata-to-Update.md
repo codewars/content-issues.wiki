@@ -312,7 +312,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Cryptography #1 - Viva Cesare](https://www.codewars.com/kata/576fac714bc84c312c0000b7/python)
 1. [Curing Arachnophobia](https://www.codewars.com/kata/5bc73331797b005d18000255/python)
 1. [Currency Conversion](https://www.codewars.com/kata/5a5c118380eba8a53d0000ce/python)
-1. [Currency Matrix Generator](https://www.codewars.com/kata/57bec3bc5640aa5f3f00003e/python)
 1. [Custom Array Filters](https://www.codewars.com/kata/53fc954904a45eda6b00097f/python)
 1. [Custom Christmas Tree](https://www.codewars.com/kata/5a405ba4e1ce0e1d7800012e/python)
 1. [Custom Christmas Tree III: the center of leaves](https://www.codewars.com/kata/5a4076f3e1ce0ee6d4000010/python)
