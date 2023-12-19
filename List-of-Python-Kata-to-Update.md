@@ -294,7 +294,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Counting Cuts](https://www.codewars.com/kata/56c5803a27be2ca2b8000931/python)
 1. [Counting hexagons](https://www.codewars.com/kata/60eb76fd53673e001d7b1b98/python)
 1. [Counting in the  Amazon](https://www.codewars.com/kata/55b95c76e08bd5eef100001e/python)
-1. [Counting Rectangle Triangles ](https://www.codewars.com/kata/57d99f6bbfcdc5b3b0000286/python)
 1. [Courier 🚚](https://www.codewars.com/kata/5e2882ce341a83003438d857/python)
 1. [Cracking the Vigenère cipher,  step 1: determining key length](https://www.codewars.com/kata/55d6afe3423873eabe000069/python)
 1. [Cramer, thanks for your contribution!](https://www.codewars.com/kata/5b4a9158f1d553b3be0000c0/python)
