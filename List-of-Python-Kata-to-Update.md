@@ -378,7 +378,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Dollar Value to Speech Conversion](https://www.codewars.com/kata/5b23d98da97f02a5f4000a4c/python)
 1. [Dollar words](https://www.codewars.com/kata/5a2328c4f8cc61e2a3000245/python)
 1. [Dollars and Cents](https://www.codewars.com/kata/55902c5eaa8069a5b4000083/python)
-1. [Domino Reaction](https://www.codewars.com/kata/584cfac5bd160694640000ae/python)
 1. [Domino Tiling - 2 x N Board](https://www.codewars.com/kata/5a59e029145c46eaac000062/python)
 1. [Domino Tiling - 3 x N Board](https://www.codewars.com/kata/5993dcfca6a7632807000017/python)
 1. [Doors in the school](https://www.codewars.com/kata/57c15d314677bb2bd4000017/python)
