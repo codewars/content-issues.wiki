@@ -330,7 +330,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Disease Spread](https://www.codewars.com/kata/566543703c72200f0b0000c9/python)
 1. [Distance between two points](https://www.codewars.com/kata/5a0b72484bebaefe60001867/python)
 1. [Distinct contiguous elements in every window of size k](https://www.codewars.com/kata/5945f0c207693bc53100006b/python)
-1. [Distribute server workload](https://www.codewars.com/kata/59f22b3cf0a83ff3e3003d8c/python)
 1. [Divide polynomial by polynomial](https://www.codewars.com/kata/57d28106c98a5250b0000018/python)
 1. [Divisible by primes](https://www.codewars.com/kata/5cfe4465ac68b86026b09c77/python)
 1. [Divisible Ints](https://www.codewars.com/kata/566859a83557837d9700001a/python)
