@@ -453,7 +453,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Finding a Circulation](https://www.codewars.com/kata/5f0a511377032800281f048a/python)
 1. [Finding an appointment](https://www.codewars.com/kata/525f277c7103571f47000147/python)
 1. [Finding length of the sequence](https://www.codewars.com/kata/5566b0dd450172dfc4000005/python)
-1. [Finding the Closest Maximum Values of a Function to an Upper Limit](https://www.codewars.com/kata/56085481f82c1672d000001f/python)
 1. [Finish Guess the Number Game](https://www.codewars.com/kata/568018a64f35f0c613000054/python)
 1. [Finish NxN Array Tic-Tac-Toe Game](https://www.codewars.com/kata/579e3ccee298a75c4b000075/python)
 1. [FIRE and FURY](https://www.codewars.com/kata/59922ce23bfe2c10d7000057/python)
