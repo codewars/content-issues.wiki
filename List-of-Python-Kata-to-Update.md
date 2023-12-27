@@ -508,7 +508,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Generating Numbers  From Digits #1](https://www.codewars.com/kata/584d05422609c8890f0000be/python)
 1. [Generating Numbers From Prime Factors I](https://www.codewars.com/kata/58f9f9f58b33d1b9cf00019d/python)
 1. [Generic number class](https://www.codewars.com/kata/54baad292c471514820000a3/python)
-1. [Generic numeric template formatter](https://www.codewars.com/kata/59901fb5917839fe41000029/python)
 1. [Genetic Algorithm Series - #4 Get population and fitnesses](https://www.codewars.com/kata/567b468357ed7411be00004a/python)
 1. [Geohashing](https://www.codewars.com/kata/58ca7afc92ce34dfa50001fa/python)
 1. [Geometric Mean  I](https://www.codewars.com/kata/56ebcea1b9d927f9bf000544/python)
