@@ -379,12 +379,7 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Exact p](https://www.codewars.com/kata/59baf6676a9b6053950007b1/python)
 1. [Excel's COUNTIF, SUMIF and AVERAGEIF functions](https://www.codewars.com/kata/56055244356dc5c45c00001e/python)
 1. [Exception Handling (with restrictions)](https://www.codewars.com/kata/586fa9ddc66d18e2e10000ce/python)
-1. [Exclamation marks series #12: Remove odd number continuous exclamation marks and question marks]
-1. [Exclamation marks series #13: Count the number of exclamation marks and question marks, return the product]
-1. [Exclamation marks series #17: Put the exclamation marks and question marks on the balance - are they balanced?]
 1. [Exclamation marks series #2: Remove all exclamation marks from the end of sentence](https://www.codewars.com/kata/57faece99610ced690000165/python)
-1. [Exclamation marks series #4: Remove all exclamation marks from sentence but ensure a exclamation mark at the end of string]
-1. [Exclamation marks series #6: Remove n exclamation marks in the sentence from left to right]
 1. [Exclusive presentations](https://www.codewars.com/kata/57dd8c78eb0537722f0006bd/python)
 1. [Exercise in Summing](https://www.codewars.com/kata/52cd0d600707d0abcd0003eb/python)
 1. [Experimenting with a sequence of complex numbers](https://www.codewars.com/kata/5b06c990908b7eea73000069/python)
