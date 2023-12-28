@@ -515,7 +515,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Get Password from grid](https://www.codewars.com/kata/58f6e7e455d7597dcc000045/python)
 1. [Get recursion limit](https://www.codewars.com/kata/5a1e1b69697598459d000057/python)
 1. [Get the Excel column title!](https://www.codewars.com/kata/56d082c24f60457198000e77/python)
-1. [Get the Sum of Multiples of Triangular  Numbers ](https://www.codewars.com/kata/566afbfc8595f2e751000040/python)
 1. [Get your steppin' on son](https://www.codewars.com/kata/55e00266d494ce5155000032/python)
 1. [Get Zodiac Sign](https://www.codewars.com/kata/5a376259b6cfd77ca000006b/python)
 1. [Getting along with Bernoulli's numbers](https://www.codewars.com/kata/5a02cf76c9fc0ee71d0000d5/python)
