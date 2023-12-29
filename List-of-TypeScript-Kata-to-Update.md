@@ -1,7 +1,4 @@
-The following kata failed to update to TypeScript 4.9 automatically.
-
-1. [Learning TypeScript. Mixins](https://www.codewars.com/kata/597277844998c50c9a000051/typescript)
-
+_No kata to update to 4.9._
 
 
 ## How to Update
