@@ -1,6 +1,5 @@
 The following kata failed to update to TypeScript 4.9 automatically.
 
-1. [Hide a message in a deck of playing cards](https://www.codewars.com/kata/59b9a92a6236547247000110/typescript)
 1. [Learning TypeScript. Mixins](https://www.codewars.com/kata/597277844998c50c9a000051/typescript)
 
 
