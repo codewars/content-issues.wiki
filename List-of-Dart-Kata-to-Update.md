@@ -1,20 +1,3 @@
 The following kata needs some update to enable Dart 2.14.
 
-1. [An Intro to Quantum Concepts #2](https://www.codewars.com/kata/600450d670281e00253a9cbc/dart)
-1. [Esolang Interpreters #3 - Custom Paintf**k Interpreter](https://www.codewars.com/kata/5868a68ba44cfc763e00008d/dart)
-1. [Esolang Interpreters #4 - Boolfuck Interpreter](https://www.codewars.com/kata/5861487fdb20cff3ab000030/dart)
-1. [If you can't beat 'em, join 'em!](https://www.codewars.com/kata/5d37899a3b34c6002df273ee/dart)
-1. [John and Ann sign up for Codewars](https://www.codewars.com/kata/57591ef494aba64d14000526/dart)
-1. [k-Primes](https://www.codewars.com/kata/5726f813c8dcebf5ed000a6b/dart)
-1. [My smallest code interpreter (aka Brainf**k)](https://www.codewars.com/kata/526156943dfe7ce06200063e/dart)
-1. [New Cashier Does Not Know About Space or Shift ](https://www.codewars.com/kata/5d23d89906f92a00267bb83d/dart)
-1. [Projectile Motion](https://www.codewars.com/kata/5af96cea3e9715ec670001dd/dart)
-1. [Schrödinger's Boolean](https://www.codewars.com/kata/5a5f9f80f5dc3f942b002309/dart)
-1. [Screen Locking Patterns](https://www.codewars.com/kata/585894545a8a07255e0002f1/dart)
-1. [Simple remove duplicates](https://www.codewars.com/kata/5ba38ba180824a86850000f7/dart)
-1. [Sum by Factors](https://www.codewars.com/kata/54d496788776e49e6b00052f/dart)
-1. [Tiny Three-Pass Compiler](https://www.codewars.com/kata/5265b0885fda8eac5900093b/dart)
-1. [To BrainFuck Transpiler](https://www.codewars.com/kata/59f9cad032b8b91e12000035/dart)
-1. [Total area covered by rectangles](https://www.codewars.com/kata/55dcdd2c5a73bdddcb000044/dart)
-1. [TV Remote (symbols)](https://www.codewars.com/kata/5b3077019212cbf803000057/dart)
-1. [TV Remote (wrap)](https://www.codewars.com/kata/5b2c2c95b6989da552000120/dart)
+1. [Schrödinger's Boolean](https://www.codewars.com/kata/5a5f9f80f5dc3f942b002309/dart) - Pending [fork with an update](https://www.codewars.com/kumite/658f76303109bcbd6e2624d6?sel=658f76303109bcbd6e2624d6).
