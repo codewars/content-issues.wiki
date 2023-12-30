@@ -426,7 +426,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Find the Partition with Maximum Product Value](https://www.codewars.com/kata/5716a4c2794d305f4900156b/python)
 1. [Find the random seed ](https://www.codewars.com/kata/5a106ce7ffe75f4c200000f7/python)
 1. [Find the sum of the roots of a quadratic equation](https://www.codewars.com/kata/57d448c6ba30875437000138/python)
-1. [Find the volume of a Cone.](https://www.codewars.com/kata/57b2e428d24156b312000114/python)
 1. [Find X](https://www.codewars.com/kata/5ae71f8c2c5061059e000044/python)
 1. [Find X Ⅱ](https://www.codewars.com/kata/5d339b01496f8d001054887f/python)
 1. [Finding a Circulation](https://www.codewars.com/kata/5f0a511377032800281f048a/python)
