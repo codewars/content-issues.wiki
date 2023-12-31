@@ -573,7 +573,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [How many eggs? ](https://www.codewars.com/kata/58c1446b61aefc34620000aa/python)
 1. [How many feelings?](https://www.codewars.com/kata/5a33ec23ee1aaebecf000130/python)
 1. [How many numbers III?](https://www.codewars.com/kata/5877e7d568909e5ff90017e6/python)
-1. [How Many Numbers?](https://www.codewars.com/kata/55d8aa568dec9fb9e200004a/python)
 1. [How many points did the teams from Los Angeles score?](https://www.codewars.com/kata/580559b17ab3396c58000abb/python)
 1. [How many stairs will Suzuki climb in 20 years?](https://www.codewars.com/kata/56fc55cd1f5a93d68a001d4e/python)
 1. [How much coffee do you need?](https://www.codewars.com/kata/57de78848a8b8df8f10005b1/python)
