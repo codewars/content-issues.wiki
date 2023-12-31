@@ -434,7 +434,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Finish NxN Array Tic-Tac-Toe Game](https://www.codewars.com/kata/579e3ccee298a75c4b000075/python)
 1. [FIRE and FURY](https://www.codewars.com/kata/59922ce23bfe2c10d7000057/python)
 1. [First n Prime Numbers](https://www.codewars.com/kata/535bfa2ccdbf509be8000113/python)
-1. [First order  Chebyshev polynomials](https://www.codewars.com/kata/58a2ff40e7841f82b600010a/python)
 1. [First-Class Function Factory](https://www.codewars.com/kata/563f879ecbb8fcab31000041/python)
 1. [Fix arithmetic progression](https://www.codewars.com/kata/5b77b030f0aa5c9114000024/python)
 1. [Fix array sequence](https://www.codewars.com/kata/5b7bae02402fb702ce000159/python)
