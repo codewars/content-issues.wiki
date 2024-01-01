@@ -538,7 +538,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Hypercube Lists](https://www.codewars.com/kata/5aa859ad4a6b3408920002be/python)
 1. [I Liked the SQL Better...](https://www.codewars.com/kata/53d2c97d7152a59b64001033/python)
 1. [I'm already Tracer](https://www.codewars.com/kata/5c15dd0fb48e91d81b0000c6/python)
-1. [I'm longer than you!](https://www.codewars.com/kata/5963314a51c68a26600000ae/python)
 1. [Image host filename generator](https://www.codewars.com/kata/586a933fc66d187b6e00031a/python)
 1. [Image Processing: Gaussian Blurring](https://www.codewars.com/kata/5841e48ca87f76b5e700011a/python)
 1. [Imaginary Base Conversion](https://www.codewars.com/kata/583a47342fb0ba1418000060/python)
