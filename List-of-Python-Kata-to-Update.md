@@ -603,7 +603,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Last digits of N^2 == N](https://www.codewars.com/kata/584dee06fe9c9aef810001e8/python)
 1. [Latin Squares](https://www.codewars.com/kata/645fb55ecf8c290031b779ef/python)
 1. [Lattice Paths, But...?](https://www.codewars.com/kata/598c84db8ba6103bc40000ad/python)
-1. [Laxative Shot Roulette ](https://www.codewars.com/kata/5b02ae6aa2afd8f1b4001ba4/python)
 1. [Lazily executing a function](https://www.codewars.com/kata/5458d4d2cbae2a9438000389/python)
 1. [Lazy Init  ](https://www.codewars.com/kata/59b7b43b4f98a81b2d00000a/python)
 1. [LCM Cardinality](https://www.codewars.com/kata/5c45bef3b6adcb0001d3cc5f/python)
