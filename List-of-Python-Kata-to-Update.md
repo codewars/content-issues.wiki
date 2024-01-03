@@ -687,7 +687,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Mean Square Error](https://www.codewars.com/kata/51edd51599a189fe7f000015/python)
 1. [Mean vs. Median](https://www.codewars.com/kata/5806445c3f1f9c2f72000031/python)
 1. [Mean without outliers](https://www.codewars.com/kata/5962d557be3f8bb0ca000010/python)
-1. [Meeting](https://www.codewars.com/kata/59df2f8f08c6cec835000012/python)
 1. [Membership  (with restrictions)](https://www.codewars.com/kata/5a21dcc48f27f2afa1000065/python)
 1. [Memesorting](https://www.codewars.com/kata/5b6183066d0db7bfac0000bb/python)
 1. [Memoized Log Cutting](https://www.codewars.com/kata/54b058ce56f22dc6fe0011df/python)
