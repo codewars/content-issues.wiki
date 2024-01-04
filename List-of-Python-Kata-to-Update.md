@@ -739,7 +739,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Multirange iterator](https://www.codewars.com/kata/56bc72f866a2ab1890000be0/python)
 1. [Multisize Nonogram Solver](https://www.codewars.com/kata/5a5519858803853691000069/python)
 1. [Mumbling](https://www.codewars.com/kata/5667e8f4e3f572a8f2000039/python)
-1. [Music theory: Major chord matching](https://www.codewars.com/kata/55fab6d1f2e3f4b8f400000b/python)
 1. [Musical Scales and Modes](https://www.codewars.com/kata/59a07c8810963911ca000090/python)
 1. [Mutate My Strings](https://www.codewars.com/kata/59bc0059bf10a498a6000025/python)
 1. [My smallest code interpreter (aka Brainf**k)](https://www.codewars.com/kata/526156943dfe7ce06200063e/python)
