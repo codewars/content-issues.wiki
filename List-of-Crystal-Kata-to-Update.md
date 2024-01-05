@@ -111,8 +111,3 @@ These are group by the translator unless they did only one.
 
 1. [Elections: Weighted Average](https://www.codewars.com/kata/5827d31b86f3b0d9390001d4/crystal)
 1. [Parametric to Rectangular Equation](https://www.codewars.com/kata/5b13530f828fab68820000c4/crystal)
-
-### raulbc777
-
-1. [Estimating Amounts of Subsets](https://www.codewars.com/kata/584703d76f6cf6ffc6000275/crystal)
-1. [How many numbers III?](https://www.codewars.com/kata/5877e7d568909e5ff90017e6/crystal)
