@@ -116,9 +116,3 @@ These are group by the translator unless they did only one.
 
 1. [Estimating Amounts of Subsets](https://www.codewars.com/kata/584703d76f6cf6ffc6000275/crystal)
 1. [How many numbers III?](https://www.codewars.com/kata/5877e7d568909e5ff90017e6/crystal)
-
-### Others
-
-1. [Alex & snooker: points earned.](https://www.codewars.com/kata/58b96d99404be9187c000003/crystal)
-1. [Forth](https://www.codewars.com/kata/5e29d57ac6b9af00333abd19/crystal)
-1. [SHA-256 Cracker](https://www.codewars.com/kata/587f0abdd8730aafd4000035/crystal)
