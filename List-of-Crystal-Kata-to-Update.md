@@ -106,8 +106,3 @@ These are group by the translator unless they did only one.
 
 1. [Diamonds and Toads](https://www.codewars.com/kata/57fa537f8b0760c7da000407/crystal)
 1. [Quadruple M](https://www.codewars.com/kata/57e56c416cb50810f300002d/crystal)
-
-### narayanswa30663
-
-1. [Elections: Weighted Average](https://www.codewars.com/kata/5827d31b86f3b0d9390001d4/crystal)
-1. [Parametric to Rectangular Equation](https://www.codewars.com/kata/5b13530f828fab68820000c4/crystal)
