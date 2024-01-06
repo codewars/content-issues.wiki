@@ -101,8 +101,3 @@ These are group by the translator unless they did only one.
 
 1. [Resistor Color Codes, Part 2](https://www.codewars.com/kata/5855777bb45c01bada0002ac/crystal)
 1. [Resistor Color Codes](https://www.codewars.com/kata/57cf3dad05c186ba22000348/crystal)
-
-### nbeck
-
-1. [Diamonds and Toads](https://www.codewars.com/kata/57fa537f8b0760c7da000407/crystal)
-1. [Quadruple M](https://www.codewars.com/kata/57e56c416cb50810f300002d/crystal)
