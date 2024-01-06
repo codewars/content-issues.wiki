@@ -96,8 +96,3 @@ These are group by the translator unless they did only one.
 1. [Some Egyptian fractions](https://www.codewars.com/kata/54f8693ea58bce689100065f/crystal)
 1. [Statistics for an Athletic Association](https://www.codewars.com/kata/55b3425df71c1201a800009c/crystal)
 1. [k-Primes](https://www.codewars.com/kata/5726f813c8dcebf5ed000a6b/crystal)
-
-### tachyonlabs
-
-1. [Resistor Color Codes, Part 2](https://www.codewars.com/kata/5855777bb45c01bada0002ac/crystal)
-1. [Resistor Color Codes](https://www.codewars.com/kata/57cf3dad05c186ba22000348/crystal)
