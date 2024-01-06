@@ -80,10 +80,3 @@ These are group by the translator unless they did only one.
 1. [SCHEDULE YOUR DA(RRA)Y](https://www.codewars.com/kata/581de9a5b7bad5d369000150/crystal)
 1. [Scramblies](https://www.codewars.com/kata/55c04b4cc56a697bb0000048/crystal)
 1. [String subpattern recognition III](https://www.codewars.com/kata/5a4a2973d8e14586c700000a/crystal)
-
-### g964
-
-1. [Color Choice](https://www.codewars.com/kata/55be10de92aad5ef28000023/crystal)
-1. [Consecutive k-Primes](https://www.codewars.com/kata/573182c405d14db0da00064e/crystal)
-1. [Diophantine Equation](https://www.codewars.com/kata/554f76dca89983cc400000bb/crystal)
-1. [Disease Spread](https://www.codewars.com/kata/566543703c72200f0b0000c9/crystal)
