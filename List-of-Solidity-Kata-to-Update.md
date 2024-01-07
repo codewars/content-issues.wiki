@@ -1,4 +1,4 @@
-The following kata need some updates to enable Solidity 0.8.16.
+_No kata left to update._
 
 Note that `web3` package is no longer used and not installed.  
 See <https://hardhat.org/tutorial/testing-contracts> for how to write tests.
@@ -28,5 +28,3 @@ describe('GiftCoin', function() {
 ```
 
 </details>
-
-1. [Tic-Tac-Toe Checker](https://www.codewars.com/kata/525caa5c1bf619d28c000335/solidity)
