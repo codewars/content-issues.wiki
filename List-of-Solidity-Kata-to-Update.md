@@ -29,7 +29,6 @@ describe('GiftCoin', function() {
 
 </details>
 
-1. [Store Smart Contract!](https://www.codewars.com/kata/5a63ca6380eba8bb5600005a/solidity)
 1. [String repeat](https://www.codewars.com/kata/57a0e5c372292dd76d000d7e/solidity)
 1. [Sum of angles](https://www.codewars.com/kata/5a03b3f6a1c9040084001765/solidity)
 1. [Sum of odd numbers](https://www.codewars.com/kata/55fd2d567d94ac3bc9000064/solidity)
