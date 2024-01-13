@@ -1242,7 +1242,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Stop the loop after n seconds](https://www.codewars.com/kata/5a147735ffe75f1c75000199/python)
 1. [Strange roman numbers](https://www.codewars.com/kata/5b983dcd660b1227d00002c9/python)
 1. [Streaky Patterns in Coin Flips](https://www.codewars.com/kata/5c1ac4f002c59c725900003f/python)
-1. [String  array duplicates](https://www.codewars.com/kata/59f08f89a5e129c543000069/python)
 1. [String basics](https://www.codewars.com/kata/56326c13e63f90538d00004e/python)
 1. [String character frequency](https://www.codewars.com/kata/5a1a514effe75fd63b0000f2/python)
 1. [String counting](https://www.codewars.com/kata/5cfd36ea4c60c3001884ed42/python)
