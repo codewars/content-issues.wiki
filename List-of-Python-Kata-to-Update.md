@@ -1193,7 +1193,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Some Tips For Quality Control I](https://www.codewars.com/kata/570f3e06c983eb5d390008b8/python)
 1. [Sophie Germain primes](https://www.codewars.com/kata/5e4bc40177606e0014df951f/python)
 1. [Sort a massive list of strings (hard)](https://www.codewars.com/kata/5820e17770ca28df760012d7/python)
-1. [Sort My Textbooks](https://www.codewars.com/kata/5a07e5b7ffe75fd049000051/python)
 1. [Sort only integers in Nested List](https://www.codewars.com/kata/5a4bdd73d8e145f17d000035/python)
 1. [Sort the columns of a csv-file](https://www.codewars.com/kata/57f7f71a7b992e699400013f/python)
 1. [Sort the comments!](https://www.codewars.com/kata/58a0f18091e53d2ad1000039/python)
