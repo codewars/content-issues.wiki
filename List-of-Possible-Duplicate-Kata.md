@@ -595,13 +595,6 @@ _Suggestions:_
 - [ ] [Tap Code Translation](https://www.codewars.com/kata/605f5d33f38ca800322cb18f)
 - [ ] [5x5 Tap Code](https://www.codewars.com/kata/56d877bd97c0e584b2000053)
 
-
-## Trim string
-- [ ] [Trimming a string](https://www.codewars.com/kata/563fb342f47611dae800003c/)
-- [ ] [Truncate a string!](https://www.codewars.com/kata/57af26297f75b57d1f000225)
-  - Differ only on details, when string must be trimmed to 0.
-- [ ] https://www.codewars.com/kata/5208fc3cb613bc725f000142
-
 ## Two sum
 
 - [ ] [Two Sum](https://www.codewars.com/kata/52c31f8e6605bcc646000082)
@@ -693,7 +686,13 @@ Resolved:
 - [x] [Simple Fun #85: Polygon Perimeter](https://www.codewars.com/kata/58953a5a41c97914d7000070)
 - [ ] [Land perimeter](https://www.codewars.com/kata/5839c48f0cf94640a20001d3)
 
-## NATO Phonetic Alphabet (dedicated issue: #204 )
+## Trim string (dedicated issue: [#178](https://github.com/codewars/content-issues/issues/178) )
+- [ ] [Trimming a string](https://www.codewars.com/kata/563fb342f47611dae800003c/)
+- [x] [Truncate a string!](https://www.codewars.com/kata/57af26297f75b57d1f000225)
+  - Differ only on details, when string must be trimmed to 0.
+- [x] [Limit string length - 1](https://www.codewars.com/kata/5208fc3cb613bc725f000142)
+
+## NATO Phonetic Alphabet (dedicated issue: [#204](https://github.com/codewars/content-issues/issues/204) )
 - [x] https://www.codewars.com/kata/54530f75699b53e558002076
 - [x] https://www.codewars.com/kata/548113c7d68e97048a00026a
  - The second is a duplicate badly designed (provides an array with typos), available only in Ruby. The first is older, available in Ruby and several others. No reason to keep the second one. 
