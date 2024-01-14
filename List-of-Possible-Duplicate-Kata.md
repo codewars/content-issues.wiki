@@ -420,11 +420,6 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] [Number of integer partitions](https://www.codewars.com/kata/546d5028ddbcbd4b8d001254) (4kyu Python, COBOL, Go, Rust, 889 completions)
  - Same kata, with different range of inputs (max is 100 for the second one, higher in the first one, but depends on the language)
 
-## NATO Phonetic Alphabet
-- [ ] https://www.codewars.com/kata/54530f75699b53e558002076
-- [ ] https://www.codewars.com/kata/548113c7d68e97048a00026a
- - The second is a duplicate badly designed (provides an array with typos), available only in Ruby. The first is older, available in Ruby and several others. No reason to keep the second one. 
-
 ## Number of Carries
 - [ ] [Simple Fun # 132: Number Of Carries](https://www.codewars.com/kata/58a6568827f9546931000027)
   - Two numbers can have different length
@@ -697,3 +692,8 @@ Resolved:
 ## Perimeter of areas in a grid (dedicated issue: #127)
 - [x] [Simple Fun #85: Polygon Perimeter](https://www.codewars.com/kata/58953a5a41c97914d7000070)
 - [ ] [Land perimeter](https://www.codewars.com/kata/5839c48f0cf94640a20001d3)
+
+## NATO Phonetic Alphabet (dedicated issue: #204 )
+- [x] https://www.codewars.com/kata/54530f75699b53e558002076
+- [x] https://www.codewars.com/kata/548113c7d68e97048a00026a
+ - The second is a duplicate badly designed (provides an array with typos), available only in Ruby. The first is older, available in Ruby and several others. No reason to keep the second one. 
