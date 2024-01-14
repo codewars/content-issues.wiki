@@ -677,7 +677,7 @@ Resolved:
 
 ## Fix string case (dedicated issue: [#187](https://github.com/codewars/content-issues/issues/187) )
 - [ ] https://www.codewars.com/kata/5b180e9fedaa564a7000009a Fix string case
-- [ ] https://www.codewars.com/kata/59126cd3379de6ca5f00019c Simple Fun #262: Case Unification
+- [ ] ~~https://www.codewars.com/kata/59126cd3379de6ca5f00019c Simple Fun #262: Case Unification~~
   - Very similar 7 kyu katas (convert the string input to the most represented case in its characters), differ only on details, the first one is by far the most completed and translated, (14,857 vs 663 completions, 20 vs 3 languages), probably the best option is to keep the first
 
 ## NATO Phonetic Alphabet (dedicated issue: [#204](https://github.com/codewars/content-issues/issues/204) )
