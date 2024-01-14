@@ -106,7 +106,7 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] https://www.codewars.com/kata/59669eba1b229e32a300001a
 - [ ] https://www.codewars.com/kata/605721e922624800435689e8
 
-## Big Integer: Sum
+## Big Integer: Sum (dedicated issue: [#206](https://github.com/codewars/content-issues/issues/206) )
 
 - [ ] https://www.codewars.com/kata/sum-strings-as-numbers
 - [ ] https://www.codewars.com/kata/adding-big-numbers
@@ -150,15 +150,6 @@ _Suggestion: retire the beta (ruby only) version._
 - [x] :small_orange_diamond: ~~https://www.codewars.com/kata/caesar-cipher~~
 - [x] :small_red_triangle: https://www.codewars.com/kata/casear-cypher
 
-## Church Numerals
-
-- [ ] https://www.codewars.com/kata/church-numbers-1
-- [ ] https://www.codewars.com/kata/church-numbers-ii
-    - most comprehensive but only in JS
-- [ ] https://www.codewars.com/kata/church-numbers
-- [ ] https://www.codewars.com/kata/church-numbers-add-multiply-exponents
-- [ ] https://www.codewars.com/kata/church-numbers-find-the-predecessor-and-subtract
-
 ## Collatz
 
 - [ ] [Collatz](https://www.codewars.com/kata/5286b2e162056fd0cb000c20)
@@ -195,18 +186,15 @@ _Suggestion: retire the beta (ruby only) version._
 - [x] :small_orange_diamond: https://www.codewars.com/kata/55760e83a48ee2d221000020 (beta, 4 languages, same as above, should be retired)
 - [ ] https://www.codewars.com/kata/5e5b7f55c2e8ae0016f42339 (4 languages, operators in front of operands)
 
-
 ## Euler's Totient Function
 - [ ] https://www.codewars.com/kata/55b7bb74a0256d4467000070
 - [ ] https://www.codewars.com/kata/53c9157c689f841d16000c03
 - [ ] https://www.codewars.com/kata/5908033e30e4f546bc00003d 
 - [ ] https://www.codewars.com/kata/58326ae9ea9e320bf5000083
 
-
 ## Extend prototype of Array
 - [ ] [Adding useful functional functionality to JavaScript arrays](https://www.codewars.com/kata/52195c9bb576caf14200007f)
 - [ ] [Sum The Array](https://www.codewars.com/kata/56bdf9d50d0b6433df001074)
-
 
 ## Factorial
 
@@ -285,12 +273,6 @@ _Suggestion: retire the beta (ruby only) version._
 
 - [ ] https://www.codewars.com/kata/57f609022f4d534f05000024
 - [ ] https://www.codewars.com/kata/585d7d5adb20cf33cb000235
-
-## Fix string case
-
-- [ ] https://www.codewars.com/kata/5b180e9fedaa564a7000009a Fix string case
-- [ ] https://www.codewars.com/kata/59126cd3379de6ca5f00019c Simple Fun #262: Case Unification
-  - Very similar 7 kyu katas (convert the string input to the most represented case in its characters), differ only on details, the first one is by far the most completed and translated, (14,857 vs 663 completions, 20 vs 3 languages), probably the best option is to keep the first
 
 ## Fizzbuzz
 
@@ -405,10 +387,8 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] [[Minecraft Series #2] Minimum amount of fuel needed to get some iron ingots](https://www.codewars.com/kata/583a02740b0a9fdf5900007c)
 
 ## Morse Decoder
-
 - [ ] [Decode Morse](https://www.codewars.com/kata/54b0306c56f22d0bf9000ffb)
 - [ ] [Decode the Morse code](https://www.codewars.com/kata/54b724efac3d5402db00065e)
-
 
 ## New in JS re-invention
 - [ ] [new with apply](https://www.codewars.com/kata/new-with-apply) - opinionated ( and in my opinion wrong about it )
@@ -425,7 +405,6 @@ _Suggestion: retire the beta (ruby only) version._
   - Two numbers can have different length
   - More language
 - [ ] [Elementary Arithmetic - Carries Count](https://www.codewars.com/kata/529fdef7488f509b81000061)
-
 
 ## One's complement
 - [ ] [Ones' Complement](https://www.codewars.com/kata/59b11f57f322e5da45000254) (1,066 completions, 5 languages)
@@ -507,12 +486,6 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] [Mod4 Regex](https://www.codewars.com/kata/54746b7ab2bc2868a0000acf)
 - [ ] [Regex for a decimal number divisible by 4](https://www.codewars.com/kata/5bf6bd7a3efceeda4700011f)
 
-## Repeating strings
-- [ ] https://www.codewars.com/kata/57a0e5c372292dd76d000d7e (8kyu, many languages, high completion)
-- [ ] https://www.codewars.com/kata/585a1a227cb58d8d740001c3 (7kyu, same as above)
-- [ ] https://www.codewars.com/kata/585a1f0945376c112a00019a (7kyu, same as above with output formatted)
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/58e65f3f2d653c8c5100003e (beta, clojure only, should be retired)
-
 ## reverse a linked list
 - [ ] [Linked Lists - Iterative Reverse](https://www.codewars.com/kata/55e72695870aae78c4000026)
 - [ ] [Linked Lists - Recursive Reverse](https://www.codewars.com/kata/55e725b930957a038a000042)
@@ -521,7 +494,6 @@ _Suggestion: retire the beta (ruby only) version._
 ## Roman Numerals
 - [ ] [Roman Numerals Encoder](https://www.codewars.com/kata/51b62bf6a9c58071c600001b) and [Roman Numerals Decoder](https://www.codewars.com/kata/51b6249c4612257ac0000005)
 - [ ] [Roman Numerals Helper](https://www.codewars.com/kata/51b66044bce5799a7f000003)    
-    
 The third one is just the first two put together
  
 ## Rot-13:
@@ -553,16 +525,6 @@ The third one is just the first two put together
 
 - [ ] https://www.codewars.com/kata/54d3eae3525c153b21000e3b
 - [ ] https://www.codewars.com/kata/5981a04b8ce866705d00002f
-
-
-## Sudoku Board Validation
-
-- [ ] https://www.codewars.com/kata/did-i-finish-my-sudoku
-    - have weak tests
-- [ ] https://www.codewars.com/kata/sudoku-solution-validator
-    - have weak tests
-- [ ] https://www.codewars.com/kata/validate-sudoku-with-size-nxn
-    - needs better tests and random tests
 
 ## Sudoku Solver
 
@@ -603,7 +565,7 @@ _Suggestions:_
 - [ ] [Get Indices of Item Weights](https://www.codewars.com/kata/5959c8784787d0c51100020f) - 6 kyu, Ruby only, 63% satisfaction. The same requirements as in "A Gift well spent".
 - [ ] [Two numbers in an array adding up to a given number](https://www.codewars.com/kata/58dace86b809ca6c62000ccf) - 6 kyu, JavaScript only, 93% satisfaction. The requirement is to return `true` if an array contains two elements which add up to a given sum. The input array is sorted and arrays with 100_000 elements are tested.
 
-## Vector class (dedicated issue: #121)
+## Vector class (dedicated issue: [#121](https://github.com/codewars/content-issues/issues/121) )
 
 - [ ] [Vector Class](https://www.codewars.com/kata/532a69ee484b0e27120000b6)
 - [ ] [Vector class](https://www.codewars.com/kata/526dad7f8c0eb5c4640000a4)
@@ -621,28 +583,26 @@ _Suggestions:_
 - [ ] [Matrix Transpose](https://www.codewars.com/kata/52fba2a9adcd10b34300094c/)
 
 ## Other
-- [ ] https://www.codewars.com/kata/summarize-ranges
-  - 3 languages only; duplicate of https://www.codewars.com/kata/range-extraction
 - [ ] https://www.codewars.com/kata/unofficial-fcc-challenge-basic-algorithm-scripting-reverse-a-string
   - available only in Clojure; duplicate of https://www.codewars.com/kata/reversed-strings
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/narcissistic-numbers-1
-  - duplicate to (at least) https://www.codewars.com/kata/narcissistic-numbers and https://www.codewars.com/kata/5287e858c6b5a9678200083c
-- [ ] :small_orange_diamond: ~~https://www.codewars.com/kata/switch~~
+- [x] :small_orange_diamond: ~~https://www.codewars.com/kata/narcissistic-numbers-1~~
+  - duplicate to (at least) ~~https://www.codewars.com/kata/narcissistic-numbers~~ and https://www.codewars.com/kata/5287e858c6b5a9678200083c
+- [x] :small_orange_diamond: ~~https://www.codewars.com/kata/switch~~
   - JS, Ruby; low quality
 - [x] :small_red_triangle: ~~https://www.codewars.com/kata/hello-world~~
   - JS, Python, Rust, exact duplicate of ~~https://www.codewars.com/kata/thinkful-string-drills-hello-world~~
   - Close duplicate of https://www.codewars.com/kata/grasshopper-debug-sayhello
 - [ ] https://www.codewars.com/kata/see-you-next-happy-year/
   - same problem as https://www.codewars.com/kata/simple-fun-number-144-distinct-digit-year/, copy-pasted function body to solve in C
-- [ ] :small_orange_diamond: ~~[This is odd](https://www.codewars.com/kata/554003323fd6af1c4200004e)~~
+- [x] :small_orange_diamond: ~~[This is odd](https://www.codewars.com/kata/554003323fd6af1c4200004e)~~
   - Like [Even or Odd](https://www.codewars.com/kata/53da3dbb4a5168369a0000fe/discuss/python), but throws floats into the problem, and expects bool instead of string
 - [x] :small_orange_diamond: ~~[Sum of values from 1 to n inclusive { nΣn=1 }](https://www.codewars.com/kata/578a55517c77f535a8000064)~~
   - The same task as [Grasshopper - Summation](https://www.codewars.com/kata/55d24f55d7dd296eb9000030), but _does not_ accept O(n) solutions.
-- [ ] :small_orange_diamond: ~~[Thinkful - String Drills: Hello, World](https://www.codewars.com/kata/5859d3325a8a0747180000c6)~~
+- [x] :small_orange_diamond: ~~[Thinkful - String Drills: Hello, World](https://www.codewars.com/kata/5859d3325a8a0747180000c6)~~
   - Just like [Hello, Name or World!](https://www.codewars.com/kata/57e3f79c9cb119374600046b) minus the default parameter
 - [x] :small_orange_diamond: ~~[Perimeter of a Rectangle](https://www.codewars.com/kata/58424c2e5692f50715000080)~~
   - Subset of [Area or Perimeter](https://www.codewars.com/kata/area-or-perimeter)
-- [ ] :small_orange_diamond: ~~[Beginner friendly: remove the letter o](https://www.codewars.com/kata/58d3dd53b0fe8c9ac10000b3)~~
+- [x] :small_orange_diamond: ~~[Beginner friendly: remove the letter o](https://www.codewars.com/kata/58d3dd53b0fe8c9ac10000b3)~~
   - Similar to [Remove exclamation marks](https://www.codewars.com/kata/58d3dd53b0fe8c9ac10000b3), but calls for removing a letter: maybe could be saved by re-making it into something more challenging?
 ---
 
@@ -658,6 +618,11 @@ Resolved:
 - [x] ~~https://www.codewars.com/kata/585ddf096d36a5a143000178~~
  - Same katas, but in different languages - should be merged (?).
 
+## Repeating strings (dedicated issue: [#109](https://github.com/codewars/content-issues/issues/109) )
+- [ ] https://www.codewars.com/kata/57a0e5c372292dd76d000d7e (8kyu, many languages, high completion)
+- [x] ~~https://www.codewars.com/kata/585a1a227cb58d8d740001c3~~ (7kyu, same as above)
+- [x] ~~https://www.codewars.com/kata/585a1f0945376c112a00019a~~ (7kyu, same as above with output formatted)
+- [x] :small_orange_diamond: ~~https://www.codewars.com/kata/58e65f3f2d653c8c5100003e~~ (beta, clojure only, should be retired)
 
 ## Is n divisible by x and y? / Can we divide it? (dedicated issue: [#113](https://github.com/codewars/content-issues/issues/113))
 - [ ] https://www.codewars.com/kata/5545f109004975ea66000086 (8 kyu, 43 languages, 59,189 completions)
@@ -667,30 +632,53 @@ Resolved:
 - [ ] https://www.codewars.com/kata/596f7d99f468ae8daa00000b
 - [x] ~~https://www.codewars.com/kata/582c2dffd82a1ff03000000a~~
 
-## Is negative zero? (dedicated issue: #116)
+## Is negative zero? (dedicated issue: [#116](https://github.com/codewars/content-issues/issues/116) )
 - [ ] https://www.codewars.com/kata/5c5086287bc6600001c7589a
 - [x] ~~https://www.codewars.com/kata/563c39f92f7bed9572000011~~
  - same katas except on the second, in JS and CoffeeScript only, input is not always a number
 
-## Interval union length (dedicated issue: #117)
+## Interval union length (dedicated issue: [#117](https://github.com/codewars/content-issues/issues/117) )
 - [ ] [Sum of Intervals](https://www.codewars.com/kata/52b7ed099cdc285c300001cd)
 - [ ] [How many days are we represented in a foreign country?](https://www.codewars.com/kata/58e93b4706db4d24ee000096)
  - Both kata kept, one is meant to have performance requirements
 
-## Create power set (dedicated issue: #130)
+## Perimeter of areas in a grid (dedicated issue: [#127](https://github.com/codewars/content-issues/issues/127) )
+- [x] ~~[Simple Fun #85: Polygon Perimeter](https://www.codewars.com/kata/58953a5a41c97914d7000070)~~
+- [ ] [Land perimeter](https://www.codewars.com/kata/5839c48f0cf94640a20001d3)
+
+## Create power set (dedicated issue: [#130](https://github.com/codewars/content-issues/issues/130) )
 - [ ] https://www.codewars.com/kata/53d3173cf4eb7605c10001a8 (overranked at 5kyu, 5 languages)
 - [x] ~~https://www.codewars.com/kata/5a0127028ba91430e80000a8~~ (6kyu, JS only, should be kept)
 - [x] :small_red_triangle: ~~https://www.codewars.com/kata/571c0124d63e2c5eb8000608~~ (beta, ruby only, should be retired)
 
-## Perimeter of areas in a grid (dedicated issue: #127)
-- [x] ~~[Simple Fun #85: Polygon Perimeter](https://www.codewars.com/kata/58953a5a41c97914d7000070)~~
-- [ ] [Land perimeter](https://www.codewars.com/kata/5839c48f0cf94640a20001d3)
+## Church Numerals (dedicated issue: [#142](https://github.com/codewars/content-issues/issues/142) )
+
+- [x] ~~https://www.codewars.com/kata/church-numbers-1~~
+- [x] ~~https://www.codewars.com/kata/church-numbers-ii~~
+    - most comprehensive but only in JS
+- [ ] https://www.codewars.com/kata/church-numbers
+- [x] ~~https://www.codewars.com/kata/church-numbers-add-multiply-exponents~~
+- [ ] https://www.codewars.com/kata/church-numbers-find-the-predecessor-and-subtract
+
+## Sudoku Board Validation (dedicated issue: [#171](https://github.com/codewars/content-issues/issues/171) )
+
+- [x] ~~https://www.codewars.com/kata/did-i-finish-my-sudoku~~
+    - have weak tests
+- [x] ~~https://www.codewars.com/kata/sudoku-solution-validator~~
+    - have weak tests
+- [ ] https://www.codewars.com/kata/validate-sudoku-with-size-nxn
+    - needs better tests and random tests
 
 ## Trim string (dedicated issue: [#178](https://github.com/codewars/content-issues/issues/178) )
 - [ ] [Trimming a string](https://www.codewars.com/kata/563fb342f47611dae800003c/)
 - [x] ~~[Truncate a string!](https://www.codewars.com/kata/57af26297f75b57d1f000225)~~
   - Differ only on details, when string must be trimmed to 0.
 - [x] ~~[Limit string length - 1](https://www.codewars.com/kata/5208fc3cb613bc725f000142)~~
+
+## Fix string case (dedicated issue: [#187](https://github.com/codewars/content-issues/issues/187) )
+- [ ] https://www.codewars.com/kata/5b180e9fedaa564a7000009a Fix string case
+- [ ] https://www.codewars.com/kata/59126cd3379de6ca5f00019c Simple Fun #262: Case Unification
+  - Very similar 7 kyu katas (convert the string input to the most represented case in its characters), differ only on details, the first one is by far the most completed and translated, (14,857 vs 663 completions, 20 vs 3 languages), probably the best option is to keep the first
 
 ## NATO Phonetic Alphabet (dedicated issue: [#204](https://github.com/codewars/content-issues/issues/204) )
 - [x] ~~https://www.codewars.com/kata/54530f75699b53e558002076~~
