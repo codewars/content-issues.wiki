@@ -1748,7 +1748,6 @@ The following failed to update automatically by prepending `const Test = require
 1. [Sparse array split function](https://www.codewars.com/kata/562518e2059c742d6900007d/javascript)
 1. [Special  Number (Special Numbers Series  #5)](https://www.codewars.com/kata/5a55f04be6be383a50000187/javascript)
 1. [Special Multiples](https://www.codewars.com/kata/55e785dfcb59864f200000d9/javascript)
-1. [Special Scores For Words](https://www.codewars.com/kata/563c9f8073ccb1464d0000ae/javascript)
 1. [Speech to Text - String Manipulation](https://www.codewars.com/kata/5817c0148e74302c4800039c/javascript)
 1. [SpeedCode #1 - Getters and Setters in Object Literals](https://www.codewars.com/kata/56fe9dbb69510b2ff8000fb3/javascript)
 1. [SpeedCode #2 - Array Madness](https://www.codewars.com/kata/56ff6a70e1a63ccdfa0001b1/javascript)
