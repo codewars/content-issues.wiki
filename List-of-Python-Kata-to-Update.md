@@ -1171,7 +1171,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Simpler Interactive Interpreter](https://www.codewars.com/kata/53005a7b26d12be55c000243/python)
 1. [Simplexer](https://www.codewars.com/kata/54b8204dcd7f514bf2000348/python)
 1. [Simplifying multilinear polynomials](https://www.codewars.com/kata/55f89832ac9a66518f000118/python)
-1. [Simpson's Rule - Approximate Integration](https://www.codewars.com/kata/565abd876ed46506d600000d/python)
 1. [Simulating Collective Behaviour with Linear Threshold Model](https://www.codewars.com/kata/59af4f91504d30bd6b00006f/python)
 1. [Simultaneous Equations - Three Variables](https://www.codewars.com/kata/59280c056d6c5a74ca000149/python)
 1. [Single Word Pig Latin](https://www.codewars.com/kata/558878ab7591c911a4000007/python)
