@@ -1120,7 +1120,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Simple Fun #50: Array Conversion](https://www.codewars.com/kata/588854201361435f5e0000bd/python)
 1. [Simple Fun #51: Array Previous Less](https://www.codewars.com/kata/588856a82ffea640c80000cc/python)
 1. [Simple Fun #53: Combs](https://www.codewars.com/kata/58898b50b832f8046a0000ec/python)
-1. [Simple Fun #54: Strings Crossover](https://www.codewars.com/kata/5889902f53ad4a227100003f/python)
 1. [Simple Fun #55: Cyclic String](https://www.codewars.com/kata/58899594b832f80348000122/python)
 1. [Simple Fun #58: Volleyball Positions](https://www.codewars.com/kata/5889f08eb71a7dcee600006c/python)
 1. [Simple Fun #59: Reverse On Diagonals](https://www.codewars.com/kata/5889a6b653ad4a22710000d0/python)
