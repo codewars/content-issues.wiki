@@ -993,7 +993,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Shakespearean Tug of War](https://www.codewars.com/kata/5a1a46ef80171fc2b0000064/python)
 1. [Shallowest path across the river](https://www.codewars.com/kata/585cec2471677ee42c000296/python)
 1. [Share prices](https://www.codewars.com/kata/5603a4dd3d96ef798f000068/python)
-1. [Sheffer stroke](https://www.codewars.com/kata/5d82344d687f21002c71296e/python)
 1. [Shelve your trophies](https://www.codewars.com/kata/5d028058cfd096001303d46c/python)
 1. [Shifted cycles](https://www.codewars.com/kata/5a31a71c1f7f705a93000005/python)
 1. [Shorten IPv6 Address](https://www.codewars.com/kata/5735b2b413c205fe39000c68/python)
