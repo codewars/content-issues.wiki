@@ -990,7 +990,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Separate filename from extension](https://www.codewars.com/kata/57d813899b4c9cdff2000054/python)
 1. [Sequence convergence](https://www.codewars.com/kata/59971e64bfccc70748000068/python)
 1. [Sequence generator](https://www.codewars.com/kata/55eee789637477c94200008e/python)
-1. [Sequence of Power Digits Sum](https://www.codewars.com/kata/572f32ed3bd44719f8000a54/python)
 1. [Sequences and Series](https://www.codewars.com/kata/5254bd1357d59fbbe90001ec/python)
 1. [Set Closure Generator](https://www.codewars.com/kata/58febc23627d2f48de000060/python)
 1. [Seventh JSON of a seventh JSON](https://www.codewars.com/kata/5a15b54bffe75f31990000e0/python)
