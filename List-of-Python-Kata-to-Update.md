@@ -856,7 +856,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Propositional SAT Problem](https://www.codewars.com/kata/5e5fbcc5fa2602003316f7b5/python)
 1. [Propositional SAT Problem [Performance]](https://www.codewars.com/kata/5e6b860866990500286587d5/python)
 1. [Pull your words together, man!](https://www.codewars.com/kata/59ad7d2e07157af687000070/python)
-1. [Pure odd digits primes](https://www.codewars.com/kata/55e0a2af50adf50699000126/python)
 1. [Put the cat on the table](https://www.codewars.com/kata/560030c3ab9f805455000098/python)
 1. [Pythagorean Triplets](https://www.codewars.com/kata/59c32c609f0cbce0ea000073/python)
 1. [Python Reflection: Disassembling the secret](https://www.codewars.com/kata/59b5896322f6bbe260002aa0/python)
