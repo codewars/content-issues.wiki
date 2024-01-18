@@ -886,7 +886,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Read a UPC/Barcode Part 2](https://www.codewars.com/kata/5bb2e1bfad558fc09d000063/python)
 1. [Read the time](https://www.codewars.com/kata/5c2b4182ac111c05cf388858/python)
 1. [Readability is King](https://www.codewars.com/kata/52b2cf1386b31630870005d4/python)
-1. [Rearrangement of Numbers to Have The Minimum  Divisible by a Given Factor](https://www.codewars.com/kata/569e8353166da6908500003d/python)
 1. [Recaman Sequence](https://www.codewars.com/kata/5c3f31c2460e9b4020780aa2/python)
 1. [Recover a secret string from random triplets](https://www.codewars.com/kata/53f40dff5f9d31b813000774/python)
 1. [Recovering from a Disk Crash - Reverse Engineering Some Lost Code!](https://www.codewars.com/kata/5589d3fa7e8b653faf0000cc/python)
