@@ -864,7 +864,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Python's Dynamic Classes #2](https://www.codewars.com/kata/55ddcef532f8678af1000006/python)
 1. [Python's Dynamic Classes #3](https://www.codewars.com/kata/55dec8f72ead8624e5000028/python)
 1. [Quadratic Enumerator ](https://www.codewars.com/kata/5aee96e22c5061ee90000024/python)
-1. [Quadratic Solver Part 2 (Factorising)](https://www.codewars.com/kata/5894649d9521d7bf9600012b/python)
 1. [Quest: Kill ten rats!](https://www.codewars.com/kata/58985ffa8b43145ac900015a/python)
 1. [Queue Battle](https://www.codewars.com/kata/5d617c2fa5e6a2001a369da2/python)
 1. [Qwerty Coordinates -- Strings](https://www.codewars.com/kata/588b72fcd0c108ef8f00009d/python)
