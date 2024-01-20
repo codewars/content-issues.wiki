@@ -735,7 +735,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Numbers of Letters of Numbers](https://www.codewars.com/kata/599febdc3f64cd21d8000117/python)
 1. [Numbers so vain, they probably think this Kata is about them.](https://www.codewars.com/kata/565225029bcf176687000022/python)
 1. [Numbers Which Sum of Powers of Its Digits Is The Same Number](https://www.codewars.com/kata/560a4962c0cc5c2a16000068/python)
-1. [Numbers With a Certain Amount of Permutable Powers ](https://www.codewars.com/kata/5646226a784d9e4301000039/python)
 1. [Numbers with Collatz Starting Patterns](https://www.codewars.com/kata/5992e103b1429877bb00006b/python)
 1. [Numbers with The Highest Amount of Divisors](https://www.codewars.com/kata/55ef57064cb8418a3f000061/python)
 1. [Nut Farm](https://www.codewars.com/kata/59884371d1d8d3d9270000a5/python)
