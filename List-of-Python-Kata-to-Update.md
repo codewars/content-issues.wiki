@@ -756,7 +756,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Ones' Complement](https://www.codewars.com/kata/59b11f57f322e5da45000254/python)
 1. [Only Duplicates](https://www.codewars.com/kata/5a1dc4baffe75f270200006b/python)
 1. [Only-Readable-Once list](https://www.codewars.com/kata/53f17f5b59c3fcd589000390/python)
-1. [OOP: Object Oriented Piracy ](https://www.codewars.com/kata/54fe05c4762e2e3047000add/python)
 1. [Operation Transformation](https://www.codewars.com/kata/579ef9607cb1f38113000100/python)
 1. [Operations with sequence](https://www.codewars.com/kata/596ddaccdd42c1cf0e00005c/python)
 1. [Operator Insertion](https://www.codewars.com/kata/596b7f284f232df61e00001b/python)
