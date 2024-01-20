@@ -742,7 +742,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Nut Farm  2](https://www.codewars.com/kata/59b24a2158ef58966e00005e/python)
 1. [Objectify all the strings](https://www.codewars.com/kata/55dd54631827120dd800002b/python)
 1. [OCR Numbers](https://www.codewars.com/kata/58803daf55aa1ec149000006/python)
-1. [Odd Not Prime](https://www.codewars.com/kata/5a9996fa8e503f2b4a002e7a/python)
 1. [Odd-squares traversal](https://www.codewars.com/kata/5e8e8ab706bad500165575b9/python)
 1. [Odder than the rest](https://www.codewars.com/kata/5d6ee508aa004c0019723c1c/python)
 1. [Odder than the rest - 2](https://www.codewars.com/kata/5d72704499ee62001a7068c7/python)
