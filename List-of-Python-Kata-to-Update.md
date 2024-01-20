@@ -704,7 +704,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [N-Dimensional Vector Magnitude](https://www.codewars.com/kata/5806c2f897dba05dd900004c/python)
 1. [N00bify - English to n00b Translator](https://www.codewars.com/kata/552ec968fcd1975e8100005a/python)
 1. [Name That Number!](https://www.codewars.com/kata/579ba41ce298a73aaa000255/python)
-1. [Name to Matrix](https://www.codewars.com/kata/5a91e0793e9156ccb0003f6e/python)
 1. [Naughty or Nice](https://www.codewars.com/kata/5662b14e0a1fb8320a00005c/python)
 1. [Naughty or Nice?](https://www.codewars.com/kata/585eaef9851516fcae00004d/python)
 1. [Nearly Flatten a Messy Array](https://www.codewars.com/kata/5ae64f86783bb4722c0000d7/python)
