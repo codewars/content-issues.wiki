@@ -707,7 +707,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Naughty or Nice](https://www.codewars.com/kata/5662b14e0a1fb8320a00005c/python)
 1. [Naughty or Nice?](https://www.codewars.com/kata/585eaef9851516fcae00004d/python)
 1. [Nearly Flatten a Messy Array](https://www.codewars.com/kata/5ae64f86783bb4722c0000d7/python)
-1. [Negative Connotation](https://www.codewars.com/kata/5ef0456fcd067000321baffa/python)
 1. [Nerdle - The General Version](https://www.codewars.com/kata/64c16111b57ecf13c2e1031e/python)
 1. [New season, new league](https://www.codewars.com/kata/58de08d376f875dbb40000f1/python)
 1. [Next Higher Value  # 1 ](https://www.codewars.com/kata/5b713d7187c59b53e60000b0/python)
