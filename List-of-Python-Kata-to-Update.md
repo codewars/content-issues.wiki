@@ -710,7 +710,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Negative Connotation](https://www.codewars.com/kata/5ef0456fcd067000321baffa/python)
 1. [Nerdle - The General Version](https://www.codewars.com/kata/64c16111b57ecf13c2e1031e/python)
 1. [New season, new league](https://www.codewars.com/kata/58de08d376f875dbb40000f1/python)
-1. [Next Featured Number Higher than a Given Value](https://www.codewars.com/kata/56abc5e63c91630882000057/python)
 1. [Next Higher Value  # 1 ](https://www.codewars.com/kata/5b713d7187c59b53e60000b0/python)
 1. [Next level string padding](https://www.codewars.com/kata/56f3ca069821793533000a3a/python)
 1. [NIM the game](https://www.codewars.com/kata/54120de842dff35232000195/python)
