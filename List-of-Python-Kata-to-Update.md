@@ -227,7 +227,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Choose featured projects for Gratipay's homepage!](https://www.codewars.com/kata/591b9c07266a3164c90001fe/python)
 1. [Christmas Present Calculator](https://www.codewars.com/kata/585b989c45376c73e30000d1/python)
 1. [Circle area inside square](https://www.codewars.com/kata/5899aa695401a83a5c0000c4/python)
-1. [Circles: Count the Circles Having a Given Internal Point.](https://www.codewars.com/kata/57b840b2a6fdc7be02000123/python)
 1. [Circular Limited Sums](https://www.codewars.com/kata/59951f21d65a27e95d00004f/python)
 1. [Class conundrum - Bug Fixing #7](https://www.codewars.com/kata/55cd4ce59382498cbd000080/python)
 1. [Clock Hands](https://www.codewars.com/kata/54605ca35bff82c575000d86/python)
