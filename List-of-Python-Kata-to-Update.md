@@ -687,7 +687,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Mysterious Letters](https://www.codewars.com/kata/5bfaa549aef7125ef2000004/python)
 1. [Mystery Function](https://www.codewars.com/kata/56b2abae51646a143400001d/python)
 1. [N Linear](https://www.codewars.com/kata/5aa417aa4a6b344e2200009d/python)
-1. [N seconds ago](https://www.codewars.com/kata/5a631508e626c5f127000055/python)
 1. [n times 2 to the power of x without function or class method and return](https://www.codewars.com/kata/57b971f68f58135e840001cc/python)
 1. [n-back](https://www.codewars.com/kata/599c7f81ca4fa35314000140/python)
 1. [n-Bonacci Ratio](https://www.codewars.com/kata/5e60cc55d8e2eb000fe57a1c/python)
