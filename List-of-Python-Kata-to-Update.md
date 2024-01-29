@@ -270,7 +270,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Correct the date-string](https://www.codewars.com/kata/5787628de55533d8ce000b84/python)
 1. [Count Connectivity Components](https://www.codewars.com/kata/5856f3ecf37aec45e6000091/python)
 1. [Count the days!](https://www.codewars.com/kata/5837fd7d44ff282acd000157/python)
-1. [Count the divisible numbers](https://www.codewars.com/kata/55a5c82cd8e9baa49000004c/python)
 1. [Count The Hits Adding Contiguous Powers!](https://www.codewars.com/kata/569d754ec6447d939c000046/python)
 1. [Countdown](https://www.codewars.com/kata/5978a5915d219d560d00008e/python)
 1. [Counting Cuts](https://www.codewars.com/kata/56c5803a27be2ca2b8000931/python)
