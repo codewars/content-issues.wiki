@@ -710,7 +710,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Numbers and its Reversal Having Same Prime Factors.](https://www.codewars.com/kata/55ea170313b76622b3000014/python)
 1. [Numbers Having  Digits Occurring Only Once](https://www.codewars.com/kata/582581ac61e3a83da2000010/python)
 1. [Numbers of Letters of Numbers](https://www.codewars.com/kata/599febdc3f64cd21d8000117/python)
-1. [Numbers so vain, they probably think this Kata is about them.](https://www.codewars.com/kata/565225029bcf176687000022/python)
 1. [Numbers with Collatz Starting Patterns](https://www.codewars.com/kata/5992e103b1429877bb00006b/python)
 1. [Nut Farm](https://www.codewars.com/kata/59884371d1d8d3d9270000a5/python)
 1. [Nut Farm  2](https://www.codewars.com/kata/59b24a2158ef58966e00005e/python)
