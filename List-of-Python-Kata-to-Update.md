@@ -213,7 +213,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Chameleon unity](https://www.codewars.com/kata/553ba31138239b9bc6000037/python)
 1. [Cheat at rock paper scissors!](https://www.codewars.com/kata/57e141ad8a8b8d4d150004f6/python)
 1. [Cheating a bit...](https://www.codewars.com/kata/536cce5f49aa8b3648000b52/python)
-1. [Check a Curious Divisibility. (Brute force version)](https://www.codewars.com/kata/5681e4ff81ba1b0cdb000031/python)
 1. [Check and Mate?](https://www.codewars.com/kata/52fcc820f7214727bc0004b7/python)
 1. [Checkerboard King Combo Move](https://www.codewars.com/kata/5a34c8ce55519ecb15000012/python)
 1. [Checkout Line Pricing](https://www.codewars.com/kata/57c8d7f8484cf9c1550000ff/python)
