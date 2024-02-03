@@ -490,7 +490,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Gymbro's Unique Gym - Weight Calculator](https://www.codewars.com/kata/64b41e7c1cefd82a951a303e/python)
 1. [Hack the NSA](https://www.codewars.com/kata/5f0795c6e45bc600247ab794/python)
 1. [Hackermann](https://www.codewars.com/kata/5bb3a707945bd500450001cb/python)
-1. [Hamster me](https://www.codewars.com/kata/595ddfe2fc339d8a7d000089/python)
 1. [Hanoi Tower Array](https://www.codewars.com/kata/5a02a758ffe75f8da5000030/python)
 1. [Happy Numbers. Another performance edition.](https://www.codewars.com/kata/5ecef4a6640dbb0032bc176d/python)
 1. [Heartbeat Status Montor](https://www.codewars.com/kata/56e1818a2bb22432590013ec/python)
