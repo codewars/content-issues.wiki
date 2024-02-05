@@ -248,7 +248,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [compute cube as sums](https://www.codewars.com/kata/58af1bb7ac7e31b192000020/python)
 1. [Compute Nullable Non-Terminals](https://www.codewars.com/kata/566b0ad71935ac8eb3000013/python)
 1. [Confidence Intervals](https://www.codewars.com/kata/59a77cad485a4d2dc900007a/python)
-1. [Conic Classification](https://www.codewars.com/kata/56546460730f15790b000075/python)
 1. [Connect Four - placing tokens](https://www.codewars.com/kata/5864f90473bd9c4b47000057/python)
 1. [Consecutive Digit Constraints](https://www.codewars.com/kata/5700f27ec15557962000058c/python)
 1. [Construct Graph Class (simple)](https://www.codewars.com/kata/58867e2e2d2177547500007f/python)
