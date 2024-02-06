@@ -57,7 +57,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [[Code War] The Weapon Factory: Assembly Line](https://www.codewars.com/kata/5bfa7ba46cbbc6bebf000139/python)
 1. [#1 Strings: Find The Longest Substring and Required Data.](https://www.codewars.com/kata/59167d51c63c18af32000055/python)
 1. [#3 Matrices: Rearrange the matrix](https://www.codewars.com/kata/5901aee0af945e3a35000068/python)
-1. [#4 Matrices: Process for a Square Matrix](https://www.codewars.com/kata/58fef91f184b6dcc07000179/python)
 1. [#6 Matrices:  How Many Matrices Do These Elements Produce?](https://www.codewars.com/kata/59040fdae1bfd334ca00007a/python)
 1. [2 Arrays 1 Sort](https://www.codewars.com/kata/546b22225874d24fbd00005b/python)
 1. [2D Cellular Neighbourhood](https://www.codewars.com/kata/5b2e5a02a454c82fb9000048/python)
