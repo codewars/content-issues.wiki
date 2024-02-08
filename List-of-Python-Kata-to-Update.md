@@ -70,7 +70,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [8 towers](https://www.codewars.com/kata/535bea76cdbf50281a00004c/python)
 1. [80's Kids #1: How Many Licks Does it Take?](https://www.codewars.com/kata/566091b73e119a073100003a/python)
 1. [80's Kids #2: Help ALF Find His Spaceship](https://www.codewars.com/kata/5660aa3d5e011dfd6e000063/python)
-1. [80's Kids #4: Legends of the Hidden Temple](https://www.codewars.com/kata/56648a2e2c464b8c030000bf/python)
 1. [80's Kids #5: You Can't Do That on Television](https://www.codewars.com/kata/5667525f0f157f7a0a000004/python)
 1. [A Crazy Robot? Who's is behind the scenes to make that?](https://www.codewars.com/kata/56a313a0538696bcab000004/python)
 1. [A Python iterator for people scared of Exceptions.](https://www.codewars.com/kata/5fda527cfb41260010be13f8/python)
