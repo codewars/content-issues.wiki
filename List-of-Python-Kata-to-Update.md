@@ -753,7 +753,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Pernicious Numbers](https://www.codewars.com/kata/56e195d02bb22479e50016af/python)
 1. [Personalized brand list](https://www.codewars.com/kata/57cb12aa40e3020bb4001d2e/python)
 1. [Pete, the baker (part 2)](https://www.codewars.com/kata/5267e5827526ea15d8000708/python)
-1. [Phone Directory](https://www.codewars.com/kata/56baeae7022c16dd7400086e/python)
 1. [Physics - Mechanics - Atwood Machines in Series](https://www.codewars.com/kata/5408d81ccd2e25dc0b000d28/python)
 1. [Pi approximation fractions](https://www.codewars.com/kata/5b7c17fabd29b22df000004f/python)
 1. [Picking the best casino game](https://www.codewars.com/kata/5dfd129673aa2c002591f65d/python)
