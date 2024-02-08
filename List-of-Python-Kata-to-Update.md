@@ -1056,7 +1056,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [String character frequency](https://www.codewars.com/kata/5a1a514effe75fd63b0000f2/python)
 1. [String counting](https://www.codewars.com/kata/5cfd36ea4c60c3001884ed42/python)
 1. [String Pyramid](https://www.codewars.com/kata/5797d1a9c38ec2de1f00017b/python)
-1. [String Repetition without Function](https://www.codewars.com/kata/57a110eee298a737e2000283/python)
 1. [String searching with wildcard](https://www.codewars.com/kata/546c7f89bed2e12fb300056f/python)
 1. [String Shortener (shrink)](https://www.codewars.com/kata/557d18803802e873170000a0/python)
 1. [String subpattern recognition II](https://www.codewars.com/kata/5a4a391ad8e145cdee0000c4/python)
