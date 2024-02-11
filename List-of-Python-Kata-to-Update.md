@@ -674,7 +674,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [My smallest code interpreter (aka Brainf**k)](https://www.codewars.com/kata/526156943dfe7ce06200063e/python)
 1. [My Very Own Python's Split Function](https://www.codewars.com/kata/55e0467217adf9c3690000f9/python)
 1. [Mysterious Letters](https://www.codewars.com/kata/5bfaa549aef7125ef2000004/python)
-1. [Mystery Function](https://www.codewars.com/kata/56b2abae51646a143400001d/python)
 1. [N Linear](https://www.codewars.com/kata/5aa417aa4a6b344e2200009d/python)
 1. [n times 2 to the power of x without function or class method and return](https://www.codewars.com/kata/57b971f68f58135e840001cc/python)
 1. [n-back](https://www.codewars.com/kata/599c7f81ca4fa35314000140/python)
