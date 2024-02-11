@@ -840,7 +840,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Remove HTML tags using regexp](https://www.codewars.com/kata/58488e89cc8feac6cb000941/python)
 1. [Required Data II (Easy One)](https://www.codewars.com/kata/560985a07add63e1a1000019/python)
 1. [Resistor Color Codes](https://www.codewars.com/kata/57cf3dad05c186ba22000348/python)
-1. [Resistor Color Codes, Part 2](https://www.codewars.com/kata/5855777bb45c01bada0002ac/python)
 1. [Retirement Planning as a Service](https://www.codewars.com/kata/5a6a4f2d7852c65b09001b54/python)
 1. [Return pyramids](https://www.codewars.com/kata/5a1c28f9c9fc0ef2e900013b/python)
 1. [Reverse a singly-linked list](https://www.codewars.com/kata/57262ca48565846f33001365/python)
