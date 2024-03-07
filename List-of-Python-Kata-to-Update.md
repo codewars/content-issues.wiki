@@ -695,7 +695,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Numbers with Collatz Starting Patterns](https://www.codewars.com/kata/5992e103b1429877bb00006b/python)
 1. [Nut Farm](https://www.codewars.com/kata/59884371d1d8d3d9270000a5/python)
 1. [Nut Farm  2](https://www.codewars.com/kata/59b24a2158ef58966e00005e/python)
-1. [Objectify all the strings](https://www.codewars.com/kata/55dd54631827120dd800002b/python)
 1. [OCR Numbers](https://www.codewars.com/kata/58803daf55aa1ec149000006/python)
 1. [Odd-squares traversal](https://www.codewars.com/kata/5e8e8ab706bad500165575b9/python)
 1. [Odder than the rest](https://www.codewars.com/kata/5d6ee508aa004c0019723c1c/python)
