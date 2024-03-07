@@ -642,7 +642,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Minimum Transactions](https://www.codewars.com/kata/5eb5155b80e7b8002dd10226/python)
 1. [Minimum unfairness of a list/array](https://www.codewars.com/kata/577bcb5dd48e5180030004de/python)
 1. [Minutes to Midnight](https://www.codewars.com/kata/58528e9e22555d8d33000163/python)
-1. [Missing Angle](https://www.codewars.com/kata/58417e9ab9c25c774500001f/python)
 1. [Mistaking a forest for a tree](https://www.codewars.com/kata/5a752a0b0136a1266c0000b5/python)
 1. [Modulus 11 - Check Digit](https://www.codewars.com/kata/568d1ee43ee6afb3ad00001d/python)
 1. [Molecule to atoms](https://www.codewars.com/kata/52f831fa9d332c6591000511/python)
