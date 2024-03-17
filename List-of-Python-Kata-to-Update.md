@@ -663,7 +663,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Number encrypting: cypher](https://www.codewars.com/kata/57aa3927e298a757820000a8/python)
 1. [Number of Digit d in m-based Number Converted to Base n](https://www.codewars.com/kata/57c18a16c82ce75f4b000020/python)
 1. [Number Shortening Filter](https://www.codewars.com/kata/56b4af8ac6167012ec00006f/python)
-1. [Numbers and its Reversal Having Same Prime Factors.](https://www.codewars.com/kata/55ea170313b76622b3000014/python)
 1. [Numbers Having  Digits Occurring Only Once](https://www.codewars.com/kata/582581ac61e3a83da2000010/python)
 1. [Numbers of Letters of Numbers](https://www.codewars.com/kata/599febdc3f64cd21d8000117/python)
 1. [Numbers with Collatz Starting Patterns](https://www.codewars.com/kata/5992e103b1429877bb00006b/python)
