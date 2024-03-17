@@ -606,7 +606,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Memesorting](https://www.codewars.com/kata/5b6183066d0db7bfac0000bb/python)
 1. [Memoized Log Cutting](https://www.codewars.com/kata/54b058ce56f22dc6fe0011df/python)
 1. [Message from Alien (Easy Version)](https://www.codewars.com/kata/5ee8b76fb44cc3000fcb83f4/python)
-1. [Message from Aliens](https://www.codewars.com/kata/598980a41e55117d93000015/python)
 1. [Midpoint Sum](https://www.codewars.com/kata/54d3bb4dfc75996c1c000c6d/python)
 1. [Minesweeper](https://www.codewars.com/kata/587b2ddb87264729e6000128/python)
 1. [Minimal Cost Binary Search Trees](https://www.codewars.com/kata/571a7c0cf24bdf99a8000df5/python)
