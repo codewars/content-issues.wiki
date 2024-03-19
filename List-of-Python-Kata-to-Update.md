@@ -830,7 +830,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Schedulability Test](https://www.codewars.com/kata/581d5a022f485aadff00013c/python)
 1. [School Class Arrangement](https://www.codewars.com/kata/580479f7db07c506ce0001c1/python)
 1. [Scraping: Get the Year a CodeWarrior Joined](https://www.codewars.com/kata/58ab2ed1acbab2eacc00010e/python)
-1. [Scrolling Text](https://www.codewars.com/kata/5a995c2aba1bb57f660001fd/python)
 1. [Searching for Bulls](https://www.codewars.com/kata/5e95a96cc9edd200281488b7/python)
 1. [Seat Allocation Double Dutch](https://www.codewars.com/kata/5879336c92074d45c500016c/python)
 1. [Secret Agent Time Travel Calculations](https://www.codewars.com/kata/5c1556f37f0627f75b0000d5/python)
