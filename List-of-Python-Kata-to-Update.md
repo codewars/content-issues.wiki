@@ -149,7 +149,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Binary Tree Compare](https://www.codewars.com/kata/55847fcd3e7dadc9f800005f/python)
 1. [Binding of Algebraic Data Types](https://www.codewars.com/kata/5e4cf596dc3099002a30cbb1/python)
 1. [Bingo Card](https://www.codewars.com/kata/566d5e2e57d8fae53c00000c/python)
-1. [Bingo!](https://www.codewars.com/kata/5af304892c5061951e0000ce/python)
 1. [Bishop Movement checker](https://www.codewars.com/kata/6135e4f40cffda0007ce356b/python)
 1. [Blaine is a pain](https://www.codewars.com/kata/59b47ff18bcb77a4d1000076/python)
 1. [Blobservation](https://www.codewars.com/kata/5abab55b20746bc32e000008/python)
