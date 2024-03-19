@@ -213,7 +213,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Cockroach Bug Scatter](https://www.codewars.com/kata/59aac7a9485a4dd82e00003e/python)
 1. [Codenames - matrix conversions](https://www.codewars.com/kata/5a6ccef6b17101c74900004e/python)
 1. [Codewars API](https://www.codewars.com/kata/5a6b80cb880385a8f7000089/python)
-1. [Coding with Squared Strings](https://www.codewars.com/kata/56fcc393c5957c666900024d/python)
 1. [Codwars  or Codewars?](https://www.codewars.com/kata/5967a67c8b0fc0093e000062/python)
 1. [Cody Block's Pro Skater](https://www.codewars.com/kata/5ba0adafd6b09fd23c000255/python)
 1. [Cogs 2](https://www.codewars.com/kata/59e72bdcfc3c4974190000d9/python)
