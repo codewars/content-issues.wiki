@@ -827,7 +827,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Same Birthday Probability](https://www.codewars.com/kata/5419cf8939c5ef0d50000ef2/python)
 1. [Sat Nav directions](https://www.codewars.com/kata/5a9b4d104a6b341b42000070/python)
 1. [Save for retirement](https://www.codewars.com/kata/58177df1e7f457b89d000327/python)
-1. [Save the Spice Harvester (Dune Universe)](https://www.codewars.com/kata/587d7544f1be39c48c000109/python)
 1. [Schedulability Test](https://www.codewars.com/kata/581d5a022f485aadff00013c/python)
 1. [School Class Arrangement](https://www.codewars.com/kata/580479f7db07c506ce0001c1/python)
 1. [Scraping: Get the Year a CodeWarrior Joined](https://www.codewars.com/kata/58ab2ed1acbab2eacc00010e/python)
