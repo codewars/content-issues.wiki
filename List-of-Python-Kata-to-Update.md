@@ -544,7 +544,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Letterss of natac: build or buy](https://www.codewars.com/kata/59e6aec2b2c32c9d8b000184/python)
 1. [Level Up!](https://www.codewars.com/kata/593dbaccdf1adef94100006c/python)
 1. [Lexographic sort with a twist](https://www.codewars.com/kata/5901b2f47591f339b5000059/python)
-1. [Line Safari - Is that a line?](https://www.codewars.com/kata/59c5d0b0a25c8c99ca000237/python)
 1. [Linked Lists - Front Back Split](https://www.codewars.com/kata/55e1d2ba1a3229674d000037/python)
 1. [Linked Lists - Remove Duplicates](https://www.codewars.com/kata/55d9f257d60c5fd98d00001b/python)
 1. [Linked Lists - Shuffle Merge](https://www.codewars.com/kata/55e5253dcd20f821c400008e/python)
