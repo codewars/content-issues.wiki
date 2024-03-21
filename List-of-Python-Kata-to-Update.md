@@ -849,7 +849,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Simple Fun #188: Slogans](https://www.codewars.com/kata/58bf79fdc8bd4432d6000029/python)
 1. [Simple Fun #190: Folding Paper](https://www.codewars.com/kata/58bfa1ea43fadb41840000b4/python)
 1. [Simple Fun #191: Sum Of Regular Numbers](https://www.codewars.com/kata/58c20c8d61aefc518f0000fd/python)
-1. [Simple Fun #192: Three Details](https://www.codewars.com/kata/58c212c6f130b7c4660000a5/python)
 1. [Simple Fun #201: Cards And Pero](https://www.codewars.com/kata/58fd4bbe017b2ed4e700001b/python)
 1. [Simple Fun #21: Number Of Clans](https://www.codewars.com/kata/5886cab0a95e17e61600009d/python)
 1. [Simple Fun #26: Weak Numbers](https://www.codewars.com/kata/5886dea04703f1712d000051/python)
