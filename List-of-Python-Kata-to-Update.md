@@ -334,7 +334,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Euclidean distance in n dimensions](https://www.codewars.com/kata/595877be60d17855980013d3/python)
 1. [Euler method for numerical integration](https://www.codewars.com/kata/587c0d396d360f3cc600003f/python)
 1. [Euler Squares](https://www.codewars.com/kata/6470e15f4f0b26052c6151cd/python)
-1. [Every beginning has an end (Dates)](https://www.codewars.com/kata/56f19a230cd8bc5814001047/python)
 1. [Evil Autocorrect Prank](https://www.codewars.com/kata/538ae2eb7a4ba8c99b000439/python)
 1. [Exact p](https://www.codewars.com/kata/59baf6676a9b6053950007b1/python)
 1. [Excel's COUNTIF, SUMIF and AVERAGEIF functions](https://www.codewars.com/kata/56055244356dc5c45c00001e/python)
