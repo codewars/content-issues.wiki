@@ -44,7 +44,6 @@ This section lists kata that failed to update to Python 3.11 from 3.10 automatic
 1. [Sum of all numbers with the same digits (performance edition)](https://www.codewars.com/kata/5eb9a92898f59000184c8e34/python)
 1. [Sum of certain products II](https://www.codewars.com/kata/5715455ae1bf81a64a001671/python)
 1. [Time Is Money (number of operations)](https://www.codewars.com/kata/636b03830ae6cd00388cd228/python)
-1. [Turn any word into a beef taco](https://www.codewars.com/kata/59414b46d040b7b8f7000021/python)
 1. [Validate FEN notation](https://www.codewars.com/kata/5e343ecbcd2b84001f5594b9/python)
 1. [Web Polygons](https://www.codewars.com/kata/609243c36e796b003e79e6b5/python)
 1. [Wordle! Cheat bot](https://www.codewars.com/kata/6255e6f2c53cc9001e5ef629/python)
