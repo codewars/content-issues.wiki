@@ -168,7 +168,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Caeser Encryption](https://www.codewars.com/kata/56dc695b2a4504b95000004e/python)
 1. [Calculate daily accurate interest for a bank account](https://www.codewars.com/kata/5e3d2d095de3f800108e99a7/python)
 1. [Calculate the expression](https://www.codewars.com/kata/582b3b085ad95285c4000013/python)
-1. [Calculate the function f(x) for a simple linear sequence (Medium)](https://www.codewars.com/kata/54784a99b5339e1eaf000807/python)
 1. [Calculating Expected Utility](https://www.codewars.com/kata/5543e329a69dcb81b9000111/python)
 1. [Calculation of the Angles of a Triangle](https://www.codewars.com/kata/560c4d5827092bae99000024/python)
 1. [Call Center Call Backs](https://www.codewars.com/kata/55c3e6472605d3f415000060/python)
