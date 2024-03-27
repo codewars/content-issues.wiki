@@ -675,7 +675,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Password generator](https://www.codewars.com/kata/58ade2233c9736b01d0000b3/python)
 1. [Password validator](https://www.codewars.com/kata/56a921fa8c5167d8e7000053/python)
 1. [Path Finder #4: where are you?](https://www.codewars.com/kata/5a0573c446d8435b8e00009f/python)
-1. [PatternCraft - Visitor](https://www.codewars.com/kata/5682e646d5eddc1e21000017/python)
 1. [Perimeter Sum](https://www.codewars.com/kata/5e7ffb4336bb0a0032afbf68/python)
 1. [Permutation-free Strings](https://www.codewars.com/kata/59b53be0bf10a4b39300001f/python)
 1. [Permutations Of An Array And Associated Values](https://www.codewars.com/kata/562c5ea7b5fe27d303000054/python)
