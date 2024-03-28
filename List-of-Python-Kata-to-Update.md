@@ -459,7 +459,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [How far away is it ?](https://www.codewars.com/kata/5828266f86f3b05f4b00018c/python)
 1. [How good are you really?](https://www.codewars.com/kata/5601409514fc93442500010b/python)
 1. [How long each order will take](https://www.codewars.com/kata/59e255c07997cb248500008c/python)
-1. [How long should you cook this for?](https://www.codewars.com/kata/5aefd0a686d075d5f3000091/python)
 1. [How Many Differences of Squares?](https://www.codewars.com/kata/5afa08f23e971553170001e0/python)
 1. [How many dots are covered](https://www.codewars.com/kata/590c6a479f4b9f28e6000084/python)
 1. [How many eggs? ](https://www.codewars.com/kata/58c1446b61aefc34620000aa/python)
