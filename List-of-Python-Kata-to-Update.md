@@ -731,7 +731,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Range Extractor](https://www.codewars.com/kata/5d09a1b7dd762d000c4b1737/python)
 1. [Range of Integers in an Unsorted String](https://www.codewars.com/kata/5b6b67a5ecd0979e5b00000e/python)
 1. [Range Parser](https://www.codewars.com/kata/57d307fb9d84633c5100007a/python)
-1. [Ranking NBA teams](https://www.codewars.com/kata/5a420163b6cfd7cde5000077/python)
 1. [Ranking Poker Hands](https://www.codewars.com/kata/5739174624fc28e188000465/python)
 1. [Ratio of Bouncy Numbers](https://www.codewars.com/kata/562b099becfe844f3800000a/python)
 1. [Rational Zeros](https://www.codewars.com/kata/5a3b4a84f28b82cbca000301/python)
