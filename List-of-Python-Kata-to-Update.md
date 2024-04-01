@@ -413,7 +413,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Geohashing](https://www.codewars.com/kata/58ca7afc92ce34dfa50001fa/python)
 1. [Geometric Mean  I](https://www.codewars.com/kata/56ebcea1b9d927f9bf000544/python)
 1. [Geometric Mean II](https://www.codewars.com/kata/56ec6016a9dfe3346e001242/python)
-1. [Get a User's Honor](https://www.codewars.com/kata/58a9cff7ae929e4ad1000050/python)
 1. [Get Euchre Score](https://www.codewars.com/kata/586eca3b35396db82e000481/python)
 1. [Get recursion limit](https://www.codewars.com/kata/5a1e1b69697598459d000057/python)
 1. [Get the Excel column title!](https://www.codewars.com/kata/56d082c24f60457198000e77/python)
