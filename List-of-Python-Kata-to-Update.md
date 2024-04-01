@@ -877,7 +877,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [socket guessing game client](https://www.codewars.com/kata/639264354fc2d9001b4d243f/python)
 1. [Solve the Grid! Binary Toggling Puzzle](https://www.codewars.com/kata/5bfc9bf3b20606b065000052/python)
 1. [Some Circles](https://www.codewars.com/kata/56143efa9d32b3aa65000016/python)
-1. [Some stereometry](https://www.codewars.com/kata/5970915e54c27bd71000007b/python)
 1. [Some Tips For Quality Control I](https://www.codewars.com/kata/570f3e06c983eb5d390008b8/python)
 1. [Sophie Germain primes](https://www.codewars.com/kata/5e4bc40177606e0014df951f/python)
 1. [Sort a massive list of strings (hard)](https://www.codewars.com/kata/5820e17770ca28df760012d7/python)
