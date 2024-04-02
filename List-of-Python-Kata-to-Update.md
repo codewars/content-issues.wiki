@@ -197,7 +197,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Chinese Zodiac](https://www.codewars.com/kata/57a73e697cb1f31dd70000d2/python)
 1. [Chocolate problem](https://www.codewars.com/kata/559a9a9ed391015e0700010f/python)
 1. [Choose featured projects for Gratipay's homepage!](https://www.codewars.com/kata/591b9c07266a3164c90001fe/python)
-1. [Christmas Present Calculator](https://www.codewars.com/kata/585b989c45376c73e30000d1/python)
 1. [Circle area inside square](https://www.codewars.com/kata/5899aa695401a83a5c0000c4/python)
 1. [Circular Limited Sums](https://www.codewars.com/kata/59951f21d65a27e95d00004f/python)
 1. [Clock Hands](https://www.codewars.com/kata/54605ca35bff82c575000d86/python)
