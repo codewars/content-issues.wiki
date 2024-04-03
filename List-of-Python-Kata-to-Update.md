@@ -441,7 +441,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Happy Numbers. Another performance edition.](https://www.codewars.com/kata/5ecef4a6640dbb0032bc176d/python)
 1. [Heartbeat Status Montor](https://www.codewars.com/kata/56e1818a2bb22432590013ec/python)
 1. [Hello World without strings, numbers and booleans](https://www.codewars.com/kata/5b0148133e9715bf6f000154/python)
-1. [Help  Mrs Jefferson](https://www.codewars.com/kata/59321f29a010d5aa80000066/python)
 1. [Help Green Lantern with his web site](https://www.codewars.com/kata/57e6bcbd684e570c6700021c/python)
 1. [Help Mr. E](https://www.codewars.com/kata/56ce2f90aa4ac7a4770019fa/python)
 1. [Help Suzuki pack his coal basket!](https://www.codewars.com/kata/57f09d0bcedb892791000255/python)
