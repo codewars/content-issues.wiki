@@ -2300,7 +2300,6 @@ These are grouped by the translator unless the translator only did one.
 1. [Evil Autocorrect Prank](https://www.codewars.com/kata/538ae2eb7a4ba8c99b000439/ruby)
 1. [What adds up](https://www.codewars.com/kata/53cce49fdf221844de0004bd/ruby)
 1. [Bracket Duplicates](https://www.codewars.com/kata/5411c4205f3a7fd3f90009ea/ruby)
-1. [Gray Code ](https://www.codewars.com/kata/5416ce834c2460b4d300042d/ruby)
 1. [Wind component calculation](https://www.codewars.com/kata/542c1a6b25808b0e2600017c/ruby)
 1. [House of cards](https://www.codewars.com/kata/543abbc35f0461d28f000c11/ruby)
 1. [Ping-Pong service problem](https://www.codewars.com/kata/544bdc2ec29fb3456e00064a/ruby)
