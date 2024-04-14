@@ -279,7 +279,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [DevOps legacy roasting ->  disco inferno -> burn baby burn](https://www.codewars.com/kata/58ade79f3c97367977000274/python)
 1. [Dice rolls threshold](https://www.codewars.com/kata/55d18ceefdc5aba4290000e5/python)
 1. [Diff That Poly!](https://www.codewars.com/kata/54f4b6e7576d7af70900092b/python)
-1. [Digital cypher vol 3 - missing key](https://www.codewars.com/kata/5930d8a4b8c2d9e11500002a/python)
 1. [Diophantine Equation Solver](https://www.codewars.com/kata/57e32bb7ec7d241045000661/python)
 1. [Disease Spread](https://www.codewars.com/kata/566543703c72200f0b0000c9/python)
 1. [Distance between two points](https://www.codewars.com/kata/5a0b72484bebaefe60001867/python)
