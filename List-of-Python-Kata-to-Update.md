@@ -893,7 +893,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Spy Agent](https://www.codewars.com/kata/5a86dc05fd5777891e00007b/python)
 1. [Spy games -  rebuild your decoder](https://www.codewars.com/kata/586988b82e8d9cdc520003ac/python)
 1. [Squad number generator](https://www.codewars.com/kata/5d62961d18198b000e2f22b3/python)
-1. [Square and Cubic Factors](https://www.codewars.com/kata/582b0d73c190130d550000c6/python)
 1. [Square Cubic  Triples](https://www.codewars.com/kata/5618716a738b95cee8000062/python)
 1. [Square string tops](https://www.codewars.com/kata/5aa3e2b0373c2e4b420009af/python)
 1. [Square sums (simple)](https://www.codewars.com/kata/5a6b24d4e626c59d5b000066/python)
