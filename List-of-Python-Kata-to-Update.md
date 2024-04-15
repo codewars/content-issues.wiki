@@ -198,7 +198,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Circular Limited Sums](https://www.codewars.com/kata/59951f21d65a27e95d00004f/python)
 1. [Clock Hands](https://www.codewars.com/kata/54605ca35bff82c575000d86/python)
 1. [Clock Lock - Save the World, Time Traveler! :)](https://www.codewars.com/kata/5b0411e33e9715b2130002ee/python)
-1. [Clock Patience](https://www.codewars.com/kata/58e8f020fd89eaa1cf0000c2/python)
 1. [Clone Graph](https://www.codewars.com/kata/5c9a6e225ae9822e70abc7c1/python)
 1. [Cockroach Bug Scatter](https://www.codewars.com/kata/59aac7a9485a4dd82e00003e/python)
 1. [Codenames - matrix conversions](https://www.codewars.com/kata/5a6ccef6b17101c74900004e/python)
