@@ -734,7 +734,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Regular Expressions (groups): Splitting phone numbers into their separate parts.](https://www.codewars.com/kata/57a492607cb1f315ec0000bb/python)
 1. [Relatively Prime Numbers](https://www.codewars.com/kata/56b0f5f84de0afafce00004e/python)
 1. [Remember members decorator](https://www.codewars.com/kata/571957959906af00f90012f3/python)
-1. [Required Data II (Easy One)](https://www.codewars.com/kata/560985a07add63e1a1000019/python)
 1. [Retirement Planning as a Service](https://www.codewars.com/kata/5a6a4f2d7852c65b09001b54/python)
 1. [Reverse a singly-linked list](https://www.codewars.com/kata/57262ca48565846f33001365/python)
 1. [Reverse Inside Parentheses (Inside Parentheses)](https://www.codewars.com/kata/5e07b5c55654a900230f0229/python)
