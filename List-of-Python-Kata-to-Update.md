@@ -440,7 +440,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Hidden pixels](https://www.codewars.com/kata/5d2ba61f6ea26c00111936d2/python)
 1. [Hide a message in a deck of playing cards](https://www.codewars.com/kata/59b9a92a6236547247000110/python)
 1. [High score table](https://www.codewars.com/kata/5962bbea6878a381ed000036/python)
-1. [Highest Perfect Square with Same Digits](https://www.codewars.com/kata/5b2cd515553292a4ff0000c2/python)
 1. [Hofstadter Q](https://www.codewars.com/kata/5897cdc26551af891c000124/python)
 1. [How far away is it ?](https://www.codewars.com/kata/5828266f86f3b05f4b00018c/python)
 1. [How good are you really?](https://www.codewars.com/kata/5601409514fc93442500010b/python)
