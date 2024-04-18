@@ -554,7 +554,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Maximum and Minimum Numbers as a Result of all  Possible Concatenations and Fulfilling Certain Constraints](https://www.codewars.com/kata/57180ffc1c27346abd0011ee/python)
 1. [Maximum Area in Histogram](https://www.codewars.com/kata/55c8a81424d93e8f4000001f/python)
 1. [Maximum Overkill](https://www.codewars.com/kata/5b9df6ba2ab67b975c00054b/python)
-1. [Maximum Subarray Sum II](https://www.codewars.com/kata/56e3cbb5a28956899400073f/python)
 1. [Maze Exit](https://www.codewars.com/kata/57931c9a4be912ef78000057/python)
 1. [Mean without outliers](https://www.codewars.com/kata/5962d557be3f8bb0ca000010/python)
 1. [Membership  (with restrictions)](https://www.codewars.com/kata/5a21dcc48f27f2afa1000065/python)
