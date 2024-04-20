@@ -831,7 +831,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Simple Substitution Cipher Helper](https://www.codewars.com/kata/52eb114b2d55f0e69800078d/python)
 1. [Simple Sum (with restrictions)](https://www.codewars.com/kata/584c692db32364474000000a/python)
 1. [Simple sum of pairs](https://www.codewars.com/kata/5bc027fccd4ec86c840000b7/python)
-1. [Simple template](https://www.codewars.com/kata/56ae72854d005c7447000023/python)
 1. [Simple Web Framework #1: Create  a basic router](https://www.codewars.com/kata/588a00ad70720f2cd9000005/python)
 1. [Simpler Interactive Interpreter](https://www.codewars.com/kata/53005a7b26d12be55c000243/python)
 1. [Simplexer](https://www.codewars.com/kata/54b8204dcd7f514bf2000348/python)
