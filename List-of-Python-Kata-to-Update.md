@@ -347,7 +347,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Find the centre of a sphere](https://www.codewars.com/kata/5f4dd6dcac9fa3001a65e030/python)
 1. [Find the Counterfeit](https://www.codewars.com/kata/5893df711a88085c3300009c/python)
 1. [Find the files then read them](https://www.codewars.com/kata/5a552ef7e6be3855270000bd/python)
-1. [Find the First Number in Having a Certain Number of Divisors I](https://www.codewars.com/kata/5612ab201830eb000f0000c0/python)
 1. [Find the force of gravity between two objects](https://www.codewars.com/kata/5b609ebc8f47bd595e000627/python)
 1. [Find the in-between point](https://www.codewars.com/kata/58a672d6426bf38be4000057/python)
 1. [Find the lines!](https://www.codewars.com/kata/5a2d376ec5e2845ec20000bd/python)
