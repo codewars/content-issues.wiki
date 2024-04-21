@@ -549,7 +549,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Maximum Overkill](https://www.codewars.com/kata/5b9df6ba2ab67b975c00054b/python)
 1. [Maze Exit](https://www.codewars.com/kata/57931c9a4be912ef78000057/python)
 1. [Mean without outliers](https://www.codewars.com/kata/5962d557be3f8bb0ca000010/python)
-1. [Membership  (with restrictions)](https://www.codewars.com/kata/5a21dcc48f27f2afa1000065/python)
 1. [Memoized Log Cutting](https://www.codewars.com/kata/54b058ce56f22dc6fe0011df/python)
 1. [Message from Alien (Easy Version)](https://www.codewars.com/kata/5ee8b76fb44cc3000fcb83f4/python)
 1. [Midpoint Sum](https://www.codewars.com/kata/54d3bb4dfc75996c1c000c6d/python)
