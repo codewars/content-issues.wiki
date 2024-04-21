@@ -536,7 +536,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Magritte - Golconda](https://www.codewars.com/kata/586edbb935396dba5a0000f4/python)
 1. [Mahjong - #1 Pure Hand](https://www.codewars.com/kata/56ad7a4978b5162445000056/python)
 1. [Make a spiral](https://www.codewars.com/kata/534e01fbbb17187c7e0000c6/python)
-1. [Make them bark!](https://www.codewars.com/kata/5535572c1de94ba2db0000f6/python)
 1. [Making Copies](https://www.codewars.com/kata/53d2697b7152a5e13d000b82/python)
 1. [Manage the Robot Factory: Day 1](https://www.codewars.com/kata/5898a7208b431434e500013b/python)
 1. [Markings to White Triangles and How to Find Them](https://www.codewars.com/kata/592dcbfedc403be22f00018f/python)
