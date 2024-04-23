@@ -892,7 +892,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Symbolic differentiation of prefix expressions](https://www.codewars.com/kata/584daf7215ac503d5a0001ae/python)
 1. [T.T.T.#2: Equal to 24](https://www.codewars.com/kata/574be65a974b95eaf40008da/python)
 1. [T.T.T.27: Four piles of apples](https://www.codewars.com/kata/57aae4facf1fa57b3300005d/python)
-1. [Talisman Board Game Combat System Checker](https://www.codewars.com/kata/541837036d821665ee0006c2/python)
 1. [Task master](https://www.codewars.com/kata/639242518e28a700283f68ee/python)
 1. [Temperature converter](https://www.codewars.com/kata/54ce9497975ca65e1a0008c6/python)
 1. [Terrible Exception Handling](https://www.codewars.com/kata/5b277a1e9212cb27f10000bd/python)
