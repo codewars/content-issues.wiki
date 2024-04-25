@@ -511,7 +511,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Linked Lists - Remove Duplicates](https://www.codewars.com/kata/55d9f257d60c5fd98d00001b/python)
 1. [Linked Lists - Shuffle Merge](https://www.codewars.com/kata/55e5253dcd20f821c400008e/python)
 1. [Linked Lists - Sorted Merge](https://www.codewars.com/kata/55e5d31bf7ca1e44980000a7/python)
-1. [Linux history and  `!` command. Series#1  The `!!` command](https://www.codewars.com/kata/58143221f9588e340e00009f/python)
 1. [Linux history and  `!` command. Series#2  The `!n` command](https://www.codewars.com/kata/5814bf3f3db1ffc0180000d3/python)
 1. [Linux history and  `!` command. Series#3  The `!-n` command](https://www.codewars.com/kata/5815fd7441e062463d0000f8/python)
 1. [Linux history and  `!` command. Series#4  The `!string` command](https://www.codewars.com/kata/5818236ae7f457017b00022b/python)
