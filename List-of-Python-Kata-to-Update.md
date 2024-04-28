@@ -57,7 +57,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [#3 Matrices: Rearrange the matrix](https://www.codewars.com/kata/5901aee0af945e3a35000068/python)
 1. [#6 Matrices:  How Many Matrices Do These Elements Produce?](https://www.codewars.com/kata/59040fdae1bfd334ca00007a/python)
 1. [2 Arrays 1 Sort](https://www.codewars.com/kata/546b22225874d24fbd00005b/python)
-1. [2D Cellular Neighbourhood - Part 2](https://www.codewars.com/kata/5b315b8ca454c8c5b40003a2/python)
 1. [3-2-1 Fire!](https://www.codewars.com/kata/5e94456c4af7f4001f2e2a52/python)
 1. [3D Cellular  Neighbourhood ](https://www.codewars.com/kata/5b33fee525c2bb5753000168/python)
 1. [3D Sudoku Builder (a.k.a. multisize skyscraper puzzle)](https://www.codewars.com/kata/6046d30cca38d300166f550e/python)
