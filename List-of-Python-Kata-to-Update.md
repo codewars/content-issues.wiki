@@ -560,7 +560,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [MTV Cribs](https://www.codewars.com/kata/5834a44e44ff289b5a000075/python)
 1. [Multi Poly Coordinates](https://www.codewars.com/kata/58278983932d0cb0600000b6/python)
 1. [Multicast IP Address to MAC address mapping](https://www.codewars.com/kata/5a9d43ceba1bb52492000080/python)
-1. [Multiple implications](https://www.codewars.com/kata/58f671ee5522a9c33800009b/python)
 1. [Multiply Two Numbers Without Integers](https://www.codewars.com/kata/55429103e302cfd97500004e/python)
 1. [Multiply without asterisk](https://www.codewars.com/kata/56f3255275e3403fba00193d/python)
 1. [Multiplying Binomials](https://www.codewars.com/kata/58d286404ffe7781600000a5/python)
