@@ -481,7 +481,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Kata 2019: Bonus Game I](https://www.codewars.com/kata/5c2d5de69611562191289041/python)
 1. [Kata 2019: Bonus Game II](https://www.codewars.com/kata/5c2ef8c3a305ad00139112b7/python)
 1. [Kata Impossible I - The Impossible Lottery](https://www.codewars.com/kata/56caf4a1145912a5c4000b76/python)
-1. [Keyword Cipher Helper](https://www.codewars.com/kata/535c1c80cdbf5011e600030f/python)
 1. [KISS - Keep It Simple Stupid](https://www.codewars.com/kata/57eeb8cc5f79f6465a0015c1/python)
 1. [Knapsack problem - the max value with the lists of elements](https://www.codewars.com/kata/5c2256acb26767ff56000047/python)
 1. [Krazy King Blackjack](https://www.codewars.com/kata/57bb798756449dea77000020/python)
