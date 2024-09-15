@@ -321,7 +321,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Find the most adjacent integers of the same value in a grid](https://www.codewars.com/kata/5b258cf6d74b5b7105000035/python)
 1. [Find the name of the lucky variable](https://www.codewars.com/kata/5a47d5ddd8e145ff6200004e/python)
 1. [Find the Next Powers Higher than a Given Value  With Given Constraints](https://www.codewars.com/kata/56b8889bf188760f84000b90/python)
-1. [Find the random seed ](https://www.codewars.com/kata/5a106ce7ffe75f4c200000f7/python)
 1. [Find the sum of the roots of a quadratic equation](https://www.codewars.com/kata/57d448c6ba30875437000138/python)
 1. [Finding a Circulation](https://www.codewars.com/kata/5f0a511377032800281f048a/python)
 1. [Finish Guess the Number Game](https://www.codewars.com/kata/568018a64f35f0c613000054/python)
