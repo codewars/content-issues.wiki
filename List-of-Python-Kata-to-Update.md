@@ -110,7 +110,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Balanced parentheses string ](https://www.codewars.com/kata/60790e04cc9178003077db43/python)
 1. [Base Conversion](https://www.codewars.com/kata/526a569ca578d7e6e300034e/python)
 1. [Base Reduction](https://www.codewars.com/kata/5840e31f770be1636e0000d3/python)
-1. [BasE91 encoding & decoding](https://www.codewars.com/kata/58a57c6bcebc069d7e0001fe/python)
 1. [Basic Optimization - Collatz Sum Sequence](https://www.codewars.com/kata/5e45119cfd130c0010caa1a5/python)
 1. [Basic physics problem - Space -Kinematics](https://www.codewars.com/kata/58dc420210d162048a000085/python)
 1. [Basic socket server](https://www.codewars.com/kata/6390ea74913c7f000d2e95cd/python)
