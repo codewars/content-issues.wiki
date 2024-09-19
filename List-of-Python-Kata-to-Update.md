@@ -661,7 +661,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Simple Encryption #2 - Index-Difference](https://www.codewars.com/kata/5782b5ad202c0ef42f0012cb/python)
 1. [Simple Encryption #4 - Qwerty](https://www.codewars.com/kata/57f14afa5f2f226d7d0000f4/python)
 1. [Simple Events](https://www.codewars.com/kata/52d3b68215be7c2d5300022f/python)
-1. [Simple eviternity numbers](https://www.codewars.com/kata/5b93f268563417c7ed0001bd/python)
 1. [Simple Finite State Machine Compiler](https://www.codewars.com/kata/59923f1301726f5430000059/python)
 1. [Simple Fun #134: Fix Progression](https://www.codewars.com/kata/58a65c82586e98266200005b/python)
 1. [Simple Fun #139: Black And White](https://www.codewars.com/kata/58a6a56942fd72afdd000161/python)
