@@ -14,7 +14,6 @@ Agda 2.6.2 was added, the following are not compatible:
 1. [Just Be Injective](https://www.codewars.com/kata/5c8bd0997f1f6c5a24f48371/agda)
 1. [Kacarott's path factorization](https://www.codewars.com/kata/629d3e0f24b9814b88fe5779/agda)
 1. [Left, left! Right, right! Comp! Symmetric! Q!E!D!](https://www.codewars.com/kata/5c878cc8a2fc6d10eff4b691/agda)
-1. [Magic is Commutative](https://www.codewars.com/kata/5c8f5d3a542ce10001c284c3/agda)
 1. [Maybe Injective](https://www.codewars.com/kata/5c8cf813eca75e00015121b0/agda)
 1. [Modular operations on Finite data type](https://www.codewars.com/kata/5c8607124c6e850009ff5ef7/agda)
 1. [Pattern in the mirror and bisimulation for real](https://www.codewars.com/kata/5c867173a2fc6d5263f4b4ea/agda)
