@@ -1194,7 +1194,7 @@ The following failed to update automatically by prepending `const Test = require
 1. [Missing number in Unordered Arithmetic Progression](https://www.codewars.com/kata/568fca718404ad457c000033/javascript)
 1. [Mission: Hidden Message](https://www.codewars.com/kata/58d5f464ba74621747000068/javascript)
 1. [Mixbonacci](https://www.codewars.com/kata/5811aef3acdf4dab5e000251/javascript)
-1. [mkdir -p](https://www.codewars.com/kata/53e248c9af0d91a45b000e71/javascript)
+1. [mkdir -p](https://www.codewars.com/kata/53e248c9af0d91a45b000e71/javascript) - starting from NodeJS 10, fs.mkdirSync has `recusrive` option, which defeats the purpose of this kata. Either restrict the usage of such option or rertire the kata as obsolete.
 1. [Mnemo Passwords : pwgen](https://www.codewars.com/kata/5364244c9c51d58a7700094e/javascript)
 1. [Mnemonic Lookup](https://www.codewars.com/kata/5a1eef6e8ba914408700013e/javascript)
 1. [Modulo operations of big Numbers](https://www.codewars.com/kata/582a287c2c5d0a7618000475/javascript)
