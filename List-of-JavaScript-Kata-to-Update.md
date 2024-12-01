@@ -1156,7 +1156,6 @@ The following failed to update automatically by prepending `const Test = require
 1. [Master your primes: sieve with memoization](https://www.codewars.com/kata/58603c898989d15e9e000475/javascript)
 1. [Math Issues](https://www.codewars.com/kata/5267faf57526ea542e0007fb/javascript)
 1. [Math Object Madness](https://www.codewars.com/kata/56bc0fc65bdaeb46d800084a/javascript)
-1. [Matrix creation](https://www.codewars.com/kata/5a34da5dee1aae516d00004a/javascript)
 1. [Matrix Multiplier](https://www.codewars.com/kata/573248f48e531896770001f9/javascript)
 1. [Matrix Rotation](https://www.codewars.com/kata/593e978a3bb47a8308000b8f/javascript)
 1. [Matrix Square Up,  B!](https://www.codewars.com/kata/5a972f30ba1bb5a2590000a0/javascript)
