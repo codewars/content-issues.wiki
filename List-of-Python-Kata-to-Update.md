@@ -628,7 +628,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Simple Pig Latin](https://www.codewars.com/kata/520b9d2ad5c005041100000f/python)
 1. [Simple repeated words](https://www.codewars.com/kata/5a942c461a60f677730032df/python)
 1. [Simple Socket Client](https://www.codewars.com/kata/639107e0df52b9cb82720575/python)
-1. [Simple string matching](https://www.codewars.com/kata/5bc052f93f43de7054000188/python)
 1. [Simple Substitution Cipher Helper](https://www.codewars.com/kata/52eb114b2d55f0e69800078d/python)
 1. [Simple Web Framework #1: Create  a basic router](https://www.codewars.com/kata/588a00ad70720f2cd9000005/python)
 1. [Simpler Interactive Interpreter](https://www.codewars.com/kata/53005a7b26d12be55c000243/python)
