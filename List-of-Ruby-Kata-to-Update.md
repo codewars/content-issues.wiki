@@ -62,7 +62,6 @@ These are grouped by the translator unless the translator only did one.
 1. [/*  Strip my Comments  */](https://www.codewars.com/kata/559abfbe866963ca00000032/ruby)
 1. [1's, 0's and wildcards](https://www.codewars.com/kata/588f3e0dfa74475a2600002a/ruby)
 1. [2 Arrays 1 Sort](https://www.codewars.com/kata/546b22225874d24fbd00005b/ruby)
-1. [254 shades of grey](https://www.codewars.com/kata/54d22119beeaaaf663000024/ruby)
 1. [8 inch pizza equivalence](https://www.codewars.com/kata/599bb194b7a047b04d000077/ruby)
 1. [80's Kids #1: How Many Licks Does it Take?](https://www.codewars.com/kata/566091b73e119a073100003a/ruby)
 1. [80's Kids #3: Punky Brewster's Socks](https://www.codewars.com/kata/5662292ee7e2da24e900012f/ruby)
@@ -331,7 +330,6 @@ These are grouped by the translator unless the translator only did one.
 1. [Mid-Endian numbers](https://www.codewars.com/kata/5b3e3ca99c9a75a62400016d/ruby)
 1. [Miles per gallon to kilometers per liter](https://www.codewars.com/kata/557b5e0bddf29d861400005d/ruby)
 1. [Minimum Steps  (Array Series #6)](https://www.codewars.com/kata/5a91a7c5fd8c061367000002/ruby)
-1. [Minimum unfairness of a list/array](https://www.codewars.com/kata/577bcb5dd48e5180030004de/ruby)
 1. [Mix Fruit Juice ](https://www.codewars.com/kata/5905871c00881d0e85000015/ruby)
 1. [Mobile operator detector](https://www.codewars.com/kata/55f8ba3be8d585b81e000080/ruby)
 1. [Modular Multiplicative Inverse](https://www.codewars.com/kata/53c945d750fe7094ee00016b/ruby)
@@ -489,7 +487,6 @@ These are grouped by the translator unless the translator only did one.
 1. [Simple Fun #270: Evil Code Medal](https://www.codewars.com/kata/5915686ed2563aa6650000ab/ruby)
 1. [Simple Fun #279: Finding K](https://www.codewars.com/kata/5919427e5ffc30804900005f/ruby)
 1. [Simple Fun #290: Sum Of Threes](https://www.codewars.com/kata/591d3375e51f4a0940000052/ruby)
-1. [Simple Fun #299: Look And Say And Sum](https://www.codewars.com/kata/5922828c80a27c049c000078/ruby)
 1. [Simple Fun #301: Rope Skipping Game](https://www.codewars.com/kata/5925138effaed0de490000cf/ruby)
 1. [Simple Fun #318: Sort String](https://www.codewars.com/kata/5936256f2e2a27edc9000047/ruby)
 1. [Simple Fun #31:  Is Substitution Cipher?](https://www.codewars.com/kata/58870742c815166a960000af/ruby)
@@ -752,7 +749,6 @@ These are grouped by the translator unless the translator only did one.
 1. [Sum - Square Even, Root Odd](https://www.codewars.com/kata/5a4b16435f08299c7000274f/ruby)
 1. [Sum Factorial](https://www.codewars.com/kata/56b0f6243196b9d42d000034/ruby)
 1. [Sum even numbers](https://www.codewars.com/kata/586beb5ba44cfc44ed0006c3/ruby)
-1. [Sum of a Beach](https://www.codewars.com/kata/5b37a50642b27ebf2e000010/ruby)
 1. [Sum of all numbers with the same digits (performance edition)](https://www.codewars.com/kata/5eb9a92898f59000184c8e34/ruby)
 1. [T9 Predictor](https://www.codewars.com/kata/5b085335abe956c1ef000266/ruby)
 1. [Take the Derivative](https://www.codewars.com/kata/5963c18ecb97be020b0000a2/ruby)
@@ -962,7 +958,6 @@ These are grouped by the translator unless the translator only did one.
 1. [Simple Fun #14: Line Up](https://www.codewars.com/kata/5884658d02accbd0a7000039/ruby)
 1. [Simple Fun #150: Robot Transfer](https://www.codewars.com/kata/58aaa3ca821a767300000017/ruby)
 1. [Simple Fun #151: Rocks](https://www.codewars.com/kata/58acf6c20b3b251d6d00002d/ruby)
-1. [Simple Fun #153: Knight Rescue](https://www.codewars.com/kata/58ad0159c9e5b0399b0001b8/ruby)
 1. [Simple Fun #154: Zero And One](https://www.codewars.com/kata/58ad09d6154165a1c80000d1/ruby)
 1. [Simple Fun #156: Rotate Paper By 180 Degrees](https://www.codewars.com/kata/58ad230ce0201e17080001c5/ruby)
 1. [Simple Fun #157: Counting Triangles](https://www.codewars.com/kata/58ad29bc4b852b14a4000050/ruby)
@@ -2197,7 +2192,6 @@ These are grouped by the translator unless the translator only did one.
 ### zenAndroid
 
 1. [Arithmetic List!](https://www.codewars.com/kata/541da001259d9ca85d000688/ruby)
-1. [Arithmetic Sequence!](https://www.codewars.com/kata/540f8a19a7d43d24ac001018/ruby)
 
 
 ### ozim
@@ -2406,7 +2400,6 @@ These are grouped by the translator unless the translator only did one.
 1. [Did I Finish my Sudoku?](https://www.codewars.com/kata/53db96041f1a7d32dc0004d2/ruby)
 1. [Base64 Numeric Translator](https://www.codewars.com/kata/5632e12703e2037fa7000061/ruby)
 1. [Find the code and open the safe](https://www.codewars.com/kata/57a369307cb1f385230002e2/ruby)
-1. [Operator Insertion](https://www.codewars.com/kata/596b7f284f232df61e00001b/ruby)
 1. [Sting like a bee, float like a sponge?](https://www.codewars.com/kata/52962fcbdbad8fa3c900076a/ruby)
 1. [Path Finder #4: where are you?](https://www.codewars.com/kata/5a0573c446d8435b8e00009f/ruby)
 1. [Ruby’s Eleven](https://www.codewars.com/kata/5309441451e700dea00000f4/ruby)
