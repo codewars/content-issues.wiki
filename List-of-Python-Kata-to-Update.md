@@ -444,7 +444,6 @@ This section lists Python kata without `@test.it` in submission tests. This does
 1. [Minimal Cost Binary Search Trees](https://www.codewars.com/kata/571a7c0cf24bdf99a8000df5/python)
 1. [Minimal Squarewave PCM Synthesizer](https://www.codewars.com/kata/581fc6055acfe5b0aa000155/python)
 1. [Minimum exact p  ](https://www.codewars.com/kata/59b8a1bc4f98a8f844000087/python)
-1. [Minimum number of taxis](https://www.codewars.com/kata/5e1b37bcc5772a0028c50c5d/python)
 1. [Minimum path in squares](https://www.codewars.com/kata/5845e3f680a8cf0bad00017d/python)
 1. [Minimum Transactions](https://www.codewars.com/kata/5eb5155b80e7b8002dd10226/python)
 1. [Minimum unfairness of a list/array](https://www.codewars.com/kata/577bcb5dd48e5180030004de/python)
