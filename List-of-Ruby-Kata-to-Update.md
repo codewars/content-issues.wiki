@@ -454,39 +454,22 @@ These are grouped by the translator unless the translator only did one.
 ### kevinthomas
 
 1. [Exclamation marks series #13: Count the number of exclamation marks and question marks, return the product](https://www.codewars.com/kata/57fb142297e0860073000064/ruby)
-1. [Reverse Letters in Sentence ](https://www.codewars.com/kata/57ebdf944cde58f973000405/ruby)
 
 ### Coder_38
 
-1. [Are the twins even?](https://www.codewars.com/kata/5a9da7d07ce110fea1000638/ruby)
-1. [Hashes on Hashes](https://www.codewars.com/kata/5a91c5520abf5a6cf2001781/ruby)
-1. [Name to Matrix](https://www.codewars.com/kata/5a91e0793e9156ccb0003f6e/ruby)
-1. [Odd Not Prime](https://www.codewars.com/kata/5a9996fa8e503f2b4a002e7a/ruby)
-1. [Oddball Index Delete](https://www.codewars.com/kata/5a9433fe8168ccd0980025a0/ruby)
 1. [Odds-Index](https://www.codewars.com/kata/5a941f4e1a60f6e8a70025fe/ruby)
 
 ### omegahm
 
-1. [Bin to Decimal](https://www.codewars.com/kata/57a5c31ce298a7e6b7000334/ruby)
-1. [Get up! The alarm clock is ringing.](https://www.codewars.com/kata/5ad065876a137ae539000001/ruby)
 1. [Goldbach’s Conjecture](https://www.codewars.com/kata/578dec07deaed9b17d0001b8/ruby)
-1. [Is every value in the array an array?](https://www.codewars.com/kata/582c81d982a0a65424000201/ruby)
-1. [Santa's Missing Gift List](https://www.codewars.com/kata/5665d30b3ea3d84a2c000025/ruby)
 1. [Santa's Secret Sorting  Sequence ](https://www.codewars.com/kata/52b21970f49607a660000b8f/ruby)
 
 ### srMarquinho
 
-1. [Help Mr. E](https://www.codewars.com/kata/56ce2f90aa4ac7a4770019fa/ruby)
-1. [Pine's Deaf Grandma](https://www.codewars.com/kata/572b82bf4903c13b1b001079/ruby)
 1. [Pine's Orange Tree](https://www.codewars.com/kata/5733555a1eb838006a001f0c/ruby)
-1. [Rock, Paper, Scissor, Lizard, Spock Game](https://www.codewars.com/kata/569651a2d6a620b72e000059/ruby)
-1. [Time Converter: hours, minutes, seconds and milliseconds](https://www.codewars.com/kata/56b8b0ae1d36bb86b2000eaa/ruby)
-1. [Time Lap to Average MPH - ("Indianapolis 500")](https://www.codewars.com/kata/56b89b9b33dbe53e82000df8/ruby)
 
 ### Beast
 
-1. [Guess the list pattern #1](https://www.codewars.com/kata/59b99897cb7fb455260000c8/ruby)
-1. [Guess the list pattern #2](https://www.codewars.com/kata/59baef94afcda27a78000021/ruby)
 1. [Guess the list pattern #3](https://www.codewars.com/kata/59bb4cc4460387d99a000096/ruby)
 1. [Guess the list pattern #5](https://www.codewars.com/kata/59bca3db5fb133eff7000058/ruby)
 1. [Guess the list pattern #6](https://www.codewars.com/kata/59bd19c7cb7fb4fc3c000001/ruby)
@@ -494,87 +477,54 @@ These are grouped by the translator unless the translator only did one.
 
 ### sunboshan
 
-1. [A for Apple](https://www.codewars.com/kata/55de3f83e92c3e521a00002a/ruby)
 1. [Enhenced Fixnum.times method](https://www.codewars.com/kata/55dbee1f246e0984c2000042/ruby)
-1. [Filter unused digits](https://www.codewars.com/kata/55de6173a8fbe814ee000061/ruby)
 1. [Filtering Cookie](https://www.codewars.com/kata/55dcb65125295542240000bf/ruby)
-1. [Random string](https://www.codewars.com/kata/55d92bf7934aff33c20000a2/ruby)
-1. [Sum up the random string](https://www.codewars.com/kata/55da6c52a94744b379000036/ruby)
 
 ### BattleRattle
 
-1. [Boiled Eggs](https://www.codewars.com/kata/52b5247074ea613a09000164/ruby)
-1. [Calculating with Functions](https://www.codewars.com/kata/525f3eda17c7cd9f9e000b39/ruby)
 1. [Only One Gift Per Child](https://www.codewars.com/kata/52af0d380fcae83a560008af/ruby)
 1. [SantaClausable Interface](https://www.codewars.com/kata/52b50a20fa0e77b304000103/ruby)
 1. [Trick the Christmas Calendar!](https://www.codewars.com/kata/52ad07dd9a483f621400025c/ruby)
 
 ### davidhu2000
 
-1. [Blackjack, should I hit?](https://www.codewars.com/kata/577d75835c92d3824d000001/ruby)
-1. [Count the Characters](https://www.codewars.com/kata/577ad961ae2807182f000c29/ruby)
 1. [Fantasy Football Showdown!](https://www.codewars.com/kata/578af047e9fd1578fe00000d/ruby)
-1. [Points On A Line](https://www.codewars.com/kata/53b7bc844db8fde50800020a/ruby)
 1. [Ruby Functions #1: Define the "Each" Function](https://www.codewars.com/kata/578fe028b4defd49220001c8/ruby)
 
 ### ogryzek
 
 1. [Color Ghost](https://www.codewars.com/kata/53f1015fa9fe02cbda00111a/ruby)
 1. [Find the Capitals](https://www.codewars.com/kata/53573877d5493b4d6e00050c/ruby)
-1. [Greet Me](https://www.codewars.com/kata/535474308bb336c9980006f2/ruby)
-1. [Name Array Capping](https://www.codewars.com/kata/5356ad2cbb858025d800111d/ruby)
-1. [Regular Ball Super Ball](https://www.codewars.com/kata/53f0f358b9cb376eca001079/ruby)
 
 ### devtheory
 
-1. [Clean Slate](https://www.codewars.com/kata/578001ca79cdb3c6fc0022c3/ruby)
 1. [Numbble](https://www.codewars.com/kata/572d098b8d04d28ae6000896/ruby)
 1. [The Lamp: Revisited](https://www.codewars.com/kata/570e6e32de4dc8a8340016dd/ruby)
-1. [The Lamp](https://www.codewars.com/kata/56a2e3419f9e920186000004/ruby)
-1. [Word Frequency Table](https://www.codewars.com/kata/576ac45e726f4b9f7f000e4a/ruby)
 
 ### JonathanHallam
 
 1. [Sudoku solver #1](https://www.codewars.com/kata/5873657a5cfd6bdb5c0001e7/ruby)
-1. [Sudoku solver #2](https://www.codewars.com/kata/5873775069b6fde790000211/ruby)
-1. [Sudoku solver #3](https://www.codewars.com/kata/5874b2a13793a344b50000ad/ruby)
-1. [Sudoku solver #4](https://www.codewars.com/kata/5874c8cbee745a590c000038/ruby)
-1. [Sudoku solver #5](https://www.codewars.com/kata/5874faf4231f90fac8000137/ruby)
 
 ### obnounce
 
-1. [Calculate String Rotation](https://www.codewars.com/kata/5596f6e9529e9ab6fb000014/ruby)
-1. [Greatest Common Divisor Bitcount](https://www.codewars.com/kata/54b45c37041df0caf800020f/ruby)
-1. [Partial Word Searching](https://www.codewars.com/kata/54b81566cd7f51408300022d/ruby)
 1. [Unique Substring From Joined Strings](https://www.codewars.com/kata/5778aa7c82d7d0b49c00001a/ruby)
 
 ### AcesOfGlory
 
-1. [Age Range Compatibility Equation](https://www.codewars.com/kata/5803956ddb07c5c74200144e/ruby)
-1. [Chinese Zodiac](https://www.codewars.com/kata/57a73e697cb1f31dd70000d2/ruby)
 1. [Countdown -  Longest Word](https://www.codewars.com/kata/57a4c85de298a795210002da/ruby)
-1. [Pernicious Numbers](https://www.codewars.com/kata/56e195d02bb22479e50016af/ruby)
 
 ### user8580805
 
-1. [Assignment #3](https://www.codewars.com/kata/57241cafef90082e270012d8/ruby)
-1. [Mirroring cipher](https://www.codewars.com/kata/571af500196bb01cc70014fa/ruby)
 1. [ROT13 variant cipher](https://www.codewars.com/kata/56fb3cde26cc99c2fd000009/ruby)
-1. [They say that only the name is long enough to attract attention. They also said that only a simple Kata will have someone to solve it. This is a sadly story #1: Are they opposite?](https://www.codewars.com/kata/574b1916a3ebd6e4fa0012e7/ruby)
 
 ### sahglie
 
-1. [ASCII hex converter](https://www.codewars.com/kata/52fea6fd158f0576b8000089/ruby)
-1. [Pyramid Array](https://www.codewars.com/kata/515f51d438015969f7000013/ruby)
-1. [int32 to IPv4](https://www.codewars.com/kata/52e88b39ffb6ac53a400022e/ruby)
 1. [ruby + accumulate](https://www.codewars.com/kata/52f863119ac9ced78b0006ff/ruby)
 
 ### wengzilla
 
 1. [Clustering Arrays](https://www.codewars.com/kata/573b81d411e21c50c400032e/ruby)
 1. [Next Highest Anagram Finder](https://www.codewars.com/kata/5334ce80ef9ff6b7ee000001/ruby)
-1. [Prime factorization](https://www.codewars.com/kata/534a0c100d03ad9772000539/ruby)
-1. [Split-form Addition](https://www.codewars.com/kata/5625ad73931e45d58e0000bb/ruby)
 
 ### hencethus
 
@@ -587,13 +537,9 @@ These are grouped by the translator unless the translator only did one.
 
 1. [1337 Classes](https://www.codewars.com/kata/53ab2721283d237fee00017f/ruby)
 1. [Custom attr_accessor](https://www.codewars.com/kata/53a8a236a9198e218d000195/ruby)
-1. [Look and say numbers](https://www.codewars.com/kata/53ea07c9247bc3fcaa00084d/ruby)
-1. [Validate Credit Card Number](https://www.codewars.com/kata/5418a1dd6d8216e18a0012b2/ruby)
 
 ### noku
 
-1. [Difference Of Squares](https://www.codewars.com/kata/558f9f51e85b46e9fa000025/ruby)
-1. [Gigasecond](https://www.codewars.com/kata/53f99455573c064ad200010b/ruby)
 1. [Scrabble Score](https://www.codewars.com/kata/558fa34727c2d274c10000ae/ruby)
 1. [Slices of a Series of Digits](https://www.codewars.com/kata/53f9a36864b19d8be7000609/ruby)
 
@@ -601,60 +547,38 @@ These are grouped by the translator unless the translator only did one.
 
 1. [Angle Between Clock Hands](https://www.codewars.com/kata/543ddf69386034670d000c7d/ruby)
 1. [Binary Genetic Algorithms](https://www.codewars.com/kata/526f35b9c103314662000007/ruby)
-1. [The devil's chessboard](https://www.codewars.com/kata/544fb5dd24d7878bd10004d2/ruby)
-1. [Trailing zeros in factorials, in any given integer base](https://www.codewars.com/kata/544483c6435206617a00012c/ruby)
-
-### ZozoFouchtra
-
-1. [FIRE and FURY](https://www.codewars.com/kata/59922ce23bfe2c10d7000057/ruby)
-1. [Katastrophe!](https://www.codewars.com/kata/55a3cb91d1c9ecaa2900001b/ruby)
-1. [Your Ride Is Here](https://www.codewars.com/kata/55491e9e50f2fc92f3000074/ruby)
 
 ### arwengu
 
 1. [Decimals or groups of thousands??](https://www.codewars.com/kata/58379c3b51e3b680aa000164/ruby)
-1. [\[Minecraft Series #1\] Steve wants to build a beacon pyramid](https://www.codewars.com/kata/5839cd780426f5d0ec00009a/ruby)
 1. [\[Minecraft Series #3\] Lava is amazing!](https://www.codewars.com/kata/583a23d40cf946ec380002c2/ruby)
 1. [\[Minecraft Series #4\] Lava is amazing, however...](https://www.codewars.com/kata/583a6b0b171f3a3c3f0003e3/ruby)
 
 ### nekokat
 
-1. [Alex & snooker: points earned.](https://www.codewars.com/kata/58b96d99404be9187c000003/ruby)
 1. [Alex & snooker: scores.](https://www.codewars.com/kata/58b28e5830473070e5000007/ruby)
-1. [Simple Fun #190: Folding Paper](https://www.codewars.com/kata/58bfa1ea43fadb41840000b4/ruby)
-1. [Simple Fun #198: Cake Slice](https://www.codewars.com/kata/58c8a41bedb423240a000007/ruby)
 
 ### Glyxerine
 
-1. [ISBN-10 Validation](https://www.codewars.com/kata/51fc12de24a9d8cb0e000001/ruby)
-1. [Interleaving Arrays](https://www.codewars.com/kata/523d2e964680d1f749000135/ruby)
-1. [Mean Square Error](https://www.codewars.com/kata/51edd51599a189fe7f000015/ruby)
 1. [Queue Battle](https://www.codewars.com/kata/5d617c2fa5e6a2001a369da2/ruby)
 
 ### ReganRyanNZ
 
-1. [Base -2](https://www.codewars.com/kata/54c14c1b86b33df1ff000026/ruby)
 1. [Hello new meta-class!](https://www.codewars.com/kata/59558556768165924500009d/ruby)
 1. [Meta Mad Libs](https://www.codewars.com/kata/59260882a475b5d3e2000028/ruby)
-1. [Unique(ish)](https://www.codewars.com/kata/595afed8c52e25d92c000072/ruby)
 
 ### CorsaiR
 
-1. [Create a frame!](https://www.codewars.com/kata/5672f4e3404d0609ec00000a/ruby)
 1. [Hangman](https://www.codewars.com/kata/567dbc875fc8f12b3900002c/ruby)
 1. [Polynomial Class](https://www.codewars.com/kata/5272ad53b149fa71e400081f/ruby)
 
 ### ajLapid718
 
-1. [Currency Conversion](https://www.codewars.com/kata/5a5c118380eba8a53d0000ce/ruby)
-1. [Frequency Analysis With Buckets](https://www.codewars.com/kata/5ac95cb05624bac42e000005/ruby)
 1. [High-Stakes Binary Blackjack](https://www.codewars.com/kata/59fd52b032b8b9abb200001d/ruby)
-1. [Most Consecutive Zeros of a Binary Number](https://www.codewars.com/kata/59decdf40863c76ae3000080/ruby)
 
 ### pioraid
 
 1. [Call Center Call Backs](https://www.codewars.com/kata/55c3e6472605d3f415000060/ruby)
-1. [Convert integer to Whitespace format](https://www.codewars.com/kata/55b350026cc02ac1a7000032/ruby)
 1. [Playing with cubes I](https://www.codewars.com/kata/55c0a79e20be94c91400014b/ruby)
 
 ### Javatlacati
@@ -662,72 +586,27 @@ These are grouped by the translator unless the translator only did one.
 1. [Anchorize me! ](https://www.codewars.com/kata/5722aeda785220c84900109b/ruby)
 1. [Classic Hello World](https://www.codewars.com/kata/57036f007fd72e3b77000023/ruby)
 1. [Make them bark!](https://www.codewars.com/kata/5535572c1de94ba2db0000f6/ruby)
-1. [Printing Array elements with Comma delimiters](https://www.codewars.com/kata/56e2f59fb2ed128081001328/ruby)
-
-### rails-kung-foo
-
-1. [Generate UK Postcode](https://www.codewars.com/kata/55b51a889a6e76b24a000066/ruby)
-1. [Your Mentors Film Library (Part 1)](https://www.codewars.com/kata/56017e16be7b7ab4ea000078/ruby)
-1. [Your Mentors Film Library (Part 2)](https://www.codewars.com/kata/56055b7d81e4e2354e00000a/ruby)
-1. [Your Mentors Film Library (Part 3)](https://www.codewars.com/kata/560a7310869363d853000061/ruby)
-
-### dnolan
-
-1. [Bocce](https://www.codewars.com/kata/55332880e679dd9cb3000081/ruby)
-1. [Find Duplicates with String.match](https://www.codewars.com/kata/5532e9c750fa8cd12d000079/ruby)
-1. [Weight of its Contents](https://www.codewars.com/kata/53921994d8f00b93df000bea/ruby)
-
-### sergioet
-
-1. [And the Mosckar goes to…](https://www.codewars.com/kata/56d1c62bdffdabacad000998/ruby)
-1. [Credit Card Checker](https://www.codewars.com/kata/56d55dcdc87df58c81000605/ruby)
-1. [List functions of an object  by length](https://www.codewars.com/kata/57067e00fb3008566300058a/ruby)
-
-### boatmeme
-
-1. [N-th Fibonacci](https://www.codewars.com/kata/522551eee9abb932420004a0/ruby)
-1. [Pascal's Triangle](https://www.codewars.com/kata/5226eb40316b56c8d500030f/ruby)
-
-### agram
-
-1. [Grouped by commas](https://www.codewars.com/kata/5274e122fc75c0943d000148/ruby)
-1. [Twisted Sum](https://www.codewars.com/kata/527e4141bb2ea5ea4f00072f/ruby)
-1. [Yield to the Block](https://www.codewars.com/kata/5253d3a24f16f061cd000228/ruby)
-
-### richardhsu
-
-1. [Checkerboard Generation](https://www.codewars.com/kata/53dc08fa8a0c93229400023b/ruby)
-1. [Remove Duplicates](https://www.codewars.com/kata/53e30ec0116393fe1a00060b/ruby)
-1. [Sum Arrays](https://www.codewars.com/kata/53dc54212259ed3d4f00071c/ruby)
 
 ### craecke
 
-1. [Exponent method](https://www.codewars.com/kata/5251f63bdc71af49250002d8/ruby)
-1. [Incorrect division method](https://www.codewars.com/kata/54d1c59aba326343c80000e7/ruby)
 1. [Integer to Musical Pitch Classes](https://www.codewars.com/kata/54d84dc118438a0eed000a42/ruby)
 
 ### chipit24
 
-1. [Binary Coded Decimal](https://www.codewars.com/kata/5521d84b95c172461d0000a4/ruby)
-1. [Matrix Trace](https://www.codewars.com/kata/55208f16ecb433c5c90001d2/ruby)
 1. [Polybius Square](https://www.codewars.com/kata/56627b1d37bc4939ed00000b/ruby)
 
 ### SaladFork
 
-1. [Inverting a Hash](https://www.codewars.com/kata/5b5604e26dc79e6832000101/ruby)
-1. [Readable developer-friendly large numbers](https://www.codewars.com/kata/5b57a9bec19d96c0b80000c9/ruby)
 1. [Text Door Neighbors - Phone Keypad](https://www.codewars.com/kata/5d5300a06b760900018d1b25/ruby)
 
 ### rohitpaulk
 
-1. [Befunge Interpreter](https://www.codewars.com/kata/526c7b931666d07889000a3c/ruby)
 1. [Choose featured projects for Gratipay's homepage!](https://www.codewars.com/kata/591b9c07266a3164c90001fe/ruby)
 1. [Give me my booleans, Mr. Hash!](https://www.codewars.com/kata/5547d1576ab6fc7cda000096/ruby)
 
 ### benzrf
 
 1. [Command-line Option Parser](https://www.codewars.com/kata/5280f37d2687a6a9f2000b64/ruby)
-1. [Counterfeiting](https://www.codewars.com/kata/527c3755bb2890568500000d/ruby)
 1. [Instant Runoff Voting](https://www.codewars.com/kata/52996b5c99fdcb5f20000004/ruby)
 
 ### mcelearr
