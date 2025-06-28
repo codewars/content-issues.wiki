@@ -70,7 +70,6 @@ Any help is appreciated!
 1. [Object-Oriented PHP #6 - Visibility](https://www.codewars.com/kata/57b3bf0ad241568f2b0000b7/php)
 1. [Object-Oriented PHP #9 - Abstract Classes [Advanced]](https://www.codewars.com/kata/57caa74240e302f5b3000458/php)
 1. [One Line Task: Largest Rectangle](https://www.codewars.com/kata/590011f0d720bdc6ae000078/php)
-1. [Ordered Count of Characters](https://www.codewars.com/kata/57a6633153ba33189e000074/php)
 1. [Pattern Generator](https://www.codewars.com/kata/598ab728062fc49a22000410/php)
 1. [Pattern Generator (mirrored)](https://www.codewars.com/kata/5c6fa3921acd4800085df34d/php)
 1. [Perimeter of squares in a rectangle](https://www.codewars.com/kata/559a28007caad2ac4e000083/php)
