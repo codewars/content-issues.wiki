@@ -11,6 +11,25 @@ Any help is appreciated!
 - Test file should have `<?php use PHPUnit\Framework\TestCase;`
   - Runner prepends this if `<?php` is missing for backwards compatibility, but any new code should include it
 - PHPUnit is updated to 9.5.2 so there are some breaking changes
+  - Testing for exceptions:
+    PHPUnit 6 removed support for testing for exceptions with PHPDoc annotations:
+   ```php
+    /**
+    * @expectedException InvalidArgumentException
+    */
+    public function testForException()
+    {
+        functionThatShouldThrow();
+    }
+    ```
+    new code should use `expectException()`:
+    ```php
+    public function testForException()
+    {
+        $this->expectException(InvalidArgumentException::class);
+        functionThatShouldThrow();
+    }
+    ```
 
 ### List of Kata
 
