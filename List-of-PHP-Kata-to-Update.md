@@ -39,7 +39,6 @@ Any help is appreciated!
 1. [Family Gift Exchange / Names Out of a Hat](https://www.codewars.com/kata/58004c892dc24cdcd3000166/php)
 1. [Fibo akin](https://www.codewars.com/kata/5772382d509c65de7e000982/php)
 1. [Financing Plan on Planet XY140Z-n](https://www.codewars.com/kata/559ce00b70041bc7b600013d/php)
-1. [Find all pairs](https://www.codewars.com/kata/5c55ad8c9d76d41a62b4ede3/php)
 1. [Functions of Integers on Cartesian Plane](https://www.codewars.com/kata/559e3224324a2b6e66000046/php)
 1. [Generate keywords](https://www.codewars.com/kata/58b4a09df08e31ed6f0000f6/php)
 1. [Get angle between hour and minute hands](https://www.codewars.com/kata/582f70bcfd25e93719000371/php)
