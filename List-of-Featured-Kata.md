@@ -1,7 +1,7 @@
 Featured Kata are kata which were announced by social media posts, newsletters, or other channels.
 
-| Kata | Channel* | Announced on |
-|------|----------|--------------|
+| Kata | Channel | Announced on |
+|------|---------|--------------|
 | [The latest clock](https://www.codewars.com/kata/58925dcb71f43f30cd00005f) | Socials (KotW) | 2025-06-30 |
 | [Generate All Chess960 Positions](https://www.codewars.com/kata/68124e39db8239f29060235b) | Socials (KotW) | 2025-06-23 |
 | [The Midnight Escape](https://www.codewars.com/kata/6744c150d0de5b302bcf4ba4) | Socials (KotW) | 2025-06-16 |
@@ -18,7 +18,10 @@ Featured Kata are kata which were announced by social media posts, newsletters, 
 | [A Needle in the Haystack](https://www.codewars.com/kata/56676e8fabd2d1ff3000000c) | Socials (KotW) | ~2024-12 |
 | [Autumn Ritual: Rake and Burn](https://www.codewars.com/kata/653db02b1eca91b474817307) | Socials (KotW) | ~2024-11 |
 | [It's Raining Tacos](https://www.codewars.com/kata/64f4ef596f222e004b877272) | Socials (KotW) | ~2024-11 |
-| []() |  |  |
-| []() |  |  |
-| []() |  |  |
+| [Square sums (simple)](https://www.codewars.com/kata/5a6b24d4e626c59d5b000066) | Socials (KotW) | ~2024-09 |
+| [Statistics for an Athletic Association](https://www.codewars.com/kata/55b3425df71c1201a800009c) | Socials (KotW) | ~2024-09 |
+| [Even or Odd](https://www.codewars.com/kata/53da3dbb4a5168369a0000fe) (again) | Socials (KotW) | ~2024-09 |
+| Mentioned in posts: [Thinkful - String Drills: Repeater](https://www.codewars.com/kata/585a1a227cb58d8d740001c3) (retired as a duplicate),<br/>but link in the post leads to [Return the Missing Element](https://www.codewars.com/kata/5299413901337c637e000004) | Socials (KotW) | ~2024-09 |
+| Mentioned in posts: [Anagram Difference](https://www.codewars.com/kata/5b1b27c8f60e99a467000041),<br/>but link in the post leads to [Python Reflection: Disassembling the secret](https://www.codewars.com/kata/59b5896322f6bbe260002aa0) | Socials (KotW) | ~2024-09 |
+| [Even or Odd](https://www.codewars.com/kata/53da3dbb4a5168369a0000fe) | Socials (KotW) | ~2024-08 |
 | []() |  |  |
