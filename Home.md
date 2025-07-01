@@ -7,6 +7,10 @@
 - [Potentially Plagiarized Kata](https://github.com/codewars/content-issues/wiki/Potentially-Plagiarized-Kata)
 - [Tags and topics to assign to kata](https://github.com/codewars/content-issues/wiki/Tags-and-topics-to-assign-to-kata)
 
+### Featured kata
+
+- [List of Featured Kata](https://github.com/codewars/content-issues/wiki/List-of-Featured-Kata)
+
 ### Lists of kata to update
 
 - [List of Agda Kata to Update](https://github.com/codewars/content-issues/wiki/List-of-Agda-Kata-to-Update)
