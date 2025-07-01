@@ -4,7 +4,7 @@ Featured Kata are kata which were announced by social media posts, newsletters, 
 |------|---------|--------------|
 | [The latest clock](https://www.codewars.com/kata/58925dcb71f43f30cd00005f) | Socials (KotW) | 2025-06-30 |
 | [Generate All Chess960 Positions](https://www.codewars.com/kata/68124e39db8239f29060235b) | Socials (KotW) | 2025-06-23 |
-| [Pyramid Slide Down](https://www.codewars.com/kata/551f23362ff852e2ab000037) | Newsetter (KotQ) | 2025-06-21 |
+| [Pyramid Slide Down](https://www.codewars.com/kata/551f23362ff852e2ab000037) | Newsletter (KotQ) | 2025-06-21 |
 | [The Midnight Escape](https://www.codewars.com/kata/6744c150d0de5b302bcf4ba4) | Socials (KotW) | 2025-06-16 |
 | [Basic Math (Add or Subtract)](https://www.codewars.com/kata/5809b62808ad92e31b000031) | Socials (KotW) | 2025-06-09 |
 | [Connect Four - placing tokens](https://www.codewars.com/kata/5864f90473bd9c4b47000057) | Socials (KotW) | 2025-06-02 |
