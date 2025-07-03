@@ -22,7 +22,12 @@ Featured Kata are kata which were announced by social media posts, newsletters, 
 | [Square sums (simple)](https://www.codewars.com/kata/5a6b24d4e626c59d5b000066) | LI (KotW) | ~2024-09 |
 | [Statistics for an Athletic Association](https://www.codewars.com/kata/55b3425df71c1201a800009c) | LI (KotW) | ~2024-09 |
 | [Even or Odd](https://www.codewars.com/kata/53da3dbb4a5168369a0000fe) (again) | LI (KotW) | ~2024-09 |
-| Mentioned in posts: [Thinkful - String Drills: Repeater](https://www.codewars.com/kata/585a1a227cb58d8d740001c3) (retired as a duplicate),<br/>but link in the post leads to [Return the Missing Element](https://www.codewars.com/kata/5299413901337c637e000004) | LI (KotW) | ~2024-09 |
-| Mentioned in posts: [Anagram Difference](https://www.codewars.com/kata/5b1b27c8f60e99a467000041),<br/>but link in the post leads to [Python Reflection: Disassembling the secret](https://www.codewars.com/kata/59b5896322f6bbe260002aa0) | LI (KotW) | ~2024-09 |
+| Mentioned in the post: [Thinkful - String Drills: Repeater](https://www.codewars.com/kata/585a1a227cb58d8d740001c3) (retired as a duplicate),<br/>but link in the post leads to [Return the Missing Element](https://www.codewars.com/kata/5299413901337c637e000004) | LI (KotW) | ~2024-09 |
+| Mentioned in the post: [Anagram Difference](https://www.codewars.com/kata/5b1b27c8f60e99a467000041),<br/>but link in the post leads to [Python Reflection: Disassembling the secret](https://www.codewars.com/kata/59b5896322f6bbe260002aa0) | LI (KotW) | ~2024-09 |
 | [Even or Odd](https://www.codewars.com/kata/53da3dbb4a5168369a0000fe) | LI (KotW) | ~2024-08 |
 | []() |  |  |
+
+Channels:
+- LI: LinkedIn
+- X: X/Twitter
+- KotW/M/Q: Kata of the Week/Mont/Quarter
