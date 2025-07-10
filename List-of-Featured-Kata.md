@@ -2,6 +2,7 @@ Featured Kata are kata which were announced by social media posts, newsletters, 
 
 | Kata | Channel | Announced on |
 |------|---------|--------------|
+| [Sudoku board validator](https://www.codewars.com/kata/63d1bac72de941033dbf87ae) | LI (KotW) | 2025-07-07 |
 | [The latest clock](https://www.codewars.com/kata/58925dcb71f43f30cd00005f) | LI (KotW) | 2025-06-30 |
 | [Generate All Chess960 Positions](https://www.codewars.com/kata/68124e39db8239f29060235b) | LI (KotW) | 2025-06-23 |
 | [Pyramid Slide Down](https://www.codewars.com/kata/551f23362ff852e2ab000037) | Newsletter (KotQ) | 2025-06-21 |
