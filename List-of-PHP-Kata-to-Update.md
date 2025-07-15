@@ -5,6 +5,18 @@ Any help is appreciated!
 ### Summary of Changes
 
 - Files are no longer concatenated, but it should work very similarly as before because solution and preloaded files are autoloaded
+  - Accessing Global variables in the user's file (`_solution.php`):
+    
+    Since moving away from file concatenation, the preloaded section, the solution and the tests are split in 3 files, respectively:
+    `/workspace/default/_preloaded.php`, `/workspace/default/_solution.php` and `/workspace/default/tests/{PHPUnit Test Class Name}.php`.
+
+    While most kata ask the user to write a function or a class, some ask the user to define a global variable (for example [Binary Multiple of 3](https://www.codewars.com/kata/54de279df565808f8b00126a/php) which asks for a regexp). Because the files are no longer concatenated, a `global` declaration is no longer sufficient to pull the user's global variables into the test suite's scope. One solution is to add `require '_solution.php';` at the top level of the test suite as well (`require_once` will not work). However, this will cause the user's file to be evaluated twice (once by the auto-loading and once by `require`): for example if the user's file contains the line `echo "foo";` at the top-level, `foo` will be printed twice to the console. Despite this caveat, `require` still allows to upgrade those kata that only ask for one or several variables. But this will *not* work when the kata requires *both* global variables *and* functions / classes from the user, as the second evaluation caused by the `require` statement will trigger a duplicate declaration error, e.g.:
+
+    ```
+    Fatal error: Cannot redeclare foo() (previously declared in /workspace/default/_solution.php:3) in /workspace/default/_solution.php on line 1
+    ```
+    Some kata seem impossible to upgrade due to this new runner behavior, see the list below. If you know a way to solve this problem, please get in touch !
+
 - The name of the test class now required to end with `Test`
 - Solution and Preloaded file _should_ have `<?php`
   - Runner prepends this if missing for backwards compatibility, but any new code should include it
@@ -12,6 +24,7 @@ Any help is appreciated!
   - Runner prepends this if `<?php` is missing for backwards compatibility, but any new code should include it
 - PHPUnit is updated to 9.5.2 so there are some breaking changes
   - Testing for exceptions:
+    
     PHPUnit 6 removed support for testing for exceptions with PHPDoc annotations:
    ```php
     /**
