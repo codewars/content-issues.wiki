@@ -50,7 +50,7 @@ Any help is appreciated!
 1. [Creating a custom PHP stream wrapper](https://www.codewars.com/kata/5e45099685b5c10030a18252/php)
 1. [Divide numbers as strings](https://www.codewars.com/kata/598dba93700c2c0f470000dc/php)
 1. [Domain name validator](https://www.codewars.com/kata/5893933e1a88084be10001a3/php)
-1. [Don't rely on luck.](https://www.codewars.com/kata/5268af3872b786f006000228/php)
+1. [Don't rely on luck.](https://www.codewars.com/kata/5268af3872b786f006000228/php) - Potentially impossible to upgrade since the solution and tests are no longer concatenated: calling `srand()` in the solution has no effect on the tests
 1. [Esolang Interpreters #1 - Introduction to Esolangs and My First Interpreter (MiniStringFuck)](https://www.codewars.com/kata/586dd26a69b6fd46dd0000c0/php)
 1. [Esolang: InfiniTick](https://www.codewars.com/kata/58817056e7a31c2ceb000052/php)
 1. [Evaluate mathematical expression](https://www.codewars.com/kata/52a78825cdfc2cfc87000005/php)
@@ -83,7 +83,7 @@ Any help is appreciated!
 1. [Make sets](https://www.codewars.com/kata/5ccbd8ed3957a2002458e797/php)
 1. [Mirrored Exponential Chunks](https://www.codewars.com/kata/5852d0d463adbd39670000a1/php)
 1. [Mystery Class](https://www.codewars.com/kata/5d7169ce7bf8d000180c7fe9/php)
-1. [Object-Oriented PHP #1 - Classes, Public Properties and Methods](https://www.codewars.com/kata/579735144be912fd220001d8/php)
+1. [Object-Oriented PHP #1 - Classes, Public Properties and Methods](https://www.codewars.com/kata/579735144be912fd220001d8/php) - Potentially impossible to upgrade as it requires the user to write both a class and 3 global variables, see [above](https://github.com/codewars/content-issues/wiki/List-of-PHP-Kata-to-Update#summary-of-changes)
 1. [One Line Task: Largest Rectangle](https://www.codewars.com/kata/590011f0d720bdc6ae000078/php)
 1. [Pattern Generator](https://www.codewars.com/kata/598ab728062fc49a22000410/php)
 1. [Pattern Generator (mirrored)](https://www.codewars.com/kata/5c6fa3921acd4800085df34d/php)
