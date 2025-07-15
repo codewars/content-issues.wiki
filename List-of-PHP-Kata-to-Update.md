@@ -45,7 +45,6 @@ Any help is appreciated!
 1. [Ciphers #1 - The  01 Cipher](https://www.codewars.com/kata/593f50f343030bd35e0000c6/php)
 1. [Color Choice](https://www.codewars.com/kata/55be10de92aad5ef28000023/php)
 1. [Connect 4](https://www.codewars.com/kata/586c0909c1923fdb89002031/php)
-1. [Count up the points for the 7 Wonders board game! Easy version](https://www.codewars.com/kata/5adadcb36edb07df5600092e/php)
 1. [Creating a custom PHP stream wrapper](https://www.codewars.com/kata/5e45099685b5c10030a18252/php)
 1. [Divide numbers as strings](https://www.codewars.com/kata/598dba93700c2c0f470000dc/php)
 1. [Domain name validator](https://www.codewars.com/kata/5893933e1a88084be10001a3/php)
