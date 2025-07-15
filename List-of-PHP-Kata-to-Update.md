@@ -15,7 +15,8 @@ Any help is appreciated!
     PHPUnit 6 removed support for testing for exceptions with PHPDoc annotations:
    ```php
     /**
-    * @expectedException InvalidArgumentException
+      * @expectedException InvalidArgumentException
+      * @expectedExceptionMessage The argument was invalid!
     */
     public function testForException()
     {
@@ -27,6 +28,7 @@ Any help is appreciated!
     public function testForException()
     {
         $this->expectException(InvalidArgumentException::class);
+        $this->expectExceptionMessage("The argument was invalid!");
         functionThatShouldThrow();
     }
     ```
