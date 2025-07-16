@@ -110,7 +110,6 @@ Any help is appreciated!
 1. [Product of two squares](https://www.codewars.com/kata/558298453b0435384e000101/php)
 1. [Pull your words together, man!](https://www.codewars.com/kata/59ad7d2e07157af687000070/php)
 1. [Rectangle into Squares](https://www.codewars.com/kata/55466989aeecab5aac00003e/php)
-1. [Reflection in PHP #1 - Introduction](https://www.codewars.com/kata/58c8e1c2a7f31af03600008f/php)
 1. [Reflection in PHP #3 - Using Reflection on Classes](https://www.codewars.com/kata/58ca951592ce34cff500000e/php)
 1. [Reflection in PHP #4 - Puzzle Challenge [Assessment]](https://www.codewars.com/kata/58ce4e9b360ced9470000106/php)
 1. [RoboScript #4 - RS3 Patterns to the Rescue](https://www.codewars.com/kata/594b898169c1d644f900002e/php)
