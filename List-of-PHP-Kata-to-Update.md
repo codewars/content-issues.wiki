@@ -17,7 +17,8 @@ Any help is appreciated!
     ```
     Some kata seem impossible to upgrade due to this new runner behavior, see the list below. If you know a way to solve this problem, please get in touch !
 
-- The name of the test class now required to end with `Test`
+- The name of the test class is now required to end with `Test`
+  - ⚠️ Breaking change: The test class must always be the *first* class within the test suite's file. If there are other classes besides the test class (for example a class for the reference solution, or for a random tests generator), they must be defined *after* the test class.
 - Solution and Preloaded file _should_ have `<?php`
   - Runner prepends this if missing for backwards compatibility, but any new code should include it
 - Test file should have `<?php use PHPUnit\Framework\TestCase;`
