@@ -70,7 +70,6 @@ Any help is appreciated!
 1. [Evaluate mathematical expression](https://www.codewars.com/kata/52a78825cdfc2cfc87000005/php)
 1. [Experimenting with a sequence of complex numbers](https://www.codewars.com/kata/5b06c990908b7eea73000069/php)
 1. [Factorial decomposition](https://www.codewars.com/kata/5a045fee46d843effa000070/php)
-1. [Family Gift Exchange / Names Out of a Hat](https://www.codewars.com/kata/58004c892dc24cdcd3000166/php)
 1. [Fibo akin](https://www.codewars.com/kata/5772382d509c65de7e000982/php)
 1. [Financing Plan on Planet XY140Z-n](https://www.codewars.com/kata/559ce00b70041bc7b600013d/php)
 1. [Fluent Calculator](https://www.codewars.com/kata/57cc3302d954d951530000a5/php)
