@@ -170,7 +170,6 @@ After changing assertEquals with assertSame to avoid [this problem](https://gith
 1. [Pascal's Triangle](https://www.codewars.com/kata/5226eb40316b56c8d500030f/php)
 1. [Pattern Generator (mirrored)](https://www.codewars.com/kata/5c6fa3921acd4800085df34d/php)
 1. [Program a Calculator #2 - 3D Vectors](https://www.codewars.com/kata/58ee4962dc4f81d6f400001c/php)
-1. [Quarter of the year](https://www.codewars.com/kata/5ce9c1000bab0b001134f5af/php)
 1. [Regex Tic Tac Toe Win Checker](https://www.codewars.com/kata/582e0450fe38013dbc0002d3/php)
 1. [Regexp Basics - is it IPv4 address?](https://www.codewars.com/kata/567fe8b50c201947bc000056/php)
 1. [Return the closest number multiple of 10](https://www.codewars.com/kata/58249d08b81f70a2fc0001a4/php)
