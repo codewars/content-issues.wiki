@@ -102,7 +102,6 @@ Any help is appreciated!
 1. [Perimeter of squares in a rectangle](https://www.codewars.com/kata/559a28007caad2ac4e000083/php)
 1. [PHP Immutable](https://www.codewars.com/kata/5aa22977fd8c06df8c0000af/php)
 1. [PHP in Action #5 - PHPMailer Intro](https://www.codewars.com/kata/584f6d272ddeec19bf00018a/php)
-1. [Pigs in a Pen](https://www.codewars.com/kata/58fdcc51b4f81a0b1e00003e/php)
 1. [Points in the circle](https://www.codewars.com/kata/5b55c49d4a317adff500015f/php)
 1. [Pokemon Damage Calculator](https://www.codewars.com/kata/536e9a7973130a06eb000e9f/php)
 1. [Positions Average](https://www.codewars.com/kata/59f4a0acbee84576800000af/php)
