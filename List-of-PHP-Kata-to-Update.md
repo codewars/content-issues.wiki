@@ -87,7 +87,6 @@ Any help is appreciated!
 1. [Implement the (Unnormalized) Cardinal Sine](https://www.codewars.com/kata/5963a29980509479cd000075/php)
 1. [Is  my friend cheating?](https://www.codewars.com/kata/5547cc7dcad755e480000004/php)
 1. [Is there an arrow missing ?  (Relations - Part1: Reflexivity)](https://www.codewars.com/kata/583f4a7e522561aa5f000200/php)
-1. [John and Ann sign up for Codewars](https://www.codewars.com/kata/57591ef494aba64d14000526/php)
 1. [Largest Palindromic Product](https://www.codewars.com/kata/5aca2aceb4f6352a4100004f/php)
 1. [League Player Rank](https://www.codewars.com/kata/5b59513abdd074895c00004d/php)
 1. [Linked Lists - Get Nth Node](https://www.codewars.com/kata/55befc42bfe4d13ab1000007/php)
