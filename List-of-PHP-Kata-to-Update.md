@@ -131,7 +131,6 @@ Any help is appreciated!
 1. [The Walker](https://www.codewars.com/kata/5b40b666dfb4291ad9000049/php)
 1. [Wave Sorting](https://www.codewars.com/kata/596f28fd9be8ebe6ec0000c1/php)
 1. [We are Family](https://www.codewars.com/kata/5b602842146a2862d9000085/php)
-1. [Weight for weight](https://www.codewars.com/kata/55c6126177c9441a570000cc/php)
 
 
 After changing assertEquals with assertSame to avoid [this problem](https://github.com/codewars/content-issues/issues/99) some katas failed the automatic change and require manual editing:
