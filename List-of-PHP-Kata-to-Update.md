@@ -119,7 +119,6 @@ Any help is appreciated!
 1. [Simple consecutive pairs](https://www.codewars.com/kata/5a3e1319b6486ac96f000049/php)
 1. [Simplifying multilinear polynomials](https://www.codewars.com/kata/55f89832ac9a66518f000118/php)
 1. [Smallest possible sum ](https://www.codewars.com/kata/52f677797c461daaf7000740/php)
-1. [Snakes and Ladders](https://www.codewars.com/kata/587136ba2eefcb92a9000027/php)
 1. [Square Pi's](https://www.codewars.com/kata/5cd12646cf44af0020c727dd/php)
 1. [String Scramble](https://www.codewars.com/kata/5822d89270ca28c85c0000f3/php)
 1. [Sum Mixed Array](https://www.codewars.com/kata/57eaeb9578748ff92a000009/php)
