@@ -83,7 +83,6 @@ Any help is appreciated!
 1. [How many dots are covered](https://www.codewars.com/kata/590c6a479f4b9f28e6000084/php)
 1. [How Much?](https://www.codewars.com/kata/55b4d87a3766d9873a0000d4/php)
 1. [Human readable duration format](https://www.codewars.com/kata/52742f58faf5485cae000b9a/php)
-1. [Hungry Hippos](https://www.codewars.com/kata/590300eb378a9282ba000095/php)
 1. [Implement the (Unnormalized) Cardinal Sine](https://www.codewars.com/kata/5963a29980509479cd000075/php)
 1. [Is  my friend cheating?](https://www.codewars.com/kata/5547cc7dcad755e480000004/php)
 1. [Is there an arrow missing ?  (Relations - Part1: Reflexivity)](https://www.codewars.com/kata/583f4a7e522561aa5f000200/php)
