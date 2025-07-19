@@ -110,7 +110,6 @@ Any help is appreciated!
 1. [Reflection in PHP #3 - Using Reflection on Classes](https://www.codewars.com/kata/58ca951592ce34cff500000e/php)
 1. [Reflection in PHP #4 - Puzzle Challenge [Assessment]](https://www.codewars.com/kata/58ce4e9b360ced9470000106/php)
 1. [RoboScript #4 - RS3 Patterns to the Rescue](https://www.codewars.com/kata/594b898169c1d644f900002e/php)
-1. [Roman Numerals Decoder](https://www.codewars.com/kata/51b6249c4612257ac0000005/php)
 1. [Screen Locking Patterns](https://www.codewars.com/kata/585894545a8a07255e0002f1/php)
 1. [Selective memory](https://www.codewars.com/kata/58bee820e9f98b215200007c/php)
 1. [Shortest Distance to a Character](https://www.codewars.com/kata/5c8bf3ec5048ca2c8e954bf3/php)
