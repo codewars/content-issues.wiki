@@ -182,4 +182,3 @@ After changing assertEquals with assertSame to avoid [this problem](https://gith
 1. [Tiny Three-Pass Compiler](https://www.codewars.com/kata/5265b0885fda8eac5900093b/php)
 1. [Tortoise racing](https://www.codewars.com/kata/55e2adece53b4cdcb900006c/php)
 1. [We are Family](https://www.codewars.com/kata/5b602842146a2862d9000085/php)
-1. [simple calculator](https://www.codewars.com/kata/5810085c533d69f4980001cf/php)
