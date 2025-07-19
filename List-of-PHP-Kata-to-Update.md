@@ -157,7 +157,6 @@ After changing assertEquals with assertSame to avoid [this problem](https://gith
 1. [League Player Rank](https://www.codewars.com/kata/5b59513abdd074895c00004d/php)
 1. [Looking for a benefactor](https://www.codewars.com/kata/569b5cec755dd3534d00000f/php)
 1. [Molecule to atoms](https://www.codewars.com/kata/52f831fa9d332c6591000511/php)
-1. [Mutual Recursion](https://www.codewars.com/kata/53a1eac7e0afd3ad3300008b/php)
 1. [One Line Task: Largest Rectangle](https://www.codewars.com/kata/590011f0d720bdc6ae000078/php)
 1. [Ordered Count of Characters](https://www.codewars.com/kata/57a6633153ba33189e000074/php)
 1. [Parse a linked list from a string](https://www.codewars.com/kata/582c5382f000e535100001a7/php)
