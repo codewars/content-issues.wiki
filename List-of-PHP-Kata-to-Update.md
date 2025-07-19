@@ -126,7 +126,6 @@ Any help is appreciated!
 1. [Texting with an old-school mobile phone](https://www.codewars.com/kata/5ca24526b534ce0018a137b5/php)
 1. [The Skiponacci Sequence](https://www.codewars.com/kata/580777ee2e14accd9f000165/php)
 1. [The Walker](https://www.codewars.com/kata/5b40b666dfb4291ad9000049/php)
-1. [Wave Sorting](https://www.codewars.com/kata/596f28fd9be8ebe6ec0000c1/php)
 1. [We are Family](https://www.codewars.com/kata/5b602842146a2862d9000085/php)
 
 
@@ -184,6 +183,5 @@ After changing assertEquals with assertSame to avoid [this problem](https://gith
 1. [The Walker](https://www.codewars.com/kata/5b40b666dfb4291ad9000049/php)
 1. [Tiny Three-Pass Compiler](https://www.codewars.com/kata/5265b0885fda8eac5900093b/php)
 1. [Tortoise racing](https://www.codewars.com/kata/55e2adece53b4cdcb900006c/php)
-1. [Wave Sorting](https://www.codewars.com/kata/596f28fd9be8ebe6ec0000c1/php)
 1. [We are Family](https://www.codewars.com/kata/5b602842146a2862d9000085/php)
 1. [simple calculator](https://www.codewars.com/kata/5810085c533d69f4980001cf/php)
