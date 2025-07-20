@@ -4,18 +4,17 @@ Any help is appreciated!
 
 ### Summary of Changes
 
-- Files are no longer concatenated, but it should work very similarly as before because solution and preloaded files are autoloaded
-  - Accessing Global variables in the user's file (`_solution.php`):
-    
-    Since moving away from file concatenation, the preloaded section, the solution and the tests are split in 3 files, respectively:
+- Files are no longer concatenated, but it should work very similarly as before because solution and preloaded files are autoloaded.
+   - The preloaded section, the solution and the tests are split in 3 files, respectively:
     `/workspace/default/_preloaded.php`, `/workspace/default/_solution.php` and `/workspace/default/tests/{PHPUnit Test Class Name}.php`.
+  - ⚠️ Breaking change: Global variables from the Solution are no longer accessible out of the box. This has several consequences:
+     - Solutions that use global variables no longer work (the global variables will be evaluated to `null`).
+     - While most kata ask the user to write a function or a class, some ask the user to define a global variable (for example [Binary Multiple of 3](https://www.codewars.com/kata/54de279df565808f8b00126a/php) which asks for a regexp). A `global` declaration is no longer sufficient to pull the Solution file's global variables into the Test file's scope. A possible fix is to add `require '_solution.php';` at the top level of the test suite as well (`require_once` will not work). However, this will cause the Solution file to be evaluated twice (once by the auto-loading and once by `require`): for example if the Solution contains the line `echo "foo";` at the top-level, `foo` will be printed twice to the console. Despite this caveat, `require` still allows to upgrade those kata that only ask for one or several variables. But this will *not* work when the kata requires *both* global variables *and* functions / classes from the user, as the second evaluation caused by the `require` statement will trigger a duplicate declaration error, e.g.:
 
-    While most kata ask the user to write a function or a class, some ask the user to define a global variable (for example [Binary Multiple of 3](https://www.codewars.com/kata/54de279df565808f8b00126a/php) which asks for a regexp). Because the files are no longer concatenated, a `global` declaration is no longer sufficient to pull the user's global variables into the test suite's scope. One solution is to add `require '_solution.php';` at the top level of the test suite as well (`require_once` will not work). However, this will cause the user's file to be evaluated twice (once by the auto-loading and once by `require`): for example if the user's file contains the line `echo "foo";` at the top-level, `foo` will be printed twice to the console. Despite this caveat, `require` still allows to upgrade those kata that only ask for one or several variables. But this will *not* work when the kata requires *both* global variables *and* functions / classes from the user, as the second evaluation caused by the `require` statement will trigger a duplicate declaration error, e.g.:
-
-    ```
-    Fatal error: Cannot redeclare foo() (previously declared in /workspace/default/_solution.php:3) in /workspace/default/_solution.php on line 1
-    ```
-    Some kata seem impossible to upgrade due to this new runner behavior, see the list below. If you know a way to solve this problem, please get in touch !
+       ```
+       Fatal error: Cannot redeclare foo() (previously declared in /workspace/default/_solution.php:3) in /workspace/default/_solution.php on line 1
+       ```
+     Some kata seem impossible to upgrade due to this new runner behavior, see the list below. If you know a way to solve this problem, please get in touch !
 
 - The name of the test class is now required to end with `Test`
   - ⚠️ Breaking change: The test class must always be the *first* class within the test suite's file. If there are other classes besides the test class (for example a class for the reference solution, or for a random tests generator), they must be defined *after* the test class.
