@@ -112,7 +112,6 @@ Any help is appreciated!
 1. [Selective memory](https://www.codewars.com/kata/58bee820e9f98b215200007c/php)
 1. [Shortest Distance to a Character](https://www.codewars.com/kata/5c8bf3ec5048ca2c8e954bf3/php)
 1. [Simple assembler interpreter](https://www.codewars.com/kata/58e24788e24ddee28e000053/php)
-1. [Simple consecutive pairs](https://www.codewars.com/kata/5a3e1319b6486ac96f000049/php)
 1. [Simplifying multilinear polynomials](https://www.codewars.com/kata/55f89832ac9a66518f000118/php)
 1. [Smallest possible sum ](https://www.codewars.com/kata/52f677797c461daaf7000740/php)
 1. [Square Pi's](https://www.codewars.com/kata/5cd12646cf44af0020c727dd/php)
