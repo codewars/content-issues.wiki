@@ -53,7 +53,6 @@ Any help is appreciated!
 1. [Buddy Pairs](https://www.codewars.com/kata/59ccf051dcc4050f7800008f/php)
 1. [Burrows-Wheeler-Transformation](https://www.codewars.com/kata/54ce4c6804fcc440a1000ecb/php)
 1. [Buying a car](https://www.codewars.com/kata/554a44516729e4d80b000012/php)
-1. [Car Park Escape](https://www.codewars.com/kata/591eab1d192fe0435e000014/php)
 1. [Catalog](https://www.codewars.com/kata/59d9d8cb27ee005972000045/php)
 1. [Challenge Fun #14: Target Game](https://www.codewars.com/kata/58acf858154165363c00004e/php)
 1. [Check and Mate?](https://www.codewars.com/kata/52fcc820f7214727bc0004b7/php)
