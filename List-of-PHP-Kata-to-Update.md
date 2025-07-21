@@ -99,7 +99,6 @@ Any help is appreciated!
 1. [PHP in Action #5 - PHPMailer Intro](https://www.codewars.com/kata/584f6d272ddeec19bf00018a/php)
 1. [Points in the circle](https://www.codewars.com/kata/5b55c49d4a317adff500015f/php)
 1. [Pokemon Damage Calculator](https://www.codewars.com/kata/536e9a7973130a06eb000e9f/php)
-1. [Positions Average](https://www.codewars.com/kata/59f4a0acbee84576800000af/php)
 1. [Product of two squares](https://www.codewars.com/kata/558298453b0435384e000101/php)
 1. [Pull your words together, man!](https://www.codewars.com/kata/59ad7d2e07157af687000070/php)
 1. [Rectangle into Squares](https://www.codewars.com/kata/55466989aeecab5aac00003e/php)
