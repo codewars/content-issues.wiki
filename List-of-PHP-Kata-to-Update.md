@@ -66,7 +66,6 @@ Any help is appreciated!
 1. [Esolang Interpreters #1 - Introduction to Esolangs and My First Interpreter (MiniStringFuck)](https://www.codewars.com/kata/586dd26a69b6fd46dd0000c0/php)
 1. [Esolang: InfiniTick](https://www.codewars.com/kata/58817056e7a31c2ceb000052/php)
 1. [Evaluate mathematical expression](https://www.codewars.com/kata/52a78825cdfc2cfc87000005/php)
-1. [Experimenting with a sequence of complex numbers](https://www.codewars.com/kata/5b06c990908b7eea73000069/php)
 1. [Factorial decomposition](https://www.codewars.com/kata/5a045fee46d843effa000070/php)
 1. [Fibo akin](https://www.codewars.com/kata/5772382d509c65de7e000982/php)
 1. [Financing Plan on Planet XY140Z-n](https://www.codewars.com/kata/559ce00b70041bc7b600013d/php)
