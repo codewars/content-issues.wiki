@@ -63,7 +63,6 @@ Any help is appreciated!
 1. [Divide numbers as strings](https://www.codewars.com/kata/598dba93700c2c0f470000dc/php)
 1. [Domain name validator](https://www.codewars.com/kata/5893933e1a88084be10001a3/php)
 1. [Don't rely on luck.](https://www.codewars.com/kata/5268af3872b786f006000228/php) - Potentially impossible to upgrade since the solution and tests are no longer concatenated: calling `srand()` in the solution has no effect on the tests
-1. [Esolang Interpreters #1 - Introduction to Esolangs and My First Interpreter (MiniStringFuck)](https://www.codewars.com/kata/586dd26a69b6fd46dd0000c0/php)
 1. [Esolang: InfiniTick](https://www.codewars.com/kata/58817056e7a31c2ceb000052/php)
 1. [Evaluate mathematical expression](https://www.codewars.com/kata/52a78825cdfc2cfc87000005/php)
 1. [Factorial decomposition](https://www.codewars.com/kata/5a045fee46d843effa000070/php)
