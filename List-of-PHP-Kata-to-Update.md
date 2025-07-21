@@ -72,7 +72,6 @@ Any help is appreciated!
 1. [Generate keywords](https://www.codewars.com/kata/58b4a09df08e31ed6f0000f6/php)
 1. [Get angle between hour and minute hands](https://www.codewars.com/kata/582f70bcfd25e93719000371/php)
 1. [Going to the cinema](https://www.codewars.com/kata/562f91ff6a8b77dfe900006e/php)
-1. [Going to zero or to infinity?](https://www.codewars.com/kata/55a29405bc7d2efaff00007c/php)
 1. [Good words](https://www.codewars.com/kata/59bb88b84603877db400003b/php)
 1. [Hofstadter Q](https://www.codewars.com/kata/5897cdc26551af891c000124/php)
 1. [How many dots are covered](https://www.codewars.com/kata/590c6a479f4b9f28e6000084/php)
