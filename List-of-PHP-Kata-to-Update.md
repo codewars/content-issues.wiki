@@ -106,7 +106,6 @@ Any help is appreciated!
 1. [Selective memory](https://www.codewars.com/kata/58bee820e9f98b215200007c/php)
 1. [Shortest Distance to a Character](https://www.codewars.com/kata/5c8bf3ec5048ca2c8e954bf3/php)
 1. [Simple assembler interpreter](https://www.codewars.com/kata/58e24788e24ddee28e000053/php)
-1. [Simplifying multilinear polynomials](https://www.codewars.com/kata/55f89832ac9a66518f000118/php)
 1. [Smallest possible sum ](https://www.codewars.com/kata/52f677797c461daaf7000740/php)
 1. [String Scramble](https://www.codewars.com/kata/5822d89270ca28c85c0000f3/php)
 1. [Text align justify](https://www.codewars.com/kata/537e18b6147aa838f600001b/php)
