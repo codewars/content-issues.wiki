@@ -582,6 +582,10 @@ _Suggestions:_
 - [ ] [Transpose of a Matrix](https://www.codewars.com/kata/559656796d8fb52e17000003/)
 - [ ] [Matrix Transpose](https://www.codewars.com/kata/52fba2a9adcd10b34300094c/)
 
+## Angle between clock hands
+- [ ] [Angle Between Clock Hands](https://www.codewars.com/kata/543ddf69386034670d000c7d)
+- [ ] [Get angle between hour and minute hands](https://www.codewars.com/kata/582f70bcfd25e93719000371) only two languages, poorly defined input validation
+
 ## Other
 - [ ] https://www.codewars.com/kata/unofficial-fcc-challenge-basic-algorithm-scripting-reverse-a-string
   - available only in Clojure; duplicate of https://www.codewars.com/kata/reversed-strings
