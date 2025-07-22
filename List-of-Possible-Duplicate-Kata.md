@@ -586,6 +586,10 @@ _Suggestions:_
 - [ ] [Angle Between Clock Hands](https://www.codewars.com/kata/543ddf69386034670d000c7d)
 - [ ] [Get angle between hour and minute hands](https://www.codewars.com/kata/582f70bcfd25e93719000371) only two languages, poorly defined input validation
 
+## Hamming weight / popcount
+- [ ] [Bit Counting](https://www.codewars.com/kata/526571aae218b8ee490006f4)
+- [ ] [Count the ones](https://www.codewars.com/kata/5519e930cd82ff8a9a000216) fewer languages and un-enforceable restrictions
+
 ## Other
 - [ ] https://www.codewars.com/kata/unofficial-fcc-challenge-basic-algorithm-scripting-reverse-a-string
   - available only in Clojure; duplicate of https://www.codewars.com/kata/reversed-strings
