@@ -90,7 +90,6 @@ Any help is appreciated!
 1. [Smallest possible sum ](https://www.codewars.com/kata/52f677797c461daaf7000740/php)
 1. [String Scramble](https://www.codewars.com/kata/5822d89270ca28c85c0000f3/php)
 1. [Text align justify](https://www.codewars.com/kata/537e18b6147aa838f600001b/php)
-1. [Texting with an old-school mobile phone](https://www.codewars.com/kata/5ca24526b534ce0018a137b5/php)
 1. [The Skiponacci Sequence](https://www.codewars.com/kata/580777ee2e14accd9f000165/php)
 1. [The Walker](https://www.codewars.com/kata/5b40b666dfb4291ad9000049/php)
 1. [We are Family](https://www.codewars.com/kata/5b602842146a2862d9000085/php)
