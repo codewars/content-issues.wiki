@@ -22,6 +22,7 @@ Any help is appreciated!
   - Runner prepends this if missing for backwards compatibility, but any new code should include it
 - Test file should have `<?php use PHPUnit\Framework\TestCase;`
   - Runner prepends this if `<?php` is missing for backwards compatibility, but any new code should include it
+- ⚠️ Breaking change: From PHP 8.0 on, attempting to access an array key which has not been defined or an out-of-bounds string index will raise an `E_WARNING` instead of a mere `E_NOTICE`. The runner treats `E_WARNING`S as errors, and aborts the program when one is emitted. As a consequence *many* solutions containing such accesses no longer pass the tests.
 - PHPUnit is updated to 9.5.2 so there are some breaking changes
   - Testing for exceptions:
     
