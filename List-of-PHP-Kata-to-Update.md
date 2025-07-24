@@ -50,10 +50,8 @@ Any help is appreciated!
 
 1. ['Magic' recursion call depth number](https://www.codewars.com/kata/5c1b23aa34fb628f2e000043/php)
 1. [Burrows-Wheeler-Transformation](https://www.codewars.com/kata/54ce4c6804fcc440a1000ecb/php)
-1. [Catalog](https://www.codewars.com/kata/59d9d8cb27ee005972000045/php)
 1. [Challenge Fun #14: Target Game](https://www.codewars.com/kata/58acf858154165363c00004e/php)
 1. [Check and Mate?](https://www.codewars.com/kata/52fcc820f7214727bc0004b7/php)
-1. [Connect 4](https://www.codewars.com/kata/586c0909c1923fdb89002031/php)
 1. [Creating a custom PHP stream wrapper](https://www.codewars.com/kata/5e45099685b5c10030a18252/php)
 1. [Divide numbers as strings](https://www.codewars.com/kata/598dba93700c2c0f470000dc/php)
 1. [Domain name validator](https://www.codewars.com/kata/5893933e1a88084be10001a3/php)
@@ -80,7 +78,6 @@ Any help is appreciated!
 1. [Reflection in PHP #4 - Puzzle Challenge [Assessment]](https://www.codewars.com/kata/58ce4e9b360ced9470000106/php)
 1. [RoboScript #4 - RS3 Patterns to the Rescue](https://www.codewars.com/kata/594b898169c1d644f900002e/php)
 1. [Shortest Distance to a Character](https://www.codewars.com/kata/5c8bf3ec5048ca2c8e954bf3/php)
-1. [Smallest possible sum ](https://www.codewars.com/kata/52f677797c461daaf7000740/php)
 1. [Text align justify](https://www.codewars.com/kata/537e18b6147aa838f600001b/php)
 1. [The Walker](https://www.codewars.com/kata/5b40b666dfb4291ad9000049/php)
 1. [We are Family](https://www.codewars.com/kata/5b602842146a2862d9000085/php)
