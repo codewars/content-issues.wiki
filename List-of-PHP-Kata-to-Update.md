@@ -85,7 +85,6 @@ Any help is appreciated!
 
 
 After changing assertEquals with assertSame to avoid [this problem](https://github.com/codewars/content-issues/issues/99) some katas failed the automatic change and require manual editing:
-1. [Area of an arrow](https://www.codewars.com/kata/589478160c0f8a40870000bc/php)
 1. [Binary Genetic Algorithms](https://www.codewars.com/kata/526f35b9c103314662000007/php)
 1. [Calculate mean and concatenate string](https://www.codewars.com/kata/56f7493f5d7c12d1690000b6/php)
 1. [Creating a custom PHP stream wrapper](https://www.codewars.com/kata/5e45099685b5c10030a18252/php)
@@ -108,7 +107,6 @@ After changing assertEquals with assertSame to avoid [this problem](https://gith
 1. [Parse a linked list from a string](https://www.codewars.com/kata/582c5382f000e535100001a7/php)
 1. [Pascal's Triangle](https://www.codewars.com/kata/5226eb40316b56c8d500030f/php)
 1. [Program a Calculator #2 - 3D Vectors](https://www.codewars.com/kata/58ee4962dc4f81d6f400001c/php)
-1. [Return the closest number multiple of 10](https://www.codewars.com/kata/58249d08b81f70a2fc0001a4/php)
 1. [Return the first M multiples of N](https://www.codewars.com/kata/593c9175933500f33400003e/php)
 1. [Send in the Clones](https://www.codewars.com/kata/58ddffda929dfc2cae0000a5/php)
 1. [Simple Fun #181: Rounding](https://www.codewars.com/kata/58bccdf56f25ff6b6d00002f/php)
