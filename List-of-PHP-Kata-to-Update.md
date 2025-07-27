@@ -72,7 +72,6 @@ Any help is appreciated!
 1. [Object-Oriented PHP #1 - Classes, Public Properties and Methods](https://www.codewars.com/kata/579735144be912fd220001d8/php) - Potentially impossible to upgrade as it requires the user to write both a class and 3 global variables, see [above](https://github.com/codewars/content-issues/wiki/List-of-PHP-Kata-to-Update#summary-of-changes)
 1. [One Line Task: Largest Rectangle](https://www.codewars.com/kata/590011f0d720bdc6ae000078/php)
 1. [Pattern Generator](https://www.codewars.com/kata/598ab728062fc49a22000410/php)
-1. [PHP Immutable](https://www.codewars.com/kata/5aa22977fd8c06df8c0000af/php)
 1. [PHP in Action #5 - PHPMailer Intro](https://www.codewars.com/kata/584f6d272ddeec19bf00018a/php)
 1. [Product of two squares](https://www.codewars.com/kata/558298453b0435384e000101/php)
 1. [Reflection in PHP #3 - Using Reflection on Classes](https://www.codewars.com/kata/58ca951592ce34cff500000e/php)
