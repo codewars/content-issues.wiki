@@ -73,7 +73,6 @@ Any help is appreciated!
 1. [One Line Task: Largest Rectangle](https://www.codewars.com/kata/590011f0d720bdc6ae000078/php)
 1. [Pattern Generator](https://www.codewars.com/kata/598ab728062fc49a22000410/php)
 1. [PHP in Action #5 - PHPMailer Intro](https://www.codewars.com/kata/584f6d272ddeec19bf00018a/php)
-1. [Product of two squares](https://www.codewars.com/kata/558298453b0435384e000101/php)
 1. [Reflection in PHP #3 - Using Reflection on Classes](https://www.codewars.com/kata/58ca951592ce34cff500000e/php)
 1. [Reflection in PHP #4 - Puzzle Challenge [Assessment]](https://www.codewars.com/kata/58ce4e9b360ced9470000106/php)
 1. [RoboScript #4 - RS3 Patterns to the Rescue](https://www.codewars.com/kata/594b898169c1d644f900002e/php)
