@@ -51,7 +51,6 @@ Any help is appreciated!
 
 1. ['Magic' recursion call depth number](https://www.codewars.com/kata/5c1b23aa34fb628f2e000043/php)
 1. [Burrows-Wheeler-Transformation](https://www.codewars.com/kata/54ce4c6804fcc440a1000ecb/php)
-1. [Challenge Fun #14: Target Game](https://www.codewars.com/kata/58acf858154165363c00004e/php)
 1. [Check and Mate?](https://www.codewars.com/kata/52fcc820f7214727bc0004b7/php)
 1. [Creating a custom PHP stream wrapper](https://www.codewars.com/kata/5e45099685b5c10030a18252/php)
 1. [Divide numbers as strings](https://www.codewars.com/kata/598dba93700c2c0f470000dc/php)
