@@ -63,7 +63,6 @@ Any help is appreciated!
 1. [How many dots are covered](https://www.codewars.com/kata/590c6a479f4b9f28e6000084/php)
 1. [Implement the (Unnormalized) Cardinal Sine](https://www.codewars.com/kata/5963a29980509479cd000075/php)
 1. [Largest Palindromic Product](https://www.codewars.com/kata/5aca2aceb4f6352a4100004f/php)
-1. [List of all Rationals](https://www.codewars.com/kata/5e4e8f5a72d9550032953717/php)
 1. [Mirrored Exponential Chunks](https://www.codewars.com/kata/5852d0d463adbd39670000a1/php)
 1. [Mystery Class](https://www.codewars.com/kata/5d7169ce7bf8d000180c7fe9/php)
 1. [Object-Oriented PHP #1 - Classes, Public Properties and Methods](https://www.codewars.com/kata/579735144be912fd220001d8/php) - Potentially impossible to upgrade as it requires the user to write both a class and 3 global variables, see [above](https://github.com/codewars/content-issues/wiki/List-of-PHP-Kata-to-Update#summary-of-changes)
