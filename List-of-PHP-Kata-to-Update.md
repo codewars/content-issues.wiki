@@ -54,7 +54,6 @@ Any help is appreciated!
 1. [Check and Mate?](https://www.codewars.com/kata/52fcc820f7214727bc0004b7/php)
 1. [Creating a custom PHP stream wrapper](https://www.codewars.com/kata/5e45099685b5c10030a18252/php)
 1. [Divide numbers as strings](https://www.codewars.com/kata/598dba93700c2c0f470000dc/php)
-1. [Domain name validator](https://www.codewars.com/kata/5893933e1a88084be10001a3/php)
 1. [Don't rely on luck.](https://www.codewars.com/kata/5268af3872b786f006000228/php) - Potentially impossible to upgrade since the solution and tests are no longer concatenated: calling `srand()` in the solution has no effect on the tests
 1. [Evaluate mathematical expression](https://www.codewars.com/kata/52a78825cdfc2cfc87000005/php)
 1. [Fibo akin](https://www.codewars.com/kata/5772382d509c65de7e000982/php)
