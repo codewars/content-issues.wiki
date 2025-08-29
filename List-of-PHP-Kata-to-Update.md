@@ -96,7 +96,6 @@ After changing assertEquals with assertSame to avoid [this problem](https://gith
 1. [Pascal's Triangle](https://www.codewars.com/kata/5226eb40316b56c8d500030f/php)
 1. [Program a Calculator #2 - 3D Vectors](https://www.codewars.com/kata/58ee4962dc4f81d6f400001c/php)
 1. [Return the first M multiples of N](https://www.codewars.com/kata/593c9175933500f33400003e/php)
-1. [Simple Fun #181: Rounding](https://www.codewars.com/kata/58bccdf56f25ff6b6d00002f/php)
 1. [Simple Fun #74: Growing Plant](https://www.codewars.com/kata/58941fec8afa3618c9000184/php)
 1. [Simple Fun #87: Shuffled Array](https://www.codewars.com/kata/589573e3f0902e8919000109/php)
 1. [Sum and Length](https://www.codewars.com/kata/571965ccdf7fdb10a00000ea/php)
