@@ -57,7 +57,6 @@ Any help is appreciated!
 1. [Don't rely on luck.](https://www.codewars.com/kata/5268af3872b786f006000228/php) - Potentially impossible to upgrade since the solution and tests are no longer concatenated: calling `srand()` in the solution has no effect on the tests
 1. [Evaluate mathematical expression](https://www.codewars.com/kata/52a78825cdfc2cfc87000005/php)
 1. [Fibo akin](https://www.codewars.com/kata/5772382d509c65de7e000982/php)
-1. [Financing Plan on Planet XY140Z-n](https://www.codewars.com/kata/559ce00b70041bc7b600013d/php)
 1. [Fluent Calculator](https://www.codewars.com/kata/57cc3302d954d951530000a5/php)
 1. [How many dots are covered](https://www.codewars.com/kata/590c6a479f4b9f28e6000084/php)
 1. [Implement the (Unnormalized) Cardinal Sine](https://www.codewars.com/kata/5963a29980509479cd000075/php)
@@ -82,7 +81,6 @@ After changing assertEquals with assertSame to avoid [this problem](https://gith
 1. [Easy Cyclist's Training](https://www.codewars.com/kata/5879f95892074d769f000272/php)
 1. [Euclidean distance in n dimensions](https://www.codewars.com/kata/595877be60d17855980013d3/php)
 1. [Fibonacci, Tribonacci and friends](https://www.codewars.com/kata/556e0fccc392c527f20000c5/php)
-1. [Financing Plan on Planet XY140Z-n](https://www.codewars.com/kata/559ce00b70041bc7b600013d/php)
 1. [Find the Middle of the Product](https://www.codewars.com/kata/5ac54bcbb925d9b437000001/php)
 1. [Find the area of the rectangle!](https://www.codewars.com/kata/580a0347430590220e000091/php)
 1. [FizzBuzz++](https://www.codewars.com/kata/596925532f709fccf3000077/php)
