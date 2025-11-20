@@ -90,7 +90,6 @@ After changing assertEquals with assertSame to avoid [this problem](https://gith
 1. [How many dots are covered](https://www.codewars.com/kata/590c6a479f4b9f28e6000084/php)
 1. [Molecule to atoms](https://www.codewars.com/kata/52f831fa9d332c6591000511/php)
 1. [Ordered Count of Characters](https://www.codewars.com/kata/57a6633153ba33189e000074/php)
-1. [Parse a linked list from a string](https://www.codewars.com/kata/582c5382f000e535100001a7/php)
 1. [Pascal's Triangle](https://www.codewars.com/kata/5226eb40316b56c8d500030f/php)
 1. [Program a Calculator #2 - 3D Vectors](https://www.codewars.com/kata/58ee4962dc4f81d6f400001c/php)
 1. [Return the first M multiples of N](https://www.codewars.com/kata/593c9175933500f33400003e/php)
