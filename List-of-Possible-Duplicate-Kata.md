@@ -521,6 +521,13 @@ The third one is just the first two put together
 - [ ] https://www.codewars.com/kata/sieve-of-eratosthenes
 - [x] :small_red_triangle: https://www.codewars.com/kata/sieve-of-eratosthenes-1
 
+## Slope Between Points
+
+- [ ] https://www.codewars.com/kata/53222010db0eea35ad000001
+    - No open issues, 4 translations
+- [ ] https://www.codewars.com/kata/55a75e2d0803fea18f00009d
+    - Has many issues, 7 translations
+
 ## String Integer Greater-than
 
 - [ ] https://www.codewars.com/kata/54d3eae3525c153b21000e3b
