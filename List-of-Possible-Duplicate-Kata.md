@@ -524,9 +524,9 @@ The third one is just the first two put together
 ## Slope Between Points
 
 - [ ] https://www.codewars.com/kata/53222010db0eea35ad000001
-    - No open issues, 4 translations
+    - No open issues, 4 languages
 - [ ] https://www.codewars.com/kata/55a75e2d0803fea18f00009d
-    - Has many issues, 7 translations
+    - Has many issues, 7 languages
 
 ## String Integer Greater-than
 
