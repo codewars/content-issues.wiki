@@ -77,7 +77,6 @@ After changing assertEquals with assertSame to avoid [this problem](https://gith
 1. [Binary Genetic Algorithms](https://www.codewars.com/kata/526f35b9c103314662000007/php)
 1. [Calculate mean and concatenate string](https://www.codewars.com/kata/56f7493f5d7c12d1690000b6/php)
 1. [Creating a custom PHP stream wrapper](https://www.codewars.com/kata/5e45099685b5c10030a18252/php)
-1. [Disease Spread](https://www.codewars.com/kata/566543703c72200f0b0000c9/php)
 1. [Easy Cyclist's Training](https://www.codewars.com/kata/5879f95892074d769f000272/php)
 1. [Euclidean distance in n dimensions](https://www.codewars.com/kata/595877be60d17855980013d3/php)
 1. [Fibonacci, Tribonacci and friends](https://www.codewars.com/kata/556e0fccc392c527f20000c5/php)
