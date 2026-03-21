@@ -85,7 +85,6 @@ After changing assertEquals with assertSame to avoid [this problem](https://gith
 1. [FizzBuzz++](https://www.codewars.com/kata/596925532f709fccf3000077/php)
 1. [Fun with lists: filter](https://www.codewars.com/kata/582041237df353e01d000084/php)
 1. [Fun with lists: map](https://www.codewars.com/kata/58259d9062cfb45e1a00006b/php)
-1. [How good are you really?](https://www.codewars.com/kata/5601409514fc93442500010b/php)
 1. [How many dots are covered](https://www.codewars.com/kata/590c6a479f4b9f28e6000084/php)
 1. [Molecule to atoms](https://www.codewars.com/kata/52f831fa9d332c6591000511/php)
 1. [Ordered Count of Characters](https://www.codewars.com/kata/57a6633153ba33189e000074/php)
