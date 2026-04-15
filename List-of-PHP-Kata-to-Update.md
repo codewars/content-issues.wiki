@@ -57,7 +57,6 @@ Any help is appreciated!
 1. [Don't rely on luck.](https://www.codewars.com/kata/5268af3872b786f006000228/php) - Potentially impossible to upgrade since the solution and tests are no longer concatenated: calling `srand()` in the solution has no effect on the tests
 1. [Evaluate mathematical expression](https://www.codewars.com/kata/52a78825cdfc2cfc87000005/php)
 1. [Fibo akin](https://www.codewars.com/kata/5772382d509c65de7e000982/php)
-1. [Fluent Calculator](https://www.codewars.com/kata/57cc3302d954d951530000a5/php)
 1. [How many dots are covered](https://www.codewars.com/kata/590c6a479f4b9f28e6000084/php)
 1. [Implement the (Unnormalized) Cardinal Sine](https://www.codewars.com/kata/5963a29980509479cd000075/php)
 1. [Largest Palindromic Product](https://www.codewars.com/kata/5aca2aceb4f6352a4100004f/php)
