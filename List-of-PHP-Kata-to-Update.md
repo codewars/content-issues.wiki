@@ -74,8 +74,6 @@ After changing assertEquals with assertSame to avoid [this problem](https://gith
 1. [Binary Genetic Algorithms](https://www.codewars.com/kata/526f35b9c103314662000007/php)
 1. [Creating a custom PHP stream wrapper](https://www.codewars.com/kata/5e45099685b5c10030a18252/php)
 1. [Easy Cyclist's Training](https://www.codewars.com/kata/5879f95892074d769f000272/php)
-1. [Fun with lists: filter](https://www.codewars.com/kata/582041237df353e01d000084/php)
-1. [Fun with lists: map](https://www.codewars.com/kata/58259d9062cfb45e1a00006b/php)
 1. [How many dots are covered](https://www.codewars.com/kata/590c6a479f4b9f28e6000084/php)
 1. [The Walker](https://www.codewars.com/kata/5b40b666dfb4291ad9000049/php)
 1. [Tiny Three-Pass Compiler](https://www.codewars.com/kata/5265b0885fda8eac5900093b/php)
