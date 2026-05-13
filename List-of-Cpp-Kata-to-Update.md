@@ -263,7 +263,6 @@ Kata | Count | Bytes | Warnings
 1. [Weird words ](https://www.codewars.com/kata/57b2020eb69bfcbf64000375/cpp)
 1. [Which are  in?](https://www.codewars.com/kata/550554fd08b86f84fe000a58/cpp)
 1. [Whitespace Interpreter](https://www.codewars.com/kata/52dc4688eca89d0f820004c6/cpp)
-1. [Who likes it?](https://www.codewars.com/kata/5266876b8f4bf2da9b000362/cpp)
 
 ## `vector` without `#include <vector>` in Initial Solution
 
@@ -413,4 +412,3 @@ Kata | Count | Bytes | Warnings
 1. [Vault experience (1): Enough water for how many days?](https://www.codewars.com/kata/576d209bed916d2ea30000f7/cpp)
 1. [Which are  in?](https://www.codewars.com/kata/550554fd08b86f84fe000a58/cpp)
 1. [Whitespace Interpreter](https://www.codewars.com/kata/52dc4688eca89d0f820004c6/cpp)
-1. [Who likes it?](https://www.codewars.com/kata/5266876b8f4bf2da9b000362/cpp)
