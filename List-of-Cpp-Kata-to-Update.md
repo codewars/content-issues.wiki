@@ -264,7 +264,6 @@ Kata | Count | Bytes | Warnings
 1. [Which are  in?](https://www.codewars.com/kata/550554fd08b86f84fe000a58/cpp)
 1. [Whitespace Interpreter](https://www.codewars.com/kata/52dc4688eca89d0f820004c6/cpp)
 1. [Who likes it?](https://www.codewars.com/kata/5266876b8f4bf2da9b000362/cpp)
-1. [Word values](https://www.codewars.com/kata/598d91785d4ce3ec4f000018/cpp)
 
 ## `vector` without `#include <vector>` in Initial Solution
 
@@ -415,4 +414,3 @@ Kata | Count | Bytes | Warnings
 1. [Which are  in?](https://www.codewars.com/kata/550554fd08b86f84fe000a58/cpp)
 1. [Whitespace Interpreter](https://www.codewars.com/kata/52dc4688eca89d0f820004c6/cpp)
 1. [Who likes it?](https://www.codewars.com/kata/5266876b8f4bf2da9b000362/cpp)
-1. [Word values](https://www.codewars.com/kata/598d91785d4ce3ec4f000018/cpp)
