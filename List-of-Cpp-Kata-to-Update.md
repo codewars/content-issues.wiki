@@ -297,7 +297,6 @@ Kata | Count | Bytes | Warnings
 1. [Challenge Fun #14: Target Game](https://www.codewars.com/kata/58acf858154165363c00004e/cpp)
 1. [Closest and Smallest](https://www.codewars.com/kata/5868b2de442e3fb2bb000119/cpp)
 1. [Cogs](https://www.codewars.com/kata/59e1b9ce7997cbecb9000014/cpp)
-1. [Cogs 2](https://www.codewars.com/kata/59e72bdcfc3c4974190000d9/cpp)
 1. [Collaboration Station](https://www.codewars.com/kata/57b31dc11fae8a4137000693/cpp)
 1. [Common Denominators](https://www.codewars.com/kata/54d7660d2daf68c619000d95/cpp)
 1. [Complete Binary Tree](https://www.codewars.com/kata/5c80b55e95eba7650dc671ea/cpp)
