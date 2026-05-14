@@ -171,7 +171,6 @@ Kata | Count | Bytes | Warnings
 1. [Parsing & Automata - Matching Bracket Lists & Context-Free Grammars](https://www.codewars.com/kata/58820ac243ca047e68000012/cpp)
 1. [Parts of a list](https://www.codewars.com/kata/56f3a1e899b386da78000732/cpp)
 1. [Password System](https://www.codewars.com/kata/57a23e3753ba332b8e0008da/cpp)
-1. [Path Finder #3: the Alpinist](https://www.codewars.com/kata/576986639772456f6f00030c/cpp)
 1. [Path Finder #4: where are you?](https://www.codewars.com/kata/5a0573c446d8435b8e00009f/cpp)
 1. [Photocopy decay](https://www.codewars.com/kata/5b6fcd9668cb2e282d00000f/cpp)
 1. [PI approximation ](https://www.codewars.com/kata/550527b108b86f700000073f/cpp)
