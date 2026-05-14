@@ -31,7 +31,6 @@ Kata | Count | Bytes | Warnings
 1. [Airport itinerary](https://www.codewars.com/kata/57a72cb872292dc43100000c/cpp)
 1. [All Inclusive?](https://www.codewars.com/kata/5700c9acc1555755be00027e/cpp)
 1. [All unique](https://www.codewars.com/kata/553e8b195b853c6db4000048/cpp)
-1. [altERnaTIng cAsE <=> ALTerNAtiNG CaSe](https://www.codewars.com/kata/56efc695740d30f963000557/cpp)
 1. [ASCII Games: Warning: Ice!](https://www.codewars.com/kata/58f4cc4e43251b1be6000082/cpp)
 1. [ASCII85 Encoding & Decoding](https://www.codewars.com/kata/5277dc3ff4bfbd9a36000c1c/cpp)
 1. [Backspaces in string](https://www.codewars.com/kata/5727bb0fe81185ae62000ae3/cpp)
