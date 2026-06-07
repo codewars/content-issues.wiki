@@ -62,7 +62,6 @@ Any help is appreciated!
 1. [Object-Oriented PHP #1 - Classes, Public Properties and Methods](https://www.codewars.com/kata/579735144be912fd220001d8/php) - Potentially impossible to upgrade as it requires the user to write both a class and 3 global variables, see [above](https://github.com/codewars/content-issues/wiki/List-of-PHP-Kata-to-Update#summary-of-changes)
 1. [PHP in Action #5 - PHPMailer Intro](https://www.codewars.com/kata/584f6d272ddeec19bf00018a/php)
 1. [RoboScript #4 - RS3 Patterns to the Rescue](https://www.codewars.com/kata/594b898169c1d644f900002e/php)
-1. [Text align justify](https://www.codewars.com/kata/537e18b6147aa838f600001b/php)
 1. [The Walker](https://www.codewars.com/kata/5b40b666dfb4291ad9000049/php)
 1. [We are Family](https://www.codewars.com/kata/5b602842146a2862d9000085/php)
 
