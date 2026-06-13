@@ -352,6 +352,15 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] [IP Address to Number](https://www.codewars.com/kata/541a354c39c5efa5fa001372/)
 - [ ] [Networking 101/1: Convert IPv4 address to Dotted Binary Notation](https://www.codewars.com/kata/6288de23ab7ede0031602521)
 
+## Levenshtein distance
+- [ ] [Levenshtein Distance](https://www.codewars.com/kata/545cdb4f61778e52810003a2)
+- [ ] [Did you mean ...?](https://www.codewars.com/kata/5259510fc76e59579e0009d4)
+  - The most similar word from a list
+- [ ] [A small difference](https://www.codewars.com/kata/580b746830f829e46400001e)
+  - Check if distance = 1; easier, but many solutions calculate distance
+- [ ] [Mispelled word](https://www.codewars.com/kata/5892595f190ca40ad0000095)
+  - Check if distance = 1; easier, but many solutions calculate distance
+
 ## Look-and-say sequence
 
 - [ ] [The Look and Say sequence](https://www.codewars.com/kata/5263c5d011f4233c9d000561)
