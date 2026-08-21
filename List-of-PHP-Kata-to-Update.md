@@ -68,7 +68,6 @@ Any help is appreciated!
 After changing assertEquals with assertSame to avoid [this problem](https://github.com/codewars/content-issues/issues/99) some katas failed the automatic change and require manual editing:
 1. [Binary Genetic Algorithms](https://www.codewars.com/kata/526f35b9c103314662000007/php)
 1. [Creating a custom PHP stream wrapper](https://www.codewars.com/kata/5e45099685b5c10030a18252/php)
-1. [Easy Cyclist's Training](https://www.codewars.com/kata/5879f95892074d769f000272/php)
 1. [How many dots are covered](https://www.codewars.com/kata/590c6a479f4b9f28e6000084/php)
 1. [Tiny Three-Pass Compiler](https://www.codewars.com/kata/5265b0885fda8eac5900093b/php)
 1. [We are Family](https://www.codewars.com/kata/5b602842146a2862d9000085/php)
